@@ -1,0 +1,147 @@
+{
+  "thresholds": {
+    "juicer/scenario": 0.877206135,
+    "juicer/requirement": 0.874759345,
+    "gripper/scenario": 0.85015178,
+    "gripper/requirement": 0.87878219
+  },
+  "trial_rows": {
+    "juicer": {
+      "stored": 650,
+      "rebuilt": 650,
+      "differing": 0
+    },
+    "gripper": {
+      "stored": 600,
+      "rebuilt": 600,
+      "differing": 0
+    }
+  },
+  "table_6": {
+    "juicer/requirements-end-to-end/gpt-4o_t0": {
+      "trials": 50,
+      "aligned_entities": 341,
+      "mean_occupancy": 6.8,
+      "mean_graph_reach": 6.8,
+      "matched_pairs": 340,
+      "mean_one_to_one": 6.8
+    },
+    "juicer/requirements-end-to-end/gpt-5.5_xhigh": {
+      "trials": 50,
+      "aligned_entities": 456,
+      "mean_occupancy": 9.12,
+      "mean_graph_reach": 9.12,
+      "matched_pairs": 456,
+      "mean_one_to_one": 9.12
+    },
+    "juicer/requirements-end-to-end/gpt-5.6-sol_xhigh": {
+      "trials": 50,
+      "aligned_entities": 356,
+      "mean_occupancy": 7.06,
+      "mean_graph_reach": 7.1,
+      "matched_pairs": 353,
+      "mean_one_to_one": 7.06
+    },
+    "juicer/requirements-isolated/gpt-4o_t0": {
+      "trials": 50,
+      "aligned_entities": 538,
+      "mean_occupancy": 10.7,
+      "mean_graph_reach": 10.72,
+      "matched_pairs": 535,
+      "mean_one_to_one": 10.7
+    },
+    "juicer/requirements-isolated/gpt-5.5_xhigh": {
+      "trials": 50,
+      "aligned_entities": 556,
+      "mean_occupancy": 11.08,
+      "mean_graph_reach": 11.08,
+      "matched_pairs": 554,
+      "mean_one_to_one": 11.08
+    },
+    "juicer/requirements-isolated/gpt-5.6-sol_xhigh": {
+      "trials": 50,
+      "aligned_entities": 593,
+      "mean_occupancy": 11.4,
+      "mean_graph_reach": 11.4,
+      "matched_pairs": 570,
+      "mean_one_to_one": 11.4
+    },
+    "gripper/requirements-end-to-end/gpt-4o_t0": {
+      "trials": 50,
+      "aligned_entities": 71,
+      "mean_occupancy": 1.42,
+      "mean_graph_reach": 1.42,
+      "matched_pairs": 71,
+      "mean_one_to_one": 1.42
+    },
+    "gripper/requirements-end-to-end/gpt-5.5_xhigh": {
+      "trials": 50,
+      "aligned_entities": 396,
+      "mean_occupancy": 7.84,
+      "mean_graph_reach": 7.9,
+      "matched_pairs": 392,
+      "mean_one_to_one": 7.84
+    },
+    "gripper/requirements-end-to-end/gpt-5.6-sol_xhigh": {
+      "trials": 50,
+      "aligned_entities": 387,
+      "mean_occupancy": 7.62,
+      "mean_graph_reach": 7.72,
+      "matched_pairs": 381,
+      "mean_one_to_one": 7.62
+    },
+    "gripper/requirements-isolated/gpt-4o_t0": {
+      "trials": 50,
+      "aligned_entities": 466,
+      "mean_occupancy": 8.96,
+      "mean_graph_reach": 9.04,
+      "matched_pairs": 452,
+      "mean_one_to_one": 9.04
+    },
+    "gripper/requirements-isolated/gpt-5.5_xhigh": {
+      "trials": 50,
+      "aligned_entities": 577,
+      "mean_occupancy": 11.16,
+      "mean_graph_reach": 11.16,
+      "matched_pairs": 558,
+      "mean_one_to_one": 11.16
+    },
+    "gripper/requirements-isolated/gpt-5.6-sol_xhigh": {
+      "trials": 50,
+      "aligned_entities": 556,
+      "mean_occupancy": 11.02,
+      "mean_graph_reach": 11.02,
+      "matched_pairs": 551,
+      "mean_one_to_one": 11.02
+    }
+  },
+  "fig_6_juicer_end_to_end": {
+    "gpt-4o_t0": 42.5,
+    "gpt-5.5_xhigh": 57.0,
+    "gpt-5.6-sol_xhigh": 44.125,
+    "singlecall": 20.625
+  },
+  "appendix_d_2_1": {
+    "juicer": {
+      "reassigned": 1,
+      "scenarios": 600,
+      "all_to_nearest_reference": true
+    },
+    "gripper": {
+      "reassigned": 5,
+      "scenarios": 600,
+      "all_to_nearest_reference": true
+    }
+  },
+  "texts": {
+    "juicer/singlecall_record_problems": 0,
+    "juicer": {
+      "generated_entities": 6200,
+      "generated_entities_without_text": 0
+    },
+    "gripper": {
+      "generated_entities": 5400,
+      "generated_entities_without_text": 0
+    }
+  }
+}

@@ -1,0 +1,884 @@
+{
+  "arms": [
+    {
+      "aggregate": {
+        "fabricated_standard_rate": 0.0275,
+        "lifecycle_coverage_mean": 1.0,
+        "n_requirements": 800,
+        "n_scenarios": 200,
+        "overall_accuracy_mean": 0.86475,
+        "per_lifecycle_scenario_accuracy": {
+          "accidental": 0.88,
+          "environmental": 0.875,
+          "misuse": 0.8875,
+          "normal": 0.8775
+        },
+        "per_trial": [
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.85,
+            "requirement_accuracy": 0.8359375,
+            "scenario_accuracy": 0.90625,
+            "trial_id": "singlecall:P005"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.853125,
+            "requirement_accuracy": 0.84765625,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P006"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.890625,
+            "requirement_accuracy": 0.88671875,
+            "scenario_accuracy": 0.90625,
+            "trial_id": "singlecall:P007"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.871875,
+            "requirement_accuracy": 0.87109375,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P008"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.896875,
+            "requirement_accuracy": 0.90234375,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P009"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.859375,
+            "requirement_accuracy": 0.85546875,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P010"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.859375,
+            "requirement_accuracy": 0.85546875,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P011"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.8875,
+            "requirement_accuracy": 0.890625,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P012"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.84375,
+            "requirement_accuracy": 0.8359375,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P013"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.871875,
+            "requirement_accuracy": 0.87109375,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P014"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.846875,
+            "requirement_accuracy": 0.83984375,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P015"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.846875,
+            "requirement_accuracy": 0.83984375,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P016"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.85,
+            "requirement_accuracy": 0.84375,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P017"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.85625,
+            "requirement_accuracy": 0.8515625,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P018"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.865625,
+            "requirement_accuracy": 0.85546875,
+            "scenario_accuracy": 0.90625,
+            "trial_id": "singlecall:P019"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.871875,
+            "requirement_accuracy": 0.87109375,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P020"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.86875,
+            "requirement_accuracy": 0.8671875,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P021"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.859375,
+            "requirement_accuracy": 0.85546875,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P022"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.86875,
+            "requirement_accuracy": 0.859375,
+            "scenario_accuracy": 0.90625,
+            "trial_id": "singlecall:P023"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.86875,
+            "requirement_accuracy": 0.859375,
+            "scenario_accuracy": 0.90625,
+            "trial_id": "singlecall:P024"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.84375,
+            "requirement_accuracy": 0.8359375,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P025"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.85625,
+            "requirement_accuracy": 0.8515625,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P026"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.859375,
+            "requirement_accuracy": 0.85546875,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P027"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.853125,
+            "requirement_accuracy": 0.84765625,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P028"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.84375,
+            "requirement_accuracy": 0.828125,
+            "scenario_accuracy": 0.90625,
+            "trial_id": "singlecall:P029"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.884375,
+            "requirement_accuracy": 0.88671875,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P030"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.85,
+            "requirement_accuracy": 0.84375,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P031"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.875,
+            "requirement_accuracy": 0.875,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P032"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.884375,
+            "requirement_accuracy": 0.87890625,
+            "scenario_accuracy": 0.90625,
+            "trial_id": "singlecall:P033"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.86875,
+            "requirement_accuracy": 0.8671875,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P034"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.88125,
+            "requirement_accuracy": 0.8828125,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P035"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.86875,
+            "requirement_accuracy": 0.8671875,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P036"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.85625,
+            "requirement_accuracy": 0.84375,
+            "scenario_accuracy": 0.90625,
+            "trial_id": "singlecall:P037"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.83125,
+            "requirement_accuracy": 0.8203125,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P038"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.871875,
+            "requirement_accuracy": 0.87109375,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P039"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.853125,
+            "requirement_accuracy": 0.84765625,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P040"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.875,
+            "requirement_accuracy": 0.875,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P041"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.853125,
+            "requirement_accuracy": 0.84765625,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P042"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.86875,
+            "requirement_accuracy": 0.8671875,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P043"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.878125,
+            "requirement_accuracy": 0.87890625,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P044"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.88125,
+            "requirement_accuracy": 0.8828125,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P045"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.859375,
+            "requirement_accuracy": 0.85546875,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P046"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.875,
+            "requirement_accuracy": 0.875,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P047"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.85625,
+            "requirement_accuracy": 0.8515625,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P048"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.88125,
+            "requirement_accuracy": 0.8828125,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P049"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.8875,
+            "requirement_accuracy": 0.890625,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P050"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.884375,
+            "requirement_accuracy": 0.88671875,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P051"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.846875,
+            "requirement_accuracy": 0.83984375,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P052"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.846875,
+            "requirement_accuracy": 0.83984375,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P053"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.875,
+            "requirement_accuracy": 0.875,
+            "scenario_accuracy": 0.875,
+            "trial_id": "singlecall:P054"
+          }
+        ],
+        "requirement_accuracy_mean": 0.8609375,
+        "requirement_criterion_means_0_2": {
+          "applicable_standards_appropriateness": 1.64,
+          "category_correctness": 1.9775,
+          "failure_mode_plausibility": 1.97375,
+          "grounding_consistency": 1.0,
+          "priority_sanity": 1.96125,
+          "relevance_to_parent_scenario": 2.0,
+          "simulatability": 1.595,
+          "technical_validity": 1.6275
+        },
+        "scenario_accuracy_mean": 0.88,
+        "scenario_criterion_means_0_2": {
+          "lifecycle_clarity": 2.0,
+          "non_hallucination": 1.04,
+          "plausibility": 2.0,
+          "product_specificity": 2.0
+        }
+      },
+      "arm": "singlecall",
+      "cost_estimate": {
+        "assumed_reasoning_tokens": 200000,
+        "est_billed_output_tokens": 279890,
+        "est_input_cost_usd": 0.3875,
+        "est_input_tokens": 309993,
+        "est_output_cost_usd": 2.7989,
+        "est_structured_output_tokens": 79890,
+        "est_total_cost_usd": 3.1864,
+        "judge_model": "gpt-6-astra",
+        "max_output_tokens": 128000,
+        "num_calls": 50,
+        "num_entities_scored": 1000,
+        "pricing_assumptions_usd_per_mtok": {
+          "assumed_reasoning_tokens_per_call": 4000,
+          "input": 1.25,
+          "output": 10.0
+        },
+        "reasoning_effort": "max",
+        "token_heuristic": "chars/4.0 (coarse; validate with tokenizer for final numbers)"
+      }
+    },
+    {
+      "aggregate": {
+        "fabricated_standard_rate": 0.84,
+        "lifecycle_coverage_mean": 1.0,
+        "n_requirements": 800,
+        "n_scenarios": 200,
+        "overall_accuracy_mean": 0.8355,
+        "per_lifecycle_scenario_accuracy": {
+          "accidental": 0.8875,
+          "environmental": 0.88,
+          "misuse": 0.8925,
+          "normal": 0.8875
+        },
+        "per_trial": [
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.84375,
+            "requirement_accuracy": 0.828125,
+            "scenario_accuracy": 0.90625,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P005"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.834375,
+            "requirement_accuracy": 0.82421875,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P006"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.853125,
+            "requirement_accuracy": 0.83984375,
+            "scenario_accuracy": 0.90625,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P007"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.83125,
+            "requirement_accuracy": 0.8203125,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P008"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.828125,
+            "requirement_accuracy": 0.81640625,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P009"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.8375,
+            "requirement_accuracy": 0.828125,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P010"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.84375,
+            "requirement_accuracy": 0.8359375,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P011"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.853125,
+            "requirement_accuracy": 0.83984375,
+            "scenario_accuracy": 0.90625,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P012"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.8375,
+            "requirement_accuracy": 0.828125,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P013"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.83125,
+            "requirement_accuracy": 0.8203125,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P014"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.828125,
+            "requirement_accuracy": 0.81640625,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P015"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.8375,
+            "requirement_accuracy": 0.828125,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P016"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.8375,
+            "requirement_accuracy": 0.8203125,
+            "scenario_accuracy": 0.90625,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P017"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.846875,
+            "requirement_accuracy": 0.83984375,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P018"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.84375,
+            "requirement_accuracy": 0.828125,
+            "scenario_accuracy": 0.90625,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P019"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.83125,
+            "requirement_accuracy": 0.8125,
+            "scenario_accuracy": 0.90625,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P020"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.834375,
+            "requirement_accuracy": 0.82421875,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P021"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.828125,
+            "requirement_accuracy": 0.81640625,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P022"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.83125,
+            "requirement_accuracy": 0.8125,
+            "scenario_accuracy": 0.90625,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P023"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.85625,
+            "requirement_accuracy": 0.84375,
+            "scenario_accuracy": 0.90625,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P024"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.83125,
+            "requirement_accuracy": 0.8203125,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P025"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.846875,
+            "requirement_accuracy": 0.83984375,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P026"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.859375,
+            "requirement_accuracy": 0.84765625,
+            "scenario_accuracy": 0.90625,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P027"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.796875,
+            "requirement_accuracy": 0.77734375,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P028"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.840625,
+            "requirement_accuracy": 0.82421875,
+            "scenario_accuracy": 0.90625,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P029"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.83125,
+            "requirement_accuracy": 0.8203125,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P030"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.825,
+            "requirement_accuracy": 0.8125,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P031"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.81875,
+            "requirement_accuracy": 0.8203125,
+            "scenario_accuracy": 0.8125,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P032"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.846875,
+            "requirement_accuracy": 0.82421875,
+            "scenario_accuracy": 0.9375,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P033"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.828125,
+            "requirement_accuracy": 0.81640625,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P034"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.84375,
+            "requirement_accuracy": 0.8359375,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P035"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.834375,
+            "requirement_accuracy": 0.82421875,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P036"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.815625,
+            "requirement_accuracy": 0.79296875,
+            "scenario_accuracy": 0.90625,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P037"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.840625,
+            "requirement_accuracy": 0.83203125,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P038"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.828125,
+            "requirement_accuracy": 0.80859375,
+            "scenario_accuracy": 0.90625,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P039"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.8125,
+            "requirement_accuracy": 0.796875,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P040"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.821875,
+            "requirement_accuracy": 0.80859375,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P041"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.8625,
+            "requirement_accuracy": 0.859375,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P042"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.840625,
+            "requirement_accuracy": 0.83203125,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P043"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.825,
+            "requirement_accuracy": 0.8125,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P044"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.821875,
+            "requirement_accuracy": 0.80859375,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P045"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.85,
+            "requirement_accuracy": 0.8359375,
+            "scenario_accuracy": 0.90625,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P046"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.80625,
+            "requirement_accuracy": 0.7890625,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P047"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.84375,
+            "requirement_accuracy": 0.8359375,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P048"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.83125,
+            "requirement_accuracy": 0.8046875,
+            "scenario_accuracy": 0.9375,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P049"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.840625,
+            "requirement_accuracy": 0.83203125,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P050"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.8375,
+            "requirement_accuracy": 0.8203125,
+            "scenario_accuracy": 0.90625,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P051"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.8375,
+            "requirement_accuracy": 0.8203125,
+            "scenario_accuracy": 0.90625,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P052"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.85625,
+            "requirement_accuracy": 0.8359375,
+            "scenario_accuracy": 0.9375,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P053"
+          },
+          {
+            "lifecycle_coverage": 1.0,
+            "overall_accuracy": 0.83125,
+            "requirement_accuracy": 0.8203125,
+            "scenario_accuracy": 0.875,
+            "trial_id": "wf:gpt-5.6-sol_xhigh:P054"
+          }
+        ],
+        "requirement_accuracy_mean": 0.82265625,
+        "requirement_criterion_means_0_2": {
+          "applicable_standards_appropriateness": 0.87625,
+          "category_correctness": 1.985,
+          "failure_mode_plausibility": 1.97375,
+          "grounding_consistency": 0.89625,
+          "priority_sanity": 1.96,
+          "relevance_to_parent_scenario": 2.0,
+          "simulatability": 1.58,
+          "technical_validity": 1.89125
+        },
+        "scenario_accuracy_mean": 0.886875,
+        "scenario_criterion_means_0_2": {
+          "lifecycle_clarity": 2.0,
+          "non_hallucination": 1.1,
+          "plausibility": 1.995,
+          "product_specificity": 2.0
+        }
+      },
+      "arm": "wf:gpt-5.6-sol_xhigh",
+      "cost_estimate": {
+        "assumed_reasoning_tokens": 200000,
+        "est_billed_output_tokens": 280398,
+        "est_input_cost_usd": 0.4429,
+        "est_input_tokens": 354351,
+        "est_output_cost_usd": 2.804,
+        "est_structured_output_tokens": 80398,
+        "est_total_cost_usd": 3.2469,
+        "judge_model": "gpt-6-astra",
+        "max_output_tokens": 128000,
+        "num_calls": 50,
+        "num_entities_scored": 1000,
+        "pricing_assumptions_usd_per_mtok": {
+          "assumed_reasoning_tokens_per_call": 4000,
+          "input": 1.25,
+          "output": 10.0
+        },
+        "reasoning_effort": "max",
+        "token_heuristic": "chars/4.0 (coarse; validate with tokenizer for final numbers)"
+      }
+    }
+  ],
+  "batch_size": 4,
+  "cost_estimate": {
+    "assumed_reasoning_tokens": 200000,
+    "est_billed_output_tokens": 279890,
+    "est_input_cost_usd": 0.3875,
+    "est_input_tokens": 309993,
+    "est_output_cost_usd": 2.7989,
+    "est_structured_output_tokens": 79890,
+    "est_total_cost_usd": 3.1864,
+    "judge_model": "gpt-6-astra",
+    "max_output_tokens": 128000,
+    "num_calls": 50,
+    "num_entities_scored": 1000,
+    "pricing_assumptions_usd_per_mtok": {
+      "assumed_reasoning_tokens_per_call": 4000,
+      "input": 1.25,
+      "output": 10.0
+    },
+    "reasoning_effort": "max",
+    "token_heuristic": "chars/4.0 (coarse; validate with tokenizer for final numbers)"
+  },
+  "dry_run": false,
+  "judge_model_config": {
+    "id": "judge_gpt-6-astra_max",
+    "label": "Judge \u00b7 GPT-6 Astra \u00b7 effort=max",
+    "max_output_tokens": 128000,
+    "model": "gpt-6-astra",
+    "reasoning_effort": "max",
+    "store": false,
+    "temperature": null
+  },
+  "real_call_made": true,
+  "rubric": {
+    "aggregation": {
+      "lifecycle_coverage": "distinct lifecycle_stage labels among a trial's scenarios / 4",
+      "per_entity_score_0_1": "mean of the entity's criteria (0-2) divided by 2",
+      "trial_overall_accuracy": "mean of scenario and requirement per-entity scores",
+      "trial_requirement_accuracy": "mean per-entity score over the trial's requirements",
+      "trial_scenario_accuracy": "mean per-entity score over the trial's scenarios"
+    },
+    "lifecycle_stages": [
+      "normal",
+      "misuse",
+      "accidental",
+      "environmental"
+    ],
+    "requirement_criteria": {
+      "applicable_standards_appropriateness": "Do applicable_standards exist and fit? (flag fabricated/irrelevant)",
+      "category_correctness": "Does the stated category match the requirement's content?",
+      "failure_mode_plausibility": "Are the listed failure_modes plausible for this requirement?",
+      "grounding_consistency": "Do source_nature/source/source_location support the claim vs. hallucinated?",
+      "priority_sanity": "Is the priority reasonable given severity/likelihood?",
+      "relevance_to_parent_scenario": "Does it follow from and address its parent scenario?",
+      "simulatability": "Could this be turned into a concrete simulation/analysis case?",
+      "technical_validity": "Is the requirement technically sound and engineering-meaningful?"
+    },
+    "scale": {
+      "0": "fails / incorrect / hallucinated / not supported",
+      "1": "partially correct or plausible but flawed / incomplete",
+      "2": "fully valid, correct, and well supported"
+    },
+    "scenario_criteria": {
+      "lifecycle_clarity": "Does it clearly represent one lifecycle stage (normal/misuse/accidental/environmental)?",
+      "non_hallucination": "Are the stated conditions/quantities internally consistent and non-fabricated?",
+      "plausibility": "Is the scenario a realistic, physically credible situation for this product?",
+      "product_specificity": "Is it specific to THIS product (not generic boilerplate)?"
+    }
+  }
+}

@@ -1,0 +1,424 @@
+{
+  "schema_version": "1.0",
+  "audit_date": "2026-09-24",
+  "audit_scope": "Six fixed JUICER figures, all 18 rendered formats, source reports, raw assignments, frozen embeddings, threshold calibration, and implementation code",
+  "independence": {
+    "plotting_functions_imported_for_audit_recomputation": false,
+    "paid_calls_made": false,
+    "experiment_data_modified": false,
+    "method": "Read-only recomputation from raw assignments, frozen text-embedding-3-large vectors, labeled calibration pairs, and stored bipartite similarity matrices using independent SciPy/NumPy code."
+  },
+  "overall": {
+    "data_correctness": "PASS",
+    "publication_readiness": "FAIL",
+    "highest_severity": "moderate",
+    "reason": "All plotted values, mappings, thresholds, hashes, and annotations reproduce. Fig04 uses one percentage axis for an entity denominator (800) and three reference denominators (16), while labeling the axis Reference-relative coverage. A separately labelled corrected candidate fixes the title, axis label, and denominator warning without changing data."
+  },
+  "registered_assertions": {
+    "primary_requirement_clusters_expected": {
+      "gpt-4o_t0": 84,
+      "gpt-5.5_xhigh": 73,
+      "gpt-5.6-sol_xhigh": 80,
+      "singlecall": 168
+    },
+    "primary_requirement_clusters_recomputed": {
+      "gpt-4o_t0": 84,
+      "gpt-5.5_xhigh": 73,
+      "gpt-5.6-sol_xhigh": 80,
+      "singlecall": 168
+    },
+    "scenario_clusters_expected_and_recomputed": {
+      "gpt-4o_t0": 5,
+      "gpt-5.5_xhigh": 5,
+      "gpt-5.6-sol_xhigh": 6
+    },
+    "end_to_end_clusters_expected_and_recomputed": {
+      "gpt-4o_t0": 84,
+      "gpt-5.5_xhigh": 73,
+      "gpt-5.6-sol_xhigh": 80
+    },
+    "isolated_clusters_expected_and_recomputed": {
+      "gpt-4o_t0": 30,
+      "gpt-5.5_xhigh": 27,
+      "gpt-5.6-sol_xhigh": 23
+    },
+    "all_pass": true
+  },
+  "metric_definitions": {
+    "scenario_cluster_count": "For each workflow arm, average-link hierarchical agglomerative clustering of 200 scenario embeddings at cosine threshold 0.877206135; observed count is the number of clusters at the cut.",
+    "requirement_cluster_count": "Within each of four frozen scenario-medoid families, average-link HAC of requirement embeddings at cosine threshold 0.874759345; family counts are summed. Each plotted arm/scope has 800 requirements.",
+    "average_link": "Merge/cut according to mean cross-cluster cosine distance (1-cosine); at the cut, lower counts indicate less semantic fragmentation at fixed n, embedding, hierarchy, and threshold.",
+    "complete_link": "Merge/cut according to the maximum cross-cluster cosine distance. It requires every cross-pair to satisfy the distance cut and is therefore at least as restrictive as average linkage here, yielding more clusters.",
+    "trial_novelty": "For each trial, I(any generated entity has maximum compatible-medoid cosine below the locked threshold). The rate is events/50. Exact 95% intervals are Clopper-Pearson beta-quantile intervals.",
+    "exact_scenario_coverage": "A four-scenario trial has no below-threshold scenario, no duplicate occupied reference, no omitted reference, and occupies M01-M04 exactly once.",
+    "entity_support_fraction": "sum_i I(max compatible-reference cosine >= 0.874759345) / 800.",
+    "threshold_graph_reference_reach": "For each trial, connect every generated requirement to every same-family reference at or above threshold; count unique reference nodes of degree >=1, divide the trial mean by 16.",
+    "nearest_reference_occupancy": "For each trial, assign each generated requirement to its same-family nearest reference; count unique reference IDs whose nearest score is above threshold, divide the trial mean by 16.",
+    "strict_one_to_one_plotted": "Within each scenario family, maximize the cardinality of above-threshold one-to-one pairs; use total similarity only as a tie-break. Sum covered pairs across families and divide the trial mean by 16.",
+    "historical_hungarian_not_plotted": "The historical method maximizes total similarity first using blockwise Hungarian assignment and then counts above-threshold pairs. It is not guaranteed to maximize above-threshold cardinality and is intentionally excluded from fig04.",
+    "threshold_calibration": "From 60 labeled requirement pairs, evaluate midpoint thresholds and select maximum same-concept F1, then precision, then threshold. The independently selected threshold is 0.874759345 with TP=21, FP=2, FN=3, TN=34."
+  },
+  "figures": [
+    {
+      "id": "fig01",
+      "status": "PASS",
+      "data_status": "PASS",
+      "publication_status": "PASS_WITH_CAVEATS",
+      "title": "Scenario clusters and reference-relative coverage",
+      "panels": {
+        "A": {
+          "series": "Observed scenario clusters",
+          "values": {
+            "gpt-4o_t0": 5,
+            "gpt-5.5_xhigh": 5,
+            "gpt-5.6-sol_xhigh": 6
+          },
+          "source": "Output Files/Repeatability/juicer_repeatability_v2/reports/scenario_confirmatory_statistics.json",
+          "json_paths": [
+            "$.richness[?(@.config_id=='gpt-4o_t0')].observed_clusters",
+            "$.richness[?(@.config_id=='gpt-5.5_xhigh')].observed_clusters",
+            "$.richness[?(@.config_id=='gpt-5.6-sol_xhigh')].observed_clusters"
+          ]
+        },
+        "B": {
+          "series": {
+            "exact_four_scenario_coverage_percent": {
+              "gpt-4o_t0": 2.0,
+              "gpt-5.5_xhigh": 92.0,
+              "gpt-5.6-sol_xhigh": 96.0,
+              "singlecall": 66.0
+            },
+            "at_least_one_off_reference_scenario_percent": {
+              "gpt-4o_t0": 98.0,
+              "gpt-5.5_xhigh": 8.0,
+              "gpt-5.6-sol_xhigh": 4.0,
+              "singlecall": 32.0
+            }
+          },
+          "source": "Output Files/Repeatability/singlecall_assessment/reports/variability.json",
+          "json_path_template": "$.variability.scenario.rows[?(@.arm=='ARM')].exact_coverage_rate or novelty_rate"
+        }
+      },
+      "independent_checks": {
+        "raw_scenario_entities_per_workflow_arm": 200,
+        "raw_scenario_entities_singlecall": 200,
+        "raw_embedding_hac_counts_match": true,
+        "raw_trial_outcomes_match": true,
+        "clopper_pearson_recomputed": {
+          "gpt-4o_t0": [0.8935304542885001, 0.9994937720169592],
+          "gpt-5.5_xhigh": [0.02222796365492976, 0.19234278359596277],
+          "gpt-5.6-sol_xhigh": [0.004881433426164379, 0.1371376256039674],
+          "singlecall": [0.19520419466283928, 0.4669938401147306]
+        },
+        "svg_annotations_match": true
+      },
+      "interpretation": "At fixed n and threshold, the three workflow arms have similar scenario-cluster richness. GPT-4o is much less aligned with the four frozen scenario medoids, while GPT-5.5 and GPT-5.6 Sol are highly aligned. Single-call scenarios are shared workflow inputs and are not a separate scenario-generation arm.",
+      "strengths": ["Equal workflow-arm n", "Locked calibrated threshold", "Exact raw-trial recomputation", "Reference-relative warning is visible"],
+      "limitations": ["No confidence intervals are drawn although exact intervals exist", "Cluster count depends on n, threshold, embedding, and linkage", "The two percentages are not a partition for every arm"],
+      "cannot_conclude": ["Off-reference scenarios are inaccurate or low quality", "Model quality ranking", "Single-call scenario-generation variability"],
+      "caption_assessment": "Accurate. Add n=50 trials, 200 scenarios per workflow arm, both thresholds, and note that bars are point estimates with exact binomial intervals omitted.",
+      "regeneration": {
+        "date": "2026-09-25",
+        "note": "Legend moved inside axes, font 8->7pt; layout-only (no data or metric values changed).",
+        "png_pixels": [2554, 1148],
+        "png_pixels_previous": [2706, 1148],
+        "png_dpi": [299.9994, 299.9994],
+        "generator_sha256": "57de6a5d41874a60abb55255f1c5247fd98319eef6821e382752eec5df17b5f3",
+        "files": {
+          "svg": {"bytes": 22107, "sha256": "e8ee8586809cf076690897a2c2e5e0165aa971db0d68155102965a2dc97fb6dd"},
+          "pdf": {"bytes": 26341, "sha256": "12b33f7e43b1e69c5a5fcb07d686711b9bf6147e5d4dd960868ff6bac8134327"},
+          "png": {"bytes": 199071, "sha256": "5d1cdb9b46da14503b0c9dbc82582255b1fdc5b4f531410c7335021c8c7844f5"}
+        }
+      }
+    },
+    {
+      "id": "fig02",
+      "status": "PASS",
+      "data_status": "PASS",
+      "publication_status": "PASS_WITH_CAVEATS",
+      "title": "Requirement clusters: end-to-end versus isolated",
+      "series": {
+        "end_to_end_workflow": {
+          "gpt-4o_t0": 84,
+          "gpt-5.5_xhigh": 73,
+          "gpt-5.6-sol_xhigh": 80
+        },
+        "isolated_requirement_generation": {
+          "gpt-4o_t0": 30,
+          "gpt-5.5_xhigh": 27,
+          "gpt-5.6-sol_xhigh": 23
+        },
+        "pilot_medoid_reference_line": 16
+      },
+      "sources": [
+        {
+          "file": "Output Files/Repeatability/juicer_repeatability_v2/reports/requirements-end-to-end_confirmatory_statistics.json",
+          "json_path": "$.richness[*].{config_id,observed_clusters}"
+        },
+        {
+          "file": "Output Files/Repeatability/juicer_repeatability_v2/reports/requirements-isolated_confirmatory_statistics.json",
+          "json_path": "$.richness[*].{config_id,observed_clusters}"
+        },
+        {
+          "file": "Output Files/Repeatability/singlecall_assessment/reports/coverage_metrics_summary.json",
+          "json_path": "$.reference_requirement_count"
+        }
+      ],
+      "independent_checks": {
+        "raw_entities_per_arm_per_scope": 800,
+        "raw_assignment_unique_counts_match": true,
+        "raw_embedding_family_aware_hac_counts_match": true,
+        "reference_medoids": 16,
+        "reference_family_structure": "4 references in each of M01-M04",
+        "svg_annotations_match": true
+      },
+      "interpretation": "End-to-end outputs fragment into substantially more semantic clusters than isolated generation at the same n and requirement threshold. This is consistent with greater contextual variability in the full workflow.",
+      "strengths": ["Equal n=800 across every bar", "Same embedding, threshold, linkage, and family hierarchy", "Reference line explicitly labelled contextual"],
+      "limitations": ["Generation scope changes more than one mechanism", "Pilot medoids are not ground truth", "Counts are threshold- and linkage-dependent"],
+      "cannot_conclude": ["End-to-end requirements are worse", "The difference is caused by one workflow component", "Sixteen is the desired cluster count"],
+      "caption_assessment": "Accurate but should state family-aware average-link HAC, n=800 per bar, t=0.874759345, and that the isolated condition uses fixed serialized pilot-scenario variants."
+    },
+    {
+      "id": "fig03",
+      "status": "PASS",
+      "data_status": "PASS",
+      "publication_status": "PASS_WITH_CAVEATS",
+      "title": "Composite-condition requirement clusters",
+      "bars": {
+        "Loop+RAG_Sol_xhigh": 80,
+        "Single+NoRAG_Sol_max": 168
+      },
+      "source": "Output Files/Repeatability/singlecall_assessment/reports/clustering_sensitivity.json",
+      "json_paths": [
+        "$.primary_method.cluster_counts.gpt-5.6-sol_xhigh",
+        "$.primary_method.cluster_counts.singlecall"
+      ],
+      "mapping_sources": [
+        "Output Files/Repeatability/juicer_repeatability_v2/protocol.json $.models[?(@.id=='gpt-5.6-sol_xhigh')]",
+        "Output Files/Repeatability/singlecall_assessment/reports/generation.json $.generation_model_config"
+      ],
+      "independent_checks": {
+        "requirements_per_bar": 800,
+        "raw_embedding_family_aware_hac_counts_match": true,
+        "workflow_reasoning_effort": "xhigh",
+        "singlecall_reasoning_effort": "max",
+        "singlecall_generation_dry_run": false,
+        "svg_annotations_match": true
+      },
+      "interpretation": "The deployed composite conditions differ by 2.1x in observed clusters, with the single-call condition more fragmented at this threshold.",
+      "strengths": ["Same base model name", "Equal n", "Prominent noncausal warning"],
+      "limitations": ["Looping, RAG, architecture, and reasoning effort change together", "The contrast is diagonal rather than factorial", "No uncertainty for the difference is shown"],
+      "cannot_conclude": ["A causal loop effect", "A causal RAG effect", "A causal reasoning-effort effect", "Any component interaction"],
+      "caption_assessment": "Accurate and publication-usable only as a descriptive composite contrast. Keep the current confounding language."
+    },
+    {
+      "id": "fig04",
+      "status": "FAIL",
+      "data_status": "PASS",
+      "publication_status": "FAIL",
+      "severity": "moderate",
+      "title": "Corrected complementary reference-relative coverage metrics",
+      "series_percent": {
+        "gpt-4o_t0": {
+          "entity_support": 42.625,
+          "threshold_graph_reference_reach": 42.5,
+          "nearest_reference_occupancy": 42.5,
+          "threshold_maximum_cardinality_one_to_one": 42.5
+        },
+        "gpt-5.5_xhigh": {
+          "entity_support": 57.0,
+          "threshold_graph_reference_reach": 57.0,
+          "nearest_reference_occupancy": 57.0,
+          "threshold_maximum_cardinality_one_to_one": 57.0
+        },
+        "gpt-5.6-sol_xhigh": {
+          "entity_support": 44.5,
+          "threshold_graph_reference_reach": 44.375,
+          "nearest_reference_occupancy": 44.125,
+          "threshold_maximum_cardinality_one_to_one": 44.125
+        },
+        "singlecall": {
+          "entity_support": 20.625,
+          "threshold_graph_reference_reach": 21.25,
+          "nearest_reference_occupancy": 20.625,
+          "threshold_maximum_cardinality_one_to_one": 20.625
+        }
+      },
+      "displayed_rounded_annotations": {
+        "gpt-4o_t0": [42.6, 42.5, 42.5, 42.5],
+        "gpt-5.5_xhigh": [57.0, 57.0, 57.0, 57.0],
+        "gpt-5.6-sol_xhigh": [44.5, 44.4, 44.1, 44.1],
+        "singlecall": [20.6, 21.2, 20.6, 20.6]
+      },
+      "source": "Output Files/Repeatability/singlecall_assessment/reports/bipartite_coverage.json",
+      "json_path_template": "$.primary_summary[?(@.product=='juicer' && @.stage=='requirements-end-to-end' && @.compatibility_mode=='constrained' && @.arm=='ARM')].{generated_node_support_fraction_per_trial.mean,reference_node_coverage_count_per_trial.mean,nearest_reference_occupancy_count_per_trial.mean,threshold_maximum_cardinality_count_per_trial.mean}",
+      "cross_check_source": "Output Files/Repeatability/singlecall_assessment/reports/coverage_metrics_summary.json $.arm_summary[*]",
+      "independent_checks": {
+        "similarity_matrices_recomputed": true,
+        "trials_per_arm": 50,
+        "generated_requirements_per_arm": 800,
+        "reference_count": 16,
+        "matched_counts": {
+          "gpt-4o_t0": 341,
+          "gpt-5.5_xhigh": 456,
+          "gpt-5.6-sol_xhigh": 356,
+          "singlecall": 165
+        },
+        "all_values_match": true,
+        "coverage_envelope_verified": true,
+        "svg_annotations_match": true
+      },
+      "objective_error": "The y-axis says Reference-relative coverage (%) even though entity support is matched entities/800 while the other three metrics are mean covered references/16. The footnote discloses this, but a common coverage axis and title still invite direct interchangeability.",
+      "interpretation": "GPT-5.5 is most aligned with and broadest over this pilot-derived reference set; single call is least aligned. The four metric families answer different questions and should not be treated as repeated estimates of one coverage parameter.",
+      "strengths": ["Exact no-call recomputation from frozen matrices", "Strict metric is threshold maximum-cardinality, not historical max-similarity Hungarian", "Optimistic and operational metrics are distinguished"],
+      "limitations": ["Mixed denominators on one axis", "No trial-level uncertainty/error bars", "References are pilot medoids", "Graph reach can be inflated by broad or ambiguous outputs"],
+      "cannot_conclude": ["Accuracy, completeness, safety, relevance, or quality", "That differences between metric types quantify uncertainty", "That off-reference requirements are wrong"],
+      "caption_assessment": "Substantively accurate, but the axis/title are not publication-ready. Explicitly state the two denominators and that metric types are not interchangeable.",
+      "corrected_candidate": {
+        "directory": "paper/figures/fixed_juicer/corrected_candidate",
+        "changes": ["Title now says support and coverage", "Axis now says Metric percentage (%)", "Footnote explicitly states both denominators and non-interchangeability"],
+        "files": {
+          "svg": {
+            "bytes": 20327,
+            "sha256": "c23463e43a270fd8c814469b2b1313425a61fa50847006fe0a804bc0dbc2f44c"
+          },
+          "pdf": {
+            "bytes": 21674,
+            "sha256": "82f873003e8f3ce7eda9d5af86b90c936cc4379e1f6373046dfaf77c7f5f761e"
+          },
+          "png": {
+            "bytes": 216422,
+            "sha256": "82c8fec00f7c92c5481421b87143807eb0f444b718eb6a3b0908661b29668a5e",
+            "dpi": [299.9994, 299.9994]
+          }
+        }
+      }
+    },
+    {
+      "id": "fig05",
+      "status": "PASS",
+      "data_status": "PASS",
+      "publication_status": "PASS_WITH_CAVEATS",
+      "title": "Threshold sensitivity of requirement cluster counts",
+      "thresholds": [0.854759345, 0.864759345, 0.874759345, 0.884759345, 0.894759345],
+      "series": {
+        "gpt-4o_t0": [61, 73, 84, 94, 106],
+        "gpt-5.5_xhigh": [54, 61, 73, 94, 131],
+        "gpt-5.6-sol_xhigh": [48, 67, 80, 108, 149],
+        "singlecall": [109, 133, 168, 223, 293]
+      },
+      "locked_threshold": 0.874759345,
+      "source": "Output Files/Repeatability/singlecall_assessment/reports/clustering_sensitivity.json",
+      "json_paths": [
+        "$.checks.threshold_sweep.results[*].threshold",
+        "$.checks.threshold_sweep.results[*].average_linkage_cluster_counts",
+        "$.primary_method.threshold"
+      ],
+      "calibration_source": "Output Files/Repeatability/juicer_repeatability_v1/requirement_threshold_calibration.json $.selected.threshold",
+      "independent_checks": {
+        "raw_embedding_family_aware_hac_all_20_points_match": true,
+        "calibration_recomputed_from_60_labeled_pairs": true,
+        "selected_threshold_matches": true,
+        "svg_series_geometry_and_labels_consistent": true
+      },
+      "interpretation": "Counts rise monotonically as the similarity criterion becomes stricter. The single-call arm remains most fragmented throughout. Workflow-arm ordering changes over the sweep, showing that small model-rank claims are threshold-sensitive.",
+      "strengths": ["Prespecified symmetric sweep around the calibrated threshold", "All points independently reproduced", "Directly exposes threshold dependence"],
+      "limitations": ["Only five threshold values", "Calibration sampling and label uncertainty are not propagated", "No alternative embedding model result because the paid check remains pending", "The line-chart y-axis starts above zero, which helps show sensitivity slopes but visually enlarges absolute arm differences"],
+      "cannot_conclude": ["Causal effects", "Threshold-free model ranking", "Robustness to embedding-model choice"],
+      "caption_assessment": "Accurate. Print the exact locked threshold 0.874759345 in caption/method text because the legend rounds it to 0.875; retain the count units and consider a zero baseline if absolute arm differences, rather than slopes, are the intended emphasis."
+    },
+    {
+      "id": "fig06",
+      "status": "PASS",
+      "data_status": "PASS",
+      "publication_status": "PASS_WITH_CAVEATS",
+      "title": "Average- versus complete-linkage cluster counts",
+      "series": {
+        "average_linkage": {
+          "gpt-4o_t0": 84,
+          "gpt-5.5_xhigh": 73,
+          "gpt-5.6-sol_xhigh": 80,
+          "singlecall": 168
+        },
+        "complete_linkage": {
+          "gpt-4o_t0": 120,
+          "gpt-5.5_xhigh": 145,
+          "gpt-5.6-sol_xhigh": 160,
+          "singlecall": 267
+        }
+      },
+      "source": "Output Files/Repeatability/singlecall_assessment/reports/clustering_sensitivity.json",
+      "json_paths": [
+        "$.checks.linkage_sensitivity.average_cluster_counts",
+        "$.checks.linkage_sensitivity.complete_cluster_counts",
+        "$.checks.linkage_sensitivity.threshold"
+      ],
+      "independent_checks": {
+        "raw_embedding_family_aware_average_counts_match": true,
+        "raw_embedding_family_aware_complete_counts_match": true,
+        "locked_threshold": 0.874759345,
+        "svg_annotations_match": true
+      },
+      "interpretation": "Complete linkage yields more clusters because it requires the worst cross-pair distance to pass the cut, whereas average linkage permits merges based on mean cross-pair distance. The magnitude shows substantial linkage sensitivity.",
+      "strengths": ["Same entities, threshold, embedding, and hierarchy", "Independent recomputation", "Correct note that fixed-medoid coverage is unchanged"],
+      "limitations": ["Only two linkage rules displayed", "No partition agreement measure in the figure", "Counts are descriptive and deterministic for this dataset"],
+      "cannot_conclude": ["One linkage is objectively correct", "Complete-link clusters are more accurate", "Coverage changes with linkage"],
+      "caption_assessment": "Accurate. Add n=800 per arm, family-aware clustering, and the exact threshold."
+    }
+  ],
+  "format_and_integrity_checks": {
+    "formats_expected": 18,
+    "formats_present": 18,
+    "all_figure_bytes_and_sha256_match_manifest": true,
+    "all_source_bytes_and_sha256_match_manifest": true,
+    "png_dimensions_and_dpi": {
+      "fig01": {"pixels": [2554, 1148], "dpi": [299.9994, 299.9994]},
+      "fig02": {"pixels": [1927, 1213], "dpi": [299.9994, 299.9994]},
+      "fig03": {"pixels": [1532, 1194], "dpi": [299.9994, 299.9994]},
+      "fig04": {"pixels": [2801, 1266], "dpi": [299.9994, 299.9994]},
+      "fig05": {"pixels": [1950, 1267], "dpi": [299.9994, 299.9994]},
+      "fig06": {"pixels": [2113, 1227], "dpi": [299.9994, 299.9994]}
+    },
+    "svg_text_and_numeric_annotations_match_sources": true,
+    "rendered_pngs_visually_inspected": true
+  },
+  "source_integrity": {
+    "scenario_statistics": {"status": "confirmatory/scenario", "sha256": "d3f0102c4ef007580fd752bdd3079c1852041e4a5b800562e37d1362042b6826"},
+    "requirements_e2e_statistics": {"status": "confirmatory/requirements-end-to-end", "sha256": "b1bda61598960b7614cdb8b5b580012b7966170c1df6f7a079ac7ae3aae8a339"},
+    "requirements_isolated_statistics": {"status": "confirmatory/requirements-isolated", "sha256": "779788414134ee592991f29dcaf4f880b02126621c9be16dc8fc308066c7e7cd"},
+    "coverage_summary": {"status": "complete", "sha256": "32d057f326c874abc09588f8f7dce9cc32685fd6c3545851451a2fc0094fe691"},
+    "bipartite_coverage": {"status": "no_api_or_embedding_calls=true", "sha256": "431ac0c9b3d4eaf377671b2567648745742609e1fe73bc4c4d8b376e3c5f71db"},
+    "clustering_sensitivity": {"status": "complete_except_paid_small_embedding_check; primary and displayed checks complete", "sha256": "2aca293dd297ece2b3ee8840a9d1813b48f522e329e4853890ceea87058e2c16"},
+    "variability": {"status": "current text-embedding-3-large report", "sha256": "4e1acc2d75a48bcf10ad9260e169053f3e23e136ede82015d8be3bbfa592c623"},
+    "requirement_calibration": {"status": "requirements-isolated, 60 labeled pairs", "sha256": "4b5f0bec30caac9dffa8844e2b927e3fd57982afccc9db9b465fe9067be4a074"},
+    "cross_product_bipartite_coverage": {"status": "read only for correction-audit provenance; no values plotted", "sha256": "0941200fce666a79e8335e19386c695eb64f1161e6b110a23283e30e17ca9292"},
+    "contamination": {
+      "dry_run_data_plotted": false,
+      "stub_or_mock_embeddings_plotted": false,
+      "accuracy_data_plotted": false,
+      "gripper_data_plotted": false,
+      "cross_product_comparative_data_plotted": false,
+      "embedding_models_observed": ["text-embedding-3-large"],
+      "singlecall_generation_dry_run": false
+    }
+  },
+  "implementation_hashes": {
+    "paper/generate_fixed_juicer_figures.py": "57de6a5d41874a60abb55255f1c5247fd98319eef6821e382752eec5df17b5f3",
+    "experiments/juicer_repeatability/analyze.py": "f598775136f1b66f44bdf8a9f7dbbfe95d48c52e6482c3cbd4d5e79ef024db5c",
+    "experiments/juicer_repeatability/statistics.py": "1585847bdda3e8506ce1fa8bd1d041dae0f31df06af2742523a179009b60c382",
+    "experiments/juicer_repeatability/reference_coverage.py": "c4cd0128d02d0d36caa6832ad1bd64d623e44d1a83b361796d22da01d29e191c",
+    "experiments/juicer_repeatability/one_to_one_coverage.py": "bc5ba9d9fb77665c4251c030399edeca4efbaf4d97c88c5635566489385832fa",
+    "experiments/juicer_repeatability/clustering_sensitivity.py": "921fca9cb748b62916519b95a891cbd7baab8b510f06257c57980b1a841fbf86",
+    "experiments/juicer_repeatability/bipartite_coverage.py": "53a43f56674053aec36c070598d8a5494ee50182556f2013c3891c455597162b",
+    "experiments/juicer_repeatability/coverage_metrics_summary.py": "7d97ccce6fee5181815dfe0e1a10a06c65a564ef381c4d4c4ad47b360fa5c7b7"
+  },
+  "publication_interpretation_caveats": [
+    "Data correctness is distinct from inferential support. Cluster counts and coverage means are correct, but most panels omit uncertainty.",
+    "Cluster richness is conditional on sample size, embedding, threshold, family hierarchy, and linkage.",
+    "Frozen pilot medoids are operational references, not normative truth.",
+    "Off-reference is semantic distance under the chosen representation and threshold, not inaccuracy.",
+    "Fig03 is a diagonal composite contrast, not a component ablation.",
+    "Binary requirement trial novelty is saturated at 50/50 trials in every workflow arm in both end-to-end and isolated reports, so it cannot distinguish those arms; fig04 appropriately uses entity- and reference-level metrics instead.",
+    "The pending paid alternative-embedding check was not run and is not needed to reproduce any displayed value."
+  ]
+}

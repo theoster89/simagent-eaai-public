@@ -1,0 +1,4 @@
+,predicted_same,predicted_different,total
+actual_same,20,4,24
+actual_different,2,40,42
+total,22,44,66

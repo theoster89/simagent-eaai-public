@@ -1,0 +1,131 @@
+{
+  "scenario_id": "SC_001",
+  "scenario_name": "Adult operator presses a halved orange with the lever during kitchen preparation",
+  "requirements": [
+    {
+      "scenario_id": "SC_001",
+      "scenario_name": "Adult operator presses a halved orange with the lever during kitchen preparation",
+      "scenario_description": "During breakfast or food preparation, an adult places an orange half in the aluminum funnel with the cut face toward the outlet, grips the cast-iron lever, and lowers it until the extractor compresses the fruit. The juicer is used on a dry, level kitchen counter while juice drains through the funnel into a container supported by the holder. Representative consequence inputs for simulation are: \"ambient_temperature\": \"20-25 °C\"; \"counter_height\": \"0.85-0.95 m\"; \"hand_force\": \"100-250 N\"; \"lever_rotation\": \"60-100°\"; \"operation_rate\": \"3-10 cycles/min\"; \"estimated_extractor_reaction\": \"500 N to 2.0*10^3 N\". The extractor reaction is an estimate requiring confirmation from the actual lever geometry and fruit compression data. Analysis should capture nonlinear fruit contact, force transfer through ConnectorL and ConnectorR, pivot reactions at the TopHolder, bending of the 2 mm aluminum column shells, and possible sliding or rocking of the cast-iron base. User-clearance assessment should cover the lever pivot, connector pivots, and the closing gap between the extractor and funnel.",
+      "req_id": "SC_001_REQ_001",
+      "category": "Structural",
+      "requirement": "Maintain structural integrity while transferring operator input and nonlinear fruit-compression reactions through the lever, TopHolder, connectors, vertical rod, extractor, funnel, columns, holder, and base, without fracture, collapse, buckling, permanent deformation, or function-impairing deflection.",
+      "priority": 1,
+      "failure_modes": [
+        "Lever or connector fracture",
+        "TopHolder or pivot-support failure",
+        "Local buckling of the aluminum column shells",
+        "Permanent deformation of the load path",
+        "Extractor-to-funnel misalignment"
+      ],
+      "applicable_standards": [
+        "ISO 12100:2010: Safety of machinery — General principles for design — Risk assessment and risk reduction",
+        "EN 1999-1-1:2007+A1:2009: Eurocode 9 — Design of aluminium structures — Part 1-1: General structural rules"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "IEC-Guide-50.pdf",
+        "ISO-12100.pdf",
+        "EUROCODE EN 1999.pdf"
+      ],
+      "source_location": [
+        "IEC-Guide-50.pdf chunk_21",
+        "ISO-12100.pdf chunk_29",
+        "EUROCODE EN 1999.pdf chunk_123"
+      ]
+    },
+    {
+      "scenario_id": "SC_001",
+      "scenario_name": "Adult operator presses a halved orange with the lever during kitchen preparation",
+      "scenario_description": "During breakfast or food preparation, an adult places an orange half in the aluminum funnel with the cut face toward the outlet, grips the cast-iron lever, and lowers it until the extractor compresses the fruit. The juicer is used on a dry, level kitchen counter while juice drains through the funnel into a container supported by the holder. Representative consequence inputs for simulation are: \"ambient_temperature\": \"20-25 °C\"; \"counter_height\": \"0.85-0.95 m\"; \"hand_force\": \"100-250 N\"; \"lever_rotation\": \"60-100°\"; \"operation_rate\": \"3-10 cycles/min\"; \"estimated_extractor_reaction\": \"500 N to 2.0*10^3 N\". The extractor reaction is an estimate requiring confirmation from the actual lever geometry and fruit compression data. Analysis should capture nonlinear fruit contact, force transfer through ConnectorL and ConnectorR, pivot reactions at the TopHolder, bending of the 2 mm aluminum column shells, and possible sliding or rocking of the cast-iron base. User-clearance assessment should cover the lever pivot, connector pivots, and the closing gap between the extractor and funnel.",
+      "req_id": "SC_001_REQ_002",
+      "category": "Contact/Interface",
+      "requirement": "Maintain pivot and guided-joint integrity, alignment, and repeatable extractor motion under repeated lever actuation while resisting fatigue, bearing damage, wear, fretting, pin-retention loss, and excessive clearance or backlash.",
+      "priority": 2,
+      "failure_modes": [
+        "Pivot-pin fatigue or shear failure",
+        "Bearing-surface crushing or hole ovalization",
+        "Progressive joint wear or fretting",
+        "Pin migration or disengagement",
+        "Excessive backlash, binding, or loss of extractor alignment"
+      ],
+      "applicable_standards": [
+        "ISO 12100:2010: Safety of machinery — General principles for design — Risk assessment and risk reduction",
+        "EN 1999-1-1:2007+A1:2009: Eurocode 9 — Design of aluminium structures — Part 1-1: General structural rules"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "ISO-12100.pdf",
+        "EUROCODE EN 1999.pdf"
+      ],
+      "source_location": [
+        "ISO-12100.pdf chunk_34",
+        "EUROCODE EN 1999.pdf chunk_103",
+        "EUROCODE EN 1999.pdf chunk_171"
+      ]
+    },
+    {
+      "scenario_id": "SC_001",
+      "scenario_name": "Adult operator presses a halved orange with the lever during kitchen preparation",
+      "scenario_description": "During breakfast or food preparation, an adult places an orange half in the aluminum funnel with the cut face toward the outlet, grips the cast-iron lever, and lowers it until the extractor compresses the fruit. The juicer is used on a dry, level kitchen counter while juice drains through the funnel into a container supported by the holder. Representative consequence inputs for simulation are: \"ambient_temperature\": \"20-25 °C\"; \"counter_height\": \"0.85-0.95 m\"; \"hand_force\": \"100-250 N\"; \"lever_rotation\": \"60-100°\"; \"operation_rate\": \"3-10 cycles/min\"; \"estimated_extractor_reaction\": \"500 N to 2.0*10^3 N\". The extractor reaction is an estimate requiring confirmation from the actual lever geometry and fruit compression data. Analysis should capture nonlinear fruit contact, force transfer through ConnectorL and ConnectorR, pivot reactions at the TopHolder, bending of the 2 mm aluminum column shells, and possible sliding or rocking of the cast-iron base. User-clearance assessment should cover the lever pivot, connector pivots, and the closing gap between the extractor and funnel.",
+      "req_id": "SC_001_REQ_003",
+      "category": "Safety",
+      "requirement": "Provide adequate protection against finger or hand contact with hazardous pinch, crush, and shear zones at the lever pivot, connector pivots, and extractor-to-funnel closing gap throughout normal lever travel, while permitting controlled operation from a non-stressful adult posture.",
+      "priority": 1,
+      "failure_modes": [
+        "Finger entrapment at a pivot",
+        "Crushing in the extractor-to-funnel gap",
+        "Shearing or laceration injury",
+        "Loss of lever control",
+        "Operator strain from hazardous posture or motion"
+      ],
+      "applicable_standards": [
+        "IEC 60335-1: Household and similar electrical appliances — Safety — Part 1: General requirements",
+        "ISO 12100:2010: Safety of machinery — General principles for design — Risk assessment and risk reduction",
+        "ISO 13854:2019: Safety of machinery — Minimum gaps to avoid crushing of parts of the human body",
+        "ISO 13857:2019: Safety of machinery — Safety distances to prevent hazard zones being reached by upper and lower limbs"
+      ],
+      "source_nature": "standard",
+      "source": [
+        "IEC-60335-1.pdf",
+        "ISO-12100.pdf"
+      ],
+      "source_location": [
+        "IEC-60335-1.pdf chunk_73",
+        "ISO-12100.pdf chunk_29",
+        "ISO-12100.pdf chunk_34"
+      ]
+    },
+    {
+      "scenario_id": "SC_001",
+      "scenario_name": "Adult operator presses a halved orange with the lever during kitchen preparation",
+      "scenario_description": "During breakfast or food preparation, an adult places an orange half in the aluminum funnel with the cut face toward the outlet, grips the cast-iron lever, and lowers it until the extractor compresses the fruit. The juicer is used on a dry, level kitchen counter while juice drains through the funnel into a container supported by the holder. Representative consequence inputs for simulation are: \"ambient_temperature\": \"20-25 °C\"; \"counter_height\": \"0.85-0.95 m\"; \"hand_force\": \"100-250 N\"; \"lever_rotation\": \"60-100°\"; \"operation_rate\": \"3-10 cycles/min\"; \"estimated_extractor_reaction\": \"500 N to 2.0*10^3 N\". The extractor reaction is an estimate requiring confirmation from the actual lever geometry and fruit compression data. Analysis should capture nonlinear fruit contact, force transfer through ConnectorL and ConnectorR, pivot reactions at the TopHolder, bending of the 2 mm aluminum column shells, and possible sliding or rocking of the cast-iron base. User-clearance assessment should cover the lever pivot, connector pivots, and the closing gap between the extractor and funnel.",
+      "req_id": "SC_001_REQ_004",
+      "category": "Safety",
+      "requirement": "Remain stable on the dry, level countertop throughout lever actuation and fruit compression by resisting sliding, rocking, and overturning as operator and extractor reaction loads shift across the base-to-counter interface.",
+      "priority": 1,
+      "failure_modes": [
+        "Base sliding during the pressing stroke",
+        "Progressive rocking or overturning",
+        "Sudden loss of operator balance or lever control",
+        "Displacement of the juice container",
+        "Impact injury or liquid spillage following instability"
+      ],
+      "applicable_standards": [
+        "ISO 10377:2013: Consumer product safety — Guidelines for suppliers",
+        "ISO 12100:2010: Safety of machinery — General principles for design — Risk assessment and risk reduction",
+        "ISO/IEC Guide 50:2014: Safety aspects — Guidelines for child safety"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "IEC-Guide-50.pdf",
+        "ISO-10377.pdf"
+      ],
+      "source_location": [
+        "IEC-Guide-50.pdf chunk_21",
+        "ISO-10377.pdf chunk_8"
+      ]
+    }
+  ],
+  "summary": "The scenario requires verification of the complete compression load path, cyclic integrity and alignment of the pivoted mechanism, operator protection at exposed moving-part gaps, and base stability against sliding, rocking, or overturning during pressing.",
+  "confidence": 0.96
+}

@@ -1,0 +1,114 @@
+{
+  "Stage 1": {
+    "**Assembly Name** 4-Bar Motorized Robotic Gripper Assembly": true,
+    "**Industry** Electronics": true,
+    "---INSTRUCTION FOR simulation_expert_4---": true,
+    "---END INSTRUCTION---": true,
+    "**Confidence: 0.92**": true
+  },
+  "Stage 2": {
+    "scenario_name (scenario record)": "An operator uses the gripper to place circuit-board modules throughout a production shift",
+    "scenario_name (child back-link)": "An operator uses the gripper to place circuit-board modules throughout a production shift",
+    "scenario_description": "At an electronics assembly cell, an operator loads a tray of circuit-board modules, starts the automated sequence, and supervises the gripper as its servo-driven four-bar linkage closes the aluminum fingers around each module, lifts it, and places it into a fixture. Representative simulation inputs, rather than standard-prescribed limits, are: \"ambient_temperature\": \"23 °C\"; \"payload_mass\": \"0.05-0.5 kg\"; \"total_grip_force\": \"8-20 N\"; \"finger_closing_speed\": \"100 mm/s\"; \"robot_acceleration\": \"5 m/s²\"; \"cycle_rate\": \"10 cycles/min\"; \"shift_duration\": \"8 h\"; \"cycles_per_shift\": \"4.8*10^3 cycles\". The analysis should resolve fingertip contact pressure on the module, deflection and alignment of the input, coupler, and output links, contact forces at pin joints A-D, loads transferred through the motor mount and end-effector connector, force-sensor response, control-wire flexing, and servo heat accumulation during repeated operation. A control or grip error could damage a delicate electronic module or cause it to be dropped.",
+    "child category": "Structural",
+    "child priority": 2
+  },
+  "Stage 3": {
+    "requirement": "The gripper assembly shall withstand and transfer combined gripping reactions, payload inertia, and robot-motion loads through the fingers, four-bar links, pin joints, motor mount, and robot connector without permanent deformation, joint instability, or deflection that disrupts alignment and placement.",
+    "failure_modes": [
+      "Yielding or fracture of a finger or linkage",
+      "Excessive linkage deflection causing placement error",
+      "Pin-joint, motor-mount, or robot-interface failure"
+    ],
+    "source_nature": "inferred",
+    "source": [
+      "ISO-12100.pdf",
+      "ISO-9409-1.pdf"
+    ],
+    "source_location": [
+      "ISO-12100.pdf Chunk #71, ISO 12100:2010 Annex B.3",
+      "ISO-9409-1.pdf Chunk #4"
+    ],
+    "scenario_id": "SC_001"
+  },
+  "Stage 4": {
+    "scenario_id": "SC_001",
+    "req_id": "SC_001_REQ_001",
+    "is_simulatable": "yes",
+    "physics_types": [
+      "kinematics",
+      "statics",
+      "structural_dynamics",
+      "rigid_body_contacts"
+    ],
+    "supported_analysis_type": "no",
+    "modeling_assumption": "",
+    "analysis_types": [
+      "quasi-static",
+      "implicit dynamics",
+      "nonlinear contact",
+      "rigid body contacts",
+      "stress-based fatigue"
+    ]
+  },
+  "Stage 5": {
+    "configuration": "A",
+    "req_id": "SC_001_REQ_001",
+    "inferred_decision_quantity": "Pose- and cycle-resolved envelopes of fingertip pressure; pin, motor-mount, connector, force-sensor, and control-wire loads; component stress, strain, alignment deflection, and residual deformation; fatigue damage over the required service life; and servo temperature rise over the production shift. The acceptance decision is whether strength, alignment, contact-pressure, grip-retention, joint slip/separation, fatigue, and thermal limits are reached. If yield or a contact-state transition occurs, the requested beyond-limit quantities are permanent deformation and the redistributed load path.",
+    "missing_capability": "structural_dynamics through implicit dynamics",
+    "affected_output": "Time-domain dynamic amplification, transient stress and alignment peaks, and phase-resolved interface reactions.",
+    "preferred_option_id": "W1",
+    "W1 choose_when": "Select when synchronized motion, force or pressure measurements and modal damping data can be obtained for representative payload and grip-force corners, and the production cycle is repeatable enough for harmonic reconstruction.",
+    "W1 combination_or_envelope_strategy": "Use the synchronized cycle timing to combine grip, payload inertia, measured interface loads, and thermal state only when they are simultaneous. Reconstruct each periodic response before extracting peaks. Evaluate payload and grip-force corners and beginning- versus end-of-shift temperature as separate cases, then envelope outputs. Do not combine independent pressure, acceleration, and grip maxima unless the measured cycle shows coincidence.",
+    "W1 escalation condition": "The synchronized interface-load or pressure histories required by S3 are unavailable, but the complete motion profile, mass properties, actuation data, and contact-surrogate data are available.",
+    "W1 escalate_to": "W2"
+  },
+  "Stage 6": {
+    "analysis_types": [
+      "linear static",
+      "modal"
+    ],
+    "req_id (parameter)": "SC_001_REQ_001",
+    "name": "nodal_force",
+    "category": "mechanical_loads_constraints",
+    "components_affected": [
+      "Left Gripper Finger",
+      "Right Gripper Finger"
+    ],
+    "units": "N",
+    "value": "",
+    "source_nature": "",
+    "inference_rationale": "",
+    "sources": [],
+    "source_location": []
+  },
+  "Stage 7": {
+    "ambient_temperature/value": "298",
+    "ambient_temperature/units": "K",
+    "ambient_temperature/source_nature": "inferred",
+    "ambient_temperature/sources": [
+      "IEC-62368-1.pdf"
+    ],
+    "ambient_temperature/source_location": [
+      "IEC-62368-1 chunk_171"
+    ],
+    "nodal_force/value": "0.5 N",
+    "nodal_force/units": "N",
+    "nodal_force/source_nature": "llm_knowledge",
+    "nodal_force/sources": [],
+    "nodal_force/source_location": []
+  },
+  "Stage 8": {
+    "req_id": "SC_001_REQ_002",
+    "component": "Left Gripper Finger",
+    "material": "Aluminum",
+    "behavior": "elastic",
+    "model": "linear isotropic elasticity",
+    "parameters": {
+      "E": "",
+      "nu": "",
+      "rho": "",
+      "alpha": ""
+    }
+  }
+}

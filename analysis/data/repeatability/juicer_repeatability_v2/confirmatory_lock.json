@@ -1,0 +1,24 @@
+{
+  "available_confirmatory_count": 100,
+  "confirmatory_id_range": [
+    "P005",
+    "P054"
+  ],
+  "corrected_rag_bundles": "snapshots/ri_rag_bundles.json (corrected.full)",
+  "enforced_by": {
+    "boundary": "common.select_phase_perturbations / select_phase_variants",
+    "value": "50",
+    "variable": "JR_CONFIRMATORY_COUNT"
+  },
+  "experiment_id": "juicer_repeatability_v2",
+  "frozen_references": "v1 M01-M04 scenario medoids + 16 requirement medoids",
+  "locked_confirmatory_count": 50,
+  "locked_requirement_threshold": 0.874759345,
+  "locked_scenario_threshold": 0.877206135,
+  "models": [
+    "gpt-4o_t0",
+    "gpt-5.5_xhigh",
+    "gpt-5.6-sol_xhigh"
+  ],
+  "nondestructive": "v1 opened read-only; only v2 files were written"
+}

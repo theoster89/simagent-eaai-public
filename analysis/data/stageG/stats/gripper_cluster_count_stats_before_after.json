@@ -1,0 +1,124 @@
+{
+  "label": "HUMAN-ADJUDICATED partition (Stage G of the A-H protocol); NOT emergent HAC.",
+  "caveat": "calibration and adjudication do not constitute independent validation.",
+  "scenario": {
+    "before_automated": {
+      "K": 19,
+      "n_clusters": 19,
+      "n_entities": 600,
+      "min_size": 1,
+      "median_size": 23.0,
+      "mean_size": 31.57894736842105,
+      "max_size": 100,
+      "n_singletons": 5,
+      "entities_per_cluster": 31.57894736842105,
+      "clusters_per_entity": 0.03166666666666667
+    },
+    "after_adjudicated": {
+      "status": "BLOCKED",
+      "K": null
+    },
+    "delta_K": null,
+    "reduction_ratio": null
+  },
+  "requirement": {
+    "before_automated": {
+      "K_per_family": {
+        "M01": 36,
+        "M02": 105,
+        "M03": 71,
+        "M04": 68
+      },
+      "K_total": 280,
+      "entities_per_cluster_total": 8.571428571428571
+    },
+    "after_adjudicated": {
+      "K_per_family": {
+        "M01": 13,
+        "M02": 20,
+        "M03": 14,
+        "M04": 14
+      },
+      "K_total": 61
+    },
+    "per_family": {
+      "M01": {
+        "before_K": 36,
+        "after_K": 13,
+        "delta_K": -23,
+        "n_entities": 600,
+        "before_entities_per_cluster": 16.666666666666668,
+        "after_entities_per_cluster": 46.15384615384615,
+        "after_size_stats": {
+          "n_clusters": 13,
+          "n_entities": 600,
+          "min_size": 1,
+          "median_size": 18.0,
+          "mean_size": 46.15384615384615,
+          "max_size": 131,
+          "n_singletons": 1,
+          "entities_per_cluster": 46.15384615384615,
+          "clusters_per_entity": 0.021666666666666667
+        }
+      },
+      "M02": {
+        "before_K": 105,
+        "after_K": 20,
+        "delta_K": -85,
+        "n_entities": 612,
+        "before_entities_per_cluster": 5.828571428571428,
+        "after_entities_per_cluster": 30.6,
+        "after_size_stats": {
+          "n_clusters": 20,
+          "n_entities": 612,
+          "min_size": 2,
+          "median_size": 9.5,
+          "mean_size": 30.6,
+          "max_size": 155,
+          "n_singletons": 0,
+          "entities_per_cluster": 30.6,
+          "clusters_per_entity": 0.032679738562091505
+        }
+      },
+      "M03": {
+        "before_K": 71,
+        "after_K": 14,
+        "delta_K": -57,
+        "n_entities": 588,
+        "before_entities_per_cluster": 8.28169014084507,
+        "after_entities_per_cluster": 42.0,
+        "after_size_stats": {
+          "n_clusters": 14,
+          "n_entities": 588,
+          "min_size": 1,
+          "median_size": 26.5,
+          "mean_size": 42.0,
+          "max_size": 197,
+          "n_singletons": 2,
+          "entities_per_cluster": 42.0,
+          "clusters_per_entity": 0.023809523809523808
+        }
+      },
+      "M04": {
+        "before_K": 68,
+        "after_K": 14,
+        "delta_K": -54,
+        "n_entities": 600,
+        "before_entities_per_cluster": 8.823529411764707,
+        "after_entities_per_cluster": 42.857142857142854,
+        "after_size_stats": {
+          "n_clusters": 14,
+          "n_entities": 600,
+          "min_size": 1,
+          "median_size": 17.5,
+          "mean_size": 42.857142857142854,
+          "max_size": 170,
+          "n_singletons": 1,
+          "entities_per_cluster": 42.857142857142854,
+          "clusters_per_entity": 0.023333333333333334
+        }
+      }
+    },
+    "delta_K_total": -219
+  }
+}

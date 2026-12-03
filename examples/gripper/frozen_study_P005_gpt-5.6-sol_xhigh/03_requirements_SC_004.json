@@ -1,0 +1,126 @@
+{
+  "scenario_id": "SC_004",
+  "scenario_name": "The gripper develops condensation when moved from cool storage into a humid assembly room",
+  "requirements": [
+    {
+      "scenario_id": "SC_004",
+      "scenario_name": "The gripper develops condensation when moved from cool storage into a humid assembly room",
+      "scenario_description": "During a humid summer startup, a maintenance technician brings a spare gripper from cool storage into an electronics assembly room, mounts it, and energizes it before its metal components have warmed above the room's dew point. Representative conditions are: \"storage_temperature\": \"10 °C\"; \"assembly_room_temperature\": \"30 °C\"; \"room_relative_humidity\": \"80 %\"; \"approximate_dew_point\": \"26 °C\"; \"initial_component_temperature\": \"10 °C\"; \"energization_delay\": \"15 min\"; \"transition_frequency\": \"250 cycles/year\". Moisture can condense on and inside the servo, force sensor, copper harness terminations, steel pins, connector, and aluminum-link crevices. Analysis should predict component warm-up and condensation duration, thermally induced linkage misalignment, force-sensor drift, electrical leakage or short-circuit exposure, increased joint friction, and corrosion risk at steel-aluminum and copper-aluminum interfaces. Because no enclosure rating is supplied, sealed and unsealed servo, sensor, and connector configurations should be assessed using their actual IP ratings.",
+      "req_id": "SC_004_REQ_001",
+      "category": "Thermal",
+      "requirement": "Characterize transient component warm-up, surface and internal condensation, and drying during the storage-to-room transition, and demonstrate that resulting thermal gradients and differential expansion do not compromise linkage alignment or force-sensor accuracy.",
+      "priority": 2,
+      "failure_modes": [
+        "Thermally induced linkage misalignment",
+        "Force-sensor zero drift or calibration error",
+        "Loss of gripping-position accuracy",
+        "Persistent internal condensation"
+      ],
+      "applicable_standards": [
+        "ISO 12100:2010: Safety of machinery — General principles for design — Risk assessment and risk reduction",
+        "IEC 60068-2-30: Environmental testing — Test Db: Damp heat, cyclic"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "ISO-12100.pdf"
+      ],
+      "source_location": [
+        "ISO-12100.pdf Chunk #71",
+        "ISO-12100.pdf Chunk #88"
+      ]
+    },
+    {
+      "scenario_id": "SC_004",
+      "scenario_name": "The gripper develops condensation when moved from cool storage into a humid assembly room",
+      "scenario_description": "During a humid summer startup, a maintenance technician brings a spare gripper from cool storage into an electronics assembly room, mounts it, and energizes it before its metal components have warmed above the room's dew point. Representative conditions are: \"storage_temperature\": \"10 °C\"; \"assembly_room_temperature\": \"30 °C\"; \"room_relative_humidity\": \"80 %\"; \"approximate_dew_point\": \"26 °C\"; \"initial_component_temperature\": \"10 °C\"; \"energization_delay\": \"15 min\"; \"transition_frequency\": \"250 cycles/year\". Moisture can condense on and inside the servo, force sensor, copper harness terminations, steel pins, connector, and aluminum-link crevices. Analysis should predict component warm-up and condensation duration, thermally induced linkage misalignment, force-sensor drift, electrical leakage or short-circuit exposure, increased joint friction, and corrosion risk at steel-aluminum and copper-aluminum interfaces. Because no enclosure rating is supplied, sealed and unsealed servo, sensor, and connector configurations should be assessed using their actual IP ratings.",
+      "req_id": "SC_004_REQ_002",
+      "category": "Safety",
+      "requirement": "Maintain electrical insulation and signal integrity in the servo, force sensor, harness terminations, and connectors when condensation is present, with each sealed and unsealed configuration evaluated using its actual enclosure protection; moisture-induced faults shall be detected or place the gripper in a safe state without unintended motion.",
+      "priority": 1,
+      "failure_modes": [
+        "Electrical leakage or short circuit",
+        "Corrupted force-sensor feedback",
+        "Loss of servo control",
+        "Unexpected gripper actuation",
+        "Failure to enter a safe state"
+      ],
+      "applicable_standards": [
+        "IEC 60529: Degrees of protection provided by enclosures (IP Code)",
+        "ISO 13849-1: Safety of machinery — Safety-related parts of control systems — General principles for design",
+        "IEC 60204-1: Safety of machinery — Electrical equipment of machines — General requirements",
+        "ISO 12100:2010: Safety of machinery — General principles for design — Risk assessment and risk reduction"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "ISO-12100.pdf",
+        "SIO-13849-1.pdf"
+      ],
+      "source_location": [
+        "ISO-12100.pdf Chunk #71",
+        "ISO-12100.pdf Chunk #88",
+        "SIO-13849-1.pdf Chunk #140"
+      ]
+    },
+    {
+      "scenario_id": "SC_004",
+      "scenario_name": "The gripper develops condensation when moved from cool storage into a humid assembly room",
+      "scenario_description": "During a humid summer startup, a maintenance technician brings a spare gripper from cool storage into an electronics assembly room, mounts it, and energizes it before its metal components have warmed above the room's dew point. Representative conditions are: \"storage_temperature\": \"10 °C\"; \"assembly_room_temperature\": \"30 °C\"; \"room_relative_humidity\": \"80 %\"; \"approximate_dew_point\": \"26 °C\"; \"initial_component_temperature\": \"10 °C\"; \"energization_delay\": \"15 min\"; \"transition_frequency\": \"250 cycles/year\". Moisture can condense on and inside the servo, force sensor, copper harness terminations, steel pins, connector, and aluminum-link crevices. Analysis should predict component warm-up and condensation duration, thermally induced linkage misalignment, force-sensor drift, electrical leakage or short-circuit exposure, increased joint friction, and corrosion risk at steel-aluminum and copper-aluminum interfaces. Because no enclosure rating is supplied, sealed and unsealed servo, sensor, and connector configurations should be assessed using their actual IP ratings.",
+      "req_id": "SC_004_REQ_003",
+      "category": "Contact/Interface",
+      "requirement": "Maintain free and repeatable linkage motion and gripping-force transmission when condensate wets pins, bearings, crevices, and sliding interfaces, accounting for moisture-induced changes in friction during wetting and subsequent drying.",
+      "priority": 2,
+      "failure_modes": [
+        "Joint sticking or seizure",
+        "Stick-slip motion",
+        "Loss of kinematic repeatability",
+        "Gripping-force error or overshoot",
+        "Dropped or damaged workpiece"
+      ],
+      "applicable_standards": [
+        "ISO 12100:2010: Safety of machinery — General principles for design — Risk assessment and risk reduction",
+        "ISO 10218-1: Robots and robotic devices — Safety requirements for industrial robots — Robots"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "ISO-12100.pdf"
+      ],
+      "source_location": [
+        "ISO-12100.pdf Chunk #71",
+        "ISO-12100.pdf Chunk #88"
+      ]
+    },
+    {
+      "scenario_id": "SC_004",
+      "scenario_name": "The gripper develops condensation when moved from cool storage into a humid assembly room",
+      "scenario_description": "During a humid summer startup, a maintenance technician brings a spare gripper from cool storage into an electronics assembly room, mounts it, and energizes it before its metal components have warmed above the room's dew point. Representative conditions are: \"storage_temperature\": \"10 °C\"; \"assembly_room_temperature\": \"30 °C\"; \"room_relative_humidity\": \"80 %\"; \"approximate_dew_point\": \"26 °C\"; \"initial_component_temperature\": \"10 °C\"; \"energization_delay\": \"15 min\"; \"transition_frequency\": \"250 cycles/year\". Moisture can condense on and inside the servo, force sensor, copper harness terminations, steel pins, connector, and aluminum-link crevices. Analysis should predict component warm-up and condensation duration, thermally induced linkage misalignment, force-sensor drift, electrical leakage or short-circuit exposure, increased joint friction, and corrosion risk at steel-aluminum and copper-aluminum interfaces. Because no enclosure rating is supplied, sealed and unsealed servo, sensor, and connector configurations should be assessed using their actual IP ratings.",
+      "req_id": "SC_004_REQ_004",
+      "category": "Environmental",
+      "requirement": "Resist cumulative atmospheric, crevice, and galvanic corrosion from repeated condensation and wet-dry cycling, particularly at steel-aluminum and copper-aluminum interfaces, without degrading structural integrity, electrical continuity, sensor performance, or joint mobility.",
+      "priority": 2,
+      "failure_modes": [
+        "Galvanic attack of aluminum interfaces",
+        "Pitting or crevice corrosion",
+        "Corrosion-driven loss of electrical continuity",
+        "Pin or joint seizure",
+        "Progressive loss of structural or gripping performance"
+      ],
+      "applicable_standards": [
+        "ISO 9223:2012: Corrosion of metals and alloys — Corrosivity of atmospheres — Classification, determination and estimation",
+        "ISO 16701: Corrosion of metals and alloys — Corrosion in artificial atmosphere — Accelerated corrosion test involving humidity cycling",
+        "ISO 10289: Methods for corrosion testing of metallic and other inorganic coatings on metallic substrates",
+        "BS EN 1999-1-1: Eurocode 9 — Design of aluminium structures — General structural rules"
+      ],
+      "source_nature": "standard",
+      "source": [
+        "ISO-16701.pdf",
+        "EUROCODE EN 1999.pdf"
+      ],
+      "source_location": [
+        "ISO-16701.pdf Chunk #2",
+        "ISO-16701.pdf Chunk #15",
+        "EUROCODE EN 1999.pdf Chunk #132"
+      ]
+    }
+  ],
+  "summary": "The scenario requires coupled thermal-moisture analysis, condensation-tolerant electrical safety, stable wet-interface mechanics, and long-term resistance to crevice and galvanic corrosion. **Confidence: 0.95**"
+}

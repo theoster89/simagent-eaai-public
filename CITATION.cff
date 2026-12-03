@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use these records or analysis scripts, please cite both this archive and the paper below."
+type: dataset
+title: "Simulation Preparation Workflow: study records and analysis"
+authors:
+  - family-names: "Stergiou"
+    given-names: "Theodosios"
+    affiliation: "Autodesk Research"
+  - family-names: "Humphry"
+    given-names: "Adrian"
+    affiliation: "Autodesk Research"
+  - family-names: "Ebrahimi"
+    given-names: "Mehran"
+    affiliation: "Autodesk Research"
+  - family-names: "Morris"
+    given-names: "Nigel"
+    affiliation: "Autodesk Research"
+version: "1.0.0"
+date-released: "2026-12-17"
+license: Apache-2.0
+repository-code: "https://github.com/theoster89/simagent-eaai-public"
+abstract: >-
+  Study records and analysis scripts for reviewing the evaluation of the Simulation Preparation
+  Workflow, an agentic, retrieval-augmented workflow for engineering simulation planning. The
+  records cover two products (a juicer and a gripper), three language models, end-to-end and
+  isolated requirement generation, an architectural ablation and assessor scoring. Fifteen
+  scripts recompute the reported tables, figures and in-text values from the records, without
+  model or API calls, and check them against the manuscript. The workflow implementation, its
+  prompts and the copyrighted standards corpus are not included.
+keywords:
+  - agentic artificial intelligence
+  - engineering simulation planning
+  - retrieval-augmented generation
+  - requirements engineering
+  - semantic variability
+  - architectural ablation
+preferred-citation:
+  type: article
+  title: "An Agentic Artificial Intelligence Workflow for Traceable Engineering Simulation Planning and Preparation"
+  authors:
+    - family-names: "Stergiou"
+      given-names: "Theodosios"
+    - family-names: "Humphry"
+      given-names: "Adrian"
+    - family-names: "Ebrahimi"
+      given-names: "Mehran"
+    - family-names: "Morris"
+      given-names: "Nigel"
+  journal: "Engineering Applications of Artificial Intelligence"
+  year: 2026
+  status: submitted

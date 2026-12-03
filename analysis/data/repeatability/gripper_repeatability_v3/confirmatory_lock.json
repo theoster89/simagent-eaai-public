@@ -1,0 +1,170 @@
+{
+  "available_confirmatory_count": 100,
+  "candidate_transfer_requirement_threshold": 0.874759345,
+  "candidate_transfer_requirement_threshold_status": "historical comparison only; juicer requirement threshold",
+  "copied_medoid_embeddings": {
+    "requirements-isolated": 16,
+    "scenario": 4
+  },
+  "database_audit": {
+    "calls": 0,
+    "frozen_reference_embeddings": 20
+  },
+  "experiment_id": "gripper_repeatability_v3",
+  "frozen_references": "gripper v2: 4 scenario medoids + 16 requirement medoids",
+  "isolated_variant_id_range": [
+    "V005",
+    "V054"
+  ],
+  "locked_confirmatory_count": 50,
+  "locked_scenario_threshold": 0.85015178,
+  "models": [
+    "gpt-4o_t0",
+    "gpt-5.5_xhigh",
+    "gpt-5.6-sol_xhigh"
+  ],
+  "nondestructive": "gripper v2 opened read-only; only gripper v3 files written",
+  "rag_bundle_sha256s": {
+    "M01": "b7e2c56dd8abfe2968e32e4f766c177b0c2749ec8d106029a67338c5b2e6f1cd",
+    "M02": "ee69afa4fc5a4434f7a586fd9cfcc3a4a444b2b291dfcabf1192b0a4210fd51f",
+    "M03": "bf159562308fc70584cd4786c5c4f1cdd89d05fb47dae103754805594bdb8892",
+    "M04": "703aca6b7551d717b64a7aaac92c91185f7be3c6e61d9a9d9e63e4a91129beb1"
+  },
+  "rag_bundles": "exact copy of verified-clean gripper v2 snapshots/ri_rag_bundles.json",
+  "requirement_calibration_confusion_matrix": {
+    "accuracy": 0.975,
+    "counts": {
+      "false_negative": 3,
+      "false_positive": 0,
+      "true_negative": 94,
+      "true_positive": 23
+    },
+    "f1_same_concept": 0.9387755102040816,
+    "matrix": [
+      [
+        23,
+        3
+      ],
+      [
+        0,
+        94
+      ]
+    ],
+    "matrix_layout": "rows = expert/actual [same, different]; cols = predicted [same, different]",
+    "positive_class": "same_concept (expert label = 1)",
+    "precision": 1.0,
+    "prediction_rule": "predict same_concept when cosine_similarity >= threshold",
+    "recall_sensitivity": 0.8846153846153846,
+    "specificity": 1.0,
+    "threshold": 0.87878219,
+    "totals": {
+      "actual_different": 94,
+      "actual_same": 26,
+      "labeled_pairs": 120,
+      "predicted_different": 97,
+      "predicted_same": 23
+    }
+  },
+  "requirement_calibration_selected": {
+    "f1_same_concept": 0.9387755102040816,
+    "false_negative": 3,
+    "false_positive": 0,
+    "precision": 1.0,
+    "recall": 0.8846153846153846,
+    "threshold": 0.87878219,
+    "true_negative": 94,
+    "true_positive": 23
+  },
+  "requirement_label_counts": {
+    "different": 94,
+    "same": 26,
+    "total": 120
+  },
+  "requirement_label_sha256": "56b1355926c0c8e90eaea0866beddc366d9cb4c06647025277575dea6f2d2efc",
+  "requirement_threshold": 0.87878219,
+  "requirement_threshold_provenance": "requirement_threshold_calibration.json; 120 final two-SME adjudicated gripper requirement pairs (26 same, 94 different); registered midpoint/F1 calibration",
+  "requirement_threshold_source_file": "Output Files/Repeatability/gripper_repeatability_v2/clusters/requirement_pairs_to_label_ADJUDICATED.csv",
+  "requirement_threshold_status": "locked",
+  "requirement_threshold_v3_label_file": "clusters/requirement_pairs_to_label.csv",
+  "scenario_and_end_to_end_id_range": [
+    "P005",
+    "P054"
+  ],
+  "scenario_calibration_confusion_matrix": {
+    "accuracy": 0.9396551724137931,
+    "counts": {
+      "false_negative": 6,
+      "false_positive": 1,
+      "true_negative": 84,
+      "true_positive": 25
+    },
+    "f1_same_concept": 0.8771929824561403,
+    "matrix": [
+      [
+        25,
+        6
+      ],
+      [
+        1,
+        84
+      ]
+    ],
+    "matrix_layout": "rows = expert/actual [same, different]; cols = predicted [same, different]",
+    "positive_class": "same_concept (expert label = 1)",
+    "precision": 0.9615384615384616,
+    "prediction_rule": "predict same_concept when cosine_similarity >= threshold",
+    "recall_sensitivity": 0.8064516129032258,
+    "specificity": 0.9882352941176471,
+    "threshold": 0.85015178,
+    "totals": {
+      "actual_different": 85,
+      "actual_same": 31,
+      "labeled_pairs": 116,
+      "predicted_different": 90,
+      "predicted_same": 26
+    }
+  },
+  "scenario_calibration_selected": {
+    "f1_same_concept": 0.8771929824561403,
+    "false_negative": 6,
+    "false_positive": 1,
+    "precision": 0.9615384615384616,
+    "recall": 0.8064516129032258,
+    "threshold": 0.85015178,
+    "true_negative": 84,
+    "true_positive": 25
+  },
+  "scenario_label_counts": {
+    "different": 85,
+    "same": 31,
+    "total": 116
+  },
+  "scenario_label_sha256": "2e294bac2df33d2a45841f0a7660e8ebdb2b962608d765d7fb063323d28c1e9a",
+  "scenario_threshold_provenance": "scenario_threshold_calibration.json; 116 final two-SME adjudicated gripper pairs; registered midpoint/F1 calibration",
+  "scenario_threshold_source_file": "Output Files/Repeatability/gripper_repeatability_v2/clusters/scenario_pairs_to_label_ADJUDICATED.csv",
+  "scenario_threshold_v3_label_file": "clusters/scenario_pairs_to_label.csv",
+  "status": "locked",
+  "two_sme_reliability_review": {
+    "adjudication_complete": true,
+    "blank_or_invalid_adjudicated_labels": 0,
+    "decision": "complete; final thresholds calibrated and locked",
+    "majority_vote_used": false,
+    "original_requirement_kappa": 0.9751037344398341,
+    "original_requirement_kappa_bootstrap_95_ci": [
+      0.9150943396226414,
+      1.0
+    ],
+    "original_scenario_kappa": 0.7960618846694797,
+    "original_scenario_kappa_bootstrap_95_ci": [
+      0.6637107776261936,
+      0.906391220142027
+    ],
+    "report": "Output Files/Repeatability/gripper_repeatability_v2/reports/SME_VARIABILITY_AGREEMENT.md",
+    "requirement_adjudications_toward_SME_A": 1,
+    "requirement_adjudications_toward_SME_B": 0,
+    "requirement_disagreements": 1,
+    "scenario_adjudications_toward_SME_A": 9,
+    "scenario_adjudications_toward_SME_B": 1,
+    "scenario_disagreements": 10
+  }
+}

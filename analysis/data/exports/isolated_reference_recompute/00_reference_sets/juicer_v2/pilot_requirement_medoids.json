@@ -1,0 +1,573 @@
+{
+  "medoids": [
+    {
+      "cluster_size": 15,
+      "embedding_model": "text-embedding-3-large",
+      "requirement": {
+        "applicable_standards": [
+          "ISO 10377: Consumer product safety — Guidelines for suppliers",
+          "ISO/IEC Guide 50: Safety aspects — Guidelines for child safety in standards and other specifications (structural-integrity guidance used by analogy)"
+        ],
+        "category": "Structural",
+        "failure_modes": [
+          "Brittle fracture of the cast iron lever or pivot support",
+          "Fatigue cracking or shear failure at connector pivots",
+          "Buckling of compressed links or VertRod",
+          "Extractor-to-rod joint separation or funnel-support collapse",
+          "Excessive deflection disrupting the pressing load path"
+        ],
+        "priority": 1,
+        "req_id": "SC_001_REQ_001",
+        "requirement": "The lever, TopHolder pivot, connector links and pivots, VertRod, extractor-to-rod joint, funnel support and base shall withstand the bending, compression, shear and local bearing loads arising from repeated hand-powered pressing and return, without fracture, fatigue cracking, buckling, joint separation or deformation that impairs force transmission.",
+        "scenario_description": "An adult places a halved orange cut-side down in the polished aluminum funnel, grips the cast iron lever, and pushes it downward so the connector links drive the vertical rod and extractor into the fruit. Resulting conditions include hand_force_at_handle: 40-120 N, estimated_extractor_force_on_fruit: 2*10^2-8*10^2 N depending on lever ratio, lever_rotation_event: one downward and one return motion per fruit half, cycle_time: 5-10 s, ambient_temperature: 20-25 °C, contact_media: acidic citrus juice and pulp. Simulation should evaluate the lever, TopHolder pivot, connector pivots, VertRod sliding guide, extractor-to-rod joint, funnel support, and base reactions during realistic repeated hand operation.",
+        "scenario_id": "SC_001",
+        "scenario_name": "User presses a halved orange with the lever during breakfast preparation",
+        "source": [
+          "IEC-Guide-50 (IEC-Guide-50.pdf)",
+          "ISO-10377 (ISO-10377.pdf)"
+        ],
+        "source_location": [
+          "IEC-Guide-50 chunk #21",
+          "ISO-10377 chunk #8"
+        ],
+        "source_nature": "inferred"
+      },
+      "requirement_entity_id": "859b764004e68d55ed261ca4a82306c7356984e0a88ec11814b11c0ff9e9ffb6:R0",
+      "requirement_medoid_id": "M01_RM01",
+      "scenario_medoid_id": "M01"
+    },
+    {
+      "cluster_size": 15,
+      "embedding_model": "text-embedding-3-large",
+      "requirement": {
+        "applicable_standards": [
+          "ISO 12100: Safety of machinery - General principles for design - Risk assessment and risk reduction",
+          "EN 1999-1-1: Eurocode 9 - Design of aluminium structures - General structural rules"
+        ],
+        "category": "Contact/Interface",
+        "failure_modes": [
+          "pivot seizure",
+          "pivot-hole elongation",
+          "excessive joint play",
+          "sliding rod binding",
+          "extractor misalignment",
+          "loss of mechanical advantage"
+        ],
+        "priority": 2,
+        "req_id": "SC_001_REQ_002",
+        "requirement": "Maintain reliable pivot and sliding-guide motion coupling during repeated lever strokes, including connector-pivot rotation and vertical rod guidance, while resisting wear, fretting, loosening, binding, backlash growth, and loss of alignment.",
+        "scenario_description": "An adult places a halved orange cut-side down in the polished aluminum funnel, grips the cast iron lever, and pushes it downward so the connector links drive the vertical rod and extractor into the fruit. Resulting conditions include hand_force_at_handle: 40-120 N, estimated_extractor_force_on_fruit: 2*10^2-8*10^2 N depending on lever ratio, lever_rotation_event: one downward and one return motion per fruit half, cycle_time: 5-10 s, ambient_temperature: 20-25 °C, contact_media: acidic citrus juice and pulp. Simulation should evaluate the lever, TopHolder pivot, connector pivots, VertRod sliding guide, extractor-to-rod joint, funnel support, and base reactions during realistic repeated hand operation.",
+        "scenario_id": "SC_001",
+        "scenario_name": "User presses a halved orange with the lever during breakfast preparation",
+        "source": [
+          "ISO-12100 (ISO-12100.pdf)",
+          "EUROCODE EN 1999 (EUROCODE EN 1999.pdf)"
+        ],
+        "source_location": [
+          "ISO-12100 chunk #34",
+          "ISO-12100 chunk #42",
+          "EUROCODE EN 1999 chunk #103",
+          "EUROCODE EN 1999 chunk #171"
+        ],
+        "source_nature": "inferred"
+      },
+      "requirement_entity_id": "94349fb5ed32fe2debc99a74ac028003ec684027710e8fd7b335bfdae403d74a:R1",
+      "requirement_medoid_id": "M01_RM02",
+      "scenario_medoid_id": "M01"
+    },
+    {
+      "cluster_size": 15,
+      "embedding_model": "text-embedding-3-large",
+      "requirement": {
+        "applicable_standards": [
+          "ISO 12100: Safety of machinery",
+          "IEC 60335-1: Safety of household appliances"
+        ],
+        "category": "Environmental",
+        "failure_modes": [
+          "Corrosion of metal components",
+          "Loss of structural integrity due to material degradation"
+        ],
+        "priority": 2,
+        "req_id": "SC_001_REQ_002",
+        "requirement": "Resist corrosion and material degradation from prolonged exposure to acidic citrus juice and pulp during normal use.",
+        "scenario_description": "An adult places a halved orange cut-side down in the polished aluminum funnel, grips the cast iron lever, and pushes it downward so the connector links drive the vertical rod and extractor into the fruit. Resulting conditions include hand_force_at_handle: 40-120 N, estimated_extractor_force_on_fruit: 2*10^2-8*10^2 N depending on lever ratio, lever_rotation_event: one downward and one return motion per fruit half, cycle_time: 5-10 s, ambient_temperature: 20-25 °C, contact_media: acidic citrus juice and pulp. Simulation should evaluate the lever, TopHolder pivot, connector pivots, VertRod sliding guide, extractor-to-rod joint, funnel support, and base reactions during realistic repeated hand operation.",
+        "scenario_id": "SC_001",
+        "scenario_name": "User presses a halved orange with the lever during breakfast preparation",
+        "source": [
+          "ISO-12100",
+          "IEC-60335-1"
+        ],
+        "source_location": [
+          "ISO-12100 chunk #42",
+          "IEC-60335-1 chunk #80"
+        ],
+        "source_nature": "standard"
+      },
+      "requirement_entity_id": "feaf8b9dca76e3427e3bf57dc19012488fc534c133fc5f6449b4a8016b430e1e:R1",
+      "requirement_medoid_id": "M01_RM03",
+      "scenario_medoid_id": "M01"
+    },
+    {
+      "cluster_size": 15,
+      "embedding_model": "text-embedding-3-large",
+      "requirement": {
+        "applicable_standards": [
+          "IEC 60335-1: Household and similar electrical appliances — Safety — General requirements",
+          "ISO 12100: Safety of machinery — General principles for design — Risk assessment and risk reduction",
+          "ISO 10377: Consumer product safety — Guidelines for suppliers"
+        ],
+        "category": "Safety",
+        "failure_modes": [
+          "finger pinching",
+          "crushing or shearing injury",
+          "laceration from sharp edges",
+          "bruising from unexpected lever return",
+          "operator strain from poor actuation behavior",
+          "entrapment at moving linkages"
+        ],
+        "priority": 1,
+        "req_id": "SC_001_REQ_004",
+        "requirement": "Satisfy safe and ergonomic user interaction during lever actuation and return by preventing hazardous access to pinch, crush, shear, snap-back, sharp-edge, and stressful actuation hazards around the handle, pivots, linkages, extractor, and funnel.",
+        "scenario_description": "An adult places a halved orange cut-side down in the polished aluminum funnel, grips the cast iron lever, and pushes it downward so the connector links drive the vertical rod and extractor into the fruit. Resulting conditions include hand_force_at_handle: 40-120 N, estimated_extractor_force_on_fruit: 2*10^2-8*10^2 N depending on lever ratio, lever_rotation_event: one downward and one return motion per fruit half, cycle_time: 5-10 s, ambient_temperature: 20-25 °C, contact_media: acidic citrus juice and pulp. Simulation should evaluate the lever, TopHolder pivot, connector pivots, VertRod sliding guide, extractor-to-rod joint, funnel support, and base reactions during realistic repeated hand operation.",
+        "scenario_id": "SC_001",
+        "scenario_name": "User presses a halved orange with the lever during breakfast preparation",
+        "source": [
+          "IEC-60335-1 (IEC-60335-1.pdf)",
+          "ISO-12100 (ISO-12100.pdf)"
+        ],
+        "source_location": [
+          "IEC-60335-1 chunk #73",
+          "IEC-60335-1 chunk #80",
+          "ISO-12100 chunk #29"
+        ],
+        "source_nature": "standard"
+      },
+      "requirement_entity_id": "516c2956d3332271e9f4523ed99c94c6a2f53698a3bbd29957bc870648534cfd:R3",
+      "requirement_medoid_id": "M01_RM04",
+      "scenario_medoid_id": "M01"
+    },
+    {
+      "cluster_size": 35,
+      "embedding_model": "text-embedding-3-large",
+      "requirement": {
+        "applicable_standards": [
+          "IEC 60335-1: Household and similar electrical appliances - Safety - Part 1: General requirements",
+          "IEC Guide 50: Safety aspects - Guidelines for consumer product risk consideration",
+          "ISO 12100:2010: Safety of machinery - General principles for design - Risk assessment and risk reduction",
+          "BS EN 1999-1-1: Eurocode 9 - Design of aluminium structures"
+        ],
+        "category": "Structural",
+        "failure_modes": [
+          "lever fracture",
+          "connector link yielding",
+          "vertical rod bending",
+          "pivot support cracking",
+          "column-to-base joint failure",
+          "permanent structural set causing unsafe operation"
+        ],
+        "priority": 1,
+        "req_id": "SC_002_REQ_001",
+        "requirement": "Withstand foreseeable excessive downward loading applied through the handle during jammed-fruit or end-of-travel conditions without fracture, gross yielding, or safety-impairing permanent deformation of the lever, pivots, connector links, vertical rod, extractor joint, and column-to-base load path.",
+        "scenario_description": "A user tries to extract more juice from an oversized, very firm, or poorly cut orange by pushing down with both hands and leaning body weight onto the lever instead of applying ordinary hand effort. This can happen when the fruit jams between the extractor and funnel or when the extractor reaches the end of travel while the user continues pressing. Consequence parameters for simulation: \"estimated_user_force_at_handle\": \"150 N to 300 N\", \"force_application_style\": \"two hands plus partial body weight\", \"contact_condition\": \"hard rind or jammed fruit under extractor\", \"critical_components\": \"lever, top holder pivot, ConnectorL, ConnectorR, vertical rod, extractor joint, column-to-base joints\", \"safety_concern\": \"sudden slip, pinching near pivots, permanent misalignment, or tipping of the heavy countertop product\". The analysis should evaluate how the juicer responds when a foreseeable household user applies excessive force during a frustrating squeeze.",
+        "scenario_id": "SC_002",
+        "scenario_name": "User leans hard on the lever to squeeze an oversized orange",
+        "source": [
+          "IEC-60335-1.pdf",
+          "IEC-Guide-50.pdf",
+          "ISO-12100.pdf",
+          "EUROCODE EN 1999.pdf"
+        ],
+        "source_location": [
+          "IEC-60335-1.pdf Chunk #61",
+          "IEC-Guide-50.pdf Chunk #21",
+          "ISO-12100.pdf Chunk #34",
+          "EUROCODE EN 1999.pdf Chunk #20"
+        ],
+        "source_nature": "inferred"
+      },
+      "requirement_entity_id": "4988012bc0485c0862498b78649460e4052ab36e0889b8e03cc4e6b24a0fb3fe:R0",
+      "requirement_medoid_id": "M02_RM01",
+      "scenario_medoid_id": "M02"
+    },
+    {
+      "cluster_size": 15,
+      "embedding_model": "text-embedding-3-large",
+      "requirement": {
+        "applicable_standards": [
+          "ISO 12100:2010: Safety of machinery — General principles for design — Risk assessment and risk reduction (design guidance by analogy)"
+        ],
+        "category": "Safety",
+        "failure_modes": [
+          "Loss of support equilibrium causing the heavy assembly to tip over",
+          "Base sliding or rotating as the user leans on the lever",
+          "User loss of balance following sudden product movement",
+          "Crush or impact injury from the falling juicer"
+        ],
+        "priority": 1,
+        "req_id": "SC_002_REQ_003",
+        "requirement": "The juicer shall maintain stable countertop support without tip-over or hazardous sliding under the overturning moments and lateral forces generated by off-centre, body-weight-assisted lever pressing and sudden unloading, including foreseeable reduction of base-to-countertop friction from spilled juice.",
+        "scenario_description": "A user tries to extract more juice from an oversized, very firm, or poorly cut orange by pushing down with both hands and leaning body weight onto the lever instead of applying ordinary hand effort. This can happen when the fruit jams between the extractor and funnel or when the extractor reaches the end of travel while the user continues pressing. Consequence parameters for simulation: \"estimated_user_force_at_handle\": \"150 N to 300 N\", \"force_application_style\": \"two hands plus partial body weight\", \"contact_condition\": \"hard rind or jammed fruit under extractor\", \"critical_components\": \"lever, top holder pivot, ConnectorL, ConnectorR, vertical rod, extractor joint, column-to-base joints\", \"safety_concern\": \"sudden slip, pinching near pivots, permanent misalignment, or tipping of the heavy countertop product\". The analysis should evaluate how the juicer responds when a foreseeable household user applies excessive force during a frustrating squeeze.",
+        "scenario_id": "SC_002",
+        "scenario_name": "User leans hard on the lever to squeeze an oversized orange",
+        "source": [
+          "Input scenario SC_002",
+          "ISO-12100.pdf"
+        ],
+        "source_location": [
+          "Input scenario SC_002: scenario_description and inference_rationale",
+          "ISO-12100.pdf Chunk #34, clause 5.5.2.8 (upstream citation only; excerpt not supplied)"
+        ],
+        "source_nature": "inferred"
+      },
+      "requirement_entity_id": "c959b63dc253e7b7d2a57e65b629aca81cfcc49114f048b13b5f0d6c87dd81d3:R2",
+      "requirement_medoid_id": "M02_RM02",
+      "scenario_medoid_id": "M02"
+    },
+    {
+      "cluster_size": 5,
+      "embedding_model": "text-embedding-3-large",
+      "requirement": {
+        "applicable_standards": [
+          "ISO 12100: Safety of machinery"
+        ],
+        "category": "Contact/Interface",
+        "failure_modes": [
+          "Excessive wear at pivot points",
+          "Joint loosening or misalignment"
+        ],
+        "priority": 2,
+        "req_id": "SC_002_REQ_003",
+        "requirement": "Ensure all pivot and joint interfaces resist wear and maintain alignment under high loads and repeated misuse.",
+        "scenario_description": "A user tries to extract more juice from an oversized, very firm, or poorly cut orange by pushing down with both hands and leaning body weight onto the lever instead of applying ordinary hand effort. This can happen when the fruit jams between the extractor and funnel or when the extractor reaches the end of travel while the user continues pressing. Consequence parameters for simulation: \"estimated_user_force_at_handle\": \"150 N to 300 N\", \"force_application_style\": \"two hands plus partial body weight\", \"contact_condition\": \"hard rind or jammed fruit under extractor\", \"critical_components\": \"lever, top holder pivot, ConnectorL, ConnectorR, vertical rod, extractor joint, column-to-base joints\", \"safety_concern\": \"sudden slip, pinching near pivots, permanent misalignment, or tipping of the heavy countertop product\". The analysis should evaluate how the juicer responds when a foreseeable household user applies excessive force during a frustrating squeeze.",
+        "scenario_id": "SC_002",
+        "scenario_name": "User leans hard on the lever to squeeze an oversized orange",
+        "source": [
+          "ISO-12100.pdf"
+        ],
+        "source_location": [
+          "ISO-12100.pdf Chunk #34"
+        ],
+        "source_nature": "standard"
+      },
+      "requirement_entity_id": "99547e55384fdaa24b05641899c0fc130a37506befd0e717f4a2b13811ef9e7a:R2",
+      "requirement_medoid_id": "M02_RM03",
+      "scenario_medoid_id": "M02"
+    },
+    {
+      "cluster_size": 5,
+      "embedding_model": "text-embedding-3-large",
+      "requirement": {
+        "applicable_standards": [
+          "ISO 12100: Safety of machinery - General principles for design"
+        ],
+        "category": "Material",
+        "failure_modes": [
+          "Material cracking or fracture",
+          "Fatigue failure under cyclic loading",
+          "Loss of structural integrity"
+        ],
+        "priority": 2,
+        "req_id": "SC_002_REQ_004",
+        "requirement": "Use materials capable of resisting fatigue and fracture under repeated high-force applications to critical components such as the lever and joints.",
+        "scenario_description": "A user tries to extract more juice from an oversized, very firm, or poorly cut orange by pushing down with both hands and leaning body weight onto the lever instead of applying ordinary hand effort. This can happen when the fruit jams between the extractor and funnel or when the extractor reaches the end of travel while the user continues pressing. Consequence parameters for simulation: \"estimated_user_force_at_handle\": \"150 N to 300 N\", \"force_application_style\": \"two hands plus partial body weight\", \"contact_condition\": \"hard rind or jammed fruit under extractor\", \"critical_components\": \"lever, top holder pivot, ConnectorL, ConnectorR, vertical rod, extractor joint, column-to-base joints\", \"safety_concern\": \"sudden slip, pinching near pivots, permanent misalignment, or tipping of the heavy countertop product\". The analysis should evaluate how the juicer responds when a foreseeable household user applies excessive force during a frustrating squeeze.",
+        "scenario_id": "SC_002",
+        "scenario_name": "User leans hard on the lever to squeeze an oversized orange",
+        "source": [
+          "ISO-12100.pdf"
+        ],
+        "source_location": [
+          "ISO-12100.pdf Chunk #34"
+        ],
+        "source_nature": "standard"
+      },
+      "requirement_entity_id": "2d356dbc743377c35bcfe64341ee6747897c54491e13d628f893fd9872439677:R3",
+      "requirement_medoid_id": "M02_RM04",
+      "scenario_medoid_id": "M02"
+    },
+    {
+      "cluster_size": 20,
+      "embedding_model": "text-embedding-3-large",
+      "requirement": {
+        "applicable_standards": [
+          "IEC 60335-1: Safety of household appliances",
+          "NSF/ANSI 51: Food equipment materials"
+        ],
+        "category": "Structural",
+        "failure_modes": [
+          "Fracture or cracking of cast-iron Base or Lever",
+          "Permanent deformation of aluminum Funnel rim",
+          "Loss of structural integrity"
+        ],
+        "priority": 1,
+        "req_id": "SC_003_REQ_001",
+        "requirement": "Withstand impact forces from a fall onto a hard surface without structural failure of critical components such as the Base, Lever, or Funnel rim.",
+        "scenario_description": "During cleaning or countertop rearrangement, a user catches the protruding Lever or bumps the Base, causing the heavy juicer to slide off a kitchen counter and strike a hard tile floor. Key operating consequences for simulation: drop_height: 0.8-1.0 m; estimated_product_mass: 3-6 kg for a cast-iron and aluminum countertop juicer; estimated_impact_energy: 24-59 J; likely_first_contact_points: Lever end, Base corner, Funnel rim, TopHolder, or Extractor; floor_material: ceramic tile or stone; ambient_temperature: 20-25°C. Simulation should examine transient impact response, local contact damage, lever/pivot misalignment, cracking risk in cast-iron parts, bending of aluminum connectors or Funnel rim, and coating damage that could expose ferrous metal to later moisture.",
+        "scenario_id": "SC_003",
+        "scenario_name": "User accidentally knocks the juicer off a kitchen counter",
+        "source": [
+          "IEC-60335-1.pdf",
+          "NFS-ANSI-51.pdf"
+        ],
+        "source_location": [
+          "IEC-60335-1.pdf chunk #74",
+          "NFS-ANSI-51.pdf chunk #19"
+        ],
+        "source_nature": "standard"
+      },
+      "requirement_entity_id": "21e26a7ef0fa434765872eed818f447fc732965be2b596a4dd8a7b7e29f6817e:R0",
+      "requirement_medoid_id": "M03_RM01",
+      "scenario_medoid_id": "M03"
+    },
+    {
+      "cluster_size": 15,
+      "embedding_model": "text-embedding-3-large",
+      "requirement": {
+        "applicable_standards": [
+          "IEC 60335-1: Household and similar electrical appliances - Safety - General requirements",
+          "NSF/ANSI 2: Food Equipment"
+        ],
+        "category": "Contact/Interface",
+        "failure_modes": [
+          "pivot pin bending or loosening",
+          "lever binding or excessive backlash",
+          "extractor and funnel misalignment",
+          "new pinch points caused by shifted components"
+        ],
+        "priority": 2,
+        "req_id": "SC_003_REQ_003",
+        "requirement": "Maintain pivot, fastener, connector, and alignment interfaces so the Lever, TopHolder, Extractor, and Funnel remain mechanically constrained and able to move without binding or excessive looseness after impact.",
+        "scenario_description": "During cleaning or countertop rearrangement, a user catches the protruding Lever or bumps the Base, causing the heavy juicer to slide off a kitchen counter and strike a hard tile floor. Key operating consequences for simulation: drop_height: 0.8-1.0 m; estimated_product_mass: 3-6 kg for a cast-iron and aluminum countertop juicer; estimated_impact_energy: 24-59 J; likely_first_contact_points: Lever end, Base corner, Funnel rim, TopHolder, or Extractor; floor_material: ceramic tile or stone; ambient_temperature: 20-25°C. Simulation should examine transient impact response, local contact damage, lever/pivot misalignment, cracking risk in cast-iron parts, bending of aluminum connectors or Funnel rim, and coating damage that could expose ferrous metal to later moisture.",
+        "scenario_id": "SC_003",
+        "scenario_name": "User accidentally knocks the juicer off a kitchen counter",
+        "source": [
+          "IEC-60335-1.pdf",
+          "NSF-ANSI-2.pdf"
+        ],
+        "source_location": [
+          "IEC-60335-1.pdf chunk #74",
+          "NSF-ANSI-2.pdf chunk #13"
+        ],
+        "source_nature": "inferred"
+      },
+      "requirement_entity_id": "6e69deff643a2aed31801887990c8bb1f5539754f08dbea3328849010168c6ce:R2",
+      "requirement_medoid_id": "M03_RM02",
+      "scenario_medoid_id": "M03"
+    },
+    {
+      "cluster_size": 15,
+      "embedding_model": "text-embedding-3-large",
+      "requirement": {
+        "applicable_standards": [
+          "NSF/ANSI 51: Food equipment materials",
+          "NSF/ANSI 2: Food equipment",
+          "ASTM B117: Standard Practice for Operating Salt Spray Apparatus",
+          "ISO 9227: Corrosion tests in artificial atmospheres - Salt spray tests"
+        ],
+        "category": "Environmental",
+        "failure_modes": [
+          "coating chipping",
+          "coating peeling or cracking",
+          "exposed base metal corrosion",
+          "red rust formation",
+          "soil retention on damaged food-contact surfaces"
+        ],
+        "priority": 1,
+        "req_id": "SC_003_REQ_004",
+        "requirement": "Preserve coating and exposed surface integrity on food-zone and splash-zone parts after impact so surfaces remain smooth, cleanable, and corrosion-resistant, without chipped coating exposing ferrous substrate to moisture.",
+        "scenario_description": "During cleaning or countertop rearrangement, a user catches the protruding Lever or bumps the Base, causing the heavy juicer to slide off a kitchen counter and strike a hard tile floor. Key operating consequences for simulation: drop_height: 0.8-1.0 m; estimated_product_mass: 3-6 kg for a cast-iron and aluminum countertop juicer; estimated_impact_energy: 24-59 J; likely_first_contact_points: Lever end, Base corner, Funnel rim, TopHolder, or Extractor; floor_material: ceramic tile or stone; ambient_temperature: 20-25°C. Simulation should examine transient impact response, local contact damage, lever/pivot misalignment, cracking risk in cast-iron parts, bending of aluminum connectors or Funnel rim, and coating damage that could expose ferrous metal to later moisture.",
+        "scenario_id": "SC_003",
+        "scenario_name": "User accidentally knocks the juicer off a kitchen counter",
+        "source": [
+          "NFS-ANSI-51.pdf",
+          "NSF-ANSI-2.pdf",
+          "ISO-9227.pdf"
+        ],
+        "source_location": [
+          "NFS-ANSI-51.pdf chunk #11",
+          "NFS-ANSI-51.pdf chunk #16",
+          "NSF-ANSI-2.pdf chunk #13",
+          "ISO-9227.pdf chunk #30"
+        ],
+        "source_nature": "standard"
+      },
+      "requirement_entity_id": "3f20442b2439b23cb9e1144d708f0a3ea5e282994da64384e8e5b1eada45ca61:R3",
+      "requirement_medoid_id": "M03_RM03",
+      "scenario_medoid_id": "M03"
+    },
+    {
+      "cluster_size": 10,
+      "embedding_model": "text-embedding-3-large",
+      "requirement": {
+        "applicable_standards": [
+          "IEC 60335-1: Household and similar electrical appliances – Safety"
+        ],
+        "category": "Safety",
+        "failure_modes": [
+          "Creation of sharp edges from fractured components",
+          "Hazardous debris causing injury"
+        ],
+        "priority": 1,
+        "req_id": "SC_003_REQ_004",
+        "requirement": "Ensure no sharp edges or hazardous debris are created upon impact that could pose a safety risk to users.",
+        "scenario_description": "During cleaning or countertop rearrangement, a user catches the protruding Lever or bumps the Base, causing the heavy juicer to slide off a kitchen counter and strike a hard tile floor. Key operating consequences for simulation: drop_height: 0.8-1.0 m; estimated_product_mass: 3-6 kg for a cast-iron and aluminum countertop juicer; estimated_impact_energy: 24-59 J; likely_first_contact_points: Lever end, Base corner, Funnel rim, TopHolder, or Extractor; floor_material: ceramic tile or stone; ambient_temperature: 20-25°C. Simulation should examine transient impact response, local contact damage, lever/pivot misalignment, cracking risk in cast-iron parts, bending of aluminum connectors or Funnel rim, and coating damage that could expose ferrous metal to later moisture.",
+        "scenario_id": "SC_003",
+        "scenario_name": "User accidentally knocks the juicer off a kitchen counter",
+        "source": [
+          "IEC-60335-1.pdf"
+        ],
+        "source_location": [
+          "IEC-60335-1.pdf chunk #74"
+        ],
+        "source_nature": "standard"
+      },
+      "requirement_entity_id": "cac7a8925398efd4d19f91cafdc9214d35ea2a560bb520aba28e094fa7073356:R3",
+      "requirement_medoid_id": "M03_RM04",
+      "scenario_medoid_id": "M03"
+    },
+    {
+      "cluster_size": 30,
+      "embedding_model": "text-embedding-3-large",
+      "requirement": {
+        "applicable_standards": [
+          "IEC 60335-1: General requirements for household appliances",
+          "NSF/ANSI 51: Food equipment materials",
+          "ASTM B117: Standard practice for salt spray testing"
+        ],
+        "category": "Environmental",
+        "failure_modes": [
+          "Corrosion of aluminum or cast iron components",
+          "Loss of structural integrity at joints",
+          "Degradation of powder coating"
+        ],
+        "priority": 1,
+        "req_id": "SC_004_REQ_001",
+        "requirement": "Resist corrosion and material degradation from prolonged exposure to acidic citrus juice and water residues in crevices and joints.",
+        "scenario_description": "After squeezing oranges, the owner rinses the funnel, extractor, and cup holder under running tap water but leaves the juicer assembled beside the sink with citrus juice, water, and dish-soap residue trapped around the funnel-to-holder joint, extractor-to-rod connection, pivot pins, column joints, and crevices between aluminum and powder-coated cast iron. Consequence parameters for simulation: \"ambient_temperature\": \"23°C\", \"relative_humidity_near_sink\": \"50% to 95%\", \"liquid_film_duration\": \"8 h to 24 h\", \"juice_acidity\": \"pH 2 to pH 4\", \"materials_exposed\": \"polished aluminum, powder-coated cast iron, possible fasteners\", \"exposure_locations\": \"pivots, threaded or welded extractor joint, funnel basin, holder, base coating edges, hollow aluminum column interiors if liquid enters\". The analysis should evaluate corrosion-prone wet crevices, galvanic effects where aluminum contacts cast iron or fasteners, coating edge degradation, and whether liquid retention changes fit or motion at the lever and vertical rod over repeated cleaning cycles.",
+        "scenario_id": "SC_004",
+        "scenario_name": "Juicer remains wet with citrus juice and tap water after cleaning",
+        "source": [
+          "IEC-60335-1.pdf",
+          "NFS-ANSI-51.pdf",
+          "EUROCODE EN 1999.pdf"
+        ],
+        "source_location": [
+          "IEC-60335-1.pdf Chunk #126",
+          "NFS-ANSI-51.pdf Chunk #6",
+          "EUROCODE EN 1999.pdf Chunk #132"
+        ],
+        "source_nature": "standard"
+      },
+      "requirement_entity_id": "44dbaa8793150bf3e50331dea23ca68adcd8edf9c53c51455e2fa66a4de56e3f:R0",
+      "requirement_medoid_id": "M04_RM01",
+      "scenario_medoid_id": "M04"
+    },
+    {
+      "cluster_size": 15,
+      "embedding_model": "text-embedding-3-large",
+      "requirement": {
+        "applicable_standards": [
+          "EUROCODE EN 1999: Corrosion protection for aluminum structures",
+          "ASTM B117: Standard practice for salt spray testing"
+        ],
+        "category": "Contact/Interface",
+        "failure_modes": [
+          "Electrochemical attack at dissimilar metal interfaces",
+          "Accelerated material loss at joints",
+          "Compromised mechanical fit or alignment"
+        ],
+        "priority": 1,
+        "req_id": "SC_004_REQ_002",
+        "requirement": "Prevent galvanic corrosion at interfaces where aluminum contacts cast iron or fasteners in the presence of moisture and acidic residues.",
+        "scenario_description": "After squeezing oranges, the owner rinses the funnel, extractor, and cup holder under running tap water but leaves the juicer assembled beside the sink with citrus juice, water, and dish-soap residue trapped around the funnel-to-holder joint, extractor-to-rod connection, pivot pins, column joints, and crevices between aluminum and powder-coated cast iron. Consequence parameters for simulation: \"ambient_temperature\": \"23°C\", \"relative_humidity_near_sink\": \"50% to 95%\", \"liquid_film_duration\": \"8 h to 24 h\", \"juice_acidity\": \"pH 2 to pH 4\", \"materials_exposed\": \"polished aluminum, powder-coated cast iron, possible fasteners\", \"exposure_locations\": \"pivots, threaded or welded extractor joint, funnel basin, holder, base coating edges, hollow aluminum column interiors if liquid enters\". The analysis should evaluate corrosion-prone wet crevices, galvanic effects where aluminum contacts cast iron or fasteners, coating edge degradation, and whether liquid retention changes fit or motion at the lever and vertical rod over repeated cleaning cycles.",
+        "scenario_id": "SC_004",
+        "scenario_name": "Juicer remains wet with citrus juice and tap water after cleaning",
+        "source": [
+          "EUROCODE EN 1999.pdf",
+          "ASTM B117"
+        ],
+        "source_location": [
+          "EUROCODE EN 1999.pdf Chunk #132",
+          "unavailable"
+        ],
+        "source_nature": "standard"
+      },
+      "requirement_entity_id": "44dbaa8793150bf3e50331dea23ca68adcd8edf9c53c51455e2fa66a4de56e3f:R1",
+      "requirement_medoid_id": "M04_RM02",
+      "scenario_medoid_id": "M04"
+    },
+    {
+      "cluster_size": 11,
+      "embedding_model": "text-embedding-3-large",
+      "requirement": {
+        "applicable_standards": [
+          "IEC 60335-1: Household and similar electrical appliances - Safety - Part 1: General requirements, moving parts and mechanical hazards",
+          "ISO 12100: Safety of machinery - General principles for design - Risk assessment and risk reduction",
+          "EN 1999-1-1: Eurocode 9 - Design of aluminium structures - General structural rules, corrosion protection guidance"
+        ],
+        "category": "Contact/Interface",
+        "failure_modes": [
+          "pivot binding or seizure",
+          "increased actuation friction",
+          "loss of lever and rod alignment",
+          "excess backlash or looseness after corrosion wear",
+          "sudden sticking or release that could create a user hazard"
+        ],
+        "priority": 2,
+        "req_id": "SC_004_REQ_004",
+        "requirement": "Maintain functional clearances, alignment, and smooth motion at pivot pins, threaded or welded extractor joints, the lever path, and the vertical rod despite corrosion products, residue buildup, and moisture retained after cleaning.",
+        "scenario_description": "After squeezing oranges, the owner rinses the funnel, extractor, and cup holder under running tap water but leaves the juicer assembled beside the sink with citrus juice, water, and dish-soap residue trapped around the funnel-to-holder joint, extractor-to-rod connection, pivot pins, column joints, and crevices between aluminum and powder-coated cast iron. Consequence parameters for simulation: \"ambient_temperature\": \"23°C\", \"relative_humidity_near_sink\": \"50% to 95%\", \"liquid_film_duration\": \"8 h to 24 h\", \"juice_acidity\": \"pH 2 to pH 4\", \"materials_exposed\": \"polished aluminum, powder-coated cast iron, possible fasteners\", \"exposure_locations\": \"pivots, threaded or welded extractor joint, funnel basin, holder, base coating edges, hollow aluminum column interiors if liquid enters\". The analysis should evaluate corrosion-prone wet crevices, galvanic effects where aluminum contacts cast iron or fasteners, coating edge degradation, and whether liquid retention changes fit or motion at the lever and vertical rod over repeated cleaning cycles.",
+        "scenario_id": "SC_004",
+        "scenario_name": "Juicer remains wet with citrus juice and tap water after cleaning",
+        "source": [
+          "IEC-60335-1.pdf",
+          "ISO-12100.pdf",
+          "EUROCODE EN 1999.pdf"
+        ],
+        "source_location": [
+          "IEC-60335-1.pdf Chunk #73",
+          "ISO-12100.pdf Chunk #13",
+          "EUROCODE EN 1999.pdf Chunk #132"
+        ],
+        "source_nature": "inferred"
+      },
+      "requirement_entity_id": "9d2efc8883614e42a68c3242dd68182aad5867d0e8cec5f876df444928a3d2a4:R3",
+      "requirement_medoid_id": "M04_RM03",
+      "scenario_medoid_id": "M04"
+    },
+    {
+      "cluster_size": 4,
+      "embedding_model": "text-embedding-3-large",
+      "requirement": {
+        "applicable_standards": [
+          "IEC 60335-1: General requirements for household appliances",
+          "EN 1999-1-1: Corrosion protection guidance for aluminum structures"
+        ],
+        "category": "Contact/Interface",
+        "failure_modes": [
+          "Internal corrosion leading to structural failure",
+          "Degradation of fit and motion in moving parts",
+          "Accumulation of residues causing hygiene issues"
+        ],
+        "priority": 2,
+        "req_id": "SC_004_REQ_002",
+        "requirement": "Prevent liquid ingress into hollow sections and threaded or welded joints to avoid internal corrosion and structural weakening.",
+        "scenario_description": "After squeezing oranges, the owner rinses the funnel, extractor, and cup holder under running tap water but leaves the juicer assembled beside the sink with citrus juice, water, and dish-soap residue trapped around the funnel-to-holder joint, extractor-to-rod connection, pivot pins, column joints, and crevices between aluminum and powder-coated cast iron. Consequence parameters for simulation: \"ambient_temperature\": \"23°C\", \"relative_humidity_near_sink\": \"50% to 95%\", \"liquid_film_duration\": \"8 h to 24 h\", \"juice_acidity\": \"pH 2 to pH 4\", \"materials_exposed\": \"polished aluminum, powder-coated cast iron, possible fasteners\", \"exposure_locations\": \"pivots, threaded or welded extractor joint, funnel basin, holder, base coating edges, hollow aluminum column interiors if liquid enters\". The analysis should evaluate corrosion-prone wet crevices, galvanic effects where aluminum contacts cast iron or fasteners, coating edge degradation, and whether liquid retention changes fit or motion at the lever and vertical rod over repeated cleaning cycles.",
+        "scenario_id": "SC_004",
+        "scenario_name": "Juicer remains wet with citrus juice and tap water after cleaning",
+        "source": [
+          "IEC-60335-1.pdf",
+          "EUROCODE EN 1999.pdf"
+        ],
+        "source_location": [
+          "IEC-60335-1.pdf Chunk #126",
+          "EUROCODE EN 1999.pdf Chunk #132"
+        ],
+        "source_nature": "standard"
+      },
+      "requirement_entity_id": "fc2dd9a57cfcb4b9054f2fbc6b09ca62937e42bb38af68f48ab964ebc5e940b4:R1",
+      "requirement_medoid_id": "M04_RM04",
+      "scenario_medoid_id": "M04"
+    }
+  ]
+}

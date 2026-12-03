@@ -1,0 +1,7 @@
+scope,family,before_K,after_K,delta_K,n_entities
+scenario,(pooled),19,BLOCKED,BLOCKED,600
+requirement,M01,36,13,-23,600
+requirement,M02,105,20,-85,612
+requirement,M03,71,14,-57,588
+requirement,M04,68,14,-54,600
+requirement,(total),280,61,-219,2400

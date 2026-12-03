@@ -1,0 +1,379 @@
+[
+  {
+    "scenario_id": "SC_001",
+    "scenario_name": "Technician adjusting robotic gripper for precision assembly",
+    "requirements": [
+      {
+        "scenario_id": "SC_001",
+        "scenario_name": "Technician adjusting robotic gripper for precision assembly",
+        "scenario_description": "A technician uses the 4-bar motorized robotic gripper to handle small, delicate electronic components on an assembly line. The gripper must apply precise force to avoid damaging the components, with operating conditions including a grip force of approximately 0.5 N. The gripper's aluminum and steel components must withstand repeated use in an environment with ambient temperatures of around 23°C.",
+        "req_id": "SC_001_REQ_001",
+        "category": "Structural",
+        "requirement": "Ensure the gripper maintains structural integrity and precise alignment under repetitive use to prevent damage to delicate components.",
+        "priority": 2,
+        "failure_modes": [
+          "Deformation or misalignment causing damage to electronic components"
+        ],
+        "applicable_standards": [
+          "ISO 12100: Safety of machinery - General principles for design and risk assessment"
+        ],
+        "source_nature": "standard",
+        "source": [
+          "ISO-12100.pdf"
+        ],
+        "source_location": [
+          "ISO-12100 chunk_2"
+        ]
+      },
+      {
+        "scenario_id": "SC_001",
+        "scenario_name": "Technician adjusting robotic gripper for precision assembly",
+        "scenario_description": "A technician uses the 4-bar motorized robotic gripper to handle small, delicate electronic components on an assembly line. The gripper must apply precise force to avoid damaging the components, with operating conditions including a grip force of approximately 0.5 N. The gripper's aluminum and steel components must withstand repeated use in an environment with ambient temperatures of around 23°C.",
+        "req_id": "SC_001_REQ_002",
+        "category": "Contact/Interface",
+        "requirement": "Maintain consistent contact pressure and grip force to avoid slippage or excess force on components.",
+        "priority": 2,
+        "failure_modes": [
+          "Slippage causing component misplacement or excess force causing component damage"
+        ],
+        "applicable_standards": [
+          "ISO 12100: Safety of machinery - General principles for design and risk assessment"
+        ],
+        "source_nature": "standard",
+        "source": [
+          "ISO-12100.pdf"
+        ],
+        "source_location": [
+          "ISO-12100 chunk_2"
+        ]
+      },
+      {
+        "scenario_id": "SC_001",
+        "scenario_name": "Technician adjusting robotic gripper for precision assembly",
+        "scenario_description": "A technician uses the 4-bar motorized robotic gripper to handle small, delicate electronic components on an assembly line. The gripper must apply precise force to avoid damaging the components, with operating conditions including a grip force of approximately 0.5 N. The gripper's aluminum and steel components must withstand repeated use in an environment with ambient temperatures of around 23°C.",
+        "req_id": "SC_001_REQ_003",
+        "category": "Material",
+        "requirement": "Ensure material compatibility to withstand wear and tear from repeated operations in ambient conditions.",
+        "priority": 3,
+        "failure_modes": [
+          "Material fatigue leading to decreased performance or failure of components"
+        ],
+        "applicable_standards": [
+          "ISO 12100: Safety of machinery - General principles for design and risk assessment"
+        ],
+        "source_nature": "standard",
+        "source": [
+          "ISO-12100.pdf"
+        ],
+        "source_location": [
+          "ISO-12100 chunk_2"
+        ]
+      }
+    ],
+    "summary": "Key requirements for the robotic gripper include maintaining structural integrity and precise alignment under repetitive use, ensuring consistent contact pressure to prevent component damage, and using materials capable of withstanding wear in ambient conditions."
+  },
+  {
+    "scenario_id": "SC_002",
+    "scenario_name": "Operator using excessive force on the gripper during setup",
+    "requirements": [
+      {
+        "scenario_id": "SC_002",
+        "scenario_name": "Operator using excessive force on the gripper during setup",
+        "scenario_description": "An operator mistakenly applies excessive force while manually adjusting the gripper during setup, potentially leading to deformation of the aluminum gripper fingers. The scenario tests the robustness of the gripper's material and joint connections under unexpected stress conditions.",
+        "req_id": "SC_002_REQ_001",
+        "category": "Structural",
+        "requirement": "Withstand unexpected high mechanical load without permanent deformation",
+        "priority": 2,
+        "failure_modes": [
+          "Permanent deformation of gripper fingers",
+          "Failure of joint connections"
+        ],
+        "applicable_standards": [
+          "ISO 12100: Safety of machinery"
+        ],
+        "source_nature": "standard",
+        "source": [
+          "ISO-12100.pdf"
+        ],
+        "source_location": [
+          "ISO-12100 chunk_2"
+        ]
+      },
+      {
+        "scenario_id": "SC_002",
+        "scenario_name": "Operator using excessive force on the gripper during setup",
+        "scenario_description": "An operator mistakenly applies excessive force while manually adjusting the gripper during setup, potentially leading to deformation of the aluminum gripper fingers. The scenario tests the robustness of the gripper's material and joint connections under unexpected stress conditions.",
+        "req_id": "SC_002_REQ_002",
+        "category": "Mechanical",
+        "requirement": "Resist joint separation under excessive manual force",
+        "priority": 2,
+        "failure_modes": [
+          "Joint separation",
+          "Loss of alignment"
+        ],
+        "applicable_standards": [
+          "ISO 12100: Safety of machinery"
+        ],
+        "source_nature": "standard",
+        "source": [
+          "ISO-12100.pdf"
+        ],
+        "source_location": [
+          "ISO-12100 chunk_2"
+        ]
+      },
+      {
+        "scenario_id": "SC_002",
+        "scenario_name": "Operator using excessive force on the gripper during setup",
+        "scenario_description": "An operator mistakenly applies excessive force while manually adjusting the gripper during setup, potentially leading to deformation of the aluminum gripper fingers. The scenario tests the robustness of the gripper's material and joint connections under unexpected stress conditions.",
+        "req_id": "SC_002_REQ_003",
+        "category": "Safety",
+        "requirement": "Prevent operator injury from misuse through overload protection",
+        "priority": 1,
+        "failure_modes": [
+          "Operator injury",
+          "Compromised safety mechanisms"
+        ],
+        "applicable_standards": [
+          "ISO 12100: Safety of machinery"
+        ],
+        "source_nature": "standard",
+        "source": [
+          "ISO-12100.pdf"
+        ],
+        "source_location": [
+          "ISO-12100 chunk_2"
+        ]
+      }
+    ],
+    "summary": "The key requirement themes for this scenario focus on ensuring the gripper's structural integrity under excessive force, preventing joint separation, and ensuring operator safety through overload protection mechanisms."
+  },
+  {
+    "scenario_id": "SC_003",
+    "scenario_name": "Gripper dropping from elevated position during maintenance",
+    "requirements": [
+      {
+        "scenario_id": "SC_003",
+        "scenario_name": "Gripper dropping from elevated position during maintenance",
+        "scenario_description": "During routine maintenance, the gripper is accidentally dropped from a height of 1.5 meters. This scenario tests the impact resistance of the aluminum and steel components, as well as the integrity of joint connections and the servo motor's mounting bracket.",
+        "req_id": "SC_003_REQ_001",
+        "category": "Structural",
+        "requirement": "Withstand impact loads upon accidental drop from maintenance height without compromising structural integrity.",
+        "priority": 2,
+        "failure_modes": [
+          "Component deformation",
+          "Joint failure",
+          "Cracking of materials"
+        ],
+        "applicable_standards": [
+          "ISO 12100: Safety of machinery - General principles for design - Risk assessment and risk reduction"
+        ],
+        "source_nature": "inferred",
+        "source": [
+          "ISO-12100.pdf"
+        ],
+        "source_location": [
+          "ISO-12100 chunk_2"
+        ]
+      },
+      {
+        "scenario_id": "SC_003",
+        "scenario_name": "Gripper dropping from elevated position during maintenance",
+        "scenario_description": "During routine maintenance, the gripper is accidentally dropped from a height of 1.5 meters. This scenario tests the impact resistance of the aluminum and steel components, as well as the integrity of joint connections and the servo motor's mounting bracket.",
+        "req_id": "SC_003_REQ_002",
+        "category": "Dynamic",
+        "requirement": "Maintain joint and fastener integrity under sudden impact conditions to prevent disassembly or loosening.",
+        "priority": 1,
+        "failure_modes": [
+          "Joint loosening",
+          "Fastener failure",
+          "Misalignment of components"
+        ],
+        "applicable_standards": [
+          "ISO 12100: Safety of machinery - General principles for design - Risk assessment and risk reduction"
+        ],
+        "source_nature": "inferred",
+        "source": [
+          "ISO-12100.pdf"
+        ],
+        "source_location": [
+          "ISO-12100 chunk_2"
+        ]
+      },
+      {
+        "scenario_id": "SC_003",
+        "scenario_name": "Gripper dropping from elevated position during maintenance",
+        "scenario_description": "During routine maintenance, the gripper is accidentally dropped from a height of 1.5 meters. This scenario tests the impact resistance of the aluminum and steel components, as well as the integrity of joint connections and the servo motor's mounting bracket.",
+        "req_id": "SC_003_REQ_003",
+        "category": "Safety",
+        "requirement": "Prevent sharp edges or protrusions from forming upon impact to ensure user safety post-drop.",
+        "priority": 2,
+        "failure_modes": [
+          "Creation of sharp edges",
+          "User injury during handling"
+        ],
+        "applicable_standards": [
+          "ISO 12100: Safety of machinery - General principles for design - Risk assessment and risk reduction"
+        ],
+        "source_nature": "inferred",
+        "source": [
+          "ISO-12100.pdf"
+        ],
+        "source_location": [
+          "ISO-12100 chunk_2"
+        ]
+      }
+    ],
+    "summary": "The key requirements focus on ensuring the structural integrity and safety of the gripper components during accidental drops from maintenance height, emphasizing impact resistance, joint integrity, and prevention of user hazards."
+  },
+  {
+    "scenario_id": "SC_004",
+    "scenario_name": "Gripper exposed to high humidity in a factory setting",
+    "requirements": [
+      {
+        "scenario_id": "SC_004",
+        "scenario_name": "Gripper exposed to high humidity in a factory setting",
+        "scenario_description": "The gripper assembly operates in a factory environment with high humidity levels, potentially leading to corrosion of the steel components over time. The scenario examines the gripper's material resilience to prolonged exposure to moisture.",
+        "req_id": "SC_004_REQ_001",
+        "category": "Environmental",
+        "requirement": "Resist corrosion from prolonged exposure to high humidity environments",
+        "priority": 2,
+        "failure_modes": [
+          "Corrosion of steel components leading to structural weakening"
+        ],
+        "applicable_standards": [
+          "ISO 9227: Corrosion tests in artificial atmospheres — Salt spray tests"
+        ],
+        "source_nature": "standard",
+        "source": [
+          "ISO-9227.pdf"
+        ],
+        "source_location": [
+          "ISO-9227 chunk_30"
+        ]
+      },
+      {
+        "scenario_id": "SC_004",
+        "scenario_name": "Gripper exposed to high humidity in a factory setting",
+        "scenario_description": "The gripper assembly operates in a factory environment with high humidity levels, potentially leading to corrosion of the steel components over time. The scenario examines the gripper's material resilience to prolonged exposure to moisture.",
+        "req_id": "SC_004_REQ_002",
+        "category": "Material",
+        "requirement": "Ensure material compatibility to prevent chemical reactions with moisture",
+        "priority": 3,
+        "failure_modes": [
+          "Material degradation or chemical reactions reducing component lifespan"
+        ],
+        "applicable_standards": [
+          "ISO 16701: Accelerated corrosion testing"
+        ],
+        "source_nature": "standard",
+        "source": [
+          "ISO-16701.pdf"
+        ],
+        "source_location": [
+          "ISO-16701 chunk_5"
+        ]
+      },
+      {
+        "scenario_id": "SC_004",
+        "scenario_name": "Gripper exposed to high humidity in a factory setting",
+        "scenario_description": "The gripper assembly operates in a factory environment with high humidity levels, potentially leading to corrosion of the steel components over time. The scenario examines the gripper's material resilience to prolonged exposure to moisture.",
+        "req_id": "SC_004_REQ_003",
+        "category": "Safety",
+        "requirement": "Include protective coatings or finishes to mitigate moisture-induced degradation",
+        "priority": 2,
+        "failure_modes": [
+          "Compromised component integrity leading to potential failure during operation"
+        ],
+        "applicable_standards": [
+          "ISO 4628-5: Evaluation of degradation of coatings"
+        ],
+        "source_nature": "standard",
+        "source": [
+          "ISO-16701.pdf"
+        ],
+        "source_location": [
+          "ISO-16701 chunk_4"
+        ]
+      }
+    ],
+    "summary": "Key requirements focus on ensuring the gripper's resistance to corrosion and material degradation due to high humidity exposure, primarily through material selection, protective coatings, and compliance with corrosion resistance standards."
+  },
+  {
+    "scenario_id": "SC_005",
+    "scenario_name": "Gripper stored in a non-climate controlled warehouse",
+    "requirements": [
+      {
+        "scenario_id": "SC_005",
+        "scenario_name": "Gripper stored in a non-climate controlled warehouse",
+        "scenario_description": "The gripper is stored in a warehouse without climate control, exposing it to temperature fluctuations between -10°C and 40°C. This scenario evaluates the thermal expansion and contraction effects on the aluminum and steel components, as well as potential impacts on the servo motor's functionality.",
+        "req_id": "SC_005_REQ_001",
+        "category": "Thermal",
+        "requirement": "Resist thermal expansion and contraction effects without compromising mechanical integrity",
+        "priority": 2,
+        "failure_modes": [
+          "Component deformation",
+          "Joint misalignment",
+          "Material fatigue"
+        ],
+        "applicable_standards": [
+          "ISO 12100: Safety of machinery — General principles for design — Risk assessment and risk reduction"
+        ],
+        "source_nature": "standard",
+        "source": [
+          "ISO-12100.pdf"
+        ],
+        "source_location": [
+          "ISO-12100 chunk_2"
+        ]
+      },
+      {
+        "scenario_id": "SC_005",
+        "scenario_name": "Gripper stored in a non-climate controlled warehouse",
+        "scenario_description": "The gripper is stored in a warehouse without climate control, exposing it to temperature fluctuations between -10°C and 40°C. This scenario evaluates the thermal expansion and contraction effects on the aluminum and steel components, as well as potential impacts on the servo motor's functionality.",
+        "req_id": "SC_005_REQ_002",
+        "category": "Material",
+        "requirement": "Maintain material properties under repeated thermal cycling",
+        "priority": 1,
+        "failure_modes": [
+          "Material embrittlement",
+          "Loss of mechanical properties"
+        ],
+        "applicable_standards": [
+          "ISO 12100: Safety of machinery — General principles for design — Risk assessment and risk reduction"
+        ],
+        "source_nature": "standard",
+        "source": [
+          "ISO-12100.pdf"
+        ],
+        "source_location": [
+          "ISO-12100 chunk_2"
+        ]
+      },
+      {
+        "scenario_id": "SC_005",
+        "scenario_name": "Gripper stored in a non-climate controlled warehouse",
+        "scenario_description": "The gripper is stored in a warehouse without climate control, exposing it to temperature fluctuations between -10°C and 40°C. This scenario evaluates the thermal expansion and contraction effects on the aluminum and steel components, as well as potential impacts on the servo motor's functionality.",
+        "req_id": "SC_005_REQ_003",
+        "category": "Dynamic",
+        "requirement": "Ensure servo motor functionality is unaffected by thermal-induced stresses",
+        "priority": 2,
+        "failure_modes": [
+          "Motor failure",
+          "Reduced performance"
+        ],
+        "applicable_standards": [
+          "ISO 12100: Safety of machinery — General principles for design — Risk assessment and risk reduction"
+        ],
+        "source_nature": "standard",
+        "source": [
+          "ISO-12100.pdf"
+        ],
+        "source_location": [
+          "ISO-12100 chunk_2"
+        ]
+      }
+    ],
+    "summary": "The scenario focuses on ensuring the gripper's resistance to thermal expansion and contraction, maintaining material integrity, and ensuring servo motor functionality under temperature fluctuations in a non-climate controlled storage environment."
+  }
+]

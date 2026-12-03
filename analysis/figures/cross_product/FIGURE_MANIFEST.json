@@ -1,0 +1,309 @@
+{
+  "excluded": [
+    "incomplete 2x2 architecture results",
+    "human-SME accuracy results",
+    "dry-run and stale reports"
+  ],
+  "family_caveats": [
+    "Primary results use product-specific calibrated thresholds: juicer scenario/requirement 0.877206135/0.874759345 and gripper 0.85015178/0.87878219.",
+    "Model cluster-count ranking does not fully generalize across products; isolation collapse and end-to-end entity-match ordering do.",
+    "Only two non-random products and three models are observed; interaction and rank comparisons are descriptive.",
+    "Reference alignment is not an accuracy judgment."
+  ],
+  "figures": [
+    {
+      "caveats": [
+        "Primary results use product-specific calibrated thresholds: juicer scenario/requirement 0.877206135/0.874759345 and gripper 0.85015178/0.87878219.",
+        "Model cluster-count ranking does not fully generalize across products; isolation collapse and end-to-end entity-match ordering do."
+      ],
+      "files": [
+        {
+          "bytes": 47253,
+          "format": "svg",
+          "path": "figures/cross_product/cross_fig01_stratified_cluster_counts.svg",
+          "sha256": "bea3c6482629590c1b1fa7b32fe07eb086c78bb51cb265d360c27ad666ba4128"
+        },
+        {
+          "bytes": 21637,
+          "format": "pdf",
+          "path": "figures/cross_product/cross_fig01_stratified_cluster_counts.pdf",
+          "sha256": "7a72ba07eade5a6040d9cac25a6c26a65b52709da9f5d623ada4cb7f944e54eb"
+        },
+        {
+          "bytes": 300887,
+          "dpi": 300,
+          "format": "png",
+          "path": "figures/cross_product/cross_fig01_stratified_cluster_counts.png",
+          "sha256": "0a40087d3484e9f136e845fff0df0e161aa8d52b6fbee45d38604612431e6b2a"
+        }
+      ],
+      "id": "cross_fig01",
+      "metric_definition": "Observed average-linkage clusters are shown separately for each product and stage at that product's calibrated threshold; n=50 trials and 200/800 entities per model-stage.",
+      "source_keys": [
+        "cross_primary",
+        "juicer_scenario",
+        "juicer_e2e",
+        "juicer_isolated",
+        "gripper_scenario",
+        "gripper_e2e",
+        "gripper_isolated"
+      ],
+      "stem": "cross_fig01_stratified_cluster_counts",
+      "suggested_caption": "Scenario, end-to-end requirement, and isolated requirement cluster counts by product and model. Product-specific calibrated thresholds are used and raw counts are not pooled.",
+      "title": "Product-stratified cluster counts"
+    },
+    {
+      "caveats": [
+        "Primary results use product-specific calibrated thresholds: juicer scenario/requirement 0.877206135/0.874759345 and gripper 0.85015178/0.87878219.",
+        "Model cluster-count ranking does not fully generalize across products; isolation collapse and end-to-end entity-match ordering do.",
+        "Only two non-random products and three models are observed; interaction and rank comparisons are descriptive."
+      ],
+      "files": [
+        {
+          "bytes": 42410,
+          "format": "svg",
+          "path": "figures/cross_product/cross_fig02_normalized_cluster_inflation.svg",
+          "sha256": "87d688fc7b9f2a208c4348959b58200d8b98c9c89dca3e3d5ebb238b272a6a0d"
+        },
+        {
+          "bytes": 21388,
+          "format": "pdf",
+          "path": "figures/cross_product/cross_fig02_normalized_cluster_inflation.pdf",
+          "sha256": "40e7d7d86033eb5f7b4aede6c52654fa893b9f150f1c3f108178c35eaa98b158"
+        },
+        {
+          "bytes": 271246,
+          "dpi": 300,
+          "format": "png",
+          "path": "figures/cross_product/cross_fig02_normalized_cluster_inflation.png",
+          "sha256": "c27707cdb013a2d6786feaa4c8c87881f375ef5070f4620743b4ff8728fbe216"
+        }
+      ],
+      "id": "cross_fig02",
+      "metric_definition": "Normalized excess = (observed clusters \u2212 reference count) / reference count, with 4 scenario and 16 requirement references.",
+      "source_keys": [
+        "cross_primary",
+        "cross_analysis"
+      ],
+      "stem": "cross_fig02_normalized_cluster_inflation",
+      "suggested_caption": "Normalized cluster inflation by product, stage, and model at product-specific calibrated thresholds. Model cluster ranking does not fully generalize across products.",
+      "title": "Normalized cross-product cluster inflation"
+    },
+    {
+      "caveats": [
+        "Primary results use product-specific calibrated thresholds: juicer scenario/requirement 0.877206135/0.874759345 and gripper 0.85015178/0.87878219.",
+        "Reference alignment is not an accuracy judgment."
+      ],
+      "files": [
+        {
+          "bytes": 12059,
+          "format": "svg",
+          "path": "figures/cross_product/cross_fig03_e2e_entity_match.svg",
+          "sha256": "a0783bafb17e01331c4a9679579972e27d4c14762d3fe496b9a2a5c911591996"
+        },
+        {
+          "bytes": 15455,
+          "format": "pdf",
+          "path": "figures/cross_product/cross_fig03_e2e_entity_match.pdf",
+          "sha256": "71756c34296f2a802564ec1685823f3c59c32199d931bdc23bf2e8fe89c9b61a"
+        },
+        {
+          "bytes": 152987,
+          "dpi": 300,
+          "format": "png",
+          "path": "figures/cross_product/cross_fig03_e2e_entity_match.png",
+          "sha256": "6733df74e44ab39f0ada952b856d40a612927da68d8ba6bdf78cb7f881dfc303"
+        }
+      ],
+      "id": "cross_fig03",
+      "metric_definition": "Entity match fraction = 1 \u2212 entity novelty fraction: the share of 800 requirements whose nearest compatible frozen medoid meets the product's calibrated threshold.",
+      "source_keys": [
+        "cross_primary",
+        "cross_analysis",
+        "cross_bipartite_primary"
+      ],
+      "stem": "cross_fig03_e2e_entity_match",
+      "suggested_caption": "End-to-end requirement entity match at product-specific calibrated thresholds. The ordering GPT-5.5 > GPT-5.6 Sol > GPT-4o replicates across juicer and gripper.",
+      "title": "Replicated end-to-end entity-match ordering"
+    },
+    {
+      "caveats": [
+        "Primary results use product-specific calibrated thresholds: juicer scenario/requirement 0.877206135/0.874759345 and gripper 0.85015178/0.87878219.",
+        "Only two non-random products and three models are observed; interaction and rank comparisons are descriptive."
+      ],
+      "files": [
+        {
+          "bytes": 16316,
+          "format": "svg",
+          "path": "figures/cross_product/cross_fig04_isolation_collapse.svg",
+          "sha256": "5b52bb3759185470fd0f967cc1e34cd3cbf8b28232384d662f458371581cfe7b"
+        },
+        {
+          "bytes": 23473,
+          "format": "pdf",
+          "path": "figures/cross_product/cross_fig04_isolation_collapse.pdf",
+          "sha256": "b28afed60c95686463bf84faa287f2c7c458fc9880466974974ae967e2f78486"
+        },
+        {
+          "bytes": 182482,
+          "dpi": 300,
+          "format": "png",
+          "path": "figures/cross_product/cross_fig04_isolation_collapse.png",
+          "sha256": "682764bb52abd69d3e4861a109dbcc77e251e158f105650a6ded13bde6a99075"
+        }
+      ],
+      "id": "cross_fig04",
+      "metric_definition": "Isolation collapse is the absolute percentage-point reduction in entity novelty from end-to-end to isolated requirement generation.",
+      "source_keys": [
+        "cross_primary",
+        "cross_analysis"
+      ],
+      "stem": "cross_fig04_isolation_collapse",
+      "suggested_caption": "Entity novelty declines under isolated input in all six product\u00d7model cells at product-specific calibrated thresholds; collapse magnitude is product- and model-dependent.",
+      "title": "Isolation collapse across six cells"
+    },
+    {
+      "caveats": [
+        "Model cluster-count ranking does not fully generalize across products; isolation collapse and end-to-end entity-match ordering do.",
+        "Only two non-random products and three models are observed; interaction and rank comparisons are descriptive."
+      ],
+      "files": [
+        {
+          "bytes": 8072,
+          "format": "svg",
+          "path": "figures/cross_product/cross_fig05_rank_replication.svg",
+          "sha256": "6e96e76459827a4b9fc593a8ed4728e448710e211864deccec6721c2c8f02eb6"
+        },
+        {
+          "bytes": 14647,
+          "format": "pdf",
+          "path": "figures/cross_product/cross_fig05_rank_replication.pdf",
+          "sha256": "5ea0a588c1c9d94f5421276c491bd8515c792e5477c5ff805484cbb92c76542f"
+        },
+        {
+          "bytes": 106464,
+          "dpi": 300,
+          "format": "png",
+          "path": "figures/cross_product/cross_fig05_rank_replication.png",
+          "sha256": "8b3525e75c367108dd6b77a6e25d16974165c41935d07a7abf33cac98f1bd787"
+        }
+      ],
+      "id": "cross_fig05",
+      "metric_definition": "Spearman rho compares the three fixed model ranks between products for end-to-end cluster count and entity match.",
+      "source_keys": [
+        "cross_analysis"
+      ],
+      "stem": "cross_fig05_rank_replication",
+      "suggested_caption": "Descriptive cross-product rank agreement: end-to-end cluster count rho=0.5 versus entity-match rho=1.0 (n_models=3). Model cluster ranking does not fully generalize.",
+      "title": "Descriptive model-rank replication"
+    },
+    {
+      "caveats": [
+        "Primary results use product-specific calibrated thresholds: juicer scenario/requirement 0.877206135/0.874759345 and gripper 0.85015178/0.87878219.",
+        "Common numeric thresholds do not make product embedding distributions directly equivalent."
+      ],
+      "files": [
+        {
+          "bytes": 67144,
+          "format": "svg",
+          "path": "figures/cross_product/cross_fig06_threshold_sensitivity.svg",
+          "sha256": "774e2554e8e1d52b5f0e90194429d2743e8b83f95eb177e1b29ee13272bea286"
+        },
+        {
+          "bytes": 26748,
+          "format": "pdf",
+          "path": "figures/cross_product/cross_fig06_threshold_sensitivity.pdf",
+          "sha256": "4bed336efc6963c6dd87641f6f1c78089b0bbdc3d370c2744cbd76701af12e0d"
+        },
+        {
+          "bytes": 440335,
+          "dpi": 300,
+          "format": "png",
+          "path": "figures/cross_product/cross_fig06_threshold_sensitivity.png",
+          "sha256": "56738159090ace8af65f9209905518e34c99ef9130b240021c0a76c3ce01b0af"
+        }
+      ],
+      "id": "cross_fig06",
+      "metric_definition": "Cluster inflation ratio = observed/reference over completed common-threshold and product-threshold grids, stratified by product, stage, and model.",
+      "source_keys": [
+        "cross_threshold_sensitivity",
+        "cross_primary",
+        "cross_analysis"
+      ],
+      "stem": "cross_fig06_threshold_sensitivity",
+      "suggested_caption": "Sensitivity-only shared-threshold curves. Dashed lines mark each panel product's calibrated threshold and dotted lines the other product's threshold; primary inference remains product-specific.",
+      "title": "Shared-threshold sensitivity"
+    }
+  ],
+  "generated_at": "2026-10-08T14:15:17.554880+00:00",
+  "generator": "paper/generate_gripper_cross_product_figures.py",
+  "sources": {
+    "cross_analysis": {
+      "bytes": 50020,
+      "path": "data/repeatability/cross_product_analysis/juicer_gripper_cross_product_analysis.json",
+      "sha256": "5c43ef170432ce8498f68daf0fa04def32b7d88f70e0f9f8c136448c471fb528"
+    },
+    "cross_bipartite_primary": {
+      "bytes": 2802,
+      "path": "data/repeatability/cross_product_analysis/bipartite_coverage_primary_summary.csv",
+      "sha256": "ad30b7699209925bca3204af2d7a1fd8987cff9b4490e01f08738cad8538d5d9"
+    },
+    "cross_primary": {
+      "bytes": 1258,
+      "path": "data/repeatability/cross_product_analysis/juicer_gripper_primary_metrics.csv",
+      "sha256": "a3c0f5804ed195e4996afc995a7a253edf32518e5094aac40d2c019b356ba5b5"
+    },
+    "cross_source_manifest": {
+      "bytes": 2287,
+      "path": "data/repeatability/cross_product_analysis/figure_source_manifest.json",
+      "sha256": "d47ac20c0bd1f188db31de7e9a421b5f32d23153709d8755f2c612fba93f3fec"
+    },
+    "cross_threshold_sensitivity": {
+      "bytes": 7838,
+      "path": "data/repeatability/cross_product_analysis/juicer_gripper_threshold_sensitivity.csv",
+      "sha256": "e0b03cbf58fcb52a5347e13f9b9f227ae59e882ba56e0234e67f0009bfe167c0"
+    },
+    "gripper_e2e": {
+      "bytes": 68847,
+      "path": "data/repeatability/gripper_repeatability_v3/reports/requirements-end-to-end_confirmatory_statistics.json",
+      "sha256": "b8215d80a890225bbcdddbc6d2ba5ba771005b25e82dedd0546212a53e738752"
+    },
+    "gripper_isolated": {
+      "bytes": 68930,
+      "path": "data/repeatability/gripper_repeatability_v3/reports/requirements-isolated_confirmatory_statistics.json",
+      "sha256": "2dc501d72930b26401c281a80ff60f79e2f455d454b7ae5259aeaeef7495986b"
+    },
+    "gripper_scenario": {
+      "bytes": 46272,
+      "path": "data/repeatability/gripper_repeatability_v3/reports/scenario_confirmatory_statistics.json",
+      "sha256": "f2778ee1491a5f3eb6f21459d838019f17fdee88cde865bb64c2e87e8d2a18c2"
+    },
+    "juicer_e2e": {
+      "bytes": 68819,
+      "path": "data/repeatability/juicer_repeatability_v2/reports/requirements-end-to-end_confirmatory_statistics.json",
+      "sha256": "b1bda61598960b7614cdb8b5b580012b7966170c1df6f7a079ac7ae3aae8a339"
+    },
+    "juicer_isolated": {
+      "bytes": 68931,
+      "path": "data/repeatability/juicer_repeatability_v2/reports/requirements-isolated_confirmatory_statistics.json",
+      "sha256": "779788414134ee592991f29dcaf4f880b02126621c9be16dc8fc308066c7e7cd"
+    },
+    "juicer_scenario": {
+      "bytes": 46321,
+      "path": "data/repeatability/juicer_repeatability_v2/reports/scenario_confirmatory_statistics.json",
+      "sha256": "d3f0102c4ef007580fd752bdd3079c1852041e4a5b800562e37d1362042b6826"
+    }
+  },
+  "title": "Juicer\u2013gripper cross-product publication figure manifest",
+  "validation": {
+    "formats": [
+      "svg",
+      "pdf",
+      "png"
+    ],
+    "paid_calls": false,
+    "png_dpi": 300,
+    "status": "passed",
+    "svg_contains_raster_images": false
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "scenarios": [
+    {
+      "sc_id": "SC_001",
+      "category": "Normal Operation",
+      "scenario": "An operator uses the gripper to place circuit-board modules throughout a production shift",
+      "scenario_description": "At an electronics assembly cell, an operator loads a tray of circuit-board modules, starts the automated sequence, and supervises the gripper as its servo-driven four-bar linkage closes the aluminum fingers around each module, lifts it, and places it into a fixture. Representative simulation inputs, rather than standard-prescribed limits, are: \"ambient_temperature\": \"23 °C\"; \"payload_mass\": \"0.05-0.5 kg\"; \"total_grip_force\": \"8-20 N\"; \"finger_closing_speed\": \"100 mm/s\"; \"robot_acceleration\": \"5 m/s²\"; \"cycle_rate\": \"10 cycles/min\"; \"shift_duration\": \"8 h\"; \"cycles_per_shift\": \"4.8*10^3 cycles\". The analysis should resolve fingertip contact pressure on the module, deflection and alignment of the input, coupler, and output links, contact forces at pin joints A-D, loads transferred through the motor mount and end-effector connector, force-sensor response, control-wire flexing, and servo heat accumulation during repeated operation. A control or grip error could damage a delicate electronic module or cause it to be dropped.",
+      "rationale": "This is the gripper's primary application: precise, repetitive handling of electronic components. Its four-bar linkage, servo motor, force sensor, aluminum fingers, steel pins, wire harness, and robot connector all participate in every pick-and-place cycle, making combined multibody, contact, thermal, and life-cycle analysis directly relevant.",
+      "source_nature": "inferred",
+      "inference_rationale": "ISO 12100 identifies clamping or fastening workpieces, manual loading and unloading, operating controls, supervision, and adjustment of force or travel as real operation tasks. It also identifies control-system events that can drop a clamped workpiece. Those standard situations were tailored to the supplied servo-controlled four-bar gripper and its intended precision gripping function in an electronics assembly cell. The numerical values are representative design assumptions because the retrieved material does not provide this gripper's rated payload, force, speed, or duty cycle; they must be replaced or bounded using the selected servo and force-sensor specifications.",
+      "sources": [
+        "ISO-12100.pdf"
+      ],
+      "source_location": [
+        "ISO-12100.pdf Chunk #71, ISO 12100:2010 Annex B.3",
+        "ISO-12100.pdf Chunk #88, ISO 12100:2010 Annex B.4"
+      ]
+    },
+    {
+      "sc_id": "SC_002",
+      "category": "Foreseeable Misuse",
+      "scenario": "An operator repeatedly closes the fingers on an oversized, misaligned electronics enclosure",
+      "scenario_description": "During a product changeover, an operator places the wrong enclosure variant in the pick fixture. The part is wider than the programmed variant and sits at an angle, so one gripper finger contacts an edge early. After the first unsuccessful grasp, the operator commands two additional retries instead of correcting the part. Representative misuse inputs are: \"part_width_mismatch\": \"+5 mm\"; \"part_skew_angle\": \"10°\"; \"first_contact_position\": \"30 % of commanded closure\"; \"commanded_grip_force\": \"40 N\"; \"stall_dwell_per_attempt\": \"3 s\"; \"attempt_count\": \"3\"; \"ambient_temperature\": \"23 °C\". The obstruction can hold the linkage near a high mechanical-advantage position, producing elevated pin contact forces, finger bending, force-sensor overload, servo stall current and rapid winding heating, motor-bracket reaction, and local pressure capable of cracking the enclosure. Simulation should combine linkage contact, actual servo stall-torque and current curves, force-limit logic, and transient motor heating to determine whether the system stops safely without permanent damage.",
+      "rationale": "Wrong-part selection and repeated retrying are credible human behaviors on a mixed-model electronics line. For this architecture, an off-center obstruction can load the two fingers asymmetrically and transmit amplified reactions through all four-bar links, four steel pins, the servo shaft, motor bracket, force sensor, and base.",
+      "source_nature": "inferred",
+      "inference_rationale": "ISO 10377 directs suppliers to predict misuse from factual human behavior, field feedback, and industry knowledge, while the retrieved ISO 13849 material defines reasonably foreseeable misuse as unintended use arising from readily predictable behavior. ISO 12100 further lists movement, overload, moment, and torque limiting devices as relevant protective measures. Combining that guidance with the gripper's servo, force sensor, and four-bar geometry leads to the specific foreseeable action of retrying a blocked grasp on a wrong or skewed electronics part. The dimensions, force, and timing are explicit screening assumptions rather than values mandated by the cited standards.",
+      "sources": [
+        "ISO-10377.pdf",
+        "SIO-13849-1.pdf",
+        "ISO-12100.pdf"
+      ],
+      "source_location": [
+        "ISO-10377.pdf Chunk #21, ISO 10377 Section 5.3.2",
+        "SIO-13849-1.pdf Chunk #15, reasonably foreseeable misuse definition",
+        "ISO-12100.pdf Chunk #52, ISO 12100:2010 Sections 5.3.3 and 6.3.3"
+      ]
+    },
+    {
+      "sc_id": "SC_003",
+      "category": "Accidental",
+      "scenario": "A technician drops the gripper while mounting it to a robot wrist",
+      "scenario_description": "During an electronics-line changeover, a technician supports the gripper by hand while aligning or removing the end-effector connector. The technician loses hold after releasing the wrist fasteners, and the complete assembly falls onto the concrete factory floor. Representative event inputs are: \"drop_height\": \"1 m\"; \"gravity\": \"9.81 m/s²\"; \"impact_speed\": \"4.43 m/s\"; \"floor_surface\": \"uncoated concrete\"; \"ambient_temperature\": \"23 °C\"; \"impact_orientations\": \"finger-tip-first, servo-side-first, and base-connector-first\". Explicit impact analysis should use the measured assembly mass and local contact properties to determine transient acceleration, permanent finger or link bending, pin-joint displacement, motor-mount distortion, servo gear or shaft damage, force-sensor zero shift, connector misalignment, and wire-harness damage. Latent damage is safety-relevant because a gripper returned to service could later lose an electronic workpiece.",
+      "rationale": "The assembly includes exposed aluminum fingers and links, concentrated steel joints, a force sensor, a servo, and a steel end-effector connector. Their different masses and stiffnesses create orientation-dependent impact paths during the hand-held installation or removal activity that occurs at a robot wrist.",
+      "source_nature": "inferred",
+      "inference_rationale": "ISO 12100 lists lifting, loading, unloading, unpacking, machine assembly, and mounting or changing tools as lifecycle tasks. Its hazardous-event examples include falling or ejection of machine parts and break-up during operation. Applying those documented lifecycle events to the supplied end-effector connector yields the observable accident of a technician dropping the gripper during changeover. The 1 m height represents a plausible robot-wrist or workbench elevation and produces the stated free-fall velocity; it is an analysis assumption, not a standard drop-test requirement.",
+      "sources": [
+        "ISO-12100.pdf"
+      ],
+      "source_location": [
+        "ISO-12100.pdf Chunk #71, ISO 12100:2010 Annex B.3 Table B.3",
+        "ISO-12100.pdf Chunk #88, ISO 12100:2010 Annex B.4"
+      ]
+    },
+    {
+      "sc_id": "SC_004",
+      "category": "Environmental Exposure",
+      "scenario": "The gripper develops condensation when moved from cool storage into a humid assembly room",
+      "scenario_description": "During a humid summer startup, a maintenance technician brings a spare gripper from cool storage into an electronics assembly room, mounts it, and energizes it before its metal components have warmed above the room's dew point. Representative conditions are: \"storage_temperature\": \"10 °C\"; \"assembly_room_temperature\": \"30 °C\"; \"room_relative_humidity\": \"80 %\"; \"approximate_dew_point\": \"26 °C\"; \"initial_component_temperature\": \"10 °C\"; \"energization_delay\": \"15 min\"; \"transition_frequency\": \"250 cycles/year\". Moisture can condense on and inside the servo, force sensor, copper harness terminations, steel pins, connector, and aluminum-link crevices. Analysis should predict component warm-up and condensation duration, thermally induced linkage misalignment, force-sensor drift, electrical leakage or short-circuit exposure, increased joint friction, and corrosion risk at steel-aluminum and copper-aluminum interfaces. Because no enclosure rating is supplied, sealed and unsealed servo, sensor, and connector configurations should be assessed using their actual IP ratings.",
+      "rationale": "The gripper combines aluminum, steel, and copper with electrical sensing and actuation. Condensation therefore creates coupled thermal, electrical, tribological, and corrosion concerns that can alter precise gripping performance or initiate unexpected motion in an electronics production cell.",
+      "source_nature": "inferred",
+      "inference_rationale": "ISO 12100 explicitly lists moisture, temperature, water, dust, and fog as hazards associated with the machine's real operating environment and separately identifies harsh environmental conditions as hazardous events. The retrieved ISO 13849 material references IEC 60529 for enclosure ingress-protection ratings. Those sources were combined with the assembly's exposed dissimilar metals, servo, force sensor, and copper harness to construct a realistic cold-to-humid-room transition. The stated temperature and humidity produce a dew point well above the initial component temperature, so condensation is physically credible; the values are a simulation envelope rather than standard limits.",
+      "sources": [
+        "ISO-12100.pdf",
+        "SIO-13849-1.pdf"
+      ],
+      "source_location": [
+        "ISO-12100.pdf Chunk #71, ISO 12100:2010 Annex B.3 Table B.1",
+        "ISO-12100.pdf Chunk #88, ISO 12100:2010 Annex B.4",
+        "SIO-13849-1.pdf Chunk #140, reference to IEC 60529"
+      ]
+    }
+  ],
+  "Confidence": 0.94
+}

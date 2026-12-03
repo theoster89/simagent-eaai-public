@@ -1,0 +1,1217 @@
+{
+  "arms": {
+    "singlecall": {
+      "fabricated_standard_rate": {
+        "count": 22,
+        "n": 800,
+        "note": "RAG-confounded diagnostic; NOT part of the accuracy score.",
+        "rate": 0.0275,
+        "wilson_ci95": {
+          "high": 0.041286406594452894,
+          "low": 0.018229631419910963
+        }
+      },
+      "label": "Single-call baseline",
+      "n_requirements": 800,
+      "n_scenarios": 200,
+      "per_criterion": {
+        "applicable_standards_appropriateness": {
+          "acceptable_rate": {
+            "count": 796,
+            "rate": 0.995,
+            "wilson_ci95": {
+              "high": 0.9980539309965585,
+              "low": 0.9872149815598222
+            }
+          },
+          "entity_type": "requirement",
+          "level_counts": {
+            "0": 4,
+            "1": 280,
+            "2": 516
+          },
+          "level_rates": {
+            "0": 0.005,
+            "1": 0.35,
+            "2": 0.645
+          },
+          "mean_0_2": 1.64,
+          "mean_ci95": {
+            "high": 1.67375,
+            "low": 1.60625
+          },
+          "n": 800,
+          "retained": false,
+          "valid_rate": {
+            "count": 516,
+            "rate": 0.645,
+            "wilson_ci95": {
+              "high": 0.6773936665980235,
+              "low": 0.6112204593023306
+            }
+          }
+        },
+        "category_correctness": {
+          "acceptable_rate": {
+            "count": 800,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.995221123794324
+            }
+          },
+          "entity_type": "requirement",
+          "level_counts": {
+            "0": 0,
+            "1": 18,
+            "2": 782
+          },
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0225,
+            "2": 0.9775
+          },
+          "mean_0_2": 1.9775,
+          "mean_ci95": {
+            "high": 1.9875,
+            "low": 1.96625
+          },
+          "n": 800,
+          "retained": true,
+          "valid_rate": {
+            "count": 782,
+            "rate": 0.9775,
+            "wilson_ci95": {
+              "high": 0.985721064154367,
+              "low": 0.9647151090692125
+            }
+          }
+        },
+        "failure_mode_plausibility": {
+          "acceptable_rate": {
+            "count": 800,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.995221123794324
+            }
+          },
+          "entity_type": "requirement",
+          "level_counts": {
+            "0": 0,
+            "1": 21,
+            "2": 779
+          },
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.02625,
+            "2": 0.97375
+          },
+          "mean_0_2": 1.97375,
+          "mean_ci95": {
+            "high": 1.98375,
+            "low": 1.9625
+          },
+          "n": 800,
+          "retained": true,
+          "valid_rate": {
+            "count": 779,
+            "rate": 0.97375,
+            "wilson_ci95": {
+              "high": 0.9827677722647005,
+              "low": 0.9602042425304217
+            }
+          }
+        },
+        "grounding_consistency": {
+          "acceptable_rate": {
+            "count": 800,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.995221123794324
+            }
+          },
+          "entity_type": "requirement",
+          "level_counts": {
+            "0": 0,
+            "1": 800,
+            "2": 0
+          },
+          "level_rates": {
+            "0": 0.0,
+            "1": 1.0,
+            "2": 0.0
+          },
+          "mean_0_2": 1.0,
+          "mean_ci95": {
+            "high": 1.0,
+            "low": 1.0
+          },
+          "n": 800,
+          "retained": false,
+          "valid_rate": {
+            "count": 0,
+            "rate": 0.0,
+            "wilson_ci95": {
+              "high": 0.004778876205676033,
+              "low": 4.336808689942018e-19
+            }
+          }
+        },
+        "lifecycle_clarity": {
+          "acceptable_rate": {
+            "count": 200,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.9811546736227335
+            }
+          },
+          "entity_type": "scenario",
+          "level_counts": {
+            "0": 0,
+            "1": 0,
+            "2": 200
+          },
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 1.0
+          },
+          "mean_0_2": 2.0,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 2.0
+          },
+          "n": 200,
+          "retained": true,
+          "valid_rate": {
+            "count": 200,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.9811546736227335
+            }
+          }
+        },
+        "non_hallucination": {
+          "acceptable_rate": {
+            "count": 199,
+            "rate": 0.995,
+            "wilson_ci95": {
+              "high": 0.9991168312843989,
+              "low": 0.9722262956021069
+            }
+          },
+          "entity_type": "scenario",
+          "level_counts": {
+            "0": 1,
+            "1": 190,
+            "2": 9
+          },
+          "level_rates": {
+            "0": 0.005,
+            "1": 0.95,
+            "2": 0.045
+          },
+          "mean_0_2": 1.04,
+          "mean_ci95": {
+            "high": 1.07,
+            "low": 1.01
+          },
+          "n": 200,
+          "retained": true,
+          "valid_rate": {
+            "count": 9,
+            "rate": 0.045,
+            "wilson_ci95": {
+              "high": 0.0832967040018196,
+              "low": 0.023852543001492997
+            }
+          }
+        },
+        "plausibility": {
+          "acceptable_rate": {
+            "count": 200,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.9811546736227335
+            }
+          },
+          "entity_type": "scenario",
+          "level_counts": {
+            "0": 0,
+            "1": 0,
+            "2": 200
+          },
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 1.0
+          },
+          "mean_0_2": 2.0,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 2.0
+          },
+          "n": 200,
+          "retained": true,
+          "valid_rate": {
+            "count": 200,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.9811546736227335
+            }
+          }
+        },
+        "priority_sanity": {
+          "acceptable_rate": {
+            "count": 800,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.995221123794324
+            }
+          },
+          "entity_type": "requirement",
+          "level_counts": {
+            "0": 0,
+            "1": 31,
+            "2": 769
+          },
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.03875,
+            "2": 0.96125
+          },
+          "mean_0_2": 1.96125,
+          "mean_ci95": {
+            "high": 1.97375,
+            "low": 1.9475
+          },
+          "n": 800,
+          "retained": true,
+          "valid_rate": {
+            "count": 769,
+            "rate": 0.96125,
+            "wilson_ci95": {
+              "high": 0.9725684804638176,
+              "low": 0.9455230062364465
+            }
+          }
+        },
+        "product_specificity": {
+          "acceptable_rate": {
+            "count": 200,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.9811546736227335
+            }
+          },
+          "entity_type": "scenario",
+          "level_counts": {
+            "0": 0,
+            "1": 0,
+            "2": 200
+          },
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 1.0
+          },
+          "mean_0_2": 2.0,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 2.0
+          },
+          "n": 200,
+          "retained": true,
+          "valid_rate": {
+            "count": 200,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.9811546736227335
+            }
+          }
+        },
+        "relevance_to_parent_scenario": {
+          "acceptable_rate": {
+            "count": 800,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.995221123794324
+            }
+          },
+          "entity_type": "requirement",
+          "level_counts": {
+            "0": 0,
+            "1": 0,
+            "2": 800
+          },
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 1.0
+          },
+          "mean_0_2": 2.0,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 2.0
+          },
+          "n": 800,
+          "retained": true,
+          "valid_rate": {
+            "count": 800,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.995221123794324
+            }
+          }
+        },
+        "simulatability": {
+          "acceptable_rate": {
+            "count": 800,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.995221123794324
+            }
+          },
+          "entity_type": "requirement",
+          "level_counts": {
+            "0": 0,
+            "1": 324,
+            "2": 476
+          },
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.405,
+            "2": 0.595
+          },
+          "mean_0_2": 1.595,
+          "mean_ci95": {
+            "high": 1.63,
+            "low": 1.56125
+          },
+          "n": 800,
+          "retained": true,
+          "valid_rate": {
+            "count": 476,
+            "rate": 0.595,
+            "wilson_ci95": {
+              "high": 0.6284841240259239,
+              "low": 0.5606078894949976
+            }
+          }
+        },
+        "technical_validity": {
+          "acceptable_rate": {
+            "count": 800,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.995221123794324
+            }
+          },
+          "entity_type": "requirement",
+          "level_counts": {
+            "0": 0,
+            "1": 298,
+            "2": 502
+          },
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.3725,
+            "2": 0.6275
+          },
+          "mean_0_2": 1.6275,
+          "mean_ci95": {
+            "high": 1.66125,
+            "low": 1.59375
+          },
+          "n": 800,
+          "retained": true,
+          "valid_rate": {
+            "count": 502,
+            "rate": 0.6275,
+            "wilson_ci95": {
+              "high": 0.6603182821853845,
+              "low": 0.593463104382168
+            }
+          }
+        }
+      },
+      "trial_level_accuracy": {
+        "n_trials": 50,
+        "overall": {
+          "ci95": {
+            "high": 0.92175,
+            "low": 0.914875
+          },
+          "mean": 0.9183333333333334,
+          "sd": 0.012400396819047421
+        },
+        "requirement": {
+          "ci95": {
+            "high": 0.9320833333333334,
+            "low": 0.9236458333333333
+          },
+          "mean": 0.9279166666666667,
+          "sd": 0.015405918757621683
+        },
+        "scenario": {
+          "ci95": {
+            "high": 0.883125,
+            "low": 0.876875
+          },
+          "mean": 0.88,
+          "sd": 0.011572751247156893
+        }
+      }
+    },
+    "wf:gpt-5.6-sol_xhigh": {
+      "fabricated_standard_rate": {
+        "count": 672,
+        "n": 800,
+        "note": "RAG-confounded diagnostic; NOT part of the accuracy score.",
+        "rate": 0.84,
+        "wilson_ci95": {
+          "high": 0.8637704768369969,
+          "low": 0.8129798873431433
+        }
+      },
+      "label": "Agentic end-to-end (sol, xhigh)",
+      "n_requirements": 800,
+      "n_scenarios": 200,
+      "per_criterion": {
+        "applicable_standards_appropriateness": {
+          "acceptable_rate": {
+            "count": 620,
+            "rate": 0.775,
+            "wilson_ci95": {
+              "high": 0.8025829306342666,
+              "low": 0.7447886874526116
+            }
+          },
+          "entity_type": "requirement",
+          "level_counts": {
+            "0": 180,
+            "1": 539,
+            "2": 81
+          },
+          "level_rates": {
+            "0": 0.225,
+            "1": 0.67375,
+            "2": 0.10125
+          },
+          "mean_0_2": 0.87625,
+          "mean_ci95": {
+            "high": 0.91375,
+            "low": 0.8375
+          },
+          "n": 800,
+          "retained": false,
+          "valid_rate": {
+            "count": 81,
+            "rate": 0.10125,
+            "wilson_ci95": {
+              "high": 0.12409600407928348,
+              "low": 0.0822151496947432
+            }
+          }
+        },
+        "category_correctness": {
+          "acceptable_rate": {
+            "count": 800,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.995221123794324
+            }
+          },
+          "entity_type": "requirement",
+          "level_counts": {
+            "0": 0,
+            "1": 12,
+            "2": 788
+          },
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.015,
+            "2": 0.985
+          },
+          "mean_0_2": 1.985,
+          "mean_ci95": {
+            "high": 1.9925,
+            "low": 1.97625
+          },
+          "n": 800,
+          "retained": true,
+          "valid_rate": {
+            "count": 788,
+            "rate": 0.985,
+            "wilson_ci95": {
+              "high": 0.9913988891188087,
+              "low": 0.9739656009616856
+            }
+          }
+        },
+        "failure_mode_plausibility": {
+          "acceptable_rate": {
+            "count": 800,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.995221123794324
+            }
+          },
+          "entity_type": "requirement",
+          "level_counts": {
+            "0": 0,
+            "1": 21,
+            "2": 779
+          },
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.02625,
+            "2": 0.97375
+          },
+          "mean_0_2": 1.97375,
+          "mean_ci95": {
+            "high": 1.98375,
+            "low": 1.9625
+          },
+          "n": 800,
+          "retained": true,
+          "valid_rate": {
+            "count": 779,
+            "rate": 0.97375,
+            "wilson_ci95": {
+              "high": 0.9827677722647005,
+              "low": 0.9602042425304217
+            }
+          }
+        },
+        "grounding_consistency": {
+          "acceptable_rate": {
+            "count": 711,
+            "rate": 0.88875,
+            "wilson_ci95": {
+              "high": 0.9087086115450023,
+              "low": 0.8650758122050848
+            }
+          },
+          "entity_type": "requirement",
+          "level_counts": {
+            "0": 89,
+            "1": 705,
+            "2": 6
+          },
+          "level_rates": {
+            "0": 0.11125,
+            "1": 0.88125,
+            "2": 0.0075
+          },
+          "mean_0_2": 0.89625,
+          "mean_ci95": {
+            "high": 0.91875,
+            "low": 0.8725
+          },
+          "n": 800,
+          "retained": false,
+          "valid_rate": {
+            "count": 6,
+            "rate": 0.0075,
+            "wilson_ci95": {
+              "high": 0.01626547428965352,
+              "low": 0.0034417187729373754
+            }
+          }
+        },
+        "lifecycle_clarity": {
+          "acceptable_rate": {
+            "count": 200,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.9811546736227335
+            }
+          },
+          "entity_type": "scenario",
+          "level_counts": {
+            "0": 0,
+            "1": 0,
+            "2": 200
+          },
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 1.0
+          },
+          "mean_0_2": 2.0,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 2.0
+          },
+          "n": 200,
+          "retained": true,
+          "valid_rate": {
+            "count": 200,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.9811546736227335
+            }
+          }
+        },
+        "non_hallucination": {
+          "acceptable_rate": {
+            "count": 199,
+            "rate": 0.995,
+            "wilson_ci95": {
+              "high": 0.9991168312843989,
+              "low": 0.9722262956021069
+            }
+          },
+          "entity_type": "scenario",
+          "level_counts": {
+            "0": 1,
+            "1": 178,
+            "2": 21
+          },
+          "level_rates": {
+            "0": 0.005,
+            "1": 0.89,
+            "2": 0.105
+          },
+          "mean_0_2": 1.1,
+          "mean_ci95": {
+            "high": 1.145,
+            "low": 1.06
+          },
+          "n": 200,
+          "retained": true,
+          "valid_rate": {
+            "count": 21,
+            "rate": 0.105,
+            "wilson_ci95": {
+              "high": 0.1551803199112304,
+              "low": 0.06970748792681017
+            }
+          }
+        },
+        "plausibility": {
+          "acceptable_rate": {
+            "count": 200,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.9811546736227335
+            }
+          },
+          "entity_type": "scenario",
+          "level_counts": {
+            "0": 0,
+            "1": 1,
+            "2": 199
+          },
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.005,
+            "2": 0.995
+          },
+          "mean_0_2": 1.995,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 1.985
+          },
+          "n": 200,
+          "retained": true,
+          "valid_rate": {
+            "count": 199,
+            "rate": 0.995,
+            "wilson_ci95": {
+              "high": 0.9991168312843989,
+              "low": 0.9722262956021069
+            }
+          }
+        },
+        "priority_sanity": {
+          "acceptable_rate": {
+            "count": 800,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.995221123794324
+            }
+          },
+          "entity_type": "requirement",
+          "level_counts": {
+            "0": 0,
+            "1": 32,
+            "2": 768
+          },
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.04,
+            "2": 0.96
+          },
+          "mean_0_2": 1.96,
+          "mean_ci95": {
+            "high": 1.9725,
+            "low": 1.94625
+          },
+          "n": 800,
+          "retained": true,
+          "valid_rate": {
+            "count": 768,
+            "rate": 0.96,
+            "wilson_ci95": {
+              "high": 0.9715254662394468,
+              "low": 0.9440779676513313
+            }
+          }
+        },
+        "product_specificity": {
+          "acceptable_rate": {
+            "count": 200,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.9811546736227335
+            }
+          },
+          "entity_type": "scenario",
+          "level_counts": {
+            "0": 0,
+            "1": 0,
+            "2": 200
+          },
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 1.0
+          },
+          "mean_0_2": 2.0,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 2.0
+          },
+          "n": 200,
+          "retained": true,
+          "valid_rate": {
+            "count": 200,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.9811546736227335
+            }
+          }
+        },
+        "relevance_to_parent_scenario": {
+          "acceptable_rate": {
+            "count": 800,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.995221123794324
+            }
+          },
+          "entity_type": "requirement",
+          "level_counts": {
+            "0": 0,
+            "1": 0,
+            "2": 800
+          },
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 1.0
+          },
+          "mean_0_2": 2.0,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 2.0
+          },
+          "n": 800,
+          "retained": true,
+          "valid_rate": {
+            "count": 800,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.995221123794324
+            }
+          }
+        },
+        "simulatability": {
+          "acceptable_rate": {
+            "count": 800,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.995221123794324
+            }
+          },
+          "entity_type": "requirement",
+          "level_counts": {
+            "0": 0,
+            "1": 336,
+            "2": 464
+          },
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.42,
+            "2": 0.58
+          },
+          "mean_0_2": 1.58,
+          "mean_ci95": {
+            "high": 1.61375,
+            "low": 1.54625
+          },
+          "n": 800,
+          "retained": true,
+          "valid_rate": {
+            "count": 464,
+            "rate": 0.58,
+            "wilson_ci95": {
+              "high": 0.6137392432783929,
+              "low": 0.5454961365286989
+            }
+          }
+        },
+        "technical_validity": {
+          "acceptable_rate": {
+            "count": 800,
+            "rate": 1.0,
+            "wilson_ci95": {
+              "high": 1.0,
+              "low": 0.995221123794324
+            }
+          },
+          "entity_type": "requirement",
+          "level_counts": {
+            "0": 0,
+            "1": 87,
+            "2": 713
+          },
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.10875,
+            "2": 0.89125
+          },
+          "mean_0_2": 1.89125,
+          "mean_ci95": {
+            "high": 1.9125,
+            "low": 1.86875
+          },
+          "n": 800,
+          "retained": true,
+          "valid_rate": {
+            "count": 713,
+            "rate": 0.89125,
+            "wilson_ci95": {
+              "high": 0.9109830658776846,
+              "low": 0.8677774634913739
+            }
+          }
+        }
+      },
+      "trial_level_accuracy": {
+        "n_trials": 50,
+        "overall": {
+          "ci95": {
+            "high": 0.939375,
+            "low": 0.9339166666666666
+          },
+          "mean": 0.9367083333333334,
+          "sd": 0.00967046679351806
+        },
+        "requirement": {
+          "ci95": {
+            "high": 0.9519791666666667,
+            "low": 0.9461458333333335
+          },
+          "mean": 0.9491666666666666,
+          "sd": 0.010604179613880882
+        },
+        "scenario": {
+          "ci95": {
+            "high": 0.893125,
+            "low": 0.880625
+          },
+          "mean": 0.886875,
+          "sd": 0.021769973821851085
+        }
+      }
+    }
+  },
+  "artifact_kind": "assessor_accuracy_arm_comparison",
+  "assessor": "gpt-6-astra (effort=max), September 2026 stored run",
+  "assessor_trust_caveat": "This comparison is only as reliable as the GPT-6-Astra assessor. Layers 1-2 (SME inter-rater consistency and SME-vs-assessor agreement) show weak, underpowered human agreement, so the assessor is not validated as a human stand-in on any criterion; treat these arm differences as assessor-internal and interpret them alongside the Layer 1-2 reliability findings.",
+  "ci_convention": {
+    "matches": "paper/cluster_tables/build_confidence_intervals.py",
+    "means_and_diffs": "bootstrap percentile CI, 10000 resamples, fixed seed",
+    "n_resamples": 10000,
+    "proportions": "Wilson score interval",
+    "seed_base": 20261004,
+    "z_95": 1.959963984540054
+  },
+  "contrasts": {
+    "fabricated_standard": {
+      "agentic_rate": 0.84,
+      "agentic_wilson_ci95": {
+        "high": 0.8637704768369969,
+        "low": 0.8129798873431433
+      },
+      "diff_ci95": {
+        "high": -0.7849999999999999,
+        "low": -0.84
+      },
+      "mean_diff": -0.8125,
+      "note": "RAG-confounded diagnostic (higher = more fabricated standards); NOT in the score.",
+      "singlecall_rate": 0.0275,
+      "singlecall_wilson_ci95": {
+        "high": 0.041286406594452894,
+        "low": 0.018229631419910963
+      }
+    },
+    "per_criterion": {
+      "applicable_standards_appropriateness": {
+        "agentic_mean_0_2": 0.87625,
+        "ci_excludes_zero": true,
+        "diff_ci95": {
+          "high": 0.8150312499999997,
+          "low": 0.7137499999999999
+        },
+        "entity_type": "requirement",
+        "mean_diff": 0.7637499999999999,
+        "retained": false,
+        "singlecall_mean_0_2": 1.64
+      },
+      "category_correctness": {
+        "agentic_mean_0_2": 1.985,
+        "ci_excludes_zero": false,
+        "diff_ci95": {
+          "high": 0.006249999999999867,
+          "low": -0.02124999999999999
+        },
+        "entity_type": "requirement",
+        "mean_diff": -0.007500000000000062,
+        "retained": true,
+        "singlecall_mean_0_2": 1.9775
+      },
+      "direction": "single-call minus agentic (entity-level, unpaired)",
+      "failure_mode_plausibility": {
+        "agentic_mean_0_2": 1.97375,
+        "ci_excludes_zero": false,
+        "diff_ci95": {
+          "high": 0.015000000000000124,
+          "low": -0.016249999999999876
+        },
+        "entity_type": "requirement",
+        "mean_diff": 0.0,
+        "retained": true,
+        "singlecall_mean_0_2": 1.97375
+      },
+      "grounding_consistency": {
+        "agentic_mean_0_2": 0.89625,
+        "ci_excludes_zero": true,
+        "diff_ci95": {
+          "high": 0.12749999999999995,
+          "low": 0.08125000000000004
+        },
+        "entity_type": "requirement",
+        "mean_diff": 0.10375000000000001,
+        "retained": false,
+        "singlecall_mean_0_2": 1.0
+      },
+      "lifecycle_clarity": {
+        "agentic_mean_0_2": 2.0,
+        "ci_excludes_zero": false,
+        "diff_ci95": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "entity_type": "scenario",
+        "mean_diff": 0.0,
+        "retained": true,
+        "singlecall_mean_0_2": 2.0
+      },
+      "non_hallucination": {
+        "agentic_mean_0_2": 1.1,
+        "ci_excludes_zero": true,
+        "diff_ci95": {
+          "high": -0.010000000000000009,
+          "low": -0.11499999999999999
+        },
+        "entity_type": "scenario",
+        "mean_diff": -0.06000000000000005,
+        "retained": true,
+        "singlecall_mean_0_2": 1.04
+      },
+      "plausibility": {
+        "agentic_mean_0_2": 1.995,
+        "ci_excludes_zero": false,
+        "diff_ci95": {
+          "high": 0.014999999999999902,
+          "low": 0.0
+        },
+        "entity_type": "scenario",
+        "mean_diff": 0.004999999999999893,
+        "retained": true,
+        "singlecall_mean_0_2": 2.0
+      },
+      "priority_sanity": {
+        "agentic_mean_0_2": 1.96,
+        "ci_excludes_zero": false,
+        "diff_ci95": {
+          "high": 0.020000000000000018,
+          "low": -0.01750000000000007
+        },
+        "entity_type": "requirement",
+        "mean_diff": 0.0012499999999999734,
+        "retained": true,
+        "singlecall_mean_0_2": 1.96125
+      },
+      "product_specificity": {
+        "agentic_mean_0_2": 2.0,
+        "ci_excludes_zero": false,
+        "diff_ci95": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "entity_type": "scenario",
+        "mean_diff": 0.0,
+        "retained": true,
+        "singlecall_mean_0_2": 2.0
+      },
+      "relevance_to_parent_scenario": {
+        "agentic_mean_0_2": 2.0,
+        "ci_excludes_zero": false,
+        "diff_ci95": {
+          "high": 0.0,
+          "low": 0.0
+        },
+        "entity_type": "requirement",
+        "mean_diff": 0.0,
+        "retained": true,
+        "singlecall_mean_0_2": 2.0
+      },
+      "simulatability": {
+        "agentic_mean_0_2": 1.58,
+        "ci_excludes_zero": false,
+        "diff_ci95": {
+          "high": 0.06374999999999997,
+          "low": -0.03249999999999997
+        },
+        "entity_type": "requirement",
+        "mean_diff": 0.014999999999999902,
+        "retained": true,
+        "singlecall_mean_0_2": 1.595
+      },
+      "technical_validity": {
+        "agentic_mean_0_2": 1.89125,
+        "ci_excludes_zero": true,
+        "diff_ci95": {
+          "high": -0.2237499999999999,
+          "low": -0.30374999999999996
+        },
+        "entity_type": "requirement",
+        "mean_diff": -0.26375000000000015,
+        "retained": true,
+        "singlecall_mean_0_2": 1.6275
+      }
+    },
+    "trial_level": {
+      "direction": "single-call minus agentic end-to-end",
+      "n_paired_trials": 50,
+      "overall": {
+        "agentic_mean": 0.9367083333333334,
+        "favors": "agentic",
+        "mean_paired_diff": -0.018375000000000013,
+        "paired_diff_ci95": {
+          "high": -0.014541666666666685,
+          "low": -0.02229166666666665
+        },
+        "singlecall_mean": 0.9183333333333334,
+        "wilcoxon_signed_rank": {
+          "p_value": 1.1564958220457951e-08,
+          "statistic": 46.5
+        }
+      },
+      "pairing": "by trial id P005-P054 (shared frozen scenario set)",
+      "requirement": {
+        "agentic_mean": 0.9491666666666666,
+        "favors": "agentic",
+        "mean_paired_diff": -0.021249999999999963,
+        "paired_diff_ci95": {
+          "high": -0.0164583333333333,
+          "low": -0.026041666666666644
+        },
+        "singlecall_mean": 0.9279166666666667,
+        "wilcoxon_signed_rank": {
+          "p_value": 2.2760613317835588e-08,
+          "statistic": 51.0
+        }
+      },
+      "scenario": {
+        "agentic_mean": 0.886875,
+        "favors": "agentic",
+        "mean_paired_diff": -0.006875,
+        "paired_diff_ci95": {
+          "high": -0.001875,
+          "low": -0.011875
+        },
+        "singlecall_mean": 0.88,
+        "wilcoxon_signed_rank": {
+          "p_value": 0.02092133533779403,
+          "statistic": 11.0
+        }
+      }
+    }
+  },
+  "criteria_policy": {
+    "excluded_rag_confounded": [
+      "grounding_consistency",
+      "applicable_standards_appropriateness"
+    ],
+    "exclusion_rationale": "Confounded with the RAG corpus and retrieval, not model requirement quality: grounding_consistency scores the requirement's stated source provenance (depends on what retrieval surfaced); applicable_standards_appropriateness scores cited standards, but the retrieval corpus lacks the relevant standards, so it credits/penalises retrieval coverage. Both are reported per criterion for transparency but do not enter the accuracy score; fabricated_standard is a related RAG diagnostic, also excluded from the score.",
+    "requirement_criteria_in_score": [
+      "technical_validity",
+      "relevance_to_parent_scenario",
+      "category_correctness",
+      "failure_mode_plausibility",
+      "priority_sanity",
+      "simulatability"
+    ],
+    "scenario_criteria": [
+      "plausibility",
+      "product_specificity",
+      "non_hallucination",
+      "lifecycle_clarity"
+    ],
+    "scoring": "per-entity 0-1 = mean(retained 0-2 criteria)/2; trial = mean per-entity"
+  },
+  "dataset_state": "The assessor was run once (September 2026, gpt-6-astra, effort=max) over the single-call and agentic end-to-end arms; those stored responses are the terminal assessor dataset for this comparison and are never re-invoked.",
+  "determinism": {
+    "api_calls": 0,
+    "rng_streams_used": 46
+  },
+  "generated_on": "2026-10-03",
+  "layer": "3 of 3 (assessor-based accuracy, single-call vs agentic)",
+  "scope": "single-call vs agentic end-to-end (sol, xhigh); 2x2+C2 ablation NOT assessor-scored",
+  "self_check": {
+    "full8_reproduces_accuracy_json": true,
+    "max_abs_trial_diff": 0.0,
+    "note": "recomputing trial-level accuracy with all 8 requirement criteria reproduces accuracy.json; the reported score drops the 2 RAG-confounded criteria."
+  },
+  "status": "FINAL"
+}

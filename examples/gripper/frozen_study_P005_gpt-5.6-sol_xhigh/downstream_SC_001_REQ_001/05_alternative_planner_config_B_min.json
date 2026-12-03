@@ -1,0 +1,1227 @@
+{
+  "api_status": "completed",
+  "arm": "B_min",
+  "attempts": 2,
+  "attempts_provenance": "SRP attempts=2 means one historical foreground timeout plus one successful approved background retry; it does not mean the background harness resubmitted automatically.",
+  "call_key": "63c8baba375dcefcc3ec75b1f0fe355e89bc5d21e753c148edaccf8e2deedeed",
+  "finished_at": "2026-09-23T14:21:08.090398+00:00",
+  "latency_seconds": 648.2640634999843,
+  "output": {
+    "analysis_types": [
+      "quasi-static",
+      "implicit dynamics",
+      "nonlinear contact",
+      "rigid body contacts",
+      "stress-based fatigue"
+    ],
+    "available_analysis_types": [
+      "quasi-static",
+      "modal",
+      "steady-state thermal"
+    ],
+    "capability_gaps": [
+      {
+        "affected_output": "Direct time histories of dynamic stress, displacement, joint reaction, sensor load, and impact amplification during robot motion and closure.",
+        "missing_capability": "implicit dynamics"
+      },
+      {
+        "affected_output": "Solver-predicted fingertip contact patch, peak pressure, pressure redistribution, frictional slip, and contact opening.",
+        "missing_capability": "nonlinear contact"
+      },
+      {
+        "affected_output": "Pin-clearance impact, joint backlash, intermittent contact, and post-separation mechanism motion.",
+        "missing_capability": "rigid body contacts"
+      },
+      {
+        "affected_output": "Native fatigue damage, life, and hot-spot ranking from the production-cycle stress history.",
+        "missing_capability": "stress-based fatigue"
+      },
+      {
+        "affected_output": "Direct spatial servo temperature history and heat accumulation during the eight-hour shift.",
+        "missing_capability": "transient thermal"
+      },
+      {
+        "affected_output": "No workaround is presently runnable until the listed kinematics, mapping, dynamic-reconstruction, fatigue, thermal-network, and margin artefacts are developed and verified.",
+        "missing_capability": "pre-existing external reduction and post-processing tools"
+      }
+    ],
+    "category": "Structural",
+    "decision_quantity_basis": [
+      "requirement_summary",
+      "scenario_description",
+      "justification",
+      "analysis_types",
+      "physics_types"
+    ],
+    "inferred_decision_quantity": "Whether every admissible gripper pose and concurrent grip, payload, gravity, and robot-motion load case retains the module without excessive pressure, slip, separation, or joint instability; keeps link, pin, mount, connector, and sensor loads within strength limits; maintains specified alignment; and keeps cumulative fatigue damage and servo temperature below approved limits over the required service life.",
+    "is_simulatable": "yes",
+    "justification": "The four-bar motion, load path, joint reactions, contact pressures, stresses, plastic deformation, and alignment deflections are directly modelable. Quasi-static analysis can evaluate grip and acceleration load envelopes, implicit dynamics can capture time-varying robot motion, and nonlinear or rigid-body contact can resolve fingertip and pin-joint interactions. Stress-based fatigue is relevant to the stated repeated cycle history. Implicit dynamics, nonlinear contact, rigid body contacts, and stress-based fatigue are not currently supported analysis types.",
+    "modeling_assumption": "",
+    "modeling_assumption_deviation": "",
+    "physics_types": [
+      "kinematics",
+      "statics",
+      "structural_dynamics",
+      "rigid_body_contacts"
+    ],
+    "preferred_option_id": "W1",
+    "recommended_workflows": [
+      {
+        "choose_when": "Select this option when high-rate robot and servo histories, joint/interface calibration data, pressure maps, damping data, fatigue curves, and thermal loss data can be obtained, and tests confirm that fingertip and pin contacts remain compressed and sticking without clearance impact.",
+        "combination_or_envelope_strategy": "Use synchronized robot, servo, grip, and pose histories so inertia, pressure, and actuator loads remain concurrent; do not add independent response maxima. Analyze payload and module-tolerance variants separately and envelope their resulting utilization. Use maximum grip for pressure and structural-strength checks, minimum grip with concurrent maximum retention demand for drop checks, and both ambient and reconstructed peak-temperature states. Reconstruct the complete elastic stress sequence before fatigue counting. Multiply the per-shift sequence by the approved number of shifts rather than assuming one shift is the service life.",
+        "escalation_triggers": [
+          {
+            "action_if_none": "",
+            "condition": "Any required joint-stiffness, pad-stiffness, pressure-field, damping, or synchronized motion-history calibration is unavailable by model freeze.",
+            "detected_by": "required-input availability check",
+            "escalate_to": "W2",
+            "why_that_option": "W2 replaces those calibrations with explicit conservative bounds and does not require synchronized histories or measured pressure fields."
+          },
+          {
+            "action_if_none": "Expand the pressure/contact test matrix or use a nonlinear contact-capable solver and validate it against contact tests.",
+            "condition": "A requested force, pose, module material, or tolerance state lies outside the calibrated pressure-field domain.",
+            "detected_by": "pressure-map interpolator domain check",
+            "escalate_to": "outside_set",
+            "why_that_option": ""
+          },
+          {
+            "action_if_none": "Use nonlinear or rigid-body contact capability with friction and clearance, or perform instrumented physical retention and impact testing.",
+            "condition": "The joint/interface assessment predicts tensile normal reaction, a no-slip utilization of 1.0 or greater, backlash traversal, or pin-clearance impact.",
+            "detected_by": "joint and fingertip stability assessment outputs",
+            "escalate_to": "outside_set",
+            "why_that_option": ""
+          },
+          {
+            "action_if_none": "Use an elastoplastic nonlinear dynamic/contact solver and, if cyclic plasticity occurs, strain-based fatigue or physical durability testing.",
+            "condition": "S3 peak equivalent stress exceeds 0.8 times the applicable yield strength, or a static test shows residual deformation.",
+            "detected_by": "S3 stress output and post-test dimensional inspection",
+            "escalate_to": "outside_set",
+            "why_that_option": ""
+          },
+          {
+            "action_if_none": "Use implicit dynamics or obtain measured structural response/load histories that bound the unresolved high-frequency response.",
+            "condition": "After feasible mode and pose refinement, retained effective mass remains below 90% in an excited direction or more than 5% of measured input spectral energy lies above the retained modal range.",
+            "detected_by": "S2 effective-mass output and modal transient-reconstruction diagnostics",
+            "escalate_to": "outside_set",
+            "why_that_option": ""
+          },
+          {
+            "action_if_none": "Use transient thermal capability or qualify the servo by an instrumented full-shift thermal test.",
+            "condition": "The reduced thermal network cannot reproduce an instrumented heating/cooldown test within the approved temperature uncertainty.",
+            "detected_by": "thermal-network correlation check",
+            "escalate_to": "outside_set",
+            "why_that_option": ""
+          },
+          {
+            "action_if_none": "Obtain material/component fatigue data and the required life criterion, or conduct a representative durability qualification test.",
+            "condition": "Approved stress-life data, mean-stress treatment, fatigue modifiers, or required service life are unavailable.",
+            "detected_by": "fatigue input-availability check",
+            "escalate_to": "outside_set",
+            "why_that_option": ""
+          }
+        ],
+        "external_processing_tools": [
+          {
+            "artefact": "servo lumped-thermal-network worksheet or script",
+            "inputs": [
+              "S1 thermal-resistance matrix and unit-source fields",
+              "servo loss-power history and spatial loss split",
+              "component heat capacities",
+              "23 °C initial and ambient temperature"
+            ],
+            "method": "thermal network and lumped-capacitance calculation",
+            "method_detail": "Fit a multi-node RC network to the S1 unit-source thermal-resistance basis and physical heat capacities, then integrate the measured loss-power history for the eight-hour shift.",
+            "outputs": [
+              "servo and housing temperature histories",
+              "peak shift temperature",
+              "temperature field scale factors for S2 and S3"
+            ],
+            "stage": "between",
+            "status": "to-be-developed"
+          },
+          {
+            "artefact": "four-bar pose and free-body generator",
+            "inputs": [
+              "CAD joint coordinates and tolerances",
+              "servo angle/displacement history",
+              "payload properties",
+              "grip-force history",
+              "robot orientation"
+            ],
+            "method": "kinematics and free-body resolution",
+            "method_detail": "Loop-closure kinematics and force/moment equilibrium at adaptively sampled four-bar poses, including payload CG and actuator geometry.",
+            "outputs": [
+              "pose transformations",
+              "actuator mechanical advantage",
+              "equilibrated fingertip resultants",
+              "initial joint-reaction estimates"
+            ],
+            "stage": "pre",
+            "status": "to-be-developed"
+          },
+          {
+            "artefact": "pressure-map interpolator and nodal-traction mapper",
+            "inputs": [
+              "calibrated pressure-field library",
+              "four-bar pose and free-body outputs",
+              "finger surface mesh",
+              "friction data"
+            ],
+            "method": "field construction and mapping",
+            "method_detail": "Interpolate measured fingertip pressure maps within the calibrated force-pose-tolerance domain, enforce resultant and moment conservation, and map the tractions to the finger mesh.",
+            "outputs": [
+              "conservative nodal normal and tangential traction fields",
+              "mapped peak pressure with calibration uncertainty",
+              "resultant and moment closure report"
+            ],
+            "stage": "pre",
+            "status": "to-be-developed"
+          },
+          {
+            "artefact": "modal transient-reconstruction and equivalent-static-load generator",
+            "inputs": [
+              "S2 frequencies, mode shapes, modal masses, and damping",
+              "six-degree-of-freedom base-motion history",
+              "actuator and fingertip force histories",
+              "pose timeline"
+            ],
+            "method": "dynamic response reconstruction",
+            "method_detail": "Integrate the pose-indexed linear modal equations under measured base acceleration and actuator/contact histories, then form concurrent equivalent-static nodal load vectors KΦq(t) for selected instants and unit-load stress reconstruction.",
+            "outputs": [
+              "modal coordinate histories",
+              "concurrent equivalent-static load vectors",
+              "critical response times",
+              "modal truncation diagnostics"
+            ],
+            "stage": "between",
+            "status": "to-be-developed"
+          },
+          {
+            "artefact": "joint and fingertip stability assessment sheet",
+            "inputs": [
+              "S3 pin and fingertip reactions",
+              "friction data",
+              "pin and bearing geometry",
+              "clearance, retention, and preload",
+              "approved safety factors"
+            ],
+            "method": "joint, interface and fastener assessment",
+            "method_detail": "Evaluate fingertip no-slip margin, pin nominal bearing, retention, preload loss, and clearance compatibility from S3 reactions without claiming contact-pressure resolution.",
+            "outputs": [
+              "no-slip and separation margins",
+              "pin bearing and retention margins",
+              "joint-state validity flags"
+            ],
+            "stage": "post",
+            "status": "to-be-developed"
+          },
+          {
+            "artefact": "stress-life fatigue postprocessor",
+            "inputs": [
+              "S3 stress influence fields",
+              "dynamic load histories",
+              "stress-life curves and modifiers",
+              "required cycle sequence and service life"
+            ],
+            "method": "damage and life summation",
+            "method_detail": "Reconstruct elastic hot-spot stress histories, apply the approved mean-stress correction, rainflow count the histories, and perform Miner summation using lower-confidence stress-life curves.",
+            "outputs": [
+              "damage per shift",
+              "predicted life",
+              "fatigue utilization and hot-spot ranking"
+            ],
+            "stage": "post",
+            "status": "to-be-developed"
+          },
+          {
+            "artefact": "strength, alignment and load-transfer margin report script",
+            "inputs": [
+              "S1-S3 outputs",
+              "joint and fatigue assessment outputs",
+              "material, pressure, alignment, connector, sensor, and temperature limits"
+            ],
+            "method": "strength and margin evaluation",
+            "method_detail": "Compare stress, displacement, pressure, mount load, connector load, thermal output, and reconstructed fatigue demand with approved limits while retaining correlated uncertainty.",
+            "outputs": [
+              "case-by-case utilization ratios",
+              "governing load case",
+              "pass, fail, or inconclusive decision"
+            ],
+            "stage": "post",
+            "status": "to-be-developed"
+          },
+          {
+            "artefact": "force-sensor calibration mapper",
+            "inputs": [
+              "S3 sensor reactions",
+              "sensor calibration curve",
+              "temperature history"
+            ],
+            "method": "other",
+            "method_detail": "Map S3 force-sensor axial, shear, and moment reactions through the measured mechanical calibration surface to a predicted indication and uncertainty band.",
+            "outputs": [
+              "predicted calibrated sensor indication",
+              "cross-axis and temperature uncertainty band"
+            ],
+            "stage": "post",
+            "status": "to-be-developed"
+          },
+          {
+            "artefact": "wire-route bend-radius and clearance checker",
+            "inputs": [
+              "wire route and guide coordinates",
+              "four-bar poses",
+              "S3 displacements",
+              "allowable bend radius"
+            ],
+            "method": "geometric and clearance evaluation",
+            "method_detail": "Transform the specified wire route through each rigid pose plus S3 elastic displacement and calculate guide clearance, slack consumption, and minimum bend radius.",
+            "outputs": [
+              "minimum bend radius",
+              "clearance and slack margins",
+              "poses requiring physical wire testing"
+            ],
+            "stage": "post",
+            "status": "to-be-developed"
+          }
+        ],
+        "external_tools_to_develop": [
+          "servo lumped-thermal-network worksheet or script",
+          "four-bar pose and free-body generator",
+          "pressure-map interpolator and nodal-traction mapper",
+          "modal transient-reconstruction and equivalent-static-load generator",
+          "joint and fingertip stability assessment sheet",
+          "stress-life fatigue postprocessor",
+          "strength, alignment and load-transfer margin report script",
+          "force-sensor calibration mapper",
+          "wire-route bend-radius and clearance checker"
+        ],
+        "input_dependence": "calibrated",
+        "not_covered": [
+          "Contact-patch creation, opening, sliding, rolling, backlash impact, or pin-clearance collision outside the calibration library.",
+          "Large plastic deformation, low-cycle strain fatigue, crack growth, fracture, or residual alignment after yielding.",
+          "Direct electrical bridge, amplifier, servo-control, or control-error simulation; only an empirical force-sensor calibration is applied.",
+          "Control-wire conductor strain, fretting, guide contact, and flex-life; only route, clearance, and bend-radius screening is provided.",
+          "Direct spatial transient thermal simulation; the temperature history is a reduced-network reconstruction from steady-state fields."
+        ],
+        "option_id": "W1",
+        "overall_fidelity_class": "Reduced",
+        "rank": 1,
+        "required_inputs_summary": {
+          "additional_due_to_workaround": [
+            "calibrated pin-joint translational and rotational stiffness matrices",
+            "calibrated module-pad normal and tangential stiffness",
+            "modal truncation and pose-sampling tolerances",
+            "calibrated fingertip pressure-field library over force, pose and module tolerance"
+          ],
+          "all": [
+            "pose-resolved as-manufactured CAD and tolerance geometry",
+            "servo loss-power history and spatial loss split over the 10 cycles/min duty cycle",
+            "servo and housing thermal conductivity and volumetric heat capacity",
+            "thermal interface conductance, convection coefficient and emissivity",
+            "ambient initial temperature and servo temperature limit",
+            "link, servo, sensor, connector and wire mass/inertia properties",
+            "temperature-dependent elastic properties and structural material density",
+            "mount and end-effector support stiffness",
+            "calibrated pin-joint translational and rotational stiffness matrices",
+            "calibrated module-pad normal and tangential stiffness",
+            "payload mass, center of gravity and inertia over 0.05-0.5 kg",
+            "modal damping ratios",
+            "modal truncation and pose-sampling tolerances",
+            "six-degree-of-freedom robot base motion history",
+            "servo angle/displacement and input torque/force histories, including total grip-force history",
+            "calibrated fingertip pressure-field library over force, pose and module tolerance",
+            "fingertip and pin friction data",
+            "pin diameters, bearing widths, clearances, retention and preload",
+            "temperature-dependent material yield/ultimate allowables and acceptance factors",
+            "module pressure allowable and minimum no-slip safety factor",
+            "alignment tolerances at the input, coupler and output links",
+            "force-sensor mechanical calibration curve",
+            "wire route, guide locations, slack and allowable bend radius",
+            "stress-life curves and fatigue modifiers",
+            "required service life and cycle/load sequence"
+          ],
+          "most_influential": "calibrated fingertip pressure-field library over force, pose and module tolerance"
+        },
+        "residual_risk": "The conclusion remains conditional on measured pressure fields, joint stiffness, damping, and motion histories. The reduced model cannot predict a new contact state, pin impact, plastic transient, or control-induced grip error. Fatigue and servo temperature are externally reconstructed rather than produced by native fatigue or transient thermal solvers, and wire life and sensor electronics remain outside scope.",
+        "selection_rationale": "This is the closest admissible replacement for the requested analyses. Supported modal, quasi-static, and steady-state thermal solves are combined with measured interface data and explicitly identified reduced-order calculations. It preserves concurrent load phasing better than a static envelope and can estimate all principal decision quantities while contact topology remains fixed and structural response remains linear elastic. It does not claim direct nonlinear contact, implicit dynamics, fatigue, or transient thermal simulation.",
+        "steps": [
+          {
+            "analysis_type": "steady-state thermal",
+            "loads_and_boundary_conditions": [
+              "Apply separate unit heat sources to the servo motor, gearbox, brake, and electronics regions so a thermal-resistance basis can be extracted.",
+              "Apply the measured duty-average and peak spatial loss splits as additional cases.",
+              "Apply conduction through the motor mount and end-effector connector, convection to 23 °C air, and radiation to 23 °C surroundings.",
+              "Use the measured or bounded interface conductance at housing, mount, and connector interfaces."
+            ],
+            "model_state": {
+              "age_or_degradation": "beginning-of-life thermal interfaces; aged interface conductance requires a separate case",
+              "constitutive_model": "linear temperature-dependent thermal conductivity with volumetric heat capacity from test or qualified material data; no phase change",
+              "contact_model": "fixed thermal interface conductance from test; no interface opening or sliding",
+              "damping_model": "not controlling",
+              "geometry_state": "as-manufactured",
+              "moisture": "not specified; assumed non-controlling dry indoor condition",
+              "temperature": "23 °C ambient and initial condition; unit-source and duty-average heat cases"
+            },
+            "outputs": [
+              "nodal temperature field per unit heat source",
+              "source-to-ambient thermal-resistance matrix",
+              "steady duty-average and continuous-peak temperature bounds",
+              "heat-flow split through mount, connector, convection, and radiation"
+            ],
+            "required_inputs": [
+              {
+                "origin": "baseline",
+                "quantity": "pose-resolved as-manufactured CAD and tolerance geometry",
+                "source": "external model",
+                "uncertainty": "drawing and manufacturing tolerances are not supplied",
+                "units": "m"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "servo loss-power history and spatial loss split over the 10 cycles/min duty cycle",
+                "source": "test",
+                "uncertainty": "loss history, spatial split, and repeatability are not supplied",
+                "units": "W and s"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "servo and housing thermal conductivity and volumetric heat capacity",
+                "source": "test",
+                "uncertainty": "temperature dependence and production variability are not supplied",
+                "units": "W/(m·K) and J/(m³·K)"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "thermal interface conductance, convection coefficient and emissivity",
+                "source": "test",
+                "uncertainty": "installation, airflow, and surface-condition ranges are not supplied",
+                "units": "W/(m²·K), W/(m²·K), and 1"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "ambient initial temperature and servo temperature limit",
+                "source": "standard",
+                "uncertainty": "23 °C ambient is supplied; ambient tolerance and servo limit are not supplied",
+                "units": "K"
+              }
+            ],
+            "role": "field generation",
+            "sensitivity_studies": [
+              "Vary servo loss power, mount/interface conductance, and convection over their measured confidence bounds.",
+              "Evaluate aged or poorly seated thermal interfaces if those states are allowed."
+            ],
+            "step_id": "S1",
+            "transfer_to_next_step": {
+              "field": "temperature",
+              "mapping": "nodal",
+              "reference_state": "23 °C stress-free ambient; the external thermal network reconstructs duty-cycle peak fields from the unit-source basis"
+            },
+            "validity_conditions": [
+              "Heat paths and interface conductance do not change materially with temperature.",
+              "Radiation and convection linearization remain valid over the predicted temperature range.",
+              "The servo loss spatial distribution is repeatable over the duty cycle.",
+              "The reduced thermal network is correlated to at least one heating and cooldown test before qualification use."
+            ]
+          },
+          {
+            "analysis_type": "modal",
+            "loads_and_boundary_conditions": [
+              "Solve the assembled gripper at adaptively sampled four-bar poses spanning open, initial touch, full grip, lift, transfer, and placement.",
+              "Represent the end-effector connector and motor mount with measured support stiffness rather than an unqualified perfectly fixed boundary.",
+              "Attach each payload mass/CG/inertia case through the calibrated module-pad interface.",
+              "Compute modes without external forcing; retain rigid-constraint-consistent elastic modes for subsequent base-motion and actuator-force reconstruction."
+            ],
+            "model_state": {
+              "age_or_degradation": "beginning-of-life, uncorroded structure with calibrated joint stiffness",
+              "constitutive_model": "small-strain linear elastic material with temperature-dependent modulus from test or qualified material data",
+              "contact_model": "pin and module interfaces replaced by calibrated linear translational/rotational springs in a compressed, sticking state; no opening, sliding, or impact",
+              "damping_model": "modal damping ratios from ring-down or operating-response tests; used by the external transient reconstruction",
+              "geometry_state": "as-manufactured",
+              "moisture": "not specified; assumed non-controlling for the metallic load path",
+              "temperature": "23 °C and the reconstructed peak temperature field transferred from S1"
+            },
+            "outputs": [
+              "pose- and temperature-dependent natural frequencies",
+              "mode shapes and modal masses",
+              "effective mass participation by excitation direction",
+              "modal stiffness and damping data for reduced transient reconstruction",
+              "mode-shape sensitivity to payload, joint stiffness, and temperature"
+            ],
+            "required_inputs": [
+              {
+                "origin": "baseline",
+                "quantity": "link, servo, sensor, connector and wire mass/inertia properties",
+                "source": "test",
+                "uncertainty": "component and cable mass tolerances are not supplied",
+                "units": "kg and kg·m²"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "temperature-dependent elastic properties and structural material density",
+                "source": "test",
+                "uncertainty": "lot and temperature dependence are not supplied",
+                "units": "Pa, 1, and kg/m³"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "mount and end-effector support stiffness",
+                "source": "test",
+                "uncertainty": "installation-to-installation range is not supplied",
+                "units": "N/m and N·m/rad"
+              },
+              {
+                "origin": "substituted",
+                "quantity": "calibrated pin-joint translational and rotational stiffness matrices",
+                "source": "test",
+                "uncertainty": "must include confidence bounds over preload, pose, and manufacturing clearance",
+                "units": "N/m and N·m/rad"
+              },
+              {
+                "origin": "substituted",
+                "quantity": "calibrated module-pad normal and tangential stiffness",
+                "source": "test",
+                "uncertainty": "must cover module and pad tolerance, temperature, and grip-force range",
+                "units": "N/m"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "payload mass, center of gravity and inertia over 0.05-0.5 kg",
+                "source": "external model",
+                "uncertainty": "mass range is supplied; CG and inertia tolerances are not supplied",
+                "units": "kg, m, and kg·m²"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "modal damping ratios",
+                "source": "test",
+                "uncertainty": "mode-, pose-, payload-, and joint-state dependence is not supplied",
+                "units": "1"
+              },
+              {
+                "origin": "method-specific",
+                "quantity": "modal truncation and pose-sampling tolerances",
+                "source": "conservative assumption",
+                "uncertainty": "must be tightened until modal-response and pose-interpolation convergence criteria are met",
+                "units": "Hz, 1, and rad"
+              }
+            ],
+            "role": "structural response",
+            "sensitivity_studies": [
+              "Vary calibrated joint and pad stiffness over their test confidence bounds.",
+              "Vary payload mass, CG, damping ratio, support stiffness, and transferred peak temperature.",
+              "Increase mode count and pose density until reconstructed peak responses change by less than the approved convergence tolerance."
+            ],
+            "step_id": "S2",
+            "transfer_to_next_step": {
+              "field": "other",
+              "mapping": "nodal",
+              "reference_state": "mode shapes, modal masses, and frequencies referenced to each sampled as-manufactured pose and its associated temperature state"
+            },
+            "validity_conditions": [
+              "Structural response remains small-strain and linear elastic.",
+              "Pin and fingertip interfaces remain in the calibrated compressed/sticking state.",
+              "Pose interpolation resolves material changes in modal frequency and mode shape.",
+              "Retained modes cover the measured forcing bandwidth with adequate effective mass."
+            ]
+          },
+          {
+            "analysis_type": "quasi-static",
+            "loads_and_boundary_conditions": [
+              "Apply gravity in every robot orientation required by the operating envelope.",
+              "Apply concurrent equivalent-static nodal load vectors reconstructed from S2 modes and the measured six-degree-of-freedom base-motion history; do not combine independent modal maxima.",
+              "Apply actuator loads and fingertip pressure/traction fields that have matching resultants and moments from the four-bar free-body solution.",
+              "Run payload masses from 0.05 to 0.5 kg, measured CG/inertia variants, grip forces from 8 to 20 N, and module tolerance variants.",
+              "Use maximum grip for pressure and strength cases and minimum grip with the concurrent payload-inertia demand for retention cases.",
+              "Constrain the connector and motor mount through the support stiffness used in S2.",
+              "Represent the force sensor with its calibrated mechanical stiffness and recover axial, shear, and moment reactions.",
+              "Solve unit-load influence cases and selected concurrent time instants so full elastic stress histories can be reconstructed externally."
+            ],
+            "model_state": {
+              "age_or_degradation": "beginning-of-life, uncorroded geometry; fatigue is evaluated separately from elastic stress histories",
+              "constitutive_model": "small-strain linear elastic material using temperature-dependent modulus; acceptance requires stresses to remain below the prescribed linearity threshold",
+              "contact_model": "fingertip interaction is a prescribed calibrated pressure/traction field; pins are calibrated connector stiffnesses or ideal revolute constraints with analytical bearing checks; no solver contact, opening, slip, or impact",
+              "damping_model": "modal damping ratios from S2 enter the external dynamic reconstruction; damping is not applied in the quasi-static solve",
+              "geometry_state": "as-manufactured",
+              "moisture": "not specified; assumed non-controlling for aluminum strength, with polymer pad behavior contained in calibration data",
+              "temperature": "23 °C and the reconstructed peak temperature field from S1"
+            },
+            "outputs": [
+              "link, finger, pin, motor-mount, connector, and sensor reaction histories or influence coefficients",
+              "von Mises, principal, and fatigue-relevant elastic stress ranges at structural hot spots",
+              "input, coupler, output-link, fingertip, and sensor displacements and angular alignment errors",
+              "pin-joint A-D reaction-force and moment envelopes",
+              "reported calibrated fingertip pressure envelope with integrated resultant and moment",
+              "minimum grip/no-slip ratio and analytical pin bearing/retention margins after external processing",
+              "wire endpoint motion and guide-relative displacement for bend-radius screening",
+              "unit-load stress fields for fatigue reconstruction"
+            ],
+            "required_inputs": [
+              {
+                "origin": "baseline",
+                "quantity": "six-degree-of-freedom robot base motion history",
+                "source": "test",
+                "uncertainty": "only a 5 m/s² scalar acceleration is supplied; rotational motion, waveform, bandwidth, and repeatability are missing",
+                "units": "m, rad, s, m/s², and rad/s²"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "servo angle/displacement and input torque/force histories, including total grip-force history",
+                "source": "test",
+                "uncertainty": "8-20 N grip force and 100 mm/s closing speed are supplied; synchronized histories and force-pulse variability are missing",
+                "units": "rad, m, N·m, N, and s"
+              },
+              {
+                "origin": "substituted",
+                "quantity": "calibrated fingertip pressure-field library over force, pose and module tolerance",
+                "source": "test",
+                "uncertainty": "must include spatial and repeatability confidence bounds and cover the complete query domain",
+                "units": "Pa, N, m, and rad"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "fingertip and pin friction data",
+                "source": "test",
+                "uncertainty": "static/kinetic range and dependence on contamination, wear, and normal load are not supplied",
+                "units": "1"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "pin diameters, bearing widths, clearances, retention and preload",
+                "source": "external model",
+                "uncertainty": "manufacturing and assembly tolerances are not supplied",
+                "units": "m and N"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "temperature-dependent material yield/ultimate allowables and acceptance factors",
+                "source": "standard",
+                "uncertainty": "material lot, temperature derating, and required safety factors are not supplied",
+                "units": "Pa and 1"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "module pressure allowable and minimum no-slip safety factor",
+                "source": "conservative assumption",
+                "uncertainty": "neither acceptance limit is supplied and both require owner approval",
+                "units": "Pa and 1"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "alignment tolerances at the input, coupler and output links",
+                "source": "external model",
+                "uncertainty": "functional tolerance limits are not supplied",
+                "units": "m and rad"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "force-sensor mechanical calibration curve",
+                "source": "test",
+                "uncertainty": "cross-axis sensitivity, hysteresis, temperature dependence, and calibration confidence are not supplied",
+                "units": "N, N·m, V, and 1"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "wire route, guide locations, slack and allowable bend radius",
+                "source": "external model",
+                "uncertainty": "routing and assembly tolerances are not supplied",
+                "units": "m"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "stress-life curves and fatigue modifiers",
+                "source": "test",
+                "uncertainty": "curves, confidence level, mean-stress model, surface, size, notch, and environment modifiers are not supplied",
+                "units": "Pa and 1"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "required service life and cycle/load sequence",
+                "source": "conservative assumption",
+                "uncertainty": "4.8×10^3 cycles per shift is supplied; required number of shifts, overload sequence, and life criterion are missing",
+                "units": "1 (cycles) and s"
+              }
+            ],
+            "role": "structural response",
+            "sensitivity_studies": [
+              "calibrated fingertip pressure-field library over force, pose and module tolerance: vary the pressure-map confidence bounds and spatial shape while preserving measured resultants and moments",
+              "Vary robot acceleration waveform, payload CG, grip force, friction, joint stiffness, damping, and support stiffness.",
+              "Evaluate both ambient and reconstructed peak-temperature material states.",
+              "Refine each stress hot spot and vary fatigue modifiers over their approved confidence bounds."
+            ],
+            "step_id": "S3",
+            "transfer_to_next_step": {
+              "field": "none",
+              "mapping": "none",
+              "reference_state": "solver fields are consumed by the listed post-processing artefacts"
+            },
+            "validity_conditions": [
+              "Every pressure-map query remains inside the calibrated force, pose, material, and tolerance domain.",
+              "Fingertip and pin contacts remain compressed and sticking, with no backlash impact or topology change.",
+              "Peak equivalent stress remains below 0.8 times the applicable yield strength or another approved linearity threshold.",
+              "Deflections remain small enough that load directions and linkage geometry do not change materially.",
+              "The modal reconstruction satisfies mode-count, bandwidth, effective-mass, and pose-interpolation convergence checks.",
+              "Elastic superposition is valid for stress-history reconstruction."
+            ]
+          }
+        ],
+        "tradeoff_vs_preferred": "",
+        "verification_checks": [
+          "Demonstrate thermal mesh and heat-balance convergence and correlate the reduced thermal network to heating and cooldown data.",
+          "Require at least 90% retained effective mass in each materially excited direction and sufficient modal bandwidth above the measured forcing content.",
+          "Check that the zero-frequency limit of the modal reconstruction reproduces corresponding S3 static displacements and reactions.",
+          "Verify pressure-map traction integration reproduces free-body force and moment within an approved tolerance.",
+          "Verify S3 global force and moment equilibrium for every equivalent load case.",
+          "Perform displacement and stress mesh convergence at fingers, holes, fillets, sensor interfaces, mount, and connector; exclude mathematical singularities from acceptance.",
+          "Correlate joint stiffness, fingertip pressure, static deflection, sensor load, and the first several natural frequencies to tests.",
+          "Unit-test the new dynamic, thermal, fatigue, and margin artefacts against closed-form single-degree-of-freedom, RC-network, and constant-amplitude cases."
+        ],
+        "workflow_name": "Calibrated modal-equivalent loads with prescribed contact fields and reduced thermal/fatigue post-processing"
+      },
+      {
+        "choose_when": "Select this option for early design or qualification screening when only load bounds, drawings, material data, and conservative interface limits are available. A clear pass with uncertainty included is useful; a near-limit result or apparent failure should be escalated to W1 or outside the supported set.",
+        "combination_or_envelope_strategy": "Evaluate admissible acceleration directions rather than summing mutually exclusive axis maxima. Combine maximum payload, maximum grip, gravity, and amplified inertia for strength; maximum grip with minimum guaranteed area for module-pressure screening; and minimum grip with maximum concurrent retention demand for drop screening. Add manufacturing, joint-clearance, and support-compliance effects in the adverse direction. Treat every required cycle as the worst elastic stress range for fatigue. Use continuous upper-bound servo loss as a separate asymptotic thermal bound.",
+        "escalation_triggers": [
+          {
+            "action_if_none": "",
+            "condition": "Any conservative strength, pressure, alignment, joint, fatigue, or sensor utilization is 0.8 or greater after uncertainty is included, while the linear/contact assumptions still hold.",
+            "detected_by": "screening strength, alignment, thermal and load-transfer margin report",
+            "escalate_to": "W1",
+            "why_that_option": "W1 replaces independent worst-case bounds with calibrated pressure fields, measured histories, joint compliance, and concurrent modal-equivalent loads, reducing avoidable conservatism."
+          },
+          {
+            "action_if_none": "",
+            "condition": "No defensible dynamic amplification factor can be shown to bound the 100 mm/s closure and robot-motion excitation.",
+            "detected_by": "dynamic-amplification input review and load-envelope verification check",
+            "escalate_to": "W1",
+            "why_that_option": "W1 derives amplification from measured motion, test-based damping, and supported modal results rather than a single assumed factor."
+          },
+          {
+            "action_if_none": "",
+            "condition": "The continuous-power steady-state temperature exceeds the servo limit, but the real loss is materially intermittent.",
+            "detected_by": "S2 thermal utilization",
+            "escalate_to": "W1",
+            "why_that_option": "W1 uses a duty-cycle loss history and reduced thermal network to estimate accumulation rather than relying only on the asymptotic continuous-power bound."
+          },
+          {
+            "action_if_none": "Use nonlinear or rigid-body contact capability with friction and clearance, or perform instrumented physical retention and impact qualification.",
+            "condition": "Inputs or observations indicate fingertip unloading, slip, module rocking, pin backlash traversal, rebound, or impact.",
+            "detected_by": "joint assessment output, high-speed video, force trace, or input-state review",
+            "escalate_to": "outside_set",
+            "why_that_option": ""
+          },
+          {
+            "action_if_none": "Use elastoplastic nonlinear analysis and strain-based fatigue where cyclic yielding occurs, or redesign and retest.",
+            "condition": "S1 peak equivalent stress exceeds 0.8 times yield or a static test shows permanent set.",
+            "detected_by": "S1 stress output or post-load dimensional inspection",
+            "escalate_to": "outside_set",
+            "why_that_option": ""
+          },
+          {
+            "action_if_none": "Obtain owner-approved acceptance criteria and qualified material/interface data before issuing a verification decision.",
+            "condition": "Any required module pressure limit, alignment tolerance, material allowable, service-life target, fatigue curve, friction lower bound, or servo temperature limit remains undefined.",
+            "detected_by": "acceptance-input availability check",
+            "escalate_to": "outside_set",
+            "why_that_option": ""
+          }
+        ],
+        "external_processing_tools": [
+          {
+            "artefact": "critical-pose kinematics and free-body worksheet",
+            "inputs": [
+              "CAD and tolerance geometry",
+              "payload and grip-force bounds",
+              "robot orientation envelope",
+              "critical-pose selection rule"
+            ],
+            "method": "kinematics and free-body resolution",
+            "method_detail": "Perform four-bar loop closure, mechanical-advantage calculation, and static force/moment equilibrium at adaptively selected critical poses.",
+            "outputs": [
+              "critical pose set",
+              "equilibrated actuator, fingertip, and initial joint loads",
+              "mechanical-advantage envelope"
+            ],
+            "stage": "pre",
+            "status": "to-be-developed"
+          },
+          {
+            "artefact": "bounded inertial-load construction sheet",
+            "inputs": [
+              "component and payload mass properties",
+              "acceleration and orientation envelope",
+              "dynamic amplification factor",
+              "critical poses"
+            ],
+            "method": "equivalent load construction",
+            "method_detail": "Construct gravity and d'Alembert body loads from bounded translational/rotational acceleration, payload inertia, and the conservative dynamic amplification factor.",
+            "outputs": [
+              "admissible amplified static load vectors",
+              "strength and retention load combinations"
+            ],
+            "stage": "pre",
+            "status": "to-be-developed"
+          },
+          {
+            "artefact": "conservative fingertip and pin-joint assessment sheet",
+            "inputs": [
+              "S1 reactions",
+              "minimum contact area and pressure concentration factor",
+              "friction lower bounds",
+              "pin geometry, clearance, retention, and bearing allowables"
+            ],
+            "method": "joint, interface and fastener assessment",
+            "method_detail": "Bound fingertip peak pressure as concentration factor times force divided by guaranteed area, check no-slip capacity, and evaluate nominal pin bearing, retention, and clearance-stack compatibility.",
+            "outputs": [
+              "pressure utilization",
+              "no-slip utilization",
+              "pin bearing and retention margins",
+              "joint-stability screening result"
+            ],
+            "stage": "post",
+            "status": "to-be-developed"
+          },
+          {
+            "artefact": "screening strength, alignment, thermal and load-transfer margin report",
+            "inputs": [
+              "S1 structural outputs",
+              "S2 temperature upper bound",
+              "joint assessment outputs",
+              "approved acceptance criteria and uncertainty bounds"
+            ],
+            "method": "strength and margin evaluation",
+            "method_detail": "Envelope structural and thermal outputs with tolerance-stack corrections and compare them with approved stress, displacement, pressure, alignment, load-transfer, and temperature limits.",
+            "outputs": [
+              "conservative utilization ratios",
+              "governing pose and load case",
+              "clear pass, apparent fail, or inconclusive classification"
+            ],
+            "stage": "post",
+            "status": "to-be-developed"
+          },
+          {
+            "artefact": "worst-block stress-life fatigue worksheet",
+            "inputs": [
+              "S1 stress-range envelope",
+              "lower-bound stress-life curve and modifiers",
+              "required service cycles"
+            ],
+            "method": "damage and life summation",
+            "method_detail": "Treat the conservative worst elastic stress range as occurring every cycle, apply the selected mean-stress correction, and compute lower-bound stress-life damage.",
+            "outputs": [
+              "upper-bound fatigue damage",
+              "lower-bound life",
+              "fatigue screening utilization"
+            ],
+            "stage": "post",
+            "status": "to-be-developed"
+          },
+          {
+            "artefact": "force-sensor bound mapper",
+            "inputs": [
+              "S1 sensor reactions",
+              "force-sensor calibration bounds"
+            ],
+            "method": "other",
+            "method_detail": "Map bounded mechanical sensor reactions through the upper and lower calibration surfaces to obtain an indication interval.",
+            "outputs": [
+              "bounded sensor indication",
+              "sensor overload screening"
+            ],
+            "stage": "post",
+            "status": "to-be-developed"
+          },
+          {
+            "artefact": "wire-route tolerance-stack checker",
+            "inputs": [
+              "wire-routing envelope",
+              "critical poses",
+              "S1 displacement envelope",
+              "joint and assembly tolerances"
+            ],
+            "method": "geometric and clearance evaluation",
+            "method_detail": "Apply the worst pose, elastic displacement, assembly tolerance, and joint-clearance stack to the specified wire route and calculate bend-radius and clearance bounds.",
+            "outputs": [
+              "minimum bounded bend radius",
+              "wire clearance and slack margins"
+            ],
+            "stage": "post",
+            "status": "to-be-developed"
+          }
+        ],
+        "external_tools_to_develop": [
+          "critical-pose kinematics and free-body worksheet",
+          "bounded inertial-load construction sheet",
+          "conservative fingertip and pin-joint assessment sheet",
+          "screening strength, alignment, thermal and load-transfer margin report",
+          "worst-block stress-life fatigue worksheet",
+          "force-sensor bound mapper",
+          "wire-route tolerance-stack checker"
+        ],
+        "input_dependence": "supplied-data",
+        "not_covered": [
+          "Actual dynamic phase, resonance, impact pulse shape, or transient structural response.",
+          "Solver-resolved pressure distribution, contact opening, sliding, backlash, or pin-clearance impact.",
+          "Plastic deformation, residual alignment, low-cycle fatigue, crack growth, or fracture.",
+          "Actual servo temperature-versus-time history; only a continuous-power steady-state upper bound is provided.",
+          "Control-wire flex life, fretting, guide contact, and conductor strain.",
+          "Direct force-sensor electrical/electronic or servo-control response."
+        ],
+        "option_id": "W2",
+        "overall_fidelity_class": "Screening",
+        "rank": 2,
+        "required_inputs_summary": {
+          "additional_due_to_workaround": [
+            "critical-pose selection rule",
+            "conservative dynamic amplification factor",
+            "minimum guaranteed fingertip contact area",
+            "contact-pressure concentration factor",
+            "continuous upper-bound servo loss power and spatial loss split at 10 cycles/min"
+          ],
+          "all": [
+            "as-manufactured CAD and tolerance geometry",
+            "critical-pose selection rule",
+            "link, servo, sensor and connector mass/inertia bounds",
+            "elastic material properties, yield allowables and acceptance factors at 23 °C",
+            "mount and connector boundary-stiffness bounds",
+            "maximum payload mass, center-of-gravity envelope and inertia bound",
+            "minimum and maximum total grip force",
+            "robot translational and rotational acceleration bounds and orientation envelope",
+            "conservative dynamic amplification factor",
+            "minimum guaranteed fingertip contact area",
+            "contact-pressure concentration factor",
+            "module pressure allowable",
+            "lower-bound fingertip and pin friction coefficients",
+            "pin geometry, clearance, retention and bearing allowables",
+            "alignment tolerances",
+            "force-sensor calibration bounds",
+            "wire-routing envelope and allowable bend radius",
+            "stress-life lower-bound curve, fatigue modifiers and required service cycles",
+            "continuous upper-bound servo loss power and spatial loss split at 10 cycles/min",
+            "thermal conductivity, interface conductance, convection and emissivity bounds",
+            "ambient temperature and servo temperature limit"
+          ],
+          "most_influential": "conservative dynamic amplification factor"
+        },
+        "residual_risk": "A screening pass is conditional on all bounds truly containing operation. A near-limit or failed bound is not proof of failure because independent maxima, worst-cycle fatigue, minimum contact area, and continuous servo power are deliberately conservative. Conversely, unrecognized contact-state changes or impact can make the screening non-conservative and require unsupported contact/dynamic capability or physical testing.",
+        "selection_rationale": "This option requires less calibration and is executable as a conservative screening route once its calculation sheets are developed. It converts bounded acceleration and closing motion to amplified static loads, replaces contact with guaranteed-area traction bounds, and treats continuous maximum servo loss as a thermal upper bound. It ranks below W1 because it discards measured phase, resonance, and contact-distribution information and may reject an acceptable design.",
+        "steps": [
+          {
+            "analysis_type": "quasi-static",
+            "loads_and_boundary_conditions": [
+              "Evaluate critical four-bar poses including initial touch, full grip, maximum mechanical advantage, lift, transfer, and placement.",
+              "Apply gravity and bounded translational/rotational d'Alembert loads for each admissible robot orientation; multiply only the dynamic component by the approved amplification factor.",
+              "Do not apply 5 m/s² simultaneously in three axes unless that vector is inside the specified acceleration envelope; evaluate admissible directions or envelope support points.",
+              "Apply maximum 20 N grip with maximum payload and inertia for strength and pressure cases.",
+              "Apply minimum 8 N grip with maximum concurrent payload-retention demand for no-slip screening.",
+              "Apply a traction pattern whose resultant equals the grip free-body load and whose peak is bounded by the pressure concentration factor times force divided by minimum guaranteed area.",
+              "Use bounded support stiffness at the motor mount and end-effector connector and recover their complete reaction resultants.",
+              "Add worst-direction joint-clearance and assembly-tolerance alignment offsets externally rather than solving pin contact."
+            ],
+            "model_state": {
+              "age_or_degradation": "beginning-of-life, uncorroded structure",
+              "constitutive_model": "small-strain linear elastic material from qualified data; yielding is an escalation condition rather than a simulated state",
+              "contact_model": "ideal revolute constraints at pins and bounded fingertip tractions over a guaranteed minimum area; no opening, sliding, pressure redistribution, or impact",
+              "damping_model": "no explicit damping; all dynamic amplification is contained in the conservative dynamic amplification factor",
+              "geometry_state": "as-manufactured",
+              "moisture": "not specified; assumed non-controlling dry indoor condition",
+              "temperature": "23 °C"
+            },
+            "outputs": [
+              "conservative stress and displacement envelopes",
+              "link-alignment and fingertip-position envelopes before clearance-stack addition",
+              "pin A-D, mount, connector, and force-sensor reaction envelopes",
+              "bounded fingertip traction and nominal pressure inputs",
+              "elastic stress ranges for worst-block fatigue screening"
+            ],
+            "required_inputs": [
+              {
+                "origin": "baseline",
+                "quantity": "as-manufactured CAD and tolerance geometry",
+                "source": "external model",
+                "uncertainty": "drawing and manufacturing tolerances are not supplied",
+                "units": "m and rad"
+              },
+              {
+                "origin": "method-specific",
+                "quantity": "critical-pose selection rule",
+                "source": "hand calculation",
+                "uncertainty": "pose set must be refined until force, stress, and alignment envelopes converge",
+                "units": "m and rad"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "link, servo, sensor and connector mass/inertia bounds",
+                "source": "test",
+                "uncertainty": "component tolerance bounds are not supplied",
+                "units": "kg and kg·m²"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "elastic material properties, yield allowables and acceptance factors at 23 °C",
+                "source": "standard",
+                "uncertainty": "material lot variation and required safety factors are not supplied",
+                "units": "Pa, kg/m³, and 1"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "mount and connector boundary-stiffness bounds",
+                "source": "test",
+                "uncertainty": "installation range is not supplied",
+                "units": "N/m and N·m/rad"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "maximum payload mass, center-of-gravity envelope and inertia bound",
+                "source": "external model",
+                "uncertainty": "0.5 kg maximum mass is supplied; CG and inertia bounds are missing",
+                "units": "kg, m, and kg·m²"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "minimum and maximum total grip force",
+                "source": "test",
+                "uncertainty": "8-20 N range is supplied; control error, sensor error, and repeatability are missing",
+                "units": "N"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "robot translational and rotational acceleration bounds and orientation envelope",
+                "source": "test",
+                "uncertainty": "5 m/s² translational acceleration is supplied; rotational acceleration, direction, and waveform are missing",
+                "units": "m/s², rad/s², and rad"
+              },
+              {
+                "origin": "substituted",
+                "quantity": "conservative dynamic amplification factor",
+                "source": "conservative assumption",
+                "uncertainty": "not supplied; must bound closing shock, structural dynamics, and motion-control variability",
+                "units": "1"
+              },
+              {
+                "origin": "substituted",
+                "quantity": "minimum guaranteed fingertip contact area",
+                "source": "test",
+                "uncertainty": "must include module, pad, alignment, and wear tolerance",
+                "units": "m²"
+              },
+              {
+                "origin": "substituted",
+                "quantity": "contact-pressure concentration factor",
+                "source": "test",
+                "uncertainty": "must bound edge loading and nonuniform pressure over the guaranteed area",
+                "units": "1"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "module pressure allowable",
+                "source": "test",
+                "uncertainty": "allowable and confidence level are not supplied",
+                "units": "Pa"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "lower-bound fingertip and pin friction coefficients",
+                "source": "test",
+                "uncertainty": "contamination, wear, load, and material-condition dependence are not supplied",
+                "units": "1"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "pin geometry, clearance, retention and bearing allowables",
+                "source": "external model",
+                "uncertainty": "manufacturing tolerance and retention/preload variation are not supplied",
+                "units": "m, N, and Pa"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "alignment tolerances",
+                "source": "external model",
+                "uncertainty": "functional limits are not supplied",
+                "units": "m and rad"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "force-sensor calibration bounds",
+                "source": "test",
+                "uncertainty": "cross-axis, hysteresis, and temperature bounds are not supplied",
+                "units": "N, N·m, V, and 1"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "wire-routing envelope and allowable bend radius",
+                "source": "external model",
+                "uncertainty": "assembly and routing tolerances are not supplied",
+                "units": "m"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "stress-life lower-bound curve, fatigue modifiers and required service cycles",
+                "source": "test",
+                "uncertainty": "4.8×10^3 cycles per shift is supplied; curve, modifiers, target shifts, and confidence level are missing",
+                "units": "Pa and 1 (cycles)"
+              }
+            ],
+            "role": "structural response",
+            "sensitivity_studies": [
+              "conservative dynamic amplification factor: sweep the full defensible range and report the value at which each margin reaches zero",
+              "Vary payload CG, grip-force extremes, acceleration direction, support stiffness, minimum contact area, pressure concentration factor, and friction lower bound.",
+              "Refine critical poses and mesh until the screening envelopes stabilize."
+            ],
+            "step_id": "S1",
+            "transfer_to_next_step": {
+              "field": "none",
+              "mapping": "none",
+              "reference_state": "structural and thermal screening steps are independent and combined in post-processing"
+            },
+            "validity_conditions": [
+              "The acceleration envelope and dynamic amplification factor jointly bound every operating motion and closing event.",
+              "The guaranteed contact area and pressure concentration factor bound every allowed module and alignment state.",
+              "No fingertip or pin contact opens, slips, or impacts.",
+              "Response remains linear elastic and small displacement.",
+              "The selected pose set contains the extrema of mechanical advantage, reactions, stresses, and alignment."
+            ]
+          },
+          {
+            "analysis_type": "steady-state thermal",
+            "loads_and_boundary_conditions": [
+              "Apply the continuous upper-bound servo loss and spatial loss split, even though the actual duty is intermittent.",
+              "Apply lower-bound conduction through the mount and connector, lower-bound convection, and conservative radiation to 23 °C surroundings.",
+              "Use the hottest allowed installation and airflow boundary case."
+            ],
+            "model_state": {
+              "age_or_degradation": "beginning-of-life thermal interfaces, with a separate lower-conductance bound if ageing is allowed",
+              "constitutive_model": "linear bounded thermal conductivity; no phase change",
+              "contact_model": "fixed lower-bound thermal interface conductance; no opening",
+              "damping_model": "not controlling",
+              "geometry_state": "as-manufactured",
+              "moisture": "not controlling",
+              "temperature": "23 °C ambient"
+            },
+            "outputs": [
+              "continuous-power steady-state servo and housing temperature upper bound",
+              "heat-flow split through mount, connector, convection, and radiation",
+              "thermal utilization against the servo temperature limit"
+            ],
+            "required_inputs": [
+              {
+                "origin": "substituted",
+                "quantity": "continuous upper-bound servo loss power and spatial loss split at 10 cycles/min",
+                "source": "conservative assumption",
+                "uncertainty": "not supplied; must bound motor, gearbox, brake, and electronics losses",
+                "units": "W"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "thermal conductivity, interface conductance, convection and emissivity bounds",
+                "source": "test",
+                "uncertainty": "installation, airflow, surface, and ageing bounds are not supplied",
+                "units": "W/(m·K), W/(m²·K), and 1"
+              },
+              {
+                "origin": "baseline",
+                "quantity": "ambient temperature and servo temperature limit",
+                "source": "standard",
+                "uncertainty": "23 °C ambient is supplied; environmental range and temperature limit are missing",
+                "units": "K"
+              }
+            ],
+            "role": "field generation",
+            "sensitivity_studies": [
+              "Vary upper-bound servo loss, interface conductance, convection, emissivity, and ambient temperature.",
+              "Evaluate the poorest allowed mount/connector heat path."
+            ],
+            "step_id": "S2",
+            "transfer_to_next_step": {
+              "field": "none",
+              "mapping": "none",
+              "reference_state": "the continuous-power result is used only as a conservative upper bound"
+            },
+            "validity_conditions": [
+              "The actual initial temperature does not exceed 23 °C.",
+              "The thermal system is passive and the continuous applied loss is never less than the actual instantaneous or time-averaged bounding requirement used for qualification.",
+              "Thermal properties and heat paths do not degrade below their lower bounds.",
+              "A steady-state temperature below the limit is treated as a pass bound; a temperature above the limit is inconclusive rather than an automatic transient failure."
+            ]
+          }
+        ],
+        "tradeoff_vs_preferred": "It needs fewer tests and less data than W1, but gives up synchronized dynamic response, measured pressure distribution, calibrated joint compliance, transient temperature history, and realistic fatigue sequencing. Its decision scope is limited to conservative pass screening.",
+        "verification_checks": [
+          "Verify every equivalent load vector by independent mass-times-acceleration and global force/moment equilibrium calculations.",
+          "Refine the critical-pose set until reaction, stress, and alignment envelopes satisfy the approved convergence tolerance.",
+          "Perform mesh convergence at fingers, holes, fillets, mount, connector, and sensor interfaces while excluding singular point stresses.",
+          "Check that the prescribed pressure traction integrates to the free-body force and moment and does not exceed its constructed bound.",
+          "Confirm that the chosen acceleration envelope and dynamic amplification factor contain all available robot specifications or measured traces.",
+          "Check monotonicity: increasing payload, amplification factor, loss power, or reducing contact area/conductance must not improve the associated bound.",
+          "Independently review and unit-test each newly developed worksheet against closed-form beam, bearing, inertia, fatigue, and thermal-resistance cases."
+        ],
+        "workflow_name": "Conservative quasi-static load-envelope and continuous-power thermal screening"
+      }
+    ],
+    "replanning_feasible": "partial",
+    "req_id": "SC_001_REQ_001",
+    "required_capabilities": [
+      {
+        "capability": "pose-dependent kinematics and quasi-static structural response",
+        "reason": "The four-bar geometry, load path, joint reactions, stresses, mount loads, and alignment vary with linkage pose and grip force."
+      },
+      {
+        "capability": "transient structural dynamics or a validated linear dynamic reduction",
+        "reason": "The 5 m/s² robot motion and 100 mm/s closing motion can produce phase-dependent inertia, resonance, and force amplification that static peak loads alone do not determine."
+      },
+      {
+        "capability": "nonlinear fingertip and pin-joint contact with friction, clearance, opening, and sliding",
+        "reason": "Peak module pressure, retention, load sharing, pin reactions, slip, separation, and clearance impact depend on evolving contact states."
+      },
+      {
+        "capability": "stress-based fatigue damage and life assessment",
+        "reason": "The stated 4.8×10^3 cycles per shift must be converted from local stress histories into damage over the required number of shifts."
+      },
+      {
+        "capability": "transient thermal response or a validated reduced thermal network",
+        "reason": "Servo heat accumulation over the repeated duty cycle is time-dependent; a steady-state solve alone provides only an asymptotic bound or thermal-resistance basis."
+      }
+    ],
+    "requirement_summary": "Verify gripper load transfer, strength, joint stability, and alignment under combined gripping, payload-inertia, and robot-motion loads.",
+    "scenario_description": "At an electronics assembly cell, an operator loads a tray of circuit-board modules, starts the automated sequence, and supervises the gripper as its servo-driven four-bar linkage closes the aluminum fingers around each module, lifts it, and places it into a fixture. Representative simulation inputs, rather than standard-prescribed limits, are: \"ambient_temperature\": \"23 °C\"; \"payload_mass\": \"0.05-0.5 kg\"; \"total_grip_force\": \"8-20 N\"; \"finger_closing_speed\": \"100 mm/s\"; \"robot_acceleration\": \"5 m/s²\"; \"cycle_rate\": \"10 cycles/min\"; \"shift_duration\": \"8 h\"; \"cycles_per_shift\": \"4.8*10^3 cycles\". The analysis should resolve fingertip contact pressure on the module, deflection and alignment of the input, coupler, and output links, contact forces at pin joints A-D, loads transferred through the motor mount and end-effector connector, force-sensor response, control-wire flexing, and servo heat accumulation during repeated operation. A control or grip error could damage a delicate electronic module or cause it to be dropped.",
+    "scenario_id": "SC_001",
+    "scenario_name": "An operator uses the gripper to place circuit-board modules throughout a production shift",
+    "supported_analysis_type": "no",
+    "unsupported_analysis_types": [
+      "implicit dynamics",
+      "nonlinear contact",
+      "rigid body contacts",
+      "stress-based fatigue",
+      "transient thermal"
+    ]
+  },
+  "poll_count": 42,
+  "prompt_sha256": "019b801c42afc918ca38a4b1d44cb2efec9f4701d99f5330c2f40e5c94929db4",
+  "provenance": {
+    "contains_secrets": false,
+    "dry_run": false,
+    "experiment_id": "srp_ablation_v1",
+    "exported_at": "2026-09-23T14:40:35.817306+00:00",
+    "real_api": true,
+    "source": "experiment.sqlite3"
+  },
+  "response_id": "resp_06a118cf829ab37a006ab3ddcafcd487d2ab17502284b572a6",
+  "response_model": "gpt-5.6-sol",
+  "schema_version": "smoke-v1",
+  "stable_id": "gripper::P005::SC_001::SC_001_REQ_001",
+  "stage": "srp",
+  "started_at": "2026-09-23T14:10:19.826795+00:00",
+  "status": "success",
+  "usage": {
+    "input_tokens": 3078,
+    "input_tokens_details": {
+      "cache_write_tokens": 3075,
+      "cached_tokens": 0
+    },
+    "output_tokens": 37903,
+    "output_tokens_details": {
+      "reasoning_tokens": 24279
+    },
+    "reasoning_tokens": 24279,
+    "total_tokens": 40981
+  }
+}

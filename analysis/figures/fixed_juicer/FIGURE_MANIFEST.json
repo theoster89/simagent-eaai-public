@@ -1,0 +1,279 @@
+{
+  "figures": [
+    {
+      "files": [
+        {
+          "bytes": 22107,
+          "format": "svg",
+          "path": "figures/fixed_juicer/fig01_scenario_variability.svg",
+          "sha256": "b6bf6079398469161cd78ceac8ccf1e3d7ee7a97558f0f5f627589ea647e18fb"
+        },
+        {
+          "bytes": 26341,
+          "format": "pdf",
+          "path": "figures/fixed_juicer/fig01_scenario_variability.pdf",
+          "sha256": "44766b02e770a1bab0b582e68f40844fc7d831eb6f13e1f47eab987b4b8e44f1"
+        },
+        {
+          "bytes": 199071,
+          "dpi": 300,
+          "format": "png",
+          "path": "figures/fixed_juicer/fig01_scenario_variability.png",
+          "sha256": "5d1cdb9b46da14503b0c9dbc82582255b1fdc5b4f531410c7335021c8c7844f5"
+        }
+      ],
+      "id": "fig01",
+      "source_keys": [
+        "scenario_statistics",
+        "variability"
+      ],
+      "stem": "fig01_scenario_variability",
+      "suggested_caption": "Scenario repeatability across workflow arms (A) and trial-level exact coverage versus off-reference novelty across the three workflow arms and shared-input single-call assessment (B). GPT-4o's high off-reference rate is relative to frozen pilot medoids and does not imply inaccuracy or lower quality.",
+      "title": "Scenario clusters and reference-relative coverage"
+    },
+    {
+      "files": [
+        {
+          "bytes": 12627,
+          "format": "svg",
+          "path": "figures/fixed_juicer/fig02_requirement_clusters_by_context.svg",
+          "sha256": "ca60d3b82723283927aa0f4ded6013873c08a5d49b699fbf5c38074a4bdaa18f"
+        },
+        {
+          "bytes": 19591,
+          "format": "pdf",
+          "path": "figures/fixed_juicer/fig02_requirement_clusters_by_context.pdf",
+          "sha256": "89137de1f7aab935443a3eb48993e732cf5b4c1e20416878f9320a57c600d480"
+        },
+        {
+          "bytes": 107936,
+          "dpi": 300,
+          "format": "png",
+          "path": "figures/fixed_juicer/fig02_requirement_clusters_by_context.png",
+          "sha256": "8deca6598ec92671da7454539243330f3f3da81de52e5d61e33ceb4aa1be0f0f"
+        }
+      ],
+      "id": "fig02",
+      "source_keys": [
+        "requirements_e2e_statistics",
+        "requirements_isolated_statistics",
+        "coverage_summary"
+      ],
+      "stem": "fig02_requirement_clusters_by_context",
+      "suggested_caption": "Observed requirement clusters for end-to-end and isolated generation. The dashed line marks the 16 frozen pilot-derived reference medoids and is contextual, not a target.",
+      "title": "Requirement clusters: end-to-end versus isolated"
+    },
+    {
+      "files": [
+        {
+          "bytes": 10418,
+          "format": "svg",
+          "path": "figures/fixed_juicer/fig03_workflow_sol_vs_singlecall.svg",
+          "sha256": "3e1e5408e7c4a3d3ca3a72adfac9e257319eb437a5968fb46ca926acbf0ee924"
+        },
+        {
+          "bytes": 24879,
+          "format": "pdf",
+          "path": "figures/fixed_juicer/fig03_workflow_sol_vs_singlecall.pdf",
+          "sha256": "0124f23d325decd15acb3f71ef23c21ed3c32f89451f88442ff8adde50fd4c51"
+        },
+        {
+          "bytes": 106833,
+          "dpi": 300,
+          "format": "png",
+          "path": "figures/fixed_juicer/fig03_workflow_sol_vs_singlecall.png",
+          "sha256": "4f86a21655d4b12a9d07539c5301ef513d6b3ce6f11c6eb5090e214b25bef64f"
+        }
+      ],
+      "id": "fig03",
+      "source_keys": [
+        "clustering_sensitivity"
+      ],
+      "stem": "fig03_workflow_sol_vs_singlecall",
+      "suggested_caption": "Observed 80 versus 168 requirement clusters under Loop+RAG+xhigh and Single+NoRAG+max composite conditions. The arms share the gpt-5.6-sol base model name but differ in reasoning effort and simultaneous loop/RAG treatment; no causal component is isolated.",
+      "title": "Composite-condition requirement clusters"
+    },
+    {
+      "files": [
+        {
+          "bytes": 20405,
+          "format": "svg",
+          "path": "figures/fixed_juicer/fig04_complementary_coverage.svg",
+          "sha256": "5f767790e69e52e9beefee5eaa878aebc07f5ff62be34d76271b7a19088c17d4"
+        },
+        {
+          "bytes": 21602,
+          "format": "pdf",
+          "path": "figures/fixed_juicer/fig04_complementary_coverage.pdf",
+          "sha256": "7deb71c5ae9938fff154dfd1e22c35aec73bbc373c298922b30dfa2b8d964315"
+        },
+        {
+          "bytes": 226188,
+          "dpi": 300,
+          "format": "png",
+          "path": "figures/fixed_juicer/fig04_complementary_coverage.png",
+          "sha256": "44e5420e71dc26ab319d165b9ee4fb052c2a494bc940ab387290c55839243fc6"
+        }
+      ],
+      "id": "fig04",
+      "source_keys": [
+        "coverage_summary",
+        "bipartite_coverage"
+      ],
+      "stem": "fig04_complementary_coverage",
+      "suggested_caption": "Entity threshold support, optimistic threshold-graph reference reach, operational nearest-reference occupancy, and strict threshold maximum-cardinality one-to-one coverage across four arms. Historical maximum-similarity Hungarian coverage is excluded from this primary figure and retained only as correction provenance. Entity support is matched generated entities/800; the three reference metrics are mean references covered per trial/16. These complementary operational measures are not interchangeable estimates of one quantity. References are pilot-derived medoids; off-reference does not mean inaccurate, unsafe, irrelevant, or low quality.",
+      "title": "Complementary requirement support and coverage metrics"
+    },
+    {
+      "files": [
+        {
+          "bytes": 18349,
+          "format": "svg",
+          "path": "figures/fixed_juicer/fig05_threshold_sensitivity.svg",
+          "sha256": "dee906ae540e65c032dc2bd98c2266266cdf142e3ae52779e1e06fd676e35e24"
+        },
+        {
+          "bytes": 19942,
+          "format": "pdf",
+          "path": "figures/fixed_juicer/fig05_threshold_sensitivity.pdf",
+          "sha256": "39150e371b39e9c3c4700b5c0f123421f3b6a1e13476faf8b6e393d8b31f60f8"
+        },
+        {
+          "bytes": 174205,
+          "dpi": 300,
+          "format": "png",
+          "path": "figures/fixed_juicer/fig05_threshold_sensitivity.png",
+          "sha256": "6e45e1943343eb0deb71c187f67b4c8327dd7fe4164f2882085600a30a2df5bf"
+        }
+      ],
+      "id": "fig05",
+      "source_keys": [
+        "clustering_sensitivity",
+        "requirement_calibration"
+      ],
+      "stem": "fig05_threshold_sensitivity",
+      "suggested_caption": "Average-linkage requirement cluster counts over the prespecified cosine-threshold sweep. The dashed line is the locked threshold selected by the existing expert-pair calibration. Curves are descriptive sensitivity checks, not causal effects.",
+      "title": "Threshold sensitivity of requirement cluster counts"
+    },
+    {
+      "files": [
+        {
+          "bytes": 14193,
+          "format": "svg",
+          "path": "figures/fixed_juicer/fig06_linkage_sensitivity.svg",
+          "sha256": "835c1237526c78e6da041b917318def6f91353c19ba4123fec3cdd8ca092cb70"
+        },
+        {
+          "bytes": 19929,
+          "format": "pdf",
+          "path": "figures/fixed_juicer/fig06_linkage_sensitivity.pdf",
+          "sha256": "fb2673308f538ba1df9aa0931b5ebe9d2f6cc8afcb86f8799490718954103641"
+        },
+        {
+          "bytes": 132679,
+          "dpi": 300,
+          "format": "png",
+          "path": "figures/fixed_juicer/fig06_linkage_sensitivity.png",
+          "sha256": "64c4796be62fed6c3c3e52853bf8a9447220613efb1907262a4fbbe4f6bb9706"
+        }
+      ],
+      "id": "fig06",
+      "source_keys": [
+        "clustering_sensitivity"
+      ],
+      "stem": "fig06_linkage_sensitivity",
+      "suggested_caption": "Requirement cluster counts under average and complete linkage at the locked threshold. Linkage changes free-cluster granularity but not fixed-medoid coverage.",
+      "title": "Average- versus complete-linkage cluster counts"
+    }
+  ],
+  "generated_at": "2026-10-08T12:23:35.444860+00:00",
+  "generator": "paper/generate_fixed_juicer_figures.py",
+  "scope": {
+    "excluded": [
+      "accuracy",
+      "gripper",
+      "cross-product comparative plotting",
+      "dry-run and stale reports"
+    ],
+    "included": [
+      "JUICER repeatability",
+      "single-call assessment",
+      "scenario and requirement clustering",
+      "reference-relative coverage",
+      "threshold and linkage sensitivity",
+      "cross-product correction-audit provenance"
+    ],
+    "paid_calls": false
+  },
+  "sources": {
+    "bipartite_coverage": {
+      "bytes": 6575263,
+      "path": "data/repeatability/singlecall_assessment/reports/bipartite_coverage.json",
+      "sha256": "431ac0c9b3d4eaf377671b2567648745742609e1fe73bc4c4d8b376e3c5f71db"
+    },
+    "clustering_sensitivity": {
+      "bytes": 53342,
+      "path": "data/repeatability/singlecall_assessment/reports/clustering_sensitivity.json",
+      "sha256": "2aca293dd297ece2b3ee8840a9d1813b48f522e329e4853890ceea87058e2c16"
+    },
+    "coverage_summary": {
+      "bytes": 14967,
+      "path": "data/repeatability/singlecall_assessment/reports/coverage_metrics_summary.json",
+      "sha256": "32d057f326c874abc09588f8f7dce9cc32685fd6c3545851451a2fc0094fe691"
+    },
+    "cross_product_bipartite_coverage": {
+      "bytes": 178446,
+      "path": "data/repeatability/cross_product_analysis/bipartite_coverage_comparison.json",
+      "sha256": "0941200fce666a79e8335e19386c695eb64f1161e6b110a23283e30e17ca9292"
+    },
+    "requirement_calibration": {
+      "bytes": 17928,
+      "path": "data/repeatability/juicer_repeatability_v1/requirement_threshold_calibration.json",
+      "sha256": "4b5f0bec30caac9dffa8844e2b927e3fd57982afccc9db9b465fe9067be4a074"
+    },
+    "requirements_e2e_statistics": {
+      "bytes": 68819,
+      "path": "data/repeatability/juicer_repeatability_v2/reports/requirements-end-to-end_confirmatory_statistics.json",
+      "sha256": "b1bda61598960b7614cdb8b5b580012b7966170c1df6f7a079ac7ae3aae8a339"
+    },
+    "requirements_isolated_statistics": {
+      "bytes": 68931,
+      "path": "data/repeatability/juicer_repeatability_v2/reports/requirements-isolated_confirmatory_statistics.json",
+      "sha256": "779788414134ee592991f29dcaf4f880b02126621c9be16dc8fc308066c7e7cd"
+    },
+    "scenario_statistics": {
+      "bytes": 46321,
+      "path": "data/repeatability/juicer_repeatability_v2/reports/scenario_confirmatory_statistics.json",
+      "sha256": "d3f0102c4ef007580fd752bdd3079c1852041e4a5b800562e37d1362042b6826"
+    },
+    "variability": {
+      "bytes": 595897,
+      "path": "data/repeatability/singlecall_assessment/reports/variability.json",
+      "sha256": "4e1acc2d75a48bcf10ad9260e169053f3e23e136ede82015d8be3bbfa592c623"
+    }
+  },
+  "title": "Fixed JUICER publication figures",
+  "validation": {
+    "formats": [
+      "svg",
+      "pdf",
+      "png"
+    ],
+    "hungarian_correction": {
+      "affected_trial_arm_stage_rows": 150,
+      "historical_metric": "maximum-similarity Hungarian coverage",
+      "primary_fig04_uses_historical_metric": false,
+      "strict_metric": "threshold maximum-cardinality one-to-one coverage",
+      "total_missed_feasible_pairs": 164
+    },
+    "png_dpi": 300,
+    "primary_counts_reproduced": {
+      "gpt-4o_t0": 84,
+      "gpt-5.5_xhigh": 73,
+      "gpt-5.6-sol_xhigh": 80,
+      "singlecall": 168
+    },
+    "reference_requirement_count": 16,
+    "status": "passed"
+  }
+}

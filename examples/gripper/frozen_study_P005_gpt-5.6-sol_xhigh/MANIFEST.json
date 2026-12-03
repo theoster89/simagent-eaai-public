@@ -1,0 +1,51 @@
+{
+  "description": "One end-to-end trial of the frozen gripper confirmatory study, copied byte for byte from the study raw-call store.",
+  "experiment_id": "gripper_repeatability_v3",
+  "product": "gripper",
+  "trial_id": "P005",
+  "config_id": "gpt-5.6-sol_xhigh",
+  "protocol": "analysis/data/repeatability/gripper_repeatability_v3/protocol.json",
+  "entity_index": "analysis/data/cluster_tables/pca_point_map/gripper_entity_point_map.csv (filter trial_id=P005, arm=gpt-5.6-sol_xhigh; join on source_call_id)",
+  "files": [
+    {
+      "file": "02_scenarios.json",
+      "stage": "Stage 2 use-case scenario identifier",
+      "source_call_id": "221522008a69a874ad7ba5f5f7fce19a7df2cb55459cf7dd5d90685b91075399",
+      "source_record": "Output Files/Repeatability/gripper_repeatability_v3/raw/221522008a69a874ad7ba5f5f7fce19a7df2cb55459cf7dd5d90685b91075399.txt",
+      "sha256": "cfa7c74e5019500ff8aedf9bfcba76a8334ccf28e6fda17ef2fdcd0049a67a1c",
+      "entities_in_point_map": 4
+    },
+    {
+      "file": "03_requirements_SC_001.json",
+      "stage": "Stage 3 requirement identifier",
+      "source_call_id": "a2a02526fea3ff8aa46c447c3609c5eb26a727c1c68ff0d3cc6fafd051cc4afd",
+      "source_record": "Output Files/Repeatability/gripper_repeatability_v3/raw/a2a02526fea3ff8aa46c447c3609c5eb26a727c1c68ff0d3cc6fafd051cc4afd.txt",
+      "sha256": "3c35fe4f35587636eff27c0a10af2c0004a1c034fb37ef360b96e1570305c5c4",
+      "entities_in_point_map": 4
+    },
+    {
+      "file": "03_requirements_SC_002.json",
+      "stage": "Stage 3 requirement identifier",
+      "source_call_id": "2729510ac3900c9bc93c76193b13f7a318e4a7a211dd73acc1644ce6bbac4848",
+      "source_record": "Output Files/Repeatability/gripper_repeatability_v3/raw/2729510ac3900c9bc93c76193b13f7a318e4a7a211dd73acc1644ce6bbac4848.txt",
+      "sha256": "094c26189c2bc86b50d382a850b837316e67e07c3a3a86979a58d1b55e34f032",
+      "entities_in_point_map": 4
+    },
+    {
+      "file": "03_requirements_SC_003.json",
+      "stage": "Stage 3 requirement identifier",
+      "source_call_id": "999f82a6d35773b3a7125f83dd319310512e6d3098c34cb0dc8cda332e925318",
+      "source_record": "Output Files/Repeatability/gripper_repeatability_v3/raw/999f82a6d35773b3a7125f83dd319310512e6d3098c34cb0dc8cda332e925318.txt",
+      "sha256": "436170a5bc2e39e4ad30bfdd1c66b324bc297c65b4214fcb169a84118d0e89a5",
+      "entities_in_point_map": 4
+    },
+    {
+      "file": "03_requirements_SC_004.json",
+      "stage": "Stage 3 requirement identifier",
+      "source_call_id": "ec121028b071c78117dd343c350a6593eea138b93ca550389a3571725389ff60",
+      "source_record": "Output Files/Repeatability/gripper_repeatability_v3/raw/ec121028b071c78117dd343c350a6593eea138b93ca550389a3571725389ff60.txt",
+      "sha256": "1711c9e0c70e3a41bbb56915947d437f068b83cc6efbf7692e0f5e4f6529767c",
+      "entities_in_point_map": 4
+    }
+  ]
+}

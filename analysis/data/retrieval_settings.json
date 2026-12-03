@@ -1,0 +1,357 @@
+{
+  "description": "Retrieval settings of the two evaluated workflow configurations, used by analysis/scripts/compute/stored_value_checks.py for Section 2.3. Each product block was extracted from the configuration file whose SHA-256 is pinned in that experiment's protocol.json. Only the fields listed here were extracted: prompts, query topics, custom queries and vector-store paths are omitted, and the configuration files themselves are not distributed.",
+  "products": {
+    "juicer": {
+      "source_file": "saved_graph_config_juicer.json",
+      "source_sha256": "0c4845b086fa31c99d311d17a5631f8021dc819fc5cf3e0ff2f76a74681bb1b5",
+      "source_size_bytes": 548059,
+      "pinned_by": "analysis/data/repeatability/juicer_repeatability_v2/protocol.json (source_files)",
+      "databases": [
+        {
+          "edge": "e_3",
+          "edge_type": "rag_retrieval",
+          "feeds_agent": "Standard Scenario Identifier",
+          "database": "chromadb_sim_agents_structural",
+          "query_mode": "llm_generated",
+          "query_gen_model": "gpt-4o",
+          "embedding_model": "text-embedding-3-large",
+          "num_queries": [
+            5
+          ],
+          "bands": [
+            {
+              "variable_name": "struct_rag_high_matches",
+              "enabled": true,
+              "min_threshold": 0.5,
+              "max_threshold": 1.0
+            },
+            {
+              "variable_name": "struct_rag_medium_matches",
+              "enabled": true,
+              "min_threshold": 0.3,
+              "max_threshold": 0.5
+            }
+          ]
+        },
+        {
+          "edge": "e_3",
+          "edge_type": "rag_retrieval",
+          "feeds_agent": "Standard Scenario Identifier",
+          "database": "chromadb_consumer_products",
+          "query_mode": "llm_generated",
+          "query_gen_model": "gpt-4o",
+          "embedding_model": "text-embedding-3-large",
+          "num_queries": [
+            5
+          ],
+          "bands": [
+            {
+              "variable_name": "cons_rag_high_matches",
+              "enabled": true,
+              "min_threshold": 0.5,
+              "max_threshold": 1.0
+            },
+            {
+              "variable_name": "cons_rag_medium_matches",
+              "enabled": true,
+              "min_threshold": 0.3,
+              "max_threshold": 0.5
+            }
+          ]
+        },
+        {
+          "edge": "e_5",
+          "edge_type": "loop_rag",
+          "feeds_agent": "Requirement Identification",
+          "database": "chromadb_sim_agents_structural",
+          "query_mode": "llm_generated",
+          "query_gen_model": "gpt-4o",
+          "embedding_model": "text-embedding-3-large",
+          "num_queries": [
+            5
+          ],
+          "bands": [
+            {
+              "variable_name": "struc_rag_high",
+              "enabled": true,
+              "min_threshold": 0.5,
+              "max_threshold": 1.0
+            },
+            {
+              "variable_name": "struc_rag_medium",
+              "enabled": true,
+              "min_threshold": 0.3,
+              "max_threshold": 0.5
+            },
+            {
+              "variable_name": "rag_low_matches",
+              "enabled": false,
+              "min_threshold": 0.15,
+              "max_threshold": 0.3
+            }
+          ]
+        },
+        {
+          "edge": "e_5",
+          "edge_type": "loop_rag",
+          "feeds_agent": "Requirement Identification",
+          "database": "chromadb_consumer_products",
+          "query_mode": "llm_generated",
+          "query_gen_model": "gpt-4o",
+          "embedding_model": "text-embedding-3-large",
+          "num_queries": [
+            5
+          ],
+          "bands": [
+            {
+              "variable_name": "cons_rag_high",
+              "enabled": true,
+              "min_threshold": 0.5,
+              "max_threshold": 1.0
+            },
+            {
+              "variable_name": "cons_rag_medium",
+              "enabled": true,
+              "min_threshold": 0.3,
+              "max_threshold": 0.5
+            },
+            {
+              "variable_name": "rag_t2_1",
+              "enabled": false,
+              "min_threshold": 0.2,
+              "max_threshold": 0.4
+            }
+          ]
+        },
+        {
+          "edge": "e_14",
+          "edge_type": "loop_rag",
+          "feeds_agent": "Environmental Parameter Value Resolver",
+          "database": "chromadb_sim_agents_structural",
+          "query_mode": "llm_generated",
+          "query_gen_model": "gpt-4o",
+          "embedding_model": "text-embedding-3-large",
+          "num_queries": [
+            5
+          ],
+          "bands": [
+            {
+              "variable_name": "struc_rag_high",
+              "enabled": true,
+              "min_threshold": 0.5,
+              "max_threshold": 1.0
+            },
+            {
+              "variable_name": "struc_rag_medium",
+              "enabled": true,
+              "min_threshold": 0.3,
+              "max_threshold": 0.5
+            }
+          ]
+        },
+        {
+          "edge": "e_14",
+          "edge_type": "loop_rag",
+          "feeds_agent": "Environmental Parameter Value Resolver",
+          "database": "chromadb_consumer_products",
+          "query_mode": "llm_generated",
+          "query_gen_model": "gpt-4o",
+          "embedding_model": "text-embedding-3-large",
+          "num_queries": [
+            5
+          ],
+          "bands": [
+            {
+              "variable_name": "cons_rag_high",
+              "enabled": true,
+              "min_threshold": 0.5,
+              "max_threshold": 1.0
+            },
+            {
+              "variable_name": "cons_rag_medium",
+              "enabled": true,
+              "min_threshold": 0.3,
+              "max_threshold": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    "gripper": {
+      "source_file": "saved_graph_config_gripper.json",
+      "source_sha256": "93496148a91d189af50e24830284de7dad343b7e85e45ed10d6485c62ab6beb2",
+      "source_size_bytes": 501701,
+      "pinned_by": "analysis/data/repeatability/gripper_repeatability_v3/protocol.json (source_files)",
+      "databases": [
+        {
+          "edge": "e_3",
+          "edge_type": "rag_retrieval",
+          "feeds_agent": "Standard Scenario Identifier",
+          "database": "chromadb_sim_agents_structural",
+          "query_mode": "llm_generated",
+          "query_gen_model": "gpt-4o",
+          "embedding_model": "text-embedding-3-large",
+          "num_queries": [
+            5
+          ],
+          "bands": [
+            {
+              "variable_name": "struct_rag_high_matches",
+              "enabled": true,
+              "min_threshold": 0.5,
+              "max_threshold": 1.0
+            },
+            {
+              "variable_name": "struct_rag_medium_matches",
+              "enabled": true,
+              "min_threshold": 0.3,
+              "max_threshold": 0.5
+            }
+          ]
+        },
+        {
+          "edge": "e_3",
+          "edge_type": "rag_retrieval",
+          "feeds_agent": "Standard Scenario Identifier",
+          "database": "chromadb_consumer_products",
+          "query_mode": "llm_generated",
+          "query_gen_model": "gpt-4o",
+          "embedding_model": "text-embedding-3-large",
+          "num_queries": [
+            5
+          ],
+          "bands": [
+            {
+              "variable_name": "cons_rag_high_matches",
+              "enabled": true,
+              "min_threshold": 0.5,
+              "max_threshold": 1.0
+            },
+            {
+              "variable_name": "cons_rag_medium_matches",
+              "enabled": true,
+              "min_threshold": 0.3,
+              "max_threshold": 0.5
+            }
+          ]
+        },
+        {
+          "edge": "e_5",
+          "edge_type": "loop_rag",
+          "feeds_agent": "Requirement Identification",
+          "database": "chromadb_sim_agents_structural",
+          "query_mode": "llm_generated",
+          "query_gen_model": "gpt-4o",
+          "embedding_model": "text-embedding-3-large",
+          "num_queries": [
+            5
+          ],
+          "bands": [
+            {
+              "variable_name": "struc_rag_high",
+              "enabled": true,
+              "min_threshold": 0.5,
+              "max_threshold": 1.0
+            },
+            {
+              "variable_name": "struc_rag_medium",
+              "enabled": true,
+              "min_threshold": 0.3,
+              "max_threshold": 0.5
+            },
+            {
+              "variable_name": "rag_low_matches",
+              "enabled": false,
+              "min_threshold": 0.15,
+              "max_threshold": 0.3
+            }
+          ]
+        },
+        {
+          "edge": "e_5",
+          "edge_type": "loop_rag",
+          "feeds_agent": "Requirement Identification",
+          "database": "chromadb_consumer_products",
+          "query_mode": "llm_generated",
+          "query_gen_model": "gpt-4o",
+          "embedding_model": "text-embedding-3-large",
+          "num_queries": [
+            5
+          ],
+          "bands": [
+            {
+              "variable_name": "cons_rag_high",
+              "enabled": true,
+              "min_threshold": 0.5,
+              "max_threshold": 1.0
+            },
+            {
+              "variable_name": "cons_rag_medium",
+              "enabled": true,
+              "min_threshold": 0.3,
+              "max_threshold": 0.5
+            },
+            {
+              "variable_name": "rag_t2_1",
+              "enabled": false,
+              "min_threshold": 0.2,
+              "max_threshold": 0.4
+            }
+          ]
+        },
+        {
+          "edge": "e_14",
+          "edge_type": "loop_rag",
+          "feeds_agent": "Environmental Parameter Value Resolver",
+          "database": "chromadb_sim_agents_structural",
+          "query_mode": "llm_generated",
+          "query_gen_model": "gpt-4o",
+          "embedding_model": "text-embedding-3-large",
+          "num_queries": [
+            5
+          ],
+          "bands": [
+            {
+              "variable_name": "struc_rag_high",
+              "enabled": true,
+              "min_threshold": 0.5,
+              "max_threshold": 1.0
+            },
+            {
+              "variable_name": "struc_rag_medium",
+              "enabled": true,
+              "min_threshold": 0.3,
+              "max_threshold": 0.5
+            }
+          ]
+        },
+        {
+          "edge": "e_14",
+          "edge_type": "loop_rag",
+          "feeds_agent": "Environmental Parameter Value Resolver",
+          "database": "chromadb_consumer_products",
+          "query_mode": "llm_generated",
+          "query_gen_model": "gpt-4o",
+          "embedding_model": "text-embedding-3-large",
+          "num_queries": [
+            5
+          ],
+          "bands": [
+            {
+              "variable_name": "cons_rag_high",
+              "enabled": true,
+              "min_threshold": 0.5,
+              "max_threshold": 1.0
+            },
+            {
+              "variable_name": "cons_rag_medium",
+              "enabled": true,
+              "min_threshold": 0.3,
+              "max_threshold": 0.5
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

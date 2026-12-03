@@ -1,0 +1,3942 @@
+{
+  "arm_means": {
+    "distinct_reference_occupancy": {
+      "loop_norag": 7.7,
+      "loop_rag": 7.06,
+      "single_norag": 7.84,
+      "single_rag": 7.68
+    },
+    "entity_match_count": {
+      "loop_norag": 7.74,
+      "loop_rag": 7.12,
+      "single_norag": 7.84,
+      "single_rag": 7.7
+    },
+    "historical_max_similarity_hungarian": {
+      "loop_norag": 7.5,
+      "loop_rag": 6.76,
+      "single_norag": 7.64,
+      "single_rag": 7.52
+    },
+    "novel_entity_count": {
+      "loop_norag": 8.26,
+      "loop_rag": 8.88,
+      "single_norag": 8.16,
+      "single_rag": 8.3
+    },
+    "threshold_max_cardinality": {
+      "loop_norag": 7.72,
+      "loop_rag": 7.06,
+      "single_norag": 7.84,
+      "single_rag": 7.68
+    }
+  },
+  "arms": {
+    "loop_norag": {
+      "calls_per_trial": 4,
+      "iteration": "Loop",
+      "label": "Loop+NoRAG (xhigh)",
+      "max_output_tokens": 128000,
+      "model": "gpt-5.6-sol",
+      "rag": "NoRAG",
+      "reasoning_effort": "xhigh",
+      "source": "architecture_ablation_xhigh/calls.sqlite3 (arm=loop_no_rag)"
+    },
+    "loop_rag": {
+      "calls_per_trial": 4,
+      "iteration": "Loop",
+      "label": "Loop+RAG (xhigh)",
+      "max_output_tokens": 128000,
+      "model": "gpt-5.6-sol",
+      "rag": "RAG",
+      "reasoning_effort": "xhigh",
+      "source": "Output Files/Repeatability/juicer_repeatability_v2/experiment.sqlite3 (stage=requirement_end_to_end, config_id=gpt-5.6-sol_xhigh)"
+    },
+    "single_norag": {
+      "calls_per_trial": 1,
+      "iteration": "Single",
+      "label": "Single+NoRAG (xhigh)",
+      "max_output_tokens": 128000,
+      "model": "gpt-5.6-sol",
+      "rag": "NoRAG",
+      "reasoning_effort": "xhigh",
+      "source": "architecture_ablation_xhigh/calls.sqlite3 (arm=single_no_rag)"
+    },
+    "single_rag": {
+      "calls_per_trial": 1,
+      "iteration": "Single",
+      "label": "Single+RAG (xhigh)",
+      "max_output_tokens": 128000,
+      "model": "gpt-5.6-sol",
+      "rag": "RAG",
+      "reasoning_effort": "xhigh",
+      "source": "architecture_ablation_xhigh/calls.sqlite3 (arm=single_rag)"
+    }
+  },
+  "degeneracy": {
+    "binary_outcomes": {
+      "any_novel_requirement": {
+        "cochran_q_non_degenerate": false,
+        "discordant_pair_counts": {
+          "loop_norag__single_norag": 0,
+          "loop_norag__single_rag": 0,
+          "loop_rag__loop_norag": 0,
+          "loop_rag__single_norag": 0,
+          "loop_rag__single_rag": 0,
+          "single_rag__single_norag": 0
+        },
+        "observed_values": [
+          1
+        ],
+        "saturated": true,
+        "verdict": "degenerate/uninformative: the outcome is constant across every arm and trial, so Cochran Q has a zero denominator and exact McNemar has no discordant pairs. This is not evidence of equivalence."
+      },
+      "any_reference_matched": {
+        "cochran_q_non_degenerate": false,
+        "discordant_pair_counts": {
+          "loop_norag__single_norag": 0,
+          "loop_norag__single_rag": 0,
+          "loop_rag__loop_norag": 0,
+          "loop_rag__single_norag": 0,
+          "loop_rag__single_rag": 0,
+          "single_rag__single_norag": 0
+        },
+        "observed_values": [
+          1
+        ],
+        "saturated": true,
+        "verdict": "degenerate/uninformative: the outcome is constant across every arm and trial, so Cochran Q has a zero denominator and exact McNemar has no discordant pairs. This is not evidence of equivalence."
+      },
+      "full_reference_occupancy": {
+        "cochran_q_non_degenerate": false,
+        "discordant_pair_counts": {
+          "loop_norag__single_norag": 0,
+          "loop_norag__single_rag": 0,
+          "loop_rag__loop_norag": 0,
+          "loop_rag__single_norag": 0,
+          "loop_rag__single_rag": 0,
+          "single_rag__single_norag": 0
+        },
+        "observed_values": [
+          0
+        ],
+        "saturated": true,
+        "verdict": "degenerate/uninformative: the outcome is constant across every arm and trial, so Cochran Q has a zero denominator and exact McNemar has no discordant pairs. This is not evidence of equivalence."
+      }
+    },
+    "per_trial_metric_ranges": {
+      "distinct_reference_occupancy": {
+        "at_ceiling_rows": 0,
+        "at_floor_rows": 0,
+        "constant": false,
+        "max": 12.0,
+        "min": 3.0
+      },
+      "entity_match_count": {
+        "at_ceiling_rows": 0,
+        "at_floor_rows": 0,
+        "constant": false,
+        "max": 12.0,
+        "min": 3.0
+      },
+      "novel_entity_count": {
+        "at_ceiling_rows": 0,
+        "at_floor_rows": 0,
+        "constant": false,
+        "max": 13.0,
+        "min": 4.0
+      },
+      "threshold_max_cardinality": {
+        "at_ceiling_rows": 0,
+        "at_floor_rows": 0,
+        "constant": false,
+        "max": 12.0,
+        "min": 3.0
+      }
+    }
+  },
+  "design_matrix": [
+    {
+      "arm": "loop_rag",
+      "iteration_loop": 1,
+      "rag": 1
+    },
+    {
+      "arm": "loop_norag",
+      "iteration_loop": 1,
+      "rag": 0
+    },
+    {
+      "arm": "single_rag",
+      "iteration_loop": 0,
+      "rag": 1
+    },
+    {
+      "arm": "single_norag",
+      "iteration_loop": 0,
+      "rag": 0
+    }
+  ],
+  "factorial": {
+    "distinct_reference_occupancy": {
+      "interaction": {
+        "ci95": [
+          -1.36,
+          0.42
+        ],
+        "ci_excludes_zero": false,
+        "estimate": -0.48,
+        "nonzero_trials": 44,
+        "p_value_sign_flip": 0.3220467795322047,
+        "paired_trials": 50
+      },
+      "iteration_main_effect": {
+        "ci95": [
+          -0.9,
+          0.16
+        ],
+        "ci_excludes_zero": false,
+        "estimate": -0.38,
+        "nonzero_trials": 45,
+        "p_value_sign_flip": 0.1798482015179848,
+        "paired_trials": 50
+      },
+      "metric": "distinct_reference_occupancy",
+      "rag_main_effect": {
+        "ci95": [
+          -0.77,
+          -0.05
+        ],
+        "ci_excludes_zero": true,
+        "estimate": -0.4,
+        "nonzero_trials": 43,
+        "p_value_sign_flip": 0.043639563604363954,
+        "paired_trials": 50
+      },
+      "scale": "requirements per trial (0-16)",
+      "simple_effects": {
+        "loop_within_norag": {
+          "ci95": [
+            -0.88,
+            0.6
+          ],
+          "ci_excludes_zero": false,
+          "contrast": "loop_norag minus single_norag",
+          "estimate": -0.14,
+          "p_value_sign_flip": 0.7489525104748953
+        },
+        "loop_within_rag": {
+          "ci95": [
+            -1.26,
+            0.02
+          ],
+          "ci_excludes_zero": false,
+          "contrast": "loop_rag minus single_rag",
+          "estimate": -0.62,
+          "p_value_sign_flip": 0.07891921080789192
+        },
+        "rag_within_loop": {
+          "ci95": [
+            -1.24,
+            -0.06
+          ],
+          "ci_excludes_zero": true,
+          "contrast": "loop_rag minus loop_norag",
+          "estimate": -0.64,
+          "p_value_sign_flip": 0.04285957140428596
+        },
+        "rag_within_single": {
+          "ci95": [
+            -0.74,
+            0.4
+          ],
+          "ci_excludes_zero": false,
+          "contrast": "single_rag minus single_norag",
+          "estimate": -0.16,
+          "p_value_sign_flip": 0.6376036239637604
+        }
+      },
+      "unit": "trial aggregate"
+    },
+    "entity_match_count": {
+      "interaction": {
+        "ci95": [
+          -1.36,
+          0.42
+        ],
+        "ci_excludes_zero": false,
+        "estimate": -0.48,
+        "nonzero_trials": 41,
+        "p_value_sign_flip": 0.3184568154318457,
+        "paired_trials": 50
+      },
+      "iteration_main_effect": {
+        "ci95": [
+          -0.86,
+          0.2
+        ],
+        "ci_excludes_zero": false,
+        "estimate": -0.34,
+        "nonzero_trials": 46,
+        "p_value_sign_flip": 0.23319766802331976,
+        "paired_trials": 50
+      },
+      "metric": "entity_match_count",
+      "rag_main_effect": {
+        "ci95": [
+          -0.75,
+          -0.02
+        ],
+        "ci_excludes_zero": true,
+        "estimate": -0.38,
+        "nonzero_trials": 42,
+        "p_value_sign_flip": 0.055969440305596946,
+        "paired_trials": 50
+      },
+      "scale": "requirements per trial (0-16)",
+      "simple_effects": {
+        "loop_within_norag": {
+          "ci95": [
+            -0.84,
+            0.66
+          ],
+          "ci_excludes_zero": false,
+          "contrast": "loop_norag minus single_norag",
+          "estimate": -0.1,
+          "p_value_sign_flip": 0.8331616683833162
+        },
+        "loop_within_rag": {
+          "ci95": [
+            -1.22,
+            0.06
+          ],
+          "ci_excludes_zero": false,
+          "contrast": "loop_rag minus single_rag",
+          "estimate": -0.58,
+          "p_value_sign_flip": 0.1001189988100119
+        },
+        "rag_within_loop": {
+          "ci95": [
+            -1.22,
+            -0.04
+          ],
+          "ci_excludes_zero": true,
+          "contrast": "loop_rag minus loop_norag",
+          "estimate": -0.62,
+          "p_value_sign_flip": 0.053579464205357946
+        },
+        "rag_within_single": {
+          "ci95": [
+            -0.72,
+            0.42
+          ],
+          "ci_excludes_zero": false,
+          "contrast": "single_rag minus single_norag",
+          "estimate": -0.14,
+          "p_value_sign_flip": 0.6827431725682743
+        }
+      },
+      "unit": "trial aggregate"
+    },
+    "novel_entity_count": {
+      "interaction": {
+        "ci95": [
+          -0.42,
+          1.36
+        ],
+        "ci_excludes_zero": false,
+        "estimate": 0.48,
+        "nonzero_trials": 41,
+        "p_value_sign_flip": 0.3184568154318457,
+        "paired_trials": 50
+      },
+      "iteration_main_effect": {
+        "ci95": [
+          -0.2,
+          0.86
+        ],
+        "ci_excludes_zero": false,
+        "estimate": 0.34,
+        "nonzero_trials": 46,
+        "p_value_sign_flip": 0.23319766802331976,
+        "paired_trials": 50
+      },
+      "metric": "novel_entity_count",
+      "rag_main_effect": {
+        "ci95": [
+          0.02,
+          0.75
+        ],
+        "ci_excludes_zero": true,
+        "estimate": 0.38,
+        "nonzero_trials": 42,
+        "p_value_sign_flip": 0.055969440305596946,
+        "paired_trials": 50
+      },
+      "scale": "requirements per trial (0-16)",
+      "simple_effects": {
+        "loop_within_norag": {
+          "ci95": [
+            -0.66,
+            0.84
+          ],
+          "ci_excludes_zero": false,
+          "contrast": "loop_norag minus single_norag",
+          "estimate": 0.1,
+          "p_value_sign_flip": 0.8331616683833162
+        },
+        "loop_within_rag": {
+          "ci95": [
+            -0.06,
+            1.22
+          ],
+          "ci_excludes_zero": false,
+          "contrast": "loop_rag minus single_rag",
+          "estimate": 0.58,
+          "p_value_sign_flip": 0.1001189988100119
+        },
+        "rag_within_loop": {
+          "ci95": [
+            0.04,
+            1.22
+          ],
+          "ci_excludes_zero": true,
+          "contrast": "loop_rag minus loop_norag",
+          "estimate": 0.62,
+          "p_value_sign_flip": 0.053579464205357946
+        },
+        "rag_within_single": {
+          "ci95": [
+            -0.42,
+            0.72
+          ],
+          "ci_excludes_zero": false,
+          "contrast": "single_rag minus single_norag",
+          "estimate": 0.14,
+          "p_value_sign_flip": 0.6827431725682743
+        }
+      },
+      "unit": "trial aggregate"
+    },
+    "threshold_max_cardinality": {
+      "interaction": {
+        "ci95": [
+          -1.38,
+          0.4
+        ],
+        "ci_excludes_zero": false,
+        "estimate": -0.5,
+        "nonzero_trials": 43,
+        "p_value_sign_flip": 0.2997270027299727,
+        "paired_trials": 50
+      },
+      "iteration_main_effect": {
+        "ci95": [
+          -0.89,
+          0.17
+        ],
+        "ci_excludes_zero": false,
+        "estimate": -0.37,
+        "nonzero_trials": 45,
+        "p_value_sign_flip": 0.19251807481925182,
+        "paired_trials": 50
+      },
+      "metric": "threshold_max_cardinality",
+      "rag_main_effect": {
+        "ci95": [
+          -0.78,
+          -0.05
+        ],
+        "ci_excludes_zero": true,
+        "estimate": -0.41,
+        "nonzero_trials": 42,
+        "p_value_sign_flip": 0.03822961770382296,
+        "paired_trials": 50
+      },
+      "scale": "requirements per trial (0-16)",
+      "simple_effects": {
+        "loop_within_norag": {
+          "ci95": [
+            -0.86,
+            0.64
+          ],
+          "ci_excludes_zero": false,
+          "contrast": "loop_norag minus single_norag",
+          "estimate": -0.12,
+          "p_value_sign_flip": 0.7917820821791782
+        },
+        "loop_within_rag": {
+          "ci95": [
+            -1.26,
+            0.02
+          ],
+          "ci_excludes_zero": false,
+          "contrast": "loop_rag minus single_rag",
+          "estimate": -0.62,
+          "p_value_sign_flip": 0.07891921080789192
+        },
+        "rag_within_loop": {
+          "ci95": [
+            -1.24,
+            -0.1
+          ],
+          "ci_excludes_zero": true,
+          "contrast": "loop_rag minus loop_norag",
+          "estimate": -0.66,
+          "p_value_sign_flip": 0.03608963910360896
+        },
+        "rag_within_single": {
+          "ci95": [
+            -0.74,
+            0.4
+          ],
+          "ci_excludes_zero": false,
+          "contrast": "single_rag minus single_norag",
+          "estimate": -0.16,
+          "p_value_sign_flip": 0.6376036239637604
+        }
+      },
+      "unit": "trial aggregate"
+    }
+  },
+  "frozen_family_composition": {
+    "note": "Scenario->family assignment is frozen and identical across all four arms, so any reduced ceiling is balanced within the paired 2x2 and cannot bias a within-trial contrast.",
+    "per_trial": [
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P005",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P006",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P007",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P008",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P009",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P010",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P011",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P012",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P013",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P014",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P015",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P016",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P017",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P018",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P019",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P020",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P021",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P022",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P023",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P024",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P025",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P026",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P027",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P028",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P029",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P030",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P031",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P032",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P033",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P034",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P035",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P036",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P037",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P038",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P039",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P040",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P041",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 3,
+        "family_counts": {
+          "M01": 2,
+          "M02": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P042",
+        "reference_ceiling": 12
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P043",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P044",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P045",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P046",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P047",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P048",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P049",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P050",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P051",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P052",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P053",
+        "reference_ceiling": 16
+      },
+      {
+        "distinct_families": 4,
+        "family_counts": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P054",
+        "reference_ceiling": 16
+      }
+    ],
+    "trials_with_fewer_than_four_distinct_families": [
+      "P042"
+    ],
+    "uneven_trial_detail": [
+      {
+        "distinct_families": 3,
+        "family_counts": {
+          "M01": 2,
+          "M02": 1,
+          "M04": 1
+        },
+        "perturbation_id": "P042",
+        "reference_ceiling": 12
+      }
+    ]
+  },
+  "grounding_provenance": {
+    "arm": "single_rag (Cell C)",
+    "cross_compartment_leaks": 199,
+    "cross_compartment_percent": 7.029318262098198,
+    "fabricated_locators": 1,
+    "fabricated_percent": 0.03532320734722713,
+    "grounded_in_assigned_compartment": 2631,
+    "grounded_percent": 92.93535853055458,
+    "recomputed_here": false,
+    "source": "Output Files/Repeatability/architecture_ablation_xhigh/reports/revalidation.json",
+    "total_citations": 2831,
+    "trials_total": 50,
+    "trials_with_cross_compartment_leak": 50
+  },
+  "metric_scale": "requirements per trial (0-16)",
+  "per_trial_metrics": [
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 10,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 6,
+      "perturbation_id": "P005",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 10
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P006",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P007",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P008",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P009",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 10,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 6,
+      "perturbation_id": "P010",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 10
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 8,
+      "perturbation_id": "P011",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P012",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 7,
+      "perturbation_id": "P013",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 5,
+      "novel_entity_count": 10,
+      "perturbation_id": "P014",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 7,
+      "perturbation_id": "P015",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P016",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 7,
+      "perturbation_id": "P017",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 3,
+      "entity_match_count": 3,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 3,
+      "novel_entity_count": 13,
+      "perturbation_id": "P018",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 3
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P019",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 9,
+      "perturbation_id": "P020",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P021",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P022",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 8,
+      "perturbation_id": "P023",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 10,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 6,
+      "perturbation_id": "P024",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 10
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 5,
+      "entity_match_count": 5,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 4,
+      "novel_entity_count": 11,
+      "perturbation_id": "P025",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 5
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P026",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P027",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 5,
+      "entity_match_count": 5,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 5,
+      "novel_entity_count": 11,
+      "perturbation_id": "P028",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 5
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P029",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 5,
+      "novel_entity_count": 9,
+      "perturbation_id": "P030",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 10,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 10,
+      "novel_entity_count": 6,
+      "perturbation_id": "P031",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 10
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 10,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 10,
+      "novel_entity_count": 6,
+      "perturbation_id": "P032",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 10
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 4,
+      "novel_entity_count": 10,
+      "perturbation_id": "P033",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P034",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 5,
+      "novel_entity_count": 10,
+      "perturbation_id": "P035",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 7,
+      "perturbation_id": "P036",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 5,
+      "entity_match_count": 5,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 5,
+      "novel_entity_count": 11,
+      "perturbation_id": "P037",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 5
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 9,
+      "perturbation_id": "P038",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P039",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P040",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 7,
+      "perturbation_id": "P041",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P042",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 5,
+      "entity_match_count": 5,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 5,
+      "novel_entity_count": 11,
+      "perturbation_id": "P043",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 5
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 10,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 10,
+      "novel_entity_count": 6,
+      "perturbation_id": "P044",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 10
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 9,
+      "perturbation_id": "P045",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P046",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P047",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P048",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 5,
+      "entity_match_count": 5,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 4,
+      "novel_entity_count": 11,
+      "perturbation_id": "P049",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 5
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P050",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 5,
+      "entity_match_count": 5,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 5,
+      "novel_entity_count": 11,
+      "perturbation_id": "P051",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 5
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P052",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 5,
+      "entity_match_count": 5,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 5,
+      "novel_entity_count": 11,
+      "perturbation_id": "P053",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 5
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_rag",
+      "distinct_reference_occupancy": 5,
+      "entity_match_count": 5,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 5,
+      "novel_entity_count": 11,
+      "perturbation_id": "P054",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 5
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P005",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P006",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 7,
+      "perturbation_id": "P007",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 10,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 10,
+      "novel_entity_count": 6,
+      "perturbation_id": "P008",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 10
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 7,
+      "perturbation_id": "P009",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 9,
+      "perturbation_id": "P010",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P011",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P012",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 12,
+      "entity_match_count": 12,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 12,
+      "novel_entity_count": 4,
+      "perturbation_id": "P013",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 12
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P014",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P015",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P016",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 5,
+      "novel_entity_count": 10,
+      "perturbation_id": "P017",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 5,
+      "entity_match_count": 5,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 4,
+      "novel_entity_count": 11,
+      "perturbation_id": "P018",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 5
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 11,
+      "entity_match_count": 11,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 10,
+      "novel_entity_count": 5,
+      "perturbation_id": "P019",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 11
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P020",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 10,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 10,
+      "novel_entity_count": 6,
+      "perturbation_id": "P021",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 10
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 8,
+      "perturbation_id": "P022",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P023",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 10,
+      "novel_entity_count": 6,
+      "perturbation_id": "P024",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 10
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 9,
+      "perturbation_id": "P025",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 10,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 10,
+      "novel_entity_count": 6,
+      "perturbation_id": "P026",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 10
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P027",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 10,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 10,
+      "novel_entity_count": 6,
+      "perturbation_id": "P028",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 10
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P029",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P030",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 6,
+      "perturbation_id": "P031",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 11,
+      "entity_match_count": 11,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 11,
+      "novel_entity_count": 5,
+      "perturbation_id": "P032",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 11
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 5,
+      "entity_match_count": 5,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 5,
+      "novel_entity_count": 11,
+      "perturbation_id": "P033",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 5
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 9,
+      "perturbation_id": "P034",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 8,
+      "perturbation_id": "P035",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 10,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 10,
+      "novel_entity_count": 6,
+      "perturbation_id": "P036",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 10
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P037",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 5,
+      "entity_match_count": 5,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 5,
+      "novel_entity_count": 11,
+      "perturbation_id": "P038",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 5
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P039",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 7,
+      "perturbation_id": "P040",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 9,
+      "perturbation_id": "P041",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 7,
+      "perturbation_id": "P042",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P043",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P044",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P045",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 10,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 6,
+      "perturbation_id": "P046",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 10
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P047",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 5,
+      "entity_match_count": 5,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 5,
+      "novel_entity_count": 11,
+      "perturbation_id": "P048",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 5
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 7,
+      "perturbation_id": "P049",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P050",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 10,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 10,
+      "novel_entity_count": 6,
+      "perturbation_id": "P051",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 10
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 10,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 10,
+      "novel_entity_count": 6,
+      "perturbation_id": "P052",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 10
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 4,
+      "entity_match_count": 4,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 4,
+      "novel_entity_count": 12,
+      "perturbation_id": "P053",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 4
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "loop_norag",
+      "distinct_reference_occupancy": 4,
+      "entity_match_count": 4,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 4,
+      "novel_entity_count": 12,
+      "perturbation_id": "P054",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 4
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 7,
+      "perturbation_id": "P005",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 10,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 10,
+      "novel_entity_count": 6,
+      "perturbation_id": "P006",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 10
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 7,
+      "perturbation_id": "P007",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P008",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P009",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 5,
+      "novel_entity_count": 10,
+      "perturbation_id": "P010",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 8,
+      "perturbation_id": "P011",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 5,
+      "entity_match_count": 5,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 5,
+      "novel_entity_count": 11,
+      "perturbation_id": "P012",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 5
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P013",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P014",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P015",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P016",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P017",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P018",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 10,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 6,
+      "perturbation_id": "P019",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 10
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 7,
+      "perturbation_id": "P020",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 7,
+      "perturbation_id": "P021",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 10,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 10,
+      "novel_entity_count": 6,
+      "perturbation_id": "P022",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 10
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 11,
+      "entity_match_count": 11,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 11,
+      "novel_entity_count": 5,
+      "perturbation_id": "P023",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 11
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 7,
+      "perturbation_id": "P024",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 5,
+      "entity_match_count": 5,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 5,
+      "novel_entity_count": 11,
+      "perturbation_id": "P025",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 5
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 11,
+      "entity_match_count": 11,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 11,
+      "novel_entity_count": 5,
+      "perturbation_id": "P026",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 11
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P027",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 7,
+      "perturbation_id": "P028",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 10,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 10,
+      "novel_entity_count": 6,
+      "perturbation_id": "P029",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 10
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P030",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 8,
+      "perturbation_id": "P031",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P032",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 8,
+      "perturbation_id": "P033",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P034",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P035",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P036",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P037",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 10,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 10,
+      "novel_entity_count": 6,
+      "perturbation_id": "P038",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 10
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P039",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P040",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P041",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P042",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P043",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 5,
+      "entity_match_count": 5,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 5,
+      "novel_entity_count": 11,
+      "perturbation_id": "P044",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 5
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 7,
+      "perturbation_id": "P045",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P046",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 5,
+      "entity_match_count": 5,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 5,
+      "novel_entity_count": 11,
+      "perturbation_id": "P047",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 5
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P048",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P049",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 5,
+      "entity_match_count": 5,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 5,
+      "novel_entity_count": 11,
+      "perturbation_id": "P050",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 5
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P051",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 7,
+      "perturbation_id": "P052",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 7,
+      "perturbation_id": "P053",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_rag",
+      "distinct_reference_occupancy": 5,
+      "entity_match_count": 5,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 5,
+      "novel_entity_count": 11,
+      "perturbation_id": "P054",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 5
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 10,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 10,
+      "novel_entity_count": 6,
+      "perturbation_id": "P005",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 10
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P006",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 11,
+      "entity_match_count": 11,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 10,
+      "novel_entity_count": 5,
+      "perturbation_id": "P007",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 11
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 5,
+      "entity_match_count": 5,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 5,
+      "novel_entity_count": 11,
+      "perturbation_id": "P008",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 5
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P009",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 11,
+      "entity_match_count": 11,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 11,
+      "novel_entity_count": 5,
+      "perturbation_id": "P010",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 11
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 10,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 10,
+      "novel_entity_count": 6,
+      "perturbation_id": "P011",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 10
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P012",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 9,
+      "perturbation_id": "P013",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 7,
+      "perturbation_id": "P014",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P015",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P016",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 7,
+      "perturbation_id": "P017",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P018",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P019",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 8,
+      "perturbation_id": "P020",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P021",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P022",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P023",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 7,
+      "perturbation_id": "P024",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 7,
+      "perturbation_id": "P025",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 7,
+      "perturbation_id": "P026",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 5,
+      "entity_match_count": 5,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 4,
+      "novel_entity_count": 11,
+      "perturbation_id": "P027",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 5
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P028",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P029",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P030",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P031",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P032",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 7,
+      "perturbation_id": "P033",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 7,
+      "perturbation_id": "P034",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P035",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 9,
+      "perturbation_id": "P036",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 10,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 10,
+      "novel_entity_count": 6,
+      "perturbation_id": "P037",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 10
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P038",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 10,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 6,
+      "perturbation_id": "P039",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 10
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 7,
+      "perturbation_id": "P040",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P041",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P042",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 12,
+      "entity_match_count": 12,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 11,
+      "novel_entity_count": 4,
+      "perturbation_id": "P043",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 12
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P044",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P045",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 10,
+      "entity_match_count": 10,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 10,
+      "novel_entity_count": 6,
+      "perturbation_id": "P046",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 10
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 5,
+      "novel_entity_count": 10,
+      "perturbation_id": "P047",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P048",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P049",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 6,
+      "entity_match_count": 6,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 6,
+      "novel_entity_count": 10,
+      "perturbation_id": "P050",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 6
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P051",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 7,
+      "entity_match_count": 7,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 7,
+      "novel_entity_count": 9,
+      "perturbation_id": "P052",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 7
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 8,
+      "entity_match_count": 8,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 8,
+      "novel_entity_count": 8,
+      "perturbation_id": "P053",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 8
+    },
+    {
+      "any_novel_requirement": 1,
+      "any_reference_matched": 1,
+      "arm": "single_norag",
+      "distinct_reference_occupancy": 9,
+      "entity_match_count": 9,
+      "full_reference_occupancy": 0,
+      "historical_max_similarity_hungarian": 9,
+      "novel_entity_count": 7,
+      "perturbation_id": "P054",
+      "requirement_count": 16,
+      "threshold_max_cardinality": 9
+    }
+  ],
+  "pooled_descriptives": [
+    {
+      "arm": "loop_rag",
+      "cluster_count_total": 80,
+      "cluster_excess_ratio_k_minus_r_over_r": 4.0,
+      "cluster_to_reference_ratio_k_over_r": 5.0,
+      "clusters_per_family": {
+        "M01": 16,
+        "M02": 26,
+        "M03": 18,
+        "M04": 20
+      },
+      "label": "Loop+RAG (xhigh)",
+      "novel_requirement_count": 444,
+      "novelty_rate": 0.555,
+      "pooled_requirements": 800,
+      "reference_count": 16,
+      "requirements_per_family": {
+        "M01": 204,
+        "M02": 200,
+        "M03": 196,
+        "M04": 200
+      },
+      "scipy_crosscheck_agrees": true,
+      "scipy_crosscheck_clusters_per_family": {
+        "M01": 16,
+        "M02": 26,
+        "M03": 18,
+        "M04": 20
+      }
+    },
+    {
+      "arm": "loop_norag",
+      "cluster_count_total": 80,
+      "cluster_excess_ratio_k_minus_r_over_r": 4.0,
+      "cluster_to_reference_ratio_k_over_r": 5.0,
+      "clusters_per_family": {
+        "M01": 17,
+        "M02": 31,
+        "M03": 16,
+        "M04": 16
+      },
+      "label": "Loop+NoRAG (xhigh)",
+      "novel_requirement_count": 413,
+      "novelty_rate": 0.51625,
+      "pooled_requirements": 800,
+      "reference_count": 16,
+      "requirements_per_family": {
+        "M01": 204,
+        "M02": 200,
+        "M03": 196,
+        "M04": 200
+      },
+      "scipy_crosscheck_agrees": true,
+      "scipy_crosscheck_clusters_per_family": {
+        "M01": 17,
+        "M02": 31,
+        "M03": 16,
+        "M04": 16
+      }
+    },
+    {
+      "arm": "single_rag",
+      "cluster_count_total": 85,
+      "cluster_excess_ratio_k_minus_r_over_r": 4.3125,
+      "cluster_to_reference_ratio_k_over_r": 5.3125,
+      "clusters_per_family": {
+        "M01": 18,
+        "M02": 31,
+        "M03": 18,
+        "M04": 18
+      },
+      "label": "Single+RAG (xhigh)",
+      "novel_requirement_count": 415,
+      "novelty_rate": 0.51875,
+      "pooled_requirements": 800,
+      "reference_count": 16,
+      "requirements_per_family": {
+        "M01": 204,
+        "M02": 200,
+        "M03": 196,
+        "M04": 200
+      },
+      "scipy_crosscheck_agrees": true,
+      "scipy_crosscheck_clusters_per_family": {
+        "M01": 18,
+        "M02": 31,
+        "M03": 18,
+        "M04": 18
+      }
+    },
+    {
+      "arm": "single_norag",
+      "cluster_count_total": 75,
+      "cluster_excess_ratio_k_minus_r_over_r": 3.6875,
+      "cluster_to_reference_ratio_k_over_r": 4.6875,
+      "clusters_per_family": {
+        "M01": 14,
+        "M02": 24,
+        "M03": 18,
+        "M04": 19
+      },
+      "label": "Single+NoRAG (xhigh)",
+      "novel_requirement_count": 408,
+      "novelty_rate": 0.51,
+      "pooled_requirements": 800,
+      "reference_count": 16,
+      "requirements_per_family": {
+        "M01": 204,
+        "M02": 200,
+        "M03": 196,
+        "M04": 200
+      },
+      "scipy_crosscheck_agrees": true,
+      "scipy_crosscheck_clusters_per_family": {
+        "M01": 14,
+        "M02": 24,
+        "M03": 18,
+        "M04": 19
+      }
+    }
+  ],
+  "provenance": {
+    "created_at": "2026-10-02T07:06:24.463922+00:00",
+    "embedding_cache": {
+      "api_requests": 0,
+      "distinct_canonical_texts": 3200,
+      "executed": false,
+      "path": "Output Files/Repeatability/architecture_ablation_xhigh/requirement_embeddings.sqlite3",
+      "rows_seeded_from_v2_this_run": 0,
+      "texts_by_cache_source": {
+        "juicer_repeatability_v2:requirements-end-to-end": 800,
+        "openai:text-embedding-3-large": 2400
+      },
+      "texts_embedded": 0,
+      "texts_reused_from_v2": 800
+    },
+    "embedding_model": "text-embedding-3-large",
+    "frozen_inputs": {
+      "path": "Output Files/Repeatability/architecture_ablation_xhigh/frozen_inputs.jsonl",
+      "sha256": "8af0640b84a418f40a9356fee09f5235238e360b877d82b80a70f99795597efc"
+    },
+    "generation_calls_made": 0,
+    "judge_calls_made": 0,
+    "reference_count": 16,
+    "reference_set_path": "Output Files/Repeatability/juicer_repeatability_v2/clusters/pilot_requirement_medoids.json",
+    "reference_set_provenance": {
+      "config_ids": [
+        "gpt-4o_t0",
+        "gpt-5.5_xhigh",
+        "gpt-6-astra_xhigh"
+      ],
+      "disjoint_from_confirmatory_trials": true,
+      "entity_types": [
+        "requirements-isolated"
+      ],
+      "evidence_condition": "RAG: experiments.juicer_repeatability.collect.isolated_requirement_tasks injects the frozen RI RAG bundle into every isolated-variant prompt, so the reference medoids were generated with retrieved evidence available.",
+      "generated_by_an_ablation_arm": false,
+      "overlap_with_confirmatory_trials": [],
+      "path": "Output Files/Repeatability/juicer_repeatability_v2/clusters/pilot_requirement_medoids.json",
+      "reference_count": 16,
+      "source_perturbation_ids": [
+        "V000",
+        "V001",
+        "V002",
+        "V003",
+        "V004"
+      ]
+    },
+    "reference_set_sha256": "87b9fde48f532e3e47e32e7669410466a2678f5c4724daaee455e3468182c6c3",
+    "requirement_similarity_threshold": 0.874759345,
+    "reused_functions": {
+      "canonical_text": "experiments.juicer_repeatability.analyze.canonical_requirement",
+      "clustering": "experiments.juicer_repeatability.analyze.average_link_clusters",
+      "cosine": "experiments.juicer_repeatability.analyze.cosine_matrix",
+      "coverage": "experiments.juicer_repeatability.bipartite_coverage.threshold_maximum_cardinality_matching",
+      "factorial": "experiments.requirement_ablation.analysis.factorial_effects",
+      "historical_coverage": "experiments.juicer_repeatability.bipartite_coverage.maximum_similarity_hungarian_matching",
+      "intervals": "experiments.requirement_ablation.analysis.clustered_bootstrap_effects",
+      "p_values": "experiments.requirement_ablation.analysis.paired_sign_flip_p_value"
+    },
+    "seed": 24092026,
+    "source_databases": {
+      "ablation_arms": {
+        "opened": "read-only (mode=ro)",
+        "path": "Output Files/Repeatability/architecture_ablation_xhigh/calls.sqlite3",
+        "sha256": "1987f45ca1991b175dd8725fc4127a5b21039094477da3fdcca45d3e3eff5acb"
+      },
+      "loop_rag": {
+        "opened": "read-only (mode=ro)",
+        "path": "Output Files/Repeatability/juicer_repeatability_v2/experiment.sqlite3",
+        "sha256": "970288c9a45aa57de150e92660d342b15175000fc055f8de5fcf28d423b13f4b"
+      }
+    }
+  },
+  "requirements_per_trial": 16,
+  "sign_conventions": {
+    "interaction": "(loop_rag - loop_norag) - (single_rag - single_norag); the difference of differences, not a simple effect",
+    "iteration_main_effect": "mean(Loop) - mean(Single); positive favours Loop",
+    "rag_main_effect": "mean(RAG) - mean(NoRAG); positive favours RAG"
+  },
+  "study": "JUICER requirement-generation 2x2 architecture ablation",
+  "trial_ids": [
+    "P005",
+    "P006",
+    "P007",
+    "P008",
+    "P009",
+    "P010",
+    "P011",
+    "P012",
+    "P013",
+    "P014",
+    "P015",
+    "P016",
+    "P017",
+    "P018",
+    "P019",
+    "P020",
+    "P021",
+    "P022",
+    "P023",
+    "P024",
+    "P025",
+    "P026",
+    "P027",
+    "P028",
+    "P029",
+    "P030",
+    "P031",
+    "P032",
+    "P033",
+    "P034",
+    "P035",
+    "P036",
+    "P037",
+    "P038",
+    "P039",
+    "P040",
+    "P041",
+    "P042",
+    "P043",
+    "P044",
+    "P045",
+    "P046",
+    "P047",
+    "P048",
+    "P049",
+    "P050",
+    "P051",
+    "P052",
+    "P053",
+    "P054"
+  ]
+}

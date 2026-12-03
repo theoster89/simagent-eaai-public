@@ -1,0 +1,40 @@
+{
+  "table_b1": {
+    "juicer/scenario": 37,
+    "juicer/requirement": 180,
+    "gripper/scenario": 31,
+    "gripper/requirement": 181
+  },
+  "section_4_3": {
+    "juicer": {
+      "chunks": 217,
+      "median_similarity": 0.464,
+      "max_similarity": 0.696,
+      "scenario_candidates_matched_of_raw": [
+        37,
+        50
+      ]
+    },
+    "gripper": {
+      "chunks": 212,
+      "median_similarity": 0.487,
+      "max_similarity": 0.62,
+      "scenario_candidates_matched_of_raw": [
+        31,
+        50
+      ]
+    }
+  },
+  "tier_similarity_ranges": {
+    "high": {
+      "occurrences": 160,
+      "min": 0.5,
+      "max": 0.696
+    },
+    "medium": {
+      "occurrences": 269,
+      "min": 0.305,
+      "max": 0.499
+    }
+  }
+}

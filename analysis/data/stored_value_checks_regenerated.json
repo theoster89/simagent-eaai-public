@@ -1,0 +1,148 @@
+{
+  "Table 1": {
+    "juicer/gpt-4o_t0/model": "gpt-4o-2024-11-20",
+    "juicer/gpt-4o_t0/temperature": 0.0,
+    "juicer/gpt-4o_t0/max_output_tokens": 16384,
+    "juicer/gpt-5.5_xhigh/model": "gpt-5.5-2026-04-23",
+    "juicer/gpt-5.5_xhigh/reasoning_effort": "xhigh",
+    "juicer/gpt-5.5_xhigh/max_output_tokens": 128000,
+    "juicer/gpt-5.6-sol_xhigh/model": "gpt-5.6-sol",
+    "juicer/gpt-5.6-sol_xhigh/reasoning_effort": "xhigh",
+    "juicer/gpt-5.6-sol_xhigh/max_output_tokens": 128000,
+    "gripper/gpt-4o_t0/model": "gpt-4o-2024-11-20",
+    "gripper/gpt-4o_t0/temperature": 0.0,
+    "gripper/gpt-4o_t0/max_output_tokens": 16384,
+    "gripper/gpt-5.5_xhigh/model": "gpt-5.5-2026-04-23",
+    "gripper/gpt-5.5_xhigh/reasoning_effort": "xhigh",
+    "gripper/gpt-5.5_xhigh/max_output_tokens": 128000,
+    "gripper/gpt-5.6-sol_xhigh/model": "gpt-5.6-sol",
+    "gripper/gpt-5.6-sol_xhigh/reasoning_effort": "xhigh",
+    "gripper/gpt-5.6-sol_xhigh/max_output_tokens": 128000
+  },
+  "Section 3.2.1": {
+    "juicer/embedding_model": "text-embedding-3-large",
+    "gripper/embedding_model": "text-embedding-3-large",
+    "scenario/pairs": 116,
+    "scenario/agreement_pct": 91.38,
+    "scenario/kappa": 0.796,
+    "requirement/pairs": 120,
+    "requirement/agreement_pct": 99.17,
+    "requirement/kappa": 0.975
+  },
+  "Table 4": {
+    "loop_rag/calls": 200,
+    "loop_no_rag/calls": 200,
+    "single_rag/calls": 50,
+    "single_no_rag/calls": 50
+  },
+  "Section 3.3.2": {
+    "model": "gpt-5.6-sol",
+    "reasoning_effort": "xhigh",
+    "max_output_tokens": 128000
+  },
+  "Section 3.4": {
+    "assessor/model": "gpt-6-astra",
+    "assessor/reasoning_effort": "max",
+    "assessor/max_output_tokens": 128000,
+    "assessor/store": false
+  },
+  "Table D2": {
+    "technical_validity/n": 53,
+    "technical_validity/assessor_marginals": "0/14/39",
+    "technical_validity/sme_marginals": "0/2/51",
+    "technical_validity/exact_n": 39,
+    "technical_validity/exact_pct": 73.6,
+    "technical_validity/within_one_n": 53,
+    "technical_validity/within_one_pct": 100.0,
+    "technical_validity/mae": 0.264,
+    "technical_validity/bias": -0.226,
+    "relevance_to_parent_scenario/n": 53,
+    "relevance_to_parent_scenario/assessor_marginals": "0/0/53",
+    "relevance_to_parent_scenario/sme_marginals": "2/5/46",
+    "relevance_to_parent_scenario/exact_n": 46,
+    "relevance_to_parent_scenario/exact_pct": 86.8,
+    "relevance_to_parent_scenario/within_one_n": 51,
+    "relevance_to_parent_scenario/within_one_pct": 96.2,
+    "relevance_to_parent_scenario/mae": 0.17,
+    "relevance_to_parent_scenario/bias": 0.17,
+    "category_correctness/n": 53,
+    "category_correctness/assessor_marginals": "0/2/51",
+    "category_correctness/sme_marginals": "2/14/37",
+    "category_correctness/exact_n": 38,
+    "category_correctness/exact_pct": 71.7,
+    "category_correctness/within_one_n": 52,
+    "category_correctness/within_one_pct": 98.1,
+    "category_correctness/mae": 0.302,
+    "category_correctness/bias": 0.302,
+    "failure_mode_plausibility/n": 53,
+    "failure_mode_plausibility/assessor_marginals": "0/3/50",
+    "failure_mode_plausibility/sme_marginals": "0/2/51",
+    "failure_mode_plausibility/exact_n": 48,
+    "failure_mode_plausibility/exact_pct": 90.6,
+    "failure_mode_plausibility/within_one_n": 53,
+    "failure_mode_plausibility/within_one_pct": 100.0,
+    "failure_mode_plausibility/mae": 0.094,
+    "failure_mode_plausibility/bias": -0.019,
+    "simulatability/n": 53,
+    "simulatability/assessor_marginals": "0/24/29",
+    "simulatability/sme_marginals": "9/13/31",
+    "simulatability/exact_n": 31,
+    "simulatability/exact_pct": 58.5,
+    "simulatability/within_one_n": 52,
+    "simulatability/within_one_pct": 98.1,
+    "simulatability/mae": 0.434,
+    "simulatability/bias": 0.132
+  },
+  "Section 4.4": {
+    "exact_failure_mode_plausibility": 90.57,
+    "exact_simulatability": 58.49,
+    "within_one_range": [
+      96.23,
+      100.0
+    ]
+  },
+  "Figs. 4-5": {
+    "juicer/pc1_pc2_variance_pct": 56.49,
+    "gripper/pc1_pc2_variance_pct": 43.38
+  },
+  "Appendix D.1": {
+    "juicer/vector_dimensions": 3072,
+    "gripper/vector_dimensions": 3072
+  },
+  "Section 2.3": {
+    "juicer/settings_source_sha256": "0c4845b086fa31c99d311d17a5631f8021dc819fc5cf3e0ff2f76a74681bb1b5",
+    "juicer/query_gen_models": [
+      "gpt-4o"
+    ],
+    "juicer/num_queries": [
+      5
+    ],
+    "juicer/embedding_models": [
+      "text-embedding-3-large"
+    ],
+    "gripper/settings_source_sha256": "93496148a91d189af50e24830284de7dad343b7e85e45ed10d6485c62ab6beb2",
+    "gripper/query_gen_models": [
+      "gpt-4o"
+    ],
+    "gripper/num_queries": [
+      5
+    ],
+    "gripper/embedding_models": [
+      "text-embedding-3-large"
+    ]
+  },
+  "Section 2.3 configured bands (not checked)": {
+    "high": [
+      [
+        0.5,
+        1.0
+      ]
+    ],
+    "medium": [
+      [
+        0.3,
+        0.5
+      ]
+    ]
+  }
+}

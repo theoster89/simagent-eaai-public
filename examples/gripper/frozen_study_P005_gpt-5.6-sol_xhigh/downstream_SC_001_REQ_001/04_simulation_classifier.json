@@ -1,0 +1,64 @@
+{
+  "api_status": null,
+  "arm": "shared",
+  "attempts": 1,
+  "attempts_provenance": "Single successful classifier create.",
+  "call_key": "ca75a65a92162f253cb95e3289f5c1b52664c89d414eb030ce9a5d0c83919fe0",
+  "finished_at": "2026-09-23T11:05:31.944807+00:00",
+  "latency_seconds": 93.24418000003789,
+  "output": {
+    "analysis_types": [
+      "quasi-static",
+      "implicit dynamics",
+      "nonlinear contact",
+      "rigid body contacts",
+      "stress-based fatigue"
+    ],
+    "category": "Structural",
+    "is_simulatable": "yes",
+    "justification": "The four-bar motion, load path, joint reactions, contact pressures, stresses, plastic deformation, and alignment deflections are directly modelable. Quasi-static analysis can evaluate grip and acceleration load envelopes, implicit dynamics can capture time-varying robot motion, and nonlinear or rigid-body contact can resolve fingertip and pin-joint interactions. Stress-based fatigue is relevant to the stated repeated cycle history. Implicit dynamics, nonlinear contact, rigid body contacts, and stress-based fatigue are not currently supported analysis types.",
+    "modeling_assumption": "",
+    "physics_types": [
+      "kinematics",
+      "statics",
+      "structural_dynamics",
+      "rigid_body_contacts"
+    ],
+    "req_id": "SC_001_REQ_001",
+    "requirement_summary": "Verify gripper load transfer, strength, joint stability, and alignment under combined gripping, payload-inertia, and robot-motion loads.",
+    "scenario_description": "At an electronics assembly cell, an operator loads a tray of circuit-board modules, starts the automated sequence, and supervises the gripper as its servo-driven four-bar linkage closes the aluminum fingers around each module, lifts it, and places it into a fixture. Representative simulation inputs, rather than standard-prescribed limits, are: \"ambient_temperature\": \"23 °C\"; \"payload_mass\": \"0.05-0.5 kg\"; \"total_grip_force\": \"8-20 N\"; \"finger_closing_speed\": \"100 mm/s\"; \"robot_acceleration\": \"5 m/s²\"; \"cycle_rate\": \"10 cycles/min\"; \"shift_duration\": \"8 h\"; \"cycles_per_shift\": \"4.8*10^3 cycles\". The analysis should resolve fingertip contact pressure on the module, deflection and alignment of the input, coupler, and output links, contact forces at pin joints A-D, loads transferred through the motor mount and end-effector connector, force-sensor response, control-wire flexing, and servo heat accumulation during repeated operation. A control or grip error could damage a delicate electronic module or cause it to be dropped.",
+    "scenario_id": "SC_001",
+    "scenario_name": "An operator uses the gripper to place circuit-board modules throughout a production shift",
+    "supported_analysis_type": "no"
+  },
+  "poll_count": 0,
+  "prompt_sha256": "b1d4654049911f8b60ea8ae184a0cd1f1f497b5be9c356d3202ea332bb55b934",
+  "provenance": {
+    "contains_secrets": false,
+    "dry_run": false,
+    "experiment_id": "srp_ablation_v1",
+    "exported_at": "2026-09-23T14:40:35.817306+00:00",
+    "real_api": true,
+    "source": "experiment.sqlite3"
+  },
+  "response_id": "resp_025f0a2461dac459016ab3b21f949487d2abe4d616d2fd5770",
+  "response_model": "gpt-5.6-sol",
+  "schema_version": "smoke-v1",
+  "stable_id": "gripper::P005::SC_001::SC_001_REQ_001",
+  "stage": "classifier",
+  "started_at": "2026-09-23T11:03:58.700528+00:00",
+  "status": "success",
+  "usage": {
+    "input_tokens": 2772,
+    "input_tokens_details": {
+      "cache_write_tokens": 2769,
+      "cached_tokens": 0
+    },
+    "output_tokens": 3655,
+    "output_tokens_details": {
+      "reasoning_tokens": 3106
+    },
+    "reasoning_tokens": 3106,
+    "total_tokens": 6427
+  }
+}

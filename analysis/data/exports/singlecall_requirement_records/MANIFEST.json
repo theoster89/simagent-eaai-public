@@ -1,0 +1,57 @@
+{
+  "description": "Juicer single-call requirement records (Fig. 6 single-call arm): the 800 end-to-end requirements (50 trials x 4 scenarios x 4 requirements) whose similarities to the frozen references are stored in repeatability/singlecall_assessment/reports/bipartite_coverage.json.",
+  "columns": [
+    "product",
+    "arm",
+    "perturbation_id",
+    "scenario_id",
+    "scenario_name",
+    "scenario_description",
+    "requirement_id",
+    "requirement_entity_id",
+    "requirement_category",
+    "requirement_text",
+    "failure_modes",
+    "scenario_cluster",
+    "canonical_text",
+    "text_sha256"
+  ],
+  "column_definitions": {
+    "product": "constant juicer",
+    "arm": "constant singlecall",
+    "perturbation_id": "trial id P### (same perturbations as the workflow arms)",
+    "scenario_id": "native model scenario id",
+    "scenario_name": "scenario short name from model output",
+    "scenario_description": "scenario full description from model output",
+    "requirement_id": "native model req_id",
+    "requirement_entity_id": "join id singlecall:<perturbation_id>:<scenario name>:R<index>:<req_id>, as in bipartite_coverage.json",
+    "requirement_category": "requirement category from model output",
+    "requirement_text": "FULL requirement text from model output",
+    "failure_modes": "FULL failure-mode text; list items newline-joined",
+    "scenario_cluster": "frozen scenario family M01-M04 the requirement was compared under (its block_id in bipartite_coverage.json)",
+    "canonical_text": "the exact text embedded with text-embedding-3-large for matching",
+    "text_sha256": "SHA-256 of canonical_text; equals the canonical_sha256 recorded for this entity in the study's embedding store"
+  },
+  "row_counts": {
+    "total": 800,
+    "by_scenario_cluster": {
+      "M01": 220,
+      "M02": 184,
+      "M03": 196,
+      "M04": 200
+    }
+  },
+  "omitted_fields": "priority, applicable_standards, source_nature, source and source_location of the model output are not exported",
+  "source_files": {
+    "generated": {
+      "path": "Output Files/Repeatability/singlecall_assessment/generated/singlecall_generated.jsonl",
+      "sha256": "8dce11e1853b365a5463e853c59cc92a7ac2572628a8a42711863e32f786961c"
+    },
+    "embedding_store": {
+      "path": "Output Files/Repeatability/singlecall_assessment/singlecall_embeddings.sqlite3",
+      "sha256": "73b756e5a1b7780a51aee3fee0a55e39919a56edc00acb16e5b2e20769d15303",
+      "note": "read-only; not distributed"
+    }
+  },
+  "zero_api_model_embedding_calls": true
+}

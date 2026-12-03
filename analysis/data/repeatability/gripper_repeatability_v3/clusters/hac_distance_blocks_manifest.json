@@ -1,0 +1,168 @@
+{
+  "embedding_model": "text-embedding-3-large",
+  "distance": "1 - cosine similarity, clipped to [0,2], zero diagonal; stored as scipy condensed upper triangle",
+  "blocks": [
+    {
+      "stage": "scenario",
+      "arm": "gpt-4o_t0",
+      "family": "ALL",
+      "n": 200
+    },
+    {
+      "stage": "scenario",
+      "arm": "gpt-5.5_xhigh",
+      "family": "ALL",
+      "n": 200
+    },
+    {
+      "stage": "scenario",
+      "arm": "gpt-5.6-sol_xhigh",
+      "family": "ALL",
+      "n": 200
+    },
+    {
+      "stage": "requirements-end-to-end",
+      "arm": "gpt-4o_t0",
+      "family": "M01",
+      "n": 200
+    },
+    {
+      "stage": "requirements-end-to-end",
+      "arm": "gpt-4o_t0",
+      "family": "M02",
+      "n": 196
+    },
+    {
+      "stage": "requirements-end-to-end",
+      "arm": "gpt-4o_t0",
+      "family": "M03",
+      "n": 204
+    },
+    {
+      "stage": "requirements-end-to-end",
+      "arm": "gpt-4o_t0",
+      "family": "M04",
+      "n": 200
+    },
+    {
+      "stage": "requirements-end-to-end",
+      "arm": "gpt-5.5_xhigh",
+      "family": "M01",
+      "n": 200
+    },
+    {
+      "stage": "requirements-end-to-end",
+      "arm": "gpt-5.5_xhigh",
+      "family": "M02",
+      "n": 200
+    },
+    {
+      "stage": "requirements-end-to-end",
+      "arm": "gpt-5.5_xhigh",
+      "family": "M03",
+      "n": 200
+    },
+    {
+      "stage": "requirements-end-to-end",
+      "arm": "gpt-5.5_xhigh",
+      "family": "M04",
+      "n": 200
+    },
+    {
+      "stage": "requirements-end-to-end",
+      "arm": "gpt-5.6-sol_xhigh",
+      "family": "M01",
+      "n": 200
+    },
+    {
+      "stage": "requirements-end-to-end",
+      "arm": "gpt-5.6-sol_xhigh",
+      "family": "M02",
+      "n": 216
+    },
+    {
+      "stage": "requirements-end-to-end",
+      "arm": "gpt-5.6-sol_xhigh",
+      "family": "M03",
+      "n": 184
+    },
+    {
+      "stage": "requirements-end-to-end",
+      "arm": "gpt-5.6-sol_xhigh",
+      "family": "M04",
+      "n": 200
+    },
+    {
+      "stage": "requirements-isolated",
+      "arm": "gpt-4o_t0",
+      "family": "M01",
+      "n": 200
+    },
+    {
+      "stage": "requirements-isolated",
+      "arm": "gpt-4o_t0",
+      "family": "M02",
+      "n": 200
+    },
+    {
+      "stage": "requirements-isolated",
+      "arm": "gpt-4o_t0",
+      "family": "M03",
+      "n": 200
+    },
+    {
+      "stage": "requirements-isolated",
+      "arm": "gpt-4o_t0",
+      "family": "M04",
+      "n": 200
+    },
+    {
+      "stage": "requirements-isolated",
+      "arm": "gpt-5.5_xhigh",
+      "family": "M01",
+      "n": 200
+    },
+    {
+      "stage": "requirements-isolated",
+      "arm": "gpt-5.5_xhigh",
+      "family": "M02",
+      "n": 200
+    },
+    {
+      "stage": "requirements-isolated",
+      "arm": "gpt-5.5_xhigh",
+      "family": "M03",
+      "n": 200
+    },
+    {
+      "stage": "requirements-isolated",
+      "arm": "gpt-5.5_xhigh",
+      "family": "M04",
+      "n": 200
+    },
+    {
+      "stage": "requirements-isolated",
+      "arm": "gpt-5.6-sol_xhigh",
+      "family": "M01",
+      "n": 200
+    },
+    {
+      "stage": "requirements-isolated",
+      "arm": "gpt-5.6-sol_xhigh",
+      "family": "M02",
+      "n": 200
+    },
+    {
+      "stage": "requirements-isolated",
+      "arm": "gpt-5.6-sol_xhigh",
+      "family": "M03",
+      "n": 200
+    },
+    {
+      "stage": "requirements-isolated",
+      "arm": "gpt-5.6-sol_xhigh",
+      "family": "M04",
+      "n": 200
+    }
+  ]
+}

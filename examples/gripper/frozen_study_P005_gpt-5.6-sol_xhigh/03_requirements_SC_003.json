@@ -1,0 +1,123 @@
+{
+  "scenario_id": "SC_003",
+  "scenario_name": "A technician drops the gripper while mounting it to a robot wrist",
+  "requirements": [
+    {
+      "scenario_id": "SC_003",
+      "scenario_name": "A technician drops the gripper while mounting it to a robot wrist",
+      "scenario_description": "During an electronics-line changeover, a technician supports the gripper by hand while aligning or removing the end-effector connector. The technician loses hold after releasing the wrist fasteners, and the complete assembly falls onto the concrete factory floor. Representative event inputs are: \"drop_height\": \"1 m\"; \"gravity\": \"9.81 m/s²\"; \"impact_speed\": \"4.43 m/s\"; \"floor_surface\": \"uncoated concrete\"; \"ambient_temperature\": \"23 °C\"; \"impact_orientations\": \"finger-tip-first, servo-side-first, and base-connector-first\". Explicit impact analysis should use the measured assembly mass and local contact properties to determine transient acceleration, permanent finger or link bending, pin-joint displacement, motor-mount distortion, servo gear or shaft damage, force-sensor zero shift, connector misalignment, and wire-harness damage. Latent damage is safety-relevant because a gripper returned to service could later lose an electronic workpiece.",
+      "req_id": "SC_003_REQ_001",
+      "category": "Dynamic",
+      "requirement": "Withstand orientation-dependent impact shock, inertial loading, and concentrated contact loading from an accidental drop onto a rigid factory floor without fracture, component separation, or loss of primary structural load paths.",
+      "priority": 1,
+      "failure_modes": [
+        "Fracture or permanent collapse of fingers, links, housing, or base structure",
+        "Separation or ejection of components during impact",
+        "Local crushing or cracking at floor contact points",
+        "Loss of structural load-path continuity"
+      ],
+      "applicable_standards": [
+        "ISO 12100:2010: Safety of machinery — General principles for design — Risk assessment and risk reduction",
+        "IEC 60068-2-31: Environmental testing — Tests — Test Ec: Rough handling shocks, primarily for equipment-type specimens"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "ISO-12100.pdf",
+        "IEC-62368-1.pdf"
+      ],
+      "source_location": [
+        "ISO-12100.pdf Chunk #71, ISO 12100:2010 Annex B.3 Table B.3",
+        "ISO-12100.pdf Chunk #88, ISO 12100:2010 Annex B.4",
+        "IEC-62368-1.pdf Chunk #286"
+      ]
+    },
+    {
+      "scenario_id": "SC_003",
+      "scenario_name": "A technician drops the gripper while mounting it to a robot wrist",
+      "scenario_description": "During an electronics-line changeover, a technician supports the gripper by hand while aligning or removing the end-effector connector. The technician loses hold after releasing the wrist fasteners, and the complete assembly falls onto the concrete factory floor. Representative event inputs are: \"drop_height\": \"1 m\"; \"gravity\": \"9.81 m/s²\"; \"impact_speed\": \"4.43 m/s\"; \"floor_surface\": \"uncoated concrete\"; \"ambient_temperature\": \"23 °C\"; \"impact_orientations\": \"finger-tip-first, servo-side-first, and base-connector-first\". Explicit impact analysis should use the measured assembly mass and local contact properties to determine transient acceleration, permanent finger or link bending, pin-joint displacement, motor-mount distortion, servo gear or shaft damage, force-sensor zero shift, connector misalignment, and wire-harness damage. Latent damage is safety-relevant because a gripper returned to service could later lose an electronic workpiece.",
+      "req_id": "SC_003_REQ_002",
+      "category": "Contact/Interface",
+      "requirement": "Maintain functional geometry, joint constraint, and mounting-interface alignment after impact so that the fingers, links, pin joints, motor mount, servo driveline, and robot-wrist connector do not bind, develop unsafe backlash, or transmit unintended motion.",
+      "priority": 2,
+      "failure_modes": [
+        "Permanent bending of fingers or links",
+        "Pin-joint displacement or excessive clearance",
+        "Servo gear, shaft, or motor-mount misalignment",
+        "Robot-wrist connector distortion or inability to mount securely",
+        "Binding, backlash, or loss of gripping repeatability"
+      ],
+      "applicable_standards": [
+        "ISO 12100:2010: Safety of machinery — General principles for design — Risk assessment and risk reduction",
+        "ISO 9409-1: Manipulating industrial robots — Mechanical interfaces — Part 1: Plates"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "ISO-12100.pdf"
+      ],
+      "source_location": [
+        "ISO-12100.pdf Chunk #71, ISO 12100:2010 Annex B.3 Table B.3",
+        "ISO-12100.pdf Chunk #88, ISO 12100:2010 Annex B.4"
+      ]
+    },
+    {
+      "scenario_id": "SC_003",
+      "scenario_name": "A technician drops the gripper while mounting it to a robot wrist",
+      "scenario_description": "During an electronics-line changeover, a technician supports the gripper by hand while aligning or removing the end-effector connector. The technician loses hold after releasing the wrist fasteners, and the complete assembly falls onto the concrete factory floor. Representative event inputs are: \"drop_height\": \"1 m\"; \"gravity\": \"9.81 m/s²\"; \"impact_speed\": \"4.43 m/s\"; \"floor_surface\": \"uncoated concrete\"; \"ambient_temperature\": \"23 °C\"; \"impact_orientations\": \"finger-tip-first, servo-side-first, and base-connector-first\". Explicit impact analysis should use the measured assembly mass and local contact properties to determine transient acceleration, permanent finger or link bending, pin-joint displacement, motor-mount distortion, servo gear or shaft damage, force-sensor zero shift, connector misalignment, and wire-harness damage. Latent damage is safety-relevant because a gripper returned to service could later lose an electronic workpiece.",
+      "req_id": "SC_003_REQ_003",
+      "category": "Contact/Interface",
+      "requirement": "Preserve electrical insulation, connector retention, wire-harness integrity, actuator functionality, and force-sensor calibration under impact, or transition to a detectable safe state before inaccurate feedback or unintended actuation can occur.",
+      "priority": 1,
+      "failure_modes": [
+        "Broken or intermittently open harness conductors",
+        "Electrical short circuit or damaged insulation",
+        "Unseated electrical connectors",
+        "Force-sensor calibration shift or erroneous feedback",
+        "Uncommanded, incomplete, or intermittent servo motion"
+      ],
+      "applicable_standards": [
+        "IEC 60204-1: Safety of machinery — Electrical equipment of machines — Part 1: General requirements",
+        "ISO 10218-1: Robots and robotic devices — Safety requirements for industrial robots — Part 1: Robots",
+        "ISO 12100:2010: Safety of machinery — General principles for design — Risk assessment and risk reduction"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "ISO-12100.pdf"
+      ],
+      "source_location": [
+        "ISO-12100.pdf Chunk #71, ISO 12100:2010 Annex B.3 Table B.3",
+        "ISO-12100.pdf Chunk #88, ISO 12100:2010 Annex B.4"
+      ]
+    },
+    {
+      "scenario_id": "SC_003",
+      "scenario_name": "A technician drops the gripper while mounting it to a robot wrist",
+      "scenario_description": "During an electronics-line changeover, a technician supports the gripper by hand while aligning or removing the end-effector connector. The technician loses hold after releasing the wrist fasteners, and the complete assembly falls onto the concrete factory floor. Representative event inputs are: \"drop_height\": \"1 m\"; \"gravity\": \"9.81 m/s²\"; \"impact_speed\": \"4.43 m/s\"; \"floor_surface\": \"uncoated concrete\"; \"ambient_temperature\": \"23 °C\"; \"impact_orientations\": \"finger-tip-first, servo-side-first, and base-connector-first\". Explicit impact analysis should use the measured assembly mass and local contact properties to determine transient acceleration, permanent finger or link bending, pin-joint displacement, motor-mount distortion, servo gear or shaft damage, force-sensor zero shift, connector misalignment, and wire-harness damage. Latent damage is safety-relevant because a gripper returned to service could later lose an electronic workpiece.",
+      "req_id": "SC_003_REQ_004",
+      "category": "Safety",
+      "requirement": "Ensure that impact-induced latent damage cannot result in an undetected return to service by providing effective inspection, diagnostic, and calibration provisions and by inhibiting or clearly flagging operation whenever mounting integrity or safe workpiece retention cannot be verified.",
+      "priority": 1,
+      "failure_modes": [
+        "Release of a workpiece during later robot operation",
+        "Delayed separation from the robot wrist",
+        "Unexpected gripper motion caused by hidden damage",
+        "Return to service with an undetected cracked or distorted component",
+        "Injury to personnel from falling parts or workpieces"
+      ],
+      "applicable_standards": [
+        "ISO 12100:2010: Safety of machinery — General principles for design — Risk assessment and risk reduction",
+        "ISO 10218-2: Robots and robotic devices — Safety requirements for industrial robots — Part 2: Robot systems and integration",
+        "ISO 13849-1: Safety of machinery — Safety-related parts of control systems — Part 1: General principles for design"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "ISO-12100.pdf"
+      ],
+      "source_location": [
+        "ISO-12100.pdf Chunk #52",
+        "ISO-12100.pdf Chunk #71, ISO 12100:2010 Annex B.3 Table B.3",
+        "ISO-12100.pdf Chunk #88, ISO 12100:2010 Annex B.4"
+      ]
+    }
+  ],
+  "summary": "The scenario requires orientation-dependent impact resistance, preservation of structural and kinematic alignment, protection or safe failure of sensing and electrical interfaces, and reliable detection of latent damage before the gripper is returned to service. **Confidence: 0.95**"
+}

@@ -1,0 +1,1745 @@
+{
+  "caveats": [
+    "The 16 references are pilot-generated medoids, not SME-authored ground truth; off-reference does not imply inaccuracy.",
+    "Requirement scenario-family assignments are held fixed. The analysis tests requirement clustering, not upstream scenario assignment uncertainty.",
+    "Threshold changes jointly affect coverage and free-cluster granularity; linkage changes free clusters but not fixed-medoid coverage.",
+    "HDBSCAN and graph connected components encode different density/connectivity assumptions from hierarchical average linkage.",
+    "Four-arm ranks are coarse and may tie; rank stability complements rather than replaces partition-level ARI/NMI."
+  ],
+  "checks": {
+    "alternative_embedding_model": {
+      "cache_path": "Output Files/Repeatability/singlecall_assessment/small_embedding_sensitivity.sqlite3",
+      "command": "python experiments/juicer_repeatability/clustering_sensitivity.py --execute --allow-real-embeddings",
+      "embedding_model": "text-embedding-3-small",
+      "missing_at_start": 3274,
+      "missing_unique_text_count": 3274,
+      "note": "No paid call was made. The primary large-model threshold is not reused.",
+      "status": "pending_missing_embeddings",
+      "threshold": null,
+      "unique_text_count": 3274
+    },
+    "density_or_graph_alternative": {
+      "cluster_counts": {
+        "gpt-4o_t0": 22,
+        "gpt-5.5_xhigh": 18,
+        "gpt-5.6-sol_xhigh": 15,
+        "singlecall": 30
+      },
+      "method": "similarity_graph_connected_components",
+      "parameters": {
+        "algorithm": "deterministic similarity-graph connected components",
+        "edge_rule": "cosine_similarity >= locked threshold",
+        "noise_treatment": "not applicable; every entity belongs to a component",
+        "note": "This fallback is not HDBSCAN."
+      },
+      "status": "complete",
+      "threshold": 0.874759345
+    },
+    "linkage_sensitivity": {
+      "average_cluster_counts": {
+        "gpt-4o_t0": 84,
+        "gpt-5.5_xhigh": 73,
+        "gpt-5.6-sol_xhigh": 80,
+        "singlecall": 168
+      },
+      "complete_cluster_counts": {
+        "gpt-4o_t0": 120,
+        "gpt-5.5_xhigh": 145,
+        "gpt-5.6-sol_xhigh": 160,
+        "singlecall": 267
+      },
+      "complete_coverage": {
+        "gpt-4o_t0": {
+          "distinct_coverage_of_16": {
+            "max": 9,
+            "mean": 6.8,
+            "median": 7.0,
+            "min": 4
+          },
+          "duplicate_surplus": {
+            "max": 1,
+            "mean": 0.02,
+            "median": 0.0,
+            "min": 0
+          },
+          "entities": 800,
+          "entity_match": {
+            "matched_count": 341,
+            "matched_fraction": 0.42625,
+            "novel_count": 459,
+            "novel_fraction": 0.57375
+          },
+          "hungarian_coverage_of_16": {
+            "max": 9,
+            "mean": 6.6,
+            "median": 7.0,
+            "min": 4
+          },
+          "hungarian_omissions": {
+            "max": 12,
+            "mean": 9.4,
+            "median": 9.0,
+            "min": 7
+          },
+          "occupancy_omissions": {
+            "max": 12,
+            "mean": 9.2,
+            "median": 9.0,
+            "min": 7
+          },
+          "trials": 50
+        },
+        "gpt-5.5_xhigh": {
+          "distinct_coverage_of_16": {
+            "max": 13,
+            "mean": 9.12,
+            "median": 9.0,
+            "min": 5
+          },
+          "duplicate_surplus": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0
+          },
+          "entities": 800,
+          "entity_match": {
+            "matched_count": 456,
+            "matched_fraction": 0.57,
+            "novel_count": 344,
+            "novel_fraction": 0.43
+          },
+          "hungarian_coverage_of_16": {
+            "max": 13,
+            "mean": 8.82,
+            "median": 9.0,
+            "min": 5
+          },
+          "hungarian_omissions": {
+            "max": 11,
+            "mean": 7.18,
+            "median": 7.0,
+            "min": 3
+          },
+          "occupancy_omissions": {
+            "max": 11,
+            "mean": 6.88,
+            "median": 7.0,
+            "min": 3
+          },
+          "trials": 50
+        },
+        "gpt-5.6-sol_xhigh": {
+          "distinct_coverage_of_16": {
+            "max": 10,
+            "mean": 7.06,
+            "median": 7.0,
+            "min": 3
+          },
+          "duplicate_surplus": {
+            "max": 1,
+            "mean": 0.06,
+            "median": 0.0,
+            "min": 0
+          },
+          "entities": 800,
+          "entity_match": {
+            "matched_count": 356,
+            "matched_fraction": 0.445,
+            "novel_count": 444,
+            "novel_fraction": 0.555
+          },
+          "hungarian_coverage_of_16": {
+            "max": 10,
+            "mean": 6.76,
+            "median": 7.0,
+            "min": 3
+          },
+          "hungarian_omissions": {
+            "max": 13,
+            "mean": 9.24,
+            "median": 9.0,
+            "min": 6
+          },
+          "occupancy_omissions": {
+            "max": 13,
+            "mean": 8.94,
+            "median": 9.0,
+            "min": 6
+          },
+          "trials": 50
+        },
+        "singlecall": {
+          "distinct_coverage_of_16": {
+            "max": 9,
+            "mean": 3.3,
+            "median": 3.0,
+            "min": 0
+          },
+          "duplicate_surplus": {
+            "max": 0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0
+          },
+          "entities": 800,
+          "entity_match": {
+            "matched_count": 165,
+            "matched_fraction": 0.20625,
+            "novel_count": 635,
+            "novel_fraction": 0.79375
+          },
+          "hungarian_coverage_of_16": {
+            "max": 8,
+            "mean": 3.08,
+            "median": 3.0,
+            "min": 0
+          },
+          "hungarian_omissions": {
+            "max": 16,
+            "mean": 12.92,
+            "median": 13.0,
+            "min": 8
+          },
+          "occupancy_omissions": {
+            "max": 16,
+            "mean": 12.7,
+            "median": 13.0,
+            "min": 7
+          },
+          "trials": 50
+        }
+      },
+      "note": "Coverage is unchanged by linkage because it is defined against frozen medoids, not free-cluster labels.",
+      "status": "complete",
+      "threshold": 0.874759345
+    },
+    "stability": {
+      "interpretation": "ARI/NMI compare entity partitions within arms. Spearman rho and exact order agreement test whether the substantive arm repeatability ordering changes.",
+      "partition_metrics": [
+        {
+          "alternative": "average_threshold_0.854759345",
+          "by_arm": {
+            "gpt-4o_t0": {
+              "adjusted_rand_index": 0.9352417168217275,
+              "entity_count": 800,
+              "normalized_mutual_information": 0.9716780614697129
+            },
+            "gpt-5.5_xhigh": {
+              "adjusted_rand_index": 0.9348636850582251,
+              "entity_count": 800,
+              "normalized_mutual_information": 0.9699268716256538
+            },
+            "gpt-5.6-sol_xhigh": {
+              "adjusted_rand_index": 0.8641622860923904,
+              "entity_count": 800,
+              "normalized_mutual_information": 0.9480971563860849
+            },
+            "singlecall": {
+              "adjusted_rand_index": 0.7636783625157997,
+              "entity_count": 800,
+              "normalized_mutual_information": 0.9424042708009033
+            }
+          }
+        },
+        {
+          "alternative": "average_threshold_0.864759345",
+          "by_arm": {
+            "gpt-4o_t0": {
+              "adjusted_rand_index": 0.9862781336921477,
+              "entity_count": 800,
+              "normalized_mutual_information": 0.990525860892155
+            },
+            "gpt-5.5_xhigh": {
+              "adjusted_rand_index": 0.971059843983467,
+              "entity_count": 800,
+              "normalized_mutual_information": 0.9853026916964344
+            },
+            "gpt-5.6-sol_xhigh": {
+              "adjusted_rand_index": 0.9778596261786187,
+              "entity_count": 800,
+              "normalized_mutual_information": 0.9880538162606957
+            },
+            "singlecall": {
+              "adjusted_rand_index": 0.8479315058787245,
+              "entity_count": 800,
+              "normalized_mutual_information": 0.967760804027118
+            }
+          }
+        },
+        {
+          "alternative": "average_threshold_0.884759345",
+          "by_arm": {
+            "gpt-4o_t0": {
+              "adjusted_rand_index": 0.9387359140092937,
+              "entity_count": 800,
+              "normalized_mutual_information": 0.981458382433326
+            },
+            "gpt-5.5_xhigh": {
+              "adjusted_rand_index": 0.9045301635763857,
+              "entity_count": 800,
+              "normalized_mutual_information": 0.9662735468780237
+            },
+            "gpt-5.6-sol_xhigh": {
+              "adjusted_rand_index": 0.9358044004258034,
+              "entity_count": 800,
+              "normalized_mutual_information": 0.9705863238496553
+            },
+            "singlecall": {
+              "adjusted_rand_index": 0.8200473883583328,
+              "entity_count": 800,
+              "normalized_mutual_information": 0.9632225735756826
+            }
+          }
+        },
+        {
+          "alternative": "average_threshold_0.894759345",
+          "by_arm": {
+            "gpt-4o_t0": {
+              "adjusted_rand_index": 0.9233615040101059,
+              "entity_count": 800,
+              "normalized_mutual_information": 0.9717063370572843
+            },
+            "gpt-5.5_xhigh": {
+              "adjusted_rand_index": 0.8074114509021267,
+              "entity_count": 800,
+              "normalized_mutual_information": 0.9290340459656649
+            },
+            "gpt-5.6-sol_xhigh": {
+              "adjusted_rand_index": 0.8268463319565112,
+              "entity_count": 800,
+              "normalized_mutual_information": 0.9316871481702039
+            },
+            "singlecall": {
+              "adjusted_rand_index": 0.5779948750800769,
+              "entity_count": 800,
+              "normalized_mutual_information": 0.9250438412595015
+            }
+          }
+        },
+        {
+          "alternative": "complete_linkage_locked_threshold",
+          "by_arm": {
+            "gpt-4o_t0": {
+              "adjusted_rand_index": 0.7335905751063965,
+              "entity_count": 800,
+              "normalized_mutual_information": 0.9270303099718711
+            },
+            "gpt-5.5_xhigh": {
+              "adjusted_rand_index": 0.5190933012878569,
+              "entity_count": 800,
+              "normalized_mutual_information": 0.8688132155158411
+            },
+            "gpt-5.6-sol_xhigh": {
+              "adjusted_rand_index": 0.47355772300650434,
+              "entity_count": 800,
+              "normalized_mutual_information": 0.8645112534137275
+            },
+            "singlecall": {
+              "adjusted_rand_index": 0.43818619330091263,
+              "entity_count": 800,
+              "normalized_mutual_information": 0.9033816575163517
+            }
+          }
+        },
+        {
+          "alternative": "similarity_graph_connected_components_locked_threshold",
+          "by_arm": {
+            "gpt-4o_t0": {
+              "adjusted_rand_index": 0.30104310026742104,
+              "entity_count": 800,
+              "normalized_mutual_information": 0.7036464041638478
+            },
+            "gpt-5.5_xhigh": {
+              "adjusted_rand_index": 0.3463720903717655,
+              "entity_count": 800,
+              "normalized_mutual_information": 0.7248157137602464
+            },
+            "gpt-5.6-sol_xhigh": {
+              "adjusted_rand_index": 0.3504664426489156,
+              "entity_count": 800,
+              "normalized_mutual_information": 0.7262263689646329
+            },
+            "singlecall": {
+              "adjusted_rand_index": 0.12800809023265014,
+              "entity_count": 800,
+              "normalized_mutual_information": 0.5862953575470264
+            }
+          }
+        }
+      ],
+      "rank_stability": [
+        {
+          "alternative": "average_threshold_0.854759345",
+          "exact_order_agreement": false,
+          "ranking": {
+            "counts": {
+              "gpt-4o_t0": 61,
+              "gpt-5.5_xhigh": 54,
+              "gpt-5.6-sol_xhigh": 48,
+              "singlecall": 109
+            },
+            "direction": "lower cluster count = more repeatable",
+            "order": [
+              "gpt-5.6-sol_xhigh",
+              "gpt-5.5_xhigh",
+              "gpt-4o_t0",
+              "singlecall"
+            ],
+            "ranks": {
+              "gpt-4o_t0": 3.0,
+              "gpt-5.5_xhigh": 2.0,
+              "gpt-5.6-sol_xhigh": 1.0,
+              "singlecall": 4.0
+            }
+          },
+          "spearman_rho": 0.7999999999999999
+        },
+        {
+          "alternative": "average_threshold_0.864759345",
+          "exact_order_agreement": true,
+          "ranking": {
+            "counts": {
+              "gpt-4o_t0": 73,
+              "gpt-5.5_xhigh": 61,
+              "gpt-5.6-sol_xhigh": 67,
+              "singlecall": 133
+            },
+            "direction": "lower cluster count = more repeatable",
+            "order": [
+              "gpt-5.5_xhigh",
+              "gpt-5.6-sol_xhigh",
+              "gpt-4o_t0",
+              "singlecall"
+            ],
+            "ranks": {
+              "gpt-4o_t0": 3.0,
+              "gpt-5.5_xhigh": 1.0,
+              "gpt-5.6-sol_xhigh": 2.0,
+              "singlecall": 4.0
+            }
+          },
+          "spearman_rho": 1.0
+        },
+        {
+          "alternative": "average_threshold_0.884759345",
+          "exact_order_agreement": false,
+          "ranking": {
+            "counts": {
+              "gpt-4o_t0": 94,
+              "gpt-5.5_xhigh": 94,
+              "gpt-5.6-sol_xhigh": 108,
+              "singlecall": 223
+            },
+            "direction": "lower cluster count = more repeatable",
+            "order": [
+              "gpt-4o_t0",
+              "gpt-5.5_xhigh",
+              "gpt-5.6-sol_xhigh",
+              "singlecall"
+            ],
+            "ranks": {
+              "gpt-4o_t0": 1.5,
+              "gpt-5.5_xhigh": 1.5,
+              "gpt-5.6-sol_xhigh": 3.0,
+              "singlecall": 4.0
+            }
+          },
+          "spearman_rho": 0.632455532033676
+        },
+        {
+          "alternative": "average_threshold_0.894759345",
+          "exact_order_agreement": false,
+          "ranking": {
+            "counts": {
+              "gpt-4o_t0": 106,
+              "gpt-5.5_xhigh": 131,
+              "gpt-5.6-sol_xhigh": 149,
+              "singlecall": 293
+            },
+            "direction": "lower cluster count = more repeatable",
+            "order": [
+              "gpt-4o_t0",
+              "gpt-5.5_xhigh",
+              "gpt-5.6-sol_xhigh",
+              "singlecall"
+            ],
+            "ranks": {
+              "gpt-4o_t0": 1.0,
+              "gpt-5.5_xhigh": 2.0,
+              "gpt-5.6-sol_xhigh": 3.0,
+              "singlecall": 4.0
+            }
+          },
+          "spearman_rho": 0.39999999999999997
+        },
+        {
+          "alternative": "complete_linkage_locked_threshold",
+          "exact_order_agreement": false,
+          "ranking": {
+            "counts": {
+              "gpt-4o_t0": 120,
+              "gpt-5.5_xhigh": 145,
+              "gpt-5.6-sol_xhigh": 160,
+              "singlecall": 267
+            },
+            "direction": "lower cluster count = more repeatable",
+            "order": [
+              "gpt-4o_t0",
+              "gpt-5.5_xhigh",
+              "gpt-5.6-sol_xhigh",
+              "singlecall"
+            ],
+            "ranks": {
+              "gpt-4o_t0": 1.0,
+              "gpt-5.5_xhigh": 2.0,
+              "gpt-5.6-sol_xhigh": 3.0,
+              "singlecall": 4.0
+            }
+          },
+          "spearman_rho": 0.39999999999999997
+        },
+        {
+          "alternative": "similarity_graph_connected_components_locked_threshold",
+          "exact_order_agreement": false,
+          "ranking": {
+            "counts": {
+              "gpt-4o_t0": 22,
+              "gpt-5.5_xhigh": 18,
+              "gpt-5.6-sol_xhigh": 15,
+              "singlecall": 30
+            },
+            "direction": "lower cluster count = more repeatable",
+            "order": [
+              "gpt-5.6-sol_xhigh",
+              "gpt-5.5_xhigh",
+              "gpt-4o_t0",
+              "singlecall"
+            ],
+            "ranks": {
+              "gpt-4o_t0": 3.0,
+              "gpt-5.5_xhigh": 2.0,
+              "gpt-5.6-sol_xhigh": 1.0,
+              "singlecall": 4.0
+            }
+          },
+          "spearman_rho": 0.7999999999999999
+        }
+      ],
+      "status": "complete"
+    },
+    "threshold_sweep": {
+      "results": [
+        {
+          "average_linkage_cluster_counts": {
+            "gpt-4o_t0": 61,
+            "gpt-5.5_xhigh": 54,
+            "gpt-5.6-sol_xhigh": 48,
+            "singlecall": 109
+          },
+          "coverage": {
+            "gpt-4o_t0": {
+              "distinct_coverage_of_16": {
+                "max": 12,
+                "mean": 7.86,
+                "median": 8.0,
+                "min": 6
+              },
+              "duplicate_surplus": {
+                "max": 2,
+                "mean": 0.38,
+                "median": 0.0,
+                "min": 0
+              },
+              "entities": 800,
+              "entity_match": {
+                "matched_count": 412,
+                "matched_fraction": 0.515,
+                "novel_count": 388,
+                "novel_fraction": 0.485
+              },
+              "hungarian_coverage_of_16": {
+                "max": 11,
+                "mean": 7.54,
+                "median": 7.0,
+                "min": 5
+              },
+              "hungarian_omissions": {
+                "max": 11,
+                "mean": 8.46,
+                "median": 9.0,
+                "min": 5
+              },
+              "occupancy_omissions": {
+                "max": 10,
+                "mean": 8.14,
+                "median": 8.0,
+                "min": 4
+              },
+              "trials": 50
+            },
+            "gpt-5.5_xhigh": {
+              "distinct_coverage_of_16": {
+                "max": 14,
+                "mean": 11.06,
+                "median": 11.0,
+                "min": 8
+              },
+              "duplicate_surplus": {
+                "max": 2,
+                "mean": 0.26,
+                "median": 0.0,
+                "min": 0
+              },
+              "entities": 800,
+              "entity_match": {
+                "matched_count": 566,
+                "matched_fraction": 0.7075,
+                "novel_count": 234,
+                "novel_fraction": 0.2925
+              },
+              "hungarian_coverage_of_16": {
+                "max": 14,
+                "mean": 10.72,
+                "median": 11.0,
+                "min": 8
+              },
+              "hungarian_omissions": {
+                "max": 8,
+                "mean": 5.28,
+                "median": 5.0,
+                "min": 2
+              },
+              "occupancy_omissions": {
+                "max": 8,
+                "mean": 4.94,
+                "median": 5.0,
+                "min": 2
+              },
+              "trials": 50
+            },
+            "gpt-5.6-sol_xhigh": {
+              "distinct_coverage_of_16": {
+                "max": 12,
+                "mean": 9.12,
+                "median": 9.0,
+                "min": 6
+              },
+              "duplicate_surplus": {
+                "max": 2,
+                "mean": 0.36,
+                "median": 0.0,
+                "min": 0
+              },
+              "entities": 800,
+              "entity_match": {
+                "matched_count": 474,
+                "matched_fraction": 0.5925,
+                "novel_count": 326,
+                "novel_fraction": 0.4075
+              },
+              "hungarian_coverage_of_16": {
+                "max": 12,
+                "mean": 8.78,
+                "median": 9.0,
+                "min": 5
+              },
+              "hungarian_omissions": {
+                "max": 11,
+                "mean": 7.22,
+                "median": 7.0,
+                "min": 4
+              },
+              "occupancy_omissions": {
+                "max": 10,
+                "mean": 6.88,
+                "median": 7.0,
+                "min": 4
+              },
+              "trials": 50
+            },
+            "singlecall": {
+              "distinct_coverage_of_16": {
+                "max": 10,
+                "mean": 5.12,
+                "median": 5.0,
+                "min": 1
+              },
+              "duplicate_surplus": {
+                "max": 1,
+                "mean": 0.08,
+                "median": 0.0,
+                "min": 0
+              },
+              "entities": 800,
+              "entity_match": {
+                "matched_count": 260,
+                "matched_fraction": 0.325,
+                "novel_count": 540,
+                "novel_fraction": 0.675
+              },
+              "hungarian_coverage_of_16": {
+                "max": 9,
+                "mean": 4.86,
+                "median": 5.0,
+                "min": 1
+              },
+              "hungarian_omissions": {
+                "max": 15,
+                "mean": 11.14,
+                "median": 11.0,
+                "min": 7
+              },
+              "occupancy_omissions": {
+                "max": 15,
+                "mean": 10.88,
+                "median": 11.0,
+                "min": 6
+              },
+              "trials": 50
+            }
+          },
+          "repeatability_ranking": {
+            "counts": {
+              "gpt-4o_t0": 61,
+              "gpt-5.5_xhigh": 54,
+              "gpt-5.6-sol_xhigh": 48,
+              "singlecall": 109
+            },
+            "direction": "lower cluster count = more repeatable",
+            "order": [
+              "gpt-5.6-sol_xhigh",
+              "gpt-5.5_xhigh",
+              "gpt-4o_t0",
+              "singlecall"
+            ],
+            "ranks": {
+              "gpt-4o_t0": 3.0,
+              "gpt-5.5_xhigh": 2.0,
+              "gpt-5.6-sol_xhigh": 1.0,
+              "singlecall": 4.0
+            }
+          },
+          "threshold": 0.854759345
+        },
+        {
+          "average_linkage_cluster_counts": {
+            "gpt-4o_t0": 73,
+            "gpt-5.5_xhigh": 61,
+            "gpt-5.6-sol_xhigh": 67,
+            "singlecall": 133
+          },
+          "coverage": {
+            "gpt-4o_t0": {
+              "distinct_coverage_of_16": {
+                "max": 11,
+                "mean": 7.36,
+                "median": 7.0,
+                "min": 6
+              },
+              "duplicate_surplus": {
+                "max": 1,
+                "mean": 0.16,
+                "median": 0.0,
+                "min": 0
+              },
+              "entities": 800,
+              "entity_match": {
+                "matched_count": 376,
+                "matched_fraction": 0.47,
+                "novel_count": 424,
+                "novel_fraction": 0.53
+              },
+              "hungarian_coverage_of_16": {
+                "max": 10,
+                "mean": 7.08,
+                "median": 7.0,
+                "min": 5
+              },
+              "hungarian_omissions": {
+                "max": 11,
+                "mean": 8.92,
+                "median": 9.0,
+                "min": 6
+              },
+              "occupancy_omissions": {
+                "max": 10,
+                "mean": 8.64,
+                "median": 9.0,
+                "min": 5
+              },
+              "trials": 50
+            },
+            "gpt-5.5_xhigh": {
+              "distinct_coverage_of_16": {
+                "max": 13,
+                "mean": 10.06,
+                "median": 10.0,
+                "min": 6
+              },
+              "duplicate_surplus": {
+                "max": 1,
+                "mean": 0.08,
+                "median": 0.0,
+                "min": 0
+              },
+              "entities": 800,
+              "entity_match": {
+                "matched_count": 507,
+                "matched_fraction": 0.63375,
+                "novel_count": 293,
+                "novel_fraction": 0.36625
+              },
+              "hungarian_coverage_of_16": {
+                "max": 13,
+                "mean": 9.72,
+                "median": 10.0,
+                "min": 6
+              },
+              "hungarian_omissions": {
+                "max": 10,
+                "mean": 6.28,
+                "median": 6.0,
+                "min": 3
+              },
+              "occupancy_omissions": {
+                "max": 10,
+                "mean": 5.94,
+                "median": 6.0,
+                "min": 3
+              },
+              "trials": 50
+            },
+            "gpt-5.6-sol_xhigh": {
+              "distinct_coverage_of_16": {
+                "max": 11,
+                "mean": 8.08,
+                "median": 8.0,
+                "min": 4
+              },
+              "duplicate_surplus": {
+                "max": 1,
+                "mean": 0.12,
+                "median": 0.0,
+                "min": 0
+              },
+              "entities": 800,
+              "entity_match": {
+                "matched_count": 410,
+                "matched_fraction": 0.5125,
+                "novel_count": 390,
+                "novel_fraction": 0.4875
+              },
+              "hungarian_coverage_of_16": {
+                "max": 10,
+                "mean": 7.74,
+                "median": 7.5,
+                "min": 4
+              },
+              "hungarian_omissions": {
+                "max": 12,
+                "mean": 8.26,
+                "median": 8.5,
+                "min": 6
+              },
+              "occupancy_omissions": {
+                "max": 12,
+                "mean": 7.92,
+                "median": 8.0,
+                "min": 5
+              },
+              "trials": 50
+            },
+            "singlecall": {
+              "distinct_coverage_of_16": {
+                "max": 10,
+                "mean": 4.24,
+                "median": 4.0,
+                "min": 0
+              },
+              "duplicate_surplus": {
+                "max": 1,
+                "mean": 0.02,
+                "median": 0.0,
+                "min": 0
+              },
+              "entities": 800,
+              "entity_match": {
+                "matched_count": 213,
+                "matched_fraction": 0.26625,
+                "novel_count": 587,
+                "novel_fraction": 0.73375
+              },
+              "hungarian_coverage_of_16": {
+                "max": 9,
+                "mean": 4.0,
+                "median": 4.0,
+                "min": 0
+              },
+              "hungarian_omissions": {
+                "max": 16,
+                "mean": 12.0,
+                "median": 12.0,
+                "min": 7
+              },
+              "occupancy_omissions": {
+                "max": 16,
+                "mean": 11.76,
+                "median": 12.0,
+                "min": 6
+              },
+              "trials": 50
+            }
+          },
+          "repeatability_ranking": {
+            "counts": {
+              "gpt-4o_t0": 73,
+              "gpt-5.5_xhigh": 61,
+              "gpt-5.6-sol_xhigh": 67,
+              "singlecall": 133
+            },
+            "direction": "lower cluster count = more repeatable",
+            "order": [
+              "gpt-5.5_xhigh",
+              "gpt-5.6-sol_xhigh",
+              "gpt-4o_t0",
+              "singlecall"
+            ],
+            "ranks": {
+              "gpt-4o_t0": 3.0,
+              "gpt-5.5_xhigh": 1.0,
+              "gpt-5.6-sol_xhigh": 2.0,
+              "singlecall": 4.0
+            }
+          },
+          "threshold": 0.864759345
+        },
+        {
+          "average_linkage_cluster_counts": {
+            "gpt-4o_t0": 84,
+            "gpt-5.5_xhigh": 73,
+            "gpt-5.6-sol_xhigh": 80,
+            "singlecall": 168
+          },
+          "coverage": {
+            "gpt-4o_t0": {
+              "distinct_coverage_of_16": {
+                "max": 9,
+                "mean": 6.8,
+                "median": 7.0,
+                "min": 4
+              },
+              "duplicate_surplus": {
+                "max": 1,
+                "mean": 0.02,
+                "median": 0.0,
+                "min": 0
+              },
+              "entities": 800,
+              "entity_match": {
+                "matched_count": 341,
+                "matched_fraction": 0.42625,
+                "novel_count": 459,
+                "novel_fraction": 0.57375
+              },
+              "hungarian_coverage_of_16": {
+                "max": 9,
+                "mean": 6.6,
+                "median": 7.0,
+                "min": 4
+              },
+              "hungarian_omissions": {
+                "max": 12,
+                "mean": 9.4,
+                "median": 9.0,
+                "min": 7
+              },
+              "occupancy_omissions": {
+                "max": 12,
+                "mean": 9.2,
+                "median": 9.0,
+                "min": 7
+              },
+              "trials": 50
+            },
+            "gpt-5.5_xhigh": {
+              "distinct_coverage_of_16": {
+                "max": 13,
+                "mean": 9.12,
+                "median": 9.0,
+                "min": 5
+              },
+              "duplicate_surplus": {
+                "max": 0,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0
+              },
+              "entities": 800,
+              "entity_match": {
+                "matched_count": 456,
+                "matched_fraction": 0.57,
+                "novel_count": 344,
+                "novel_fraction": 0.43
+              },
+              "hungarian_coverage_of_16": {
+                "max": 13,
+                "mean": 8.82,
+                "median": 9.0,
+                "min": 5
+              },
+              "hungarian_omissions": {
+                "max": 11,
+                "mean": 7.18,
+                "median": 7.0,
+                "min": 3
+              },
+              "occupancy_omissions": {
+                "max": 11,
+                "mean": 6.88,
+                "median": 7.0,
+                "min": 3
+              },
+              "trials": 50
+            },
+            "gpt-5.6-sol_xhigh": {
+              "distinct_coverage_of_16": {
+                "max": 10,
+                "mean": 7.06,
+                "median": 7.0,
+                "min": 3
+              },
+              "duplicate_surplus": {
+                "max": 1,
+                "mean": 0.06,
+                "median": 0.0,
+                "min": 0
+              },
+              "entities": 800,
+              "entity_match": {
+                "matched_count": 356,
+                "matched_fraction": 0.445,
+                "novel_count": 444,
+                "novel_fraction": 0.555
+              },
+              "hungarian_coverage_of_16": {
+                "max": 10,
+                "mean": 6.76,
+                "median": 7.0,
+                "min": 3
+              },
+              "hungarian_omissions": {
+                "max": 13,
+                "mean": 9.24,
+                "median": 9.0,
+                "min": 6
+              },
+              "occupancy_omissions": {
+                "max": 13,
+                "mean": 8.94,
+                "median": 9.0,
+                "min": 6
+              },
+              "trials": 50
+            },
+            "singlecall": {
+              "distinct_coverage_of_16": {
+                "max": 9,
+                "mean": 3.3,
+                "median": 3.0,
+                "min": 0
+              },
+              "duplicate_surplus": {
+                "max": 0,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0
+              },
+              "entities": 800,
+              "entity_match": {
+                "matched_count": 165,
+                "matched_fraction": 0.20625,
+                "novel_count": 635,
+                "novel_fraction": 0.79375
+              },
+              "hungarian_coverage_of_16": {
+                "max": 8,
+                "mean": 3.08,
+                "median": 3.0,
+                "min": 0
+              },
+              "hungarian_omissions": {
+                "max": 16,
+                "mean": 12.92,
+                "median": 13.0,
+                "min": 8
+              },
+              "occupancy_omissions": {
+                "max": 16,
+                "mean": 12.7,
+                "median": 13.0,
+                "min": 7
+              },
+              "trials": 50
+            }
+          },
+          "repeatability_ranking": {
+            "counts": {
+              "gpt-4o_t0": 84,
+              "gpt-5.5_xhigh": 73,
+              "gpt-5.6-sol_xhigh": 80,
+              "singlecall": 168
+            },
+            "direction": "lower cluster count = more repeatable",
+            "order": [
+              "gpt-5.5_xhigh",
+              "gpt-5.6-sol_xhigh",
+              "gpt-4o_t0",
+              "singlecall"
+            ],
+            "ranks": {
+              "gpt-4o_t0": 3.0,
+              "gpt-5.5_xhigh": 1.0,
+              "gpt-5.6-sol_xhigh": 2.0,
+              "singlecall": 4.0
+            }
+          },
+          "threshold": 0.874759345
+        },
+        {
+          "average_linkage_cluster_counts": {
+            "gpt-4o_t0": 94,
+            "gpt-5.5_xhigh": 94,
+            "gpt-5.6-sol_xhigh": 108,
+            "singlecall": 223
+          },
+          "coverage": {
+            "gpt-4o_t0": {
+              "distinct_coverage_of_16": {
+                "max": 9,
+                "mean": 6.28,
+                "median": 6.0,
+                "min": 4
+              },
+              "duplicate_surplus": {
+                "max": 1,
+                "mean": 0.02,
+                "median": 0.0,
+                "min": 0
+              },
+              "entities": 800,
+              "entity_match": {
+                "matched_count": 315,
+                "matched_fraction": 0.39375,
+                "novel_count": 485,
+                "novel_fraction": 0.60625
+              },
+              "hungarian_coverage_of_16": {
+                "max": 9,
+                "mean": 6.16,
+                "median": 6.0,
+                "min": 4
+              },
+              "hungarian_omissions": {
+                "max": 12,
+                "mean": 9.84,
+                "median": 10.0,
+                "min": 7
+              },
+              "occupancy_omissions": {
+                "max": 12,
+                "mean": 9.72,
+                "median": 10.0,
+                "min": 7
+              },
+              "trials": 50
+            },
+            "gpt-5.5_xhigh": {
+              "distinct_coverage_of_16": {
+                "max": 12,
+                "mean": 8.02,
+                "median": 8.0,
+                "min": 4
+              },
+              "duplicate_surplus": {
+                "max": 0,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0
+              },
+              "entities": 800,
+              "entity_match": {
+                "matched_count": 401,
+                "matched_fraction": 0.50125,
+                "novel_count": 399,
+                "novel_fraction": 0.49875
+              },
+              "hungarian_coverage_of_16": {
+                "max": 12,
+                "mean": 7.8,
+                "median": 8.0,
+                "min": 4
+              },
+              "hungarian_omissions": {
+                "max": 12,
+                "mean": 8.2,
+                "median": 8.0,
+                "min": 4
+              },
+              "occupancy_omissions": {
+                "max": 12,
+                "mean": 7.98,
+                "median": 8.0,
+                "min": 4
+              },
+              "trials": 50
+            },
+            "gpt-5.6-sol_xhigh": {
+              "distinct_coverage_of_16": {
+                "max": 10,
+                "mean": 5.74,
+                "median": 5.5,
+                "min": 2
+              },
+              "duplicate_surplus": {
+                "max": 0,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0
+              },
+              "entities": 800,
+              "entity_match": {
+                "matched_count": 287,
+                "matched_fraction": 0.35875,
+                "novel_count": 513,
+                "novel_fraction": 0.64125
+              },
+              "hungarian_coverage_of_16": {
+                "max": 9,
+                "mean": 5.46,
+                "median": 5.5,
+                "min": 2
+              },
+              "hungarian_omissions": {
+                "max": 14,
+                "mean": 10.54,
+                "median": 10.5,
+                "min": 7
+              },
+              "occupancy_omissions": {
+                "max": 14,
+                "mean": 10.26,
+                "median": 10.5,
+                "min": 6
+              },
+              "trials": 50
+            },
+            "singlecall": {
+              "distinct_coverage_of_16": {
+                "max": 6,
+                "mean": 2.36,
+                "median": 2.0,
+                "min": 0
+              },
+              "duplicate_surplus": {
+                "max": 0,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0
+              },
+              "entities": 800,
+              "entity_match": {
+                "matched_count": 118,
+                "matched_fraction": 0.1475,
+                "novel_count": 682,
+                "novel_fraction": 0.8525
+              },
+              "hungarian_coverage_of_16": {
+                "max": 6,
+                "mean": 2.2,
+                "median": 2.0,
+                "min": 0
+              },
+              "hungarian_omissions": {
+                "max": 16,
+                "mean": 13.8,
+                "median": 14.0,
+                "min": 10
+              },
+              "occupancy_omissions": {
+                "max": 16,
+                "mean": 13.64,
+                "median": 14.0,
+                "min": 10
+              },
+              "trials": 50
+            }
+          },
+          "repeatability_ranking": {
+            "counts": {
+              "gpt-4o_t0": 94,
+              "gpt-5.5_xhigh": 94,
+              "gpt-5.6-sol_xhigh": 108,
+              "singlecall": 223
+            },
+            "direction": "lower cluster count = more repeatable",
+            "order": [
+              "gpt-4o_t0",
+              "gpt-5.5_xhigh",
+              "gpt-5.6-sol_xhigh",
+              "singlecall"
+            ],
+            "ranks": {
+              "gpt-4o_t0": 1.5,
+              "gpt-5.5_xhigh": 1.5,
+              "gpt-5.6-sol_xhigh": 3.0,
+              "singlecall": 4.0
+            }
+          },
+          "threshold": 0.884759345
+        },
+        {
+          "average_linkage_cluster_counts": {
+            "gpt-4o_t0": 106,
+            "gpt-5.5_xhigh": 131,
+            "gpt-5.6-sol_xhigh": 149,
+            "singlecall": 293
+          },
+          "coverage": {
+            "gpt-4o_t0": {
+              "distinct_coverage_of_16": {
+                "max": 7,
+                "mean": 5.02,
+                "median": 5.0,
+                "min": 3
+              },
+              "duplicate_surplus": {
+                "max": 0,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0
+              },
+              "entities": 800,
+              "entity_match": {
+                "matched_count": 251,
+                "matched_fraction": 0.31375,
+                "novel_count": 549,
+                "novel_fraction": 0.68625
+              },
+              "hungarian_coverage_of_16": {
+                "max": 7,
+                "mean": 4.96,
+                "median": 5.0,
+                "min": 3
+              },
+              "hungarian_omissions": {
+                "max": 13,
+                "mean": 11.04,
+                "median": 11.0,
+                "min": 9
+              },
+              "occupancy_omissions": {
+                "max": 13,
+                "mean": 10.98,
+                "median": 11.0,
+                "min": 9
+              },
+              "trials": 50
+            },
+            "gpt-5.5_xhigh": {
+              "distinct_coverage_of_16": {
+                "max": 11,
+                "mean": 6.74,
+                "median": 7.0,
+                "min": 3
+              },
+              "duplicate_surplus": {
+                "max": 0,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0
+              },
+              "entities": 800,
+              "entity_match": {
+                "matched_count": 337,
+                "matched_fraction": 0.42125,
+                "novel_count": 463,
+                "novel_fraction": 0.57875
+              },
+              "hungarian_coverage_of_16": {
+                "max": 11,
+                "mean": 6.64,
+                "median": 7.0,
+                "min": 3
+              },
+              "hungarian_omissions": {
+                "max": 13,
+                "mean": 9.36,
+                "median": 9.0,
+                "min": 5
+              },
+              "occupancy_omissions": {
+                "max": 13,
+                "mean": 9.26,
+                "median": 9.0,
+                "min": 5
+              },
+              "trials": 50
+            },
+            "gpt-5.6-sol_xhigh": {
+              "distinct_coverage_of_16": {
+                "max": 8,
+                "mean": 4.48,
+                "median": 5.0,
+                "min": 1
+              },
+              "duplicate_surplus": {
+                "max": 0,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0
+              },
+              "entities": 800,
+              "entity_match": {
+                "matched_count": 224,
+                "matched_fraction": 0.28,
+                "novel_count": 576,
+                "novel_fraction": 0.72
+              },
+              "hungarian_coverage_of_16": {
+                "max": 8,
+                "mean": 4.24,
+                "median": 4.5,
+                "min": 1
+              },
+              "hungarian_omissions": {
+                "max": 15,
+                "mean": 11.76,
+                "median": 11.5,
+                "min": 8
+              },
+              "occupancy_omissions": {
+                "max": 15,
+                "mean": 11.52,
+                "median": 11.0,
+                "min": 8
+              },
+              "trials": 50
+            },
+            "singlecall": {
+              "distinct_coverage_of_16": {
+                "max": 5,
+                "mean": 1.44,
+                "median": 1.0,
+                "min": 0
+              },
+              "duplicate_surplus": {
+                "max": 0,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0
+              },
+              "entities": 800,
+              "entity_match": {
+                "matched_count": 72,
+                "matched_fraction": 0.09,
+                "novel_count": 728,
+                "novel_fraction": 0.91
+              },
+              "hungarian_coverage_of_16": {
+                "max": 5,
+                "mean": 1.34,
+                "median": 1.0,
+                "min": 0
+              },
+              "hungarian_omissions": {
+                "max": 16,
+                "mean": 14.66,
+                "median": 15.0,
+                "min": 11
+              },
+              "occupancy_omissions": {
+                "max": 16,
+                "mean": 14.56,
+                "median": 15.0,
+                "min": 11
+              },
+              "trials": 50
+            }
+          },
+          "repeatability_ranking": {
+            "counts": {
+              "gpt-4o_t0": 106,
+              "gpt-5.5_xhigh": 131,
+              "gpt-5.6-sol_xhigh": 149,
+              "singlecall": 293
+            },
+            "direction": "lower cluster count = more repeatable",
+            "order": [
+              "gpt-4o_t0",
+              "gpt-5.5_xhigh",
+              "gpt-5.6-sol_xhigh",
+              "singlecall"
+            ],
+            "ranks": {
+              "gpt-4o_t0": 1.0,
+              "gpt-5.5_xhigh": 2.0,
+              "gpt-5.6-sol_xhigh": 3.0,
+              "singlecall": 4.0
+            }
+          },
+          "threshold": 0.894759345
+        }
+      ],
+      "status": "complete",
+      "thresholds": [
+        0.854759345,
+        0.864759345,
+        0.874759345,
+        0.884759345,
+        0.894759345
+      ]
+    }
+  },
+  "created_at": "2026-09-21T20:36:34.679326+00:00",
+  "entity_contract": {
+    "arms": [
+      "gpt-4o_t0",
+      "gpt-5.5_xhigh",
+      "gpt-5.6-sol_xhigh",
+      "singlecall"
+    ],
+    "requirements_per_arm": 800,
+    "requirements_per_trial": 16,
+    "scenario_families": [
+      "M01",
+      "M02",
+      "M03",
+      "M04"
+    ],
+    "trials_per_arm": 50
+  },
+  "primary_method": {
+    "cluster_counts": {
+      "gpt-4o_t0": 84,
+      "gpt-5.5_xhigh": 73,
+      "gpt-5.6-sol_xhigh": 80,
+      "singlecall": 168
+    },
+    "coverage": {
+      "gpt-4o_t0": {
+        "distinct_coverage_of_16": {
+          "max": 9,
+          "mean": 6.8,
+          "median": 7.0,
+          "min": 4
+        },
+        "duplicate_surplus": {
+          "max": 1,
+          "mean": 0.02,
+          "median": 0.0,
+          "min": 0
+        },
+        "entities": 800,
+        "entity_match": {
+          "matched_count": 341,
+          "matched_fraction": 0.42625,
+          "novel_count": 459,
+          "novel_fraction": 0.57375
+        },
+        "hungarian_coverage_of_16": {
+          "max": 9,
+          "mean": 6.6,
+          "median": 7.0,
+          "min": 4
+        },
+        "hungarian_omissions": {
+          "max": 12,
+          "mean": 9.4,
+          "median": 9.0,
+          "min": 7
+        },
+        "occupancy_omissions": {
+          "max": 12,
+          "mean": 9.2,
+          "median": 9.0,
+          "min": 7
+        },
+        "trials": 50
+      },
+      "gpt-5.5_xhigh": {
+        "distinct_coverage_of_16": {
+          "max": 13,
+          "mean": 9.12,
+          "median": 9.0,
+          "min": 5
+        },
+        "duplicate_surplus": {
+          "max": 0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0
+        },
+        "entities": 800,
+        "entity_match": {
+          "matched_count": 456,
+          "matched_fraction": 0.57,
+          "novel_count": 344,
+          "novel_fraction": 0.43
+        },
+        "hungarian_coverage_of_16": {
+          "max": 13,
+          "mean": 8.82,
+          "median": 9.0,
+          "min": 5
+        },
+        "hungarian_omissions": {
+          "max": 11,
+          "mean": 7.18,
+          "median": 7.0,
+          "min": 3
+        },
+        "occupancy_omissions": {
+          "max": 11,
+          "mean": 6.88,
+          "median": 7.0,
+          "min": 3
+        },
+        "trials": 50
+      },
+      "gpt-5.6-sol_xhigh": {
+        "distinct_coverage_of_16": {
+          "max": 10,
+          "mean": 7.06,
+          "median": 7.0,
+          "min": 3
+        },
+        "duplicate_surplus": {
+          "max": 1,
+          "mean": 0.06,
+          "median": 0.0,
+          "min": 0
+        },
+        "entities": 800,
+        "entity_match": {
+          "matched_count": 356,
+          "matched_fraction": 0.445,
+          "novel_count": 444,
+          "novel_fraction": 0.555
+        },
+        "hungarian_coverage_of_16": {
+          "max": 10,
+          "mean": 6.76,
+          "median": 7.0,
+          "min": 3
+        },
+        "hungarian_omissions": {
+          "max": 13,
+          "mean": 9.24,
+          "median": 9.0,
+          "min": 6
+        },
+        "occupancy_omissions": {
+          "max": 13,
+          "mean": 8.94,
+          "median": 9.0,
+          "min": 6
+        },
+        "trials": 50
+      },
+      "singlecall": {
+        "distinct_coverage_of_16": {
+          "max": 9,
+          "mean": 3.3,
+          "median": 3.0,
+          "min": 0
+        },
+        "duplicate_surplus": {
+          "max": 0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0
+        },
+        "entities": 800,
+        "entity_match": {
+          "matched_count": 165,
+          "matched_fraction": 0.20625,
+          "novel_count": 635,
+          "novel_fraction": 0.79375
+        },
+        "hungarian_coverage_of_16": {
+          "max": 8,
+          "mean": 3.08,
+          "median": 3.0,
+          "min": 0
+        },
+        "hungarian_omissions": {
+          "max": 16,
+          "mean": 12.92,
+          "median": 13.0,
+          "min": 8
+        },
+        "occupancy_omissions": {
+          "max": 16,
+          "mean": 12.7,
+          "median": 13.0,
+          "min": 7
+        },
+        "trials": 50
+      }
+    },
+    "embedding_model": "text-embedding-3-large",
+    "hierarchy": "Requirements are clustered independently within each frozen scenario-medoid family; family-prefixed labels are used globally.",
+    "implementation": "Imported analyze.cosine_matrix and analyze.average_link_clusters.",
+    "linkage": "average",
+    "parity": {
+      "expected": {
+        "gpt-4o_t0": 84,
+        "gpt-5.5_xhigh": 73,
+        "gpt-5.6-sol_xhigh": 80,
+        "singlecall": 168
+      },
+      "passed": true,
+      "recomputed": {
+        "gpt-4o_t0": 84,
+        "gpt-5.5_xhigh": 73,
+        "gpt-5.6-sol_xhigh": 80,
+        "singlecall": 168
+      }
+    },
+    "repeatability_ranking": {
+      "counts": {
+        "gpt-4o_t0": 84,
+        "gpt-5.5_xhigh": 73,
+        "gpt-5.6-sol_xhigh": 80,
+        "singlecall": 168
+      },
+      "direction": "lower cluster count = more repeatable",
+      "order": [
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh",
+        "gpt-4o_t0",
+        "singlecall"
+      ],
+      "ranks": {
+        "gpt-4o_t0": 3.0,
+        "gpt-5.5_xhigh": 1.0,
+        "gpt-5.6-sol_xhigh": 2.0,
+        "singlecall": 4.0
+      }
+    },
+    "threshold": 0.874759345
+  },
+  "source_paths": {
+    "frozen_medoids": "Output Files/Repeatability/juicer_repeatability_v2/clusters/pilot_requirement_medoids.json",
+    "singlecall_assignments": "Output Files/Repeatability/singlecall_assessment/clusters/singlecall_requirement_assignments.json",
+    "singlecall_generated": "Output Files/Repeatability/singlecall_assessment/generated/singlecall_generated.jsonl",
+    "singlecall_primary_embedding_cache": "Output Files/Repeatability/singlecall_assessment/singlecall_embeddings.sqlite3",
+    "small_model_calibration_pairs": "Output Files/Repeatability/juicer_repeatability_v1/clusters/requirement_pairs_to_label.csv",
+    "small_model_embedding_cache": "Output Files/Repeatability/singlecall_assessment/small_embedding_sensitivity.sqlite3",
+    "workflow_assignments": "Output Files/Repeatability/juicer_repeatability_v2/clusters/requirement_assignments_requirements-end-to-end_confirmatory.jsonl",
+    "workflow_database": "Output Files/Repeatability/juicer_repeatability_v2/experiment.sqlite3"
+  },
+  "status": "complete_except_paid_small_embedding_check",
+  "study": "JUICER repeatability clustering sensitivity"
+}

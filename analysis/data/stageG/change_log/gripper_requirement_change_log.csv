@@ -1,0 +1,337 @@
+scenario_family,baseline_cluster,adjudicated_family,family_label,members
+M01,A,G-M01-F01,Structural integrity and fatigue,84
+M01,AA,G-M01-F04,Secure and non-damaging gripping,1
+M01,AA,G-M01-F05,Joint wear and motion repeatability,1
+M01,AB,G-M01-F12,Maintenance and inspectability,1
+M01,AC,G-M01-F01,Structural integrity and fatigue,1
+M01,AD,G-M01-F01,Structural integrity and fatigue,1
+M01,AE,G-M01-F03,Hazardous motion and protective response,1
+M01,AF,G-M01-F10,Electrostatic discharge protection,1
+M01,AG,G-M01-F05,Joint wear and motion repeatability,1
+M01,AH,G-M01-F05,Joint wear and motion repeatability,1
+M01,AI,G-M01-F09,Humidity and corrosion durability,1
+M01,AJ,G-M01-F04,Secure and non-damaging gripping,1
+M01,B,G-M01-F02,Thermal performance and stability,80
+M01,C,G-M01-F03,Hazardous motion and protective response,67
+M01,D,G-M01-F04,Secure and non-damaging gripping,59
+M01,D,G-M01-F05,Joint wear and motion repeatability,1
+M01,E,G-M01-F04,Secure and non-damaging gripping,48
+M01,F,G-M01-F03,Hazardous motion and protective response,40
+M01,G,G-M01-F01,Structural integrity and fatigue,16
+M01,G,G-M01-F05,Joint wear and motion repeatability,22
+M01,H,G-M01-F01,Structural integrity and fatigue,20
+M01,H,G-M01-F05,Joint wear and motion repeatability,5
+M01,I,G-M01-F05,Joint wear and motion repeatability,21
+M01,J,G-M01-F07,Contamination control and cleanliness,18
+M01,K,G-M01-F06,Harness integrity and signal continuity,15
+M01,L,G-M01-F02,Thermal performance and stability,13
+M01,M,G-M01-F03,Hazardous motion and protective response,1
+M01,M,G-M01-F04,Secure and non-damaging gripping,10
+M01,M,G-M01-F06,Harness integrity and signal continuity,1
+M01,N,G-M01-F04,Secure and non-damaging gripping,4
+M01,N,G-M01-F05,Joint wear and motion repeatability,6
+M01,O,G-M01-F03,Hazardous motion and protective response,3
+M01,O,G-M01-F04,Secure and non-damaging gripping,5
+M01,P,G-M01-F05,Joint wear and motion repeatability,7
+M01,Q,G-M01-F02,Thermal performance and stability,7
+M01,R,G-M01-F03,Hazardous motion and protective response,3
+M01,R,G-M01-F06,Harness integrity and signal continuity,2
+M01,S,G-M01-F09,Humidity and corrosion durability,2
+M01,S,G-M01-F10,Electrostatic discharge protection,1
+M01,S,G-M01-F13,Dry-environment material stability,2
+M01,T,G-M01-F09,Humidity and corrosion durability,5
+M01,U,G-M01-F03,Hazardous motion and protective response,5
+M01,V,G-M01-F08,Gripping-surface wear durability,4
+M01,W,G-M01-F05,Joint wear and motion repeatability,4
+M01,X,G-M01-F04,Secure and non-damaging gripping,3
+M01,Y,G-M01-F05,Joint wear and motion repeatability,3
+M01,Z,G-M01-F11,Vibration and mounting stability,2
+M02,A,G-M02-F01,Structural integrity under abnormal loading,97
+M02,AA,G-M02-F07,"Inspection, repair and adjustment after misuse",4
+M02,AB,G-M02-F17,Maintenance and misuse-prevention instructions,4
+M02,AC,G-M02-F01,Structural integrity under abnormal loading,1
+M02,AC,G-M02-F16,Protection against improper manual adjustment,3
+M02,AD,G-M02-F02,Stall thermal integrity and safe temperatures,3
+M02,AE,G-M02-F15,Containment of released parts and fragments,3
+M02,AF,G-M02-F06,"Controlled release, rebound and transient motion",3
+M02,AG,G-M02-F06,"Controlled release, rebound and transient motion",1
+M02,AG,G-M02-F08,Overload or obstruction detection and protective response,2
+M02,AH,G-M02-F06,"Controlled release, rebound and transient motion",3
+M02,AI,G-M02-F01,Structural integrity under abnormal loading,3
+M02,AJ,G-M02-F08,Overload or obstruction detection and protective response,1
+M02,AJ,G-M02-F16,Protection against improper manual adjustment,1
+M02,AJ,G-M02-F18,Actuator and transmission tolerance of back-driving,1
+M02,AK,G-M02-F12,Force-sensing and feedback integrity,2
+M02,AK,G-M02-F18,Actuator and transmission tolerance of back-driving,1
+M02,AL,G-M02-F16,Protection against improper manual adjustment,3
+M02,AM,G-M02-F01,Structural integrity under abnormal loading,3
+M02,AN,G-M02-F17,Maintenance and misuse-prevention instructions,2
+M02,AO,G-M02-F04,Joint and interface integrity and alignment,2
+M02,AP,G-M02-F03,Safe access and prevention of unexpected motion,1
+M02,AP,G-M02-F06,"Controlled release, rebound and transient motion",1
+M02,AQ,G-M02-F19,Containment of cascading subsystem failure,2
+M02,AR,G-M02-F12,Force-sensing and feedback integrity,2
+M02,AS,G-M02-F08,Overload or obstruction detection and protective response,2
+M02,AT,G-M02-F20,Resistance to local finger/contact surface damage,2
+M02,AU,G-M02-F12,Force-sensing and feedback integrity,2
+M02,AV,G-M02-F14,Secure workpiece grip against slip or drop,2
+M02,AW,G-M02-F03,Safe access and prevention of unexpected motion,2
+M02,AX,G-M02-F06,"Controlled release, rebound and transient motion",1
+M02,AX,G-M02-F18,Actuator and transmission tolerance of back-driving,1
+M02,AY,G-M02-F04,Joint and interface integrity and alignment,2
+M02,AZ,G-M02-F06,"Controlled release, rebound and transient motion",1
+M02,AZ,G-M02-F11,Harness and connector electrical integrity,1
+M02,B,G-M02-F02,Stall thermal integrity and safe temperatures,76
+M02,BA,G-M02-F04,Joint and interface integrity and alignment,1
+M02,BA,G-M02-F18,Actuator and transmission tolerance of back-driving,1
+M02,BB,G-M02-F04,Joint and interface integrity and alignment,2
+M02,BC,G-M02-F04,Joint and interface integrity and alignment,2
+M02,BD,G-M02-F03,Safe access and prevention of unexpected motion,2
+M02,BE,G-M02-F08,Overload or obstruction detection and protective response,2
+M02,BF,G-M02-F15,Containment of released parts and fragments,2
+M02,BG,G-M02-F04,Joint and interface integrity and alignment,1
+M02,BG,G-M02-F12,Force-sensing and feedback integrity,1
+M02,BH,G-M02-F01,Structural integrity under abnormal loading,1
+M02,BH,G-M02-F18,Actuator and transmission tolerance of back-driving,1
+M02,BI,G-M02-F08,Overload or obstruction detection and protective response,2
+M02,BJ,G-M02-F04,Joint and interface integrity and alignment,1
+M02,BK,G-M02-F03,Safe access and prevention of unexpected motion,1
+M02,BL,G-M02-F08,Overload or obstruction detection and protective response,1
+M02,BM,G-M02-F04,Joint and interface integrity and alignment,1
+M02,BN,G-M02-F07,"Inspection, repair and adjustment after misuse",1
+M02,BO,G-M02-F10,Overload indication and misuse event information,1
+M02,BP,G-M02-F07,"Inspection, repair and adjustment after misuse",1
+M02,BQ,G-M02-F08,Overload or obstruction detection and protective response,1
+M02,BR,G-M02-F20,Resistance to local finger/contact surface damage,1
+M02,BS,G-M02-F06,"Controlled release, rebound and transient motion",1
+M02,BT,G-M02-F04,Joint and interface integrity and alignment,1
+M02,BU,G-M02-F06,"Controlled release, rebound and transient motion",1
+M02,BV,G-M02-F08,Overload or obstruction detection and protective response,1
+M02,BW,G-M02-F17,Maintenance and misuse-prevention instructions,1
+M02,BX,G-M02-F04,Joint and interface integrity and alignment,1
+M02,BY,G-M02-F03,Safe access and prevention of unexpected motion,1
+M02,BZ,G-M02-F04,Joint and interface integrity and alignment,1
+M02,C,G-M02-F03,Safe access and prevention of unexpected motion,61
+M02,C,G-M02-F08,Overload or obstruction detection and protective response,2
+M02,CA,G-M02-F13,Safe human contact and accessible pinch geometry,1
+M02,CB,G-M02-F12,Force-sensing and feedback integrity,1
+M02,CC,G-M02-F20,Resistance to local finger/contact surface damage,1
+M02,CD,G-M02-F08,Overload or obstruction detection and protective response,1
+M02,CE,G-M02-F01,Structural integrity under abnormal loading,1
+M02,CF,G-M02-F11,Harness and connector electrical integrity,1
+M02,CG,G-M02-F02,Stall thermal integrity and safe temperatures,1
+M02,CH,G-M02-F06,"Controlled release, rebound and transient motion",1
+M02,CI,G-M02-F08,Overload or obstruction detection and protective response,1
+M02,CJ,G-M02-F18,Actuator and transmission tolerance of back-driving,1
+M02,CK,G-M02-F02,Stall thermal integrity and safe temperatures,1
+M02,CL,G-M02-F20,Resistance to local finger/contact surface damage,1
+M02,CM,G-M02-F03,Safe access and prevention of unexpected motion,1
+M02,CN,G-M02-F18,Actuator and transmission tolerance of back-driving,1
+M02,CO,G-M02-F08,Overload or obstruction detection and protective response,1
+M02,CP,G-M02-F03,Safe access and prevention of unexpected motion,1
+M02,CQ,G-M02-F04,Joint and interface integrity and alignment,1
+M02,CR,G-M02-F04,Joint and interface integrity and alignment,1
+M02,CS,G-M02-F06,"Controlled release, rebound and transient motion",1
+M02,CT,G-M02-F01,Structural integrity under abnormal loading,1
+M02,CU,G-M02-F09,Travel limits and kinematic constraint,1
+M02,CV,G-M02-F01,Structural integrity under abnormal loading,1
+M02,CW,G-M02-F15,Containment of released parts and fragments,1
+M02,CX,G-M02-F07,"Inspection, repair and adjustment after misuse",1
+M02,CY,G-M02-F04,Joint and interface integrity and alignment,1
+M02,CZ,G-M02-F04,Joint and interface integrity and alignment,1
+M02,D,G-M02-F04,Joint and interface integrity and alignment,42
+M02,DA,G-M02-F07,"Inspection, repair and adjustment after misuse",1
+M02,E,G-M02-F01,Structural integrity under abnormal loading,27
+M02,F,G-M02-F05,Prevention of sharp-edge and breakage injuries,16
+M02,G,G-M02-F01,Structural integrity under abnormal loading,15
+M02,G,G-M02-F04,Joint and interface integrity and alignment,1
+M02,H,G-M02-F07,"Inspection, repair and adjustment after misuse",16
+M02,I,G-M02-F04,Joint and interface integrity and alignment,16
+M02,J,G-M02-F08,Overload or obstruction detection and protective response,13
+M02,K,G-M02-F04,Joint and interface integrity and alignment,11
+M02,L,G-M02-F09,Travel limits and kinematic constraint,2
+M02,L,G-M02-F10,Overload indication and misuse event information,8
+M02,M,G-M02-F01,Structural integrity under abnormal loading,1
+M02,M,G-M02-F04,Joint and interface integrity and alignment,9
+M02,N,G-M02-F08,Overload or obstruction detection and protective response,9
+M02,O,G-M02-F11,Harness and connector electrical integrity,8
+M02,P,G-M02-F04,Joint and interface integrity and alignment,6
+M02,Q,G-M02-F04,Joint and interface integrity and alignment,4
+M02,Q,G-M02-F12,Force-sensing and feedback integrity,1
+M02,R,G-M02-F08,Overload or obstruction detection and protective response,5
+M02,S,G-M02-F08,Overload or obstruction detection and protective response,4
+M02,S,G-M02-F09,Travel limits and kinematic constraint,1
+M02,T,G-M02-F03,Safe access and prevention of unexpected motion,1
+M02,T,G-M02-F08,Overload or obstruction detection and protective response,4
+M02,U,G-M02-F08,Overload or obstruction detection and protective response,4
+M02,U,G-M02-F09,Travel limits and kinematic constraint,1
+M02,V,G-M02-F13,Safe human contact and accessible pinch geometry,5
+M02,W,G-M02-F13,Safe human contact and accessible pinch geometry,4
+M02,X,G-M02-F04,Joint and interface integrity and alignment,4
+M02,Y,G-M02-F14,Secure workpiece grip against slip or drop,4
+M02,Z,G-M02-F01,Structural integrity under abnormal loading,4
+M03,A,G-M03-F02,Post-impact motion and alignment,60
+M03,A,G-M03-F03,Joint and mounting retention,6
+M03,AA,G-M03-F04,Collision stopping and overload control,3
+M03,AA,G-M03-F05,Payload and fragment containment,1
+M03,AB,G-M03-F06,Impact electrical and sensing integrity,3
+M03,AC,G-M03-F05,Payload and fragment containment,1
+M03,AC,G-M03-F09,Power-loss grip retention,2
+M03,AD,G-M03-F07,Impact-damage detection and safe reuse,3
+M03,AE,G-M03-F04,Collision stopping and overload control,3
+M03,AF,G-M03-F01,Structural impact resistance,1
+M03,AF,G-M03-F10,Dropped-workpiece damage limits,2
+M03,AG,G-M03-F05,Payload and fragment containment,3
+M03,AH,G-M03-F06,Impact electrical and sensing integrity,2
+M03,AI,G-M03-F01,Structural impact resistance,2
+M03,AJ,G-M03-F08,Post-impact exposed-hazard prevention,2
+M03,AK,G-M03-F08,Post-impact exposed-hazard prevention,2
+M03,AL,G-M03-F01,Structural impact resistance,2
+M03,AM,G-M03-F06,Impact electrical and sensing integrity,2
+M03,AN,G-M03-F01,Structural impact resistance,2
+M03,AO,G-M03-F03,Joint and mounting retention,2
+M03,AP,G-M03-F01,Structural impact resistance,2
+M03,AQ,G-M03-F03,Joint and mounting retention,2
+M03,AR,G-M03-F02,Post-impact motion and alignment,2
+M03,AS,G-M03-F06,Impact electrical and sensing integrity,1
+M03,AT,G-M03-F01,Structural impact resistance,1
+M03,AU,G-M03-F04,Collision stopping and overload control,1
+M03,AV,G-M03-F06,Impact electrical and sensing integrity,1
+M03,AW,G-M03-F13,Outdoor degradation resistance,1
+M03,AX,G-M03-F12,Inspection and repair access,1
+M03,AY,G-M03-F02,Post-impact motion and alignment,1
+M03,AZ,G-M03-F02,Post-impact motion and alignment,1
+M03,B,G-M03-F01,Structural impact resistance,52
+M03,BA,G-M03-F07,Impact-damage detection and safe reuse,1
+M03,BB,G-M03-F05,Payload and fragment containment,1
+M03,BC,G-M03-F06,Impact electrical and sensing integrity,1
+M03,BD,G-M03-F12,Inspection and repair access,1
+M03,BE,G-M03-F03,Joint and mounting retention,1
+M03,BF,G-M03-F06,Impact electrical and sensing integrity,1
+M03,BG,G-M03-F04,Collision stopping and overload control,1
+M03,BH,G-M03-F04,Collision stopping and overload control,1
+M03,BI,G-M03-F11,Surface wear and coating protection,1
+M03,BJ,G-M03-F01,Structural impact resistance,1
+M03,BK,G-M03-F04,Collision stopping and overload control,1
+M03,BL,G-M03-F02,Post-impact motion and alignment,1
+M03,BM,G-M03-F01,Structural impact resistance,1
+M03,BN,G-M03-F02,Post-impact motion and alignment,1
+M03,BO,G-M03-F12,Inspection and repair access,1
+M03,BP,G-M03-F14,Power-loss status monitoring,1
+M03,BQ,G-M03-F09,Power-loss grip retention,1
+M03,BR,G-M03-F06,Impact electrical and sensing integrity,1
+M03,BS,G-M03-F03,Joint and mounting retention,1
+M03,C,G-M03-F01,Structural impact resistance,44
+M03,D,G-M03-F08,Post-impact exposed-hazard prevention,41
+M03,E,G-M03-F02,Post-impact motion and alignment,9
+M03,E,G-M03-F03,Joint and mounting retention,29
+M03,F,G-M03-F01,Structural impact resistance,37
+M03,G,G-M03-F02,Post-impact motion and alignment,1
+M03,G,G-M03-F03,Joint and mounting retention,22
+M03,G,G-M03-F06,Impact electrical and sensing integrity,1
+M03,H,G-M03-F01,Structural impact resistance,22
+M03,I,G-M03-F04,Collision stopping and overload control,22
+M03,J,G-M03-F01,Structural impact resistance,3
+M03,J,G-M03-F02,Post-impact motion and alignment,15
+M03,J,G-M03-F03,Joint and mounting retention,2
+M03,K,G-M03-F05,Payload and fragment containment,16
+M03,L,G-M03-F06,Impact electrical and sensing integrity,15
+M03,M,G-M03-F02,Post-impact motion and alignment,14
+M03,N,G-M03-F07,Impact-damage detection and safe reuse,14
+M03,O,G-M03-F06,Impact electrical and sensing integrity,12
+M03,O,G-M03-F07,Impact-damage detection and safe reuse,1
+M03,P,G-M03-F01,Structural impact resistance,10
+M03,P,G-M03-F02,Post-impact motion and alignment,1
+M03,Q,G-M03-F04,Collision stopping and overload control,1
+M03,Q,G-M03-F05,Payload and fragment containment,10
+M03,R,G-M03-F01,Structural impact resistance,10
+M03,S,G-M03-F09,Power-loss grip retention,10
+M03,T,G-M03-F08,Post-impact exposed-hazard prevention,8
+M03,U,G-M03-F04,Collision stopping and overload control,5
+M03,U,G-M03-F05,Payload and fragment containment,1
+M03,U,G-M03-F07,Impact-damage detection and safe reuse,1
+M03,V,G-M03-F01,Structural impact resistance,2
+M03,V,G-M03-F10,Dropped-workpiece damage limits,3
+M03,W,G-M03-F11,Surface wear and coating protection,5
+M03,X,G-M03-F01,Structural impact resistance,4
+M03,Y,G-M03-F04,Collision stopping and overload control,4
+M03,Z,G-M03-F01,Structural impact resistance,1
+M03,Z,G-M03-F10,Dropped-workpiece damage limits,3
+M04,A,G-M04-F01,Environmental electrical integrity,98
+M04,AA,G-M04-F10,Environmental inspection and maintenance,3
+M04,AB,G-M04-F13,Post-exposure mechanical integrity,3
+M04,AC,G-M04-F02,Corrosion and coating durability,3
+M04,AD,G-M04-F03,Contaminated-joint motion,1
+M04,AD,G-M04-F07,Environmental faults and safe control,2
+M04,AE,G-M04-F04,Thermomechanical fit and integrity,3
+M04,AF,G-M04-F04,Thermomechanical fit and integrity,3
+M04,AG,G-M04-F13,Post-exposure mechanical integrity,2
+M04,AH,G-M04-F09,Condensate and ingress control,2
+M04,AI,G-M04-F04,Thermomechanical fit and integrity,2
+M04,AJ,G-M04-F10,Environmental inspection and maintenance,2
+M04,AK,G-M04-F08,Degradation-product and handling hazards,2
+M04,AL,G-M04-F02,Corrosion and coating durability,2
+M04,AM,G-M04-F04,Thermomechanical fit and integrity,2
+M04,AN,G-M04-F09,Condensate and ingress control,2
+M04,AO,G-M04-F02,Corrosion and coating durability,2
+M04,AP,G-M04-F04,Thermomechanical fit and integrity,1
+M04,AP,G-M04-F09,Condensate and ingress control,1
+M04,AQ,G-M04-F11,Moisture and chemical material stability,2
+M04,AR,G-M04-F04,Thermomechanical fit and integrity,2
+M04,AS,G-M04-F03,Contaminated-joint motion,1
+M04,AT,G-M04-F04,Thermomechanical fit and integrity,1
+M04,AU,G-M04-F06,Environmental serviceability,1
+M04,AV,G-M04-F12,Hot-workpiece and contact safety,1
+M04,AW,G-M04-F06,Environmental serviceability,1
+M04,AX,G-M04-F07,Environmental faults and safe control,1
+M04,AY,G-M04-F11,Moisture and chemical material stability,1
+M04,AZ,G-M04-F14,Surface appearance and restoration,1
+M04,B,G-M04-F02,Corrosion and coating durability,97
+M04,BA,G-M04-F06,Environmental serviceability,1
+M04,BB,G-M04-F08,Degradation-product and handling hazards,1
+M04,BC,G-M04-F07,Environmental faults and safe control,1
+M04,BD,G-M04-F01,Environmental electrical integrity,1
+M04,BE,G-M04-F07,Environmental faults and safe control,1
+M04,BF,G-M04-F04,Thermomechanical fit and integrity,1
+M04,BG,G-M04-F08,Degradation-product and handling hazards,1
+M04,BH,G-M04-F04,Thermomechanical fit and integrity,1
+M04,BI,G-M04-F04,Thermomechanical fit and integrity,1
+M04,BJ,G-M04-F13,Post-exposure mechanical integrity,1
+M04,BK,G-M04-F01,Environmental electrical integrity,1
+M04,BL,G-M04-F04,Thermomechanical fit and integrity,1
+M04,BM,G-M04-F04,Thermomechanical fit and integrity,1
+M04,BN,G-M04-F04,Thermomechanical fit and integrity,1
+M04,BO,G-M04-F11,Moisture and chemical material stability,1
+M04,BP,G-M04-F03,Contaminated-joint motion,1
+M04,C,G-M04-F03,Contaminated-joint motion,76
+M04,C,G-M04-F04,Thermomechanical fit and integrity,1
+M04,D,G-M04-F02,Corrosion and coating durability,48
+M04,E,G-M04-F01,Environmental electrical integrity,37
+M04,F,G-M04-F04,Thermomechanical fit and integrity,21
+M04,G,G-M04-F04,Thermomechanical fit and integrity,6
+M04,G,G-M04-F05,Servo heat management,14
+M04,H,G-M04-F06,Environmental serviceability,15
+M04,I,G-M04-F06,Environmental serviceability,12
+M04,J,G-M04-F07,Environmental faults and safe control,10
+M04,K,G-M04-F04,Thermomechanical fit and integrity,1
+M04,K,G-M04-F05,Servo heat management,8
+M04,L,G-M04-F01,Environmental electrical integrity,9
+M04,M,G-M04-F08,Degradation-product and handling hazards,8
+M04,M,G-M04-F13,Post-exposure mechanical integrity,1
+M04,N,G-M04-F02,Corrosion and coating durability,8
+M04,O,G-M04-F04,Thermomechanical fit and integrity,7
+M04,P,G-M04-F05,Servo heat management,6
+M04,Q,G-M04-F02,Corrosion and coating durability,6
+M04,R,G-M04-F04,Thermomechanical fit and integrity,6
+M04,S,G-M04-F01,Environmental electrical integrity,2
+M04,S,G-M04-F13,Post-exposure mechanical integrity,4
+M04,T,G-M04-F04,Thermomechanical fit and integrity,2
+M04,T,G-M04-F09,Condensate and ingress control,3
+M04,U,G-M04-F04,Thermomechanical fit and integrity,5
+M04,V,G-M04-F07,Environmental faults and safe control,5
+M04,W,G-M04-F02,Corrosion and coating durability,4
+M04,W,G-M04-F14,Surface appearance and restoration,1
+M04,X,G-M04-F04,Thermomechanical fit and integrity,5
+M04,Y,G-M04-F01,Environmental electrical integrity,3
+M04,Y,G-M04-F05,Servo heat management,1
+M04,Z,G-M04-F13,Post-exposure mechanical integrity,4

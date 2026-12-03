@@ -1,0 +1,51 @@
+{
+  "description": "One end-to-end trial of the frozen juicer confirmatory study, copied byte for byte from the study raw-call store.",
+  "experiment_id": "juicer_repeatability_v2",
+  "product": "juicer",
+  "trial_id": "P005",
+  "config_id": "gpt-5.6-sol_xhigh",
+  "protocol": "analysis/data/repeatability/juicer_repeatability_v2/protocol.json",
+  "entity_index": "analysis/data/cluster_tables/pca_point_map/juicer_entity_point_map.csv (filter trial_id=P005, arm=gpt-5.6-sol_xhigh; join on source_call_id)",
+  "files": [
+    {
+      "file": "02_scenarios.json",
+      "stage": "Stage 2 use-case scenario identifier",
+      "source_call_id": "221522008a69a874ad7ba5f5f7fce19a7df2cb55459cf7dd5d90685b91075399",
+      "source_record": "Output Files/Repeatability/juicer_repeatability_v2/raw/221522008a69a874ad7ba5f5f7fce19a7df2cb55459cf7dd5d90685b91075399.txt",
+      "sha256": "66fdb36c97848782cde4b96c955c7f5a6b801b29e9e9ed6c52031e272d0ad788",
+      "entities_in_point_map": 4
+    },
+    {
+      "file": "03_requirements_SC_001.json",
+      "stage": "Stage 3 requirement identifier",
+      "source_call_id": "a2a02526fea3ff8aa46c447c3609c5eb26a727c1c68ff0d3cc6fafd051cc4afd",
+      "source_record": "Output Files/Repeatability/juicer_repeatability_v2/raw/a2a02526fea3ff8aa46c447c3609c5eb26a727c1c68ff0d3cc6fafd051cc4afd.txt",
+      "sha256": "4fc0f7d642e3f1ec9a7e82f4af2501bb266f43c773e8c69f351cc6c315ad0c88",
+      "entities_in_point_map": 4
+    },
+    {
+      "file": "03_requirements_SC_002.json",
+      "stage": "Stage 3 requirement identifier",
+      "source_call_id": "2729510ac3900c9bc93c76193b13f7a318e4a7a211dd73acc1644ce6bbac4848",
+      "source_record": "Output Files/Repeatability/juicer_repeatability_v2/raw/2729510ac3900c9bc93c76193b13f7a318e4a7a211dd73acc1644ce6bbac4848.txt",
+      "sha256": "414f517fb36011ff362ab27776aa09cbbb720c83420ae02b75daaa231887888b",
+      "entities_in_point_map": 4
+    },
+    {
+      "file": "03_requirements_SC_003.json",
+      "stage": "Stage 3 requirement identifier",
+      "source_call_id": "999f82a6d35773b3a7125f83dd319310512e6d3098c34cb0dc8cda332e925318",
+      "source_record": "Output Files/Repeatability/juicer_repeatability_v2/raw/999f82a6d35773b3a7125f83dd319310512e6d3098c34cb0dc8cda332e925318.txt",
+      "sha256": "38c925da83fd87852005b2d6644b44fb305730e9604379412ea9bfd05a5b7c52",
+      "entities_in_point_map": 4
+    },
+    {
+      "file": "03_requirements_SC_004.json",
+      "stage": "Stage 3 requirement identifier",
+      "source_call_id": "ec121028b071c78117dd343c350a6593eea138b93ca550389a3571725389ff60",
+      "source_record": "Output Files/Repeatability/juicer_repeatability_v2/raw/ec121028b071c78117dd343c350a6593eea138b93ca550389a3571725389ff60.txt",
+      "sha256": "17a9213f2001274e93c71e14a4ad3a94da6d6ea5f3dc416014e0d81f748f3321",
+      "entities_in_point_map": 4
+    }
+  ]
+}

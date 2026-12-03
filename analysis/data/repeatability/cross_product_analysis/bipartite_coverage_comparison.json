@@ -1,0 +1,6664 @@
+{
+  "coverage_metric_rank_comparison": [
+    {
+      "compatibility_mode": "constrained",
+      "graph_matches_maximum_similarity_hungarian_ranking": true,
+      "graph_matches_nearest_ranking": true,
+      "product": "gripper",
+      "rankings_high_to_low": {
+        "graph_reference_reach": [
+          "gpt-5.5_xhigh",
+          "gpt-5.6-sol_xhigh",
+          "gpt-4o_t0"
+        ],
+        "maximum_similarity_hungarian": [
+          "gpt-5.5_xhigh",
+          "gpt-5.6-sol_xhigh",
+          "gpt-4o_t0"
+        ],
+        "nearest_occupancy": [
+          "gpt-5.5_xhigh",
+          "gpt-5.6-sol_xhigh",
+          "gpt-4o_t0"
+        ],
+        "threshold_maximum_cardinality": [
+          "gpt-5.5_xhigh",
+          "gpt-5.6-sol_xhigh",
+          "gpt-4o_t0"
+        ]
+      },
+      "stage": "requirements-end-to-end"
+    },
+    {
+      "compatibility_mode": "constrained",
+      "graph_matches_maximum_similarity_hungarian_ranking": false,
+      "graph_matches_nearest_ranking": true,
+      "product": "gripper",
+      "rankings_high_to_low": {
+        "graph_reference_reach": [
+          "gpt-5.5_xhigh",
+          "gpt-5.6-sol_xhigh",
+          "gpt-4o_t0"
+        ],
+        "maximum_similarity_hungarian": [
+          "gpt-5.6-sol_xhigh",
+          "gpt-5.5_xhigh",
+          "gpt-4o_t0"
+        ],
+        "nearest_occupancy": [
+          "gpt-5.5_xhigh",
+          "gpt-5.6-sol_xhigh",
+          "gpt-4o_t0"
+        ],
+        "threshold_maximum_cardinality": [
+          "gpt-5.5_xhigh",
+          "gpt-5.6-sol_xhigh",
+          "gpt-4o_t0"
+        ]
+      },
+      "stage": "requirements-isolated"
+    },
+    {
+      "compatibility_mode": "constrained",
+      "graph_matches_maximum_similarity_hungarian_ranking": true,
+      "graph_matches_nearest_ranking": true,
+      "product": "gripper",
+      "rankings_high_to_low": {
+        "graph_reference_reach": [
+          "gpt-5.5_xhigh",
+          "gpt-5.6-sol_xhigh",
+          "gpt-4o_t0"
+        ],
+        "maximum_similarity_hungarian": [
+          "gpt-5.5_xhigh",
+          "gpt-5.6-sol_xhigh",
+          "gpt-4o_t0"
+        ],
+        "nearest_occupancy": [
+          "gpt-5.5_xhigh",
+          "gpt-5.6-sol_xhigh",
+          "gpt-4o_t0"
+        ],
+        "threshold_maximum_cardinality": [
+          "gpt-5.5_xhigh",
+          "gpt-5.6-sol_xhigh",
+          "gpt-4o_t0"
+        ]
+      },
+      "stage": "scenario"
+    },
+    {
+      "compatibility_mode": "unconstrained",
+      "graph_matches_maximum_similarity_hungarian_ranking": true,
+      "graph_matches_nearest_ranking": true,
+      "product": "gripper",
+      "rankings_high_to_low": {
+        "graph_reference_reach": [
+          "gpt-5.5_xhigh",
+          "gpt-5.6-sol_xhigh",
+          "gpt-4o_t0"
+        ],
+        "maximum_similarity_hungarian": [
+          "gpt-5.5_xhigh",
+          "gpt-5.6-sol_xhigh",
+          "gpt-4o_t0"
+        ],
+        "nearest_occupancy": [
+          "gpt-5.5_xhigh",
+          "gpt-5.6-sol_xhigh",
+          "gpt-4o_t0"
+        ],
+        "threshold_maximum_cardinality": [
+          "gpt-5.5_xhigh",
+          "gpt-5.6-sol_xhigh",
+          "gpt-4o_t0"
+        ]
+      },
+      "stage": "scenario"
+    },
+    {
+      "compatibility_mode": "constrained",
+      "graph_matches_maximum_similarity_hungarian_ranking": true,
+      "graph_matches_nearest_ranking": true,
+      "product": "juicer",
+      "rankings_high_to_low": {
+        "graph_reference_reach": [
+          "gpt-5.5_xhigh",
+          "gpt-5.6-sol_xhigh",
+          "gpt-4o_t0",
+          "singlecall"
+        ],
+        "maximum_similarity_hungarian": [
+          "gpt-5.5_xhigh",
+          "gpt-5.6-sol_xhigh",
+          "gpt-4o_t0",
+          "singlecall"
+        ],
+        "nearest_occupancy": [
+          "gpt-5.5_xhigh",
+          "gpt-5.6-sol_xhigh",
+          "gpt-4o_t0",
+          "singlecall"
+        ],
+        "threshold_maximum_cardinality": [
+          "gpt-5.5_xhigh",
+          "gpt-5.6-sol_xhigh",
+          "gpt-4o_t0",
+          "singlecall"
+        ]
+      },
+      "stage": "requirements-end-to-end"
+    },
+    {
+      "compatibility_mode": "constrained",
+      "graph_matches_maximum_similarity_hungarian_ranking": false,
+      "graph_matches_nearest_ranking": true,
+      "product": "juicer",
+      "rankings_high_to_low": {
+        "graph_reference_reach": [
+          "gpt-5.6-sol_xhigh",
+          "gpt-5.5_xhigh",
+          "gpt-4o_t0"
+        ],
+        "maximum_similarity_hungarian": [
+          "gpt-5.6-sol_xhigh",
+          "gpt-4o_t0",
+          "gpt-5.5_xhigh"
+        ],
+        "nearest_occupancy": [
+          "gpt-5.6-sol_xhigh",
+          "gpt-5.5_xhigh",
+          "gpt-4o_t0"
+        ],
+        "threshold_maximum_cardinality": [
+          "gpt-5.6-sol_xhigh",
+          "gpt-5.5_xhigh",
+          "gpt-4o_t0"
+        ]
+      },
+      "stage": "requirements-isolated"
+    },
+    {
+      "compatibility_mode": "constrained",
+      "graph_matches_maximum_similarity_hungarian_ranking": true,
+      "graph_matches_nearest_ranking": true,
+      "product": "juicer",
+      "rankings_high_to_low": {
+        "graph_reference_reach": [
+          "gpt-5.6-sol_xhigh",
+          "gpt-5.5_xhigh",
+          "gpt-4o_t0"
+        ],
+        "maximum_similarity_hungarian": [
+          "gpt-5.6-sol_xhigh",
+          "gpt-5.5_xhigh",
+          "gpt-4o_t0"
+        ],
+        "nearest_occupancy": [
+          "gpt-5.6-sol_xhigh",
+          "gpt-5.5_xhigh",
+          "gpt-4o_t0"
+        ],
+        "threshold_maximum_cardinality": [
+          "gpt-5.6-sol_xhigh",
+          "gpt-5.5_xhigh",
+          "gpt-4o_t0"
+        ]
+      },
+      "stage": "scenario"
+    },
+    {
+      "compatibility_mode": "unconstrained",
+      "graph_matches_maximum_similarity_hungarian_ranking": true,
+      "graph_matches_nearest_ranking": true,
+      "product": "juicer",
+      "rankings_high_to_low": {
+        "graph_reference_reach": [
+          "gpt-5.6-sol_xhigh",
+          "gpt-5.5_xhigh",
+          "gpt-4o_t0"
+        ],
+        "maximum_similarity_hungarian": [
+          "gpt-5.6-sol_xhigh",
+          "gpt-5.5_xhigh",
+          "gpt-4o_t0"
+        ],
+        "nearest_occupancy": [
+          "gpt-5.6-sol_xhigh",
+          "gpt-5.5_xhigh",
+          "gpt-4o_t0"
+        ],
+        "threshold_maximum_cardinality": [
+          "gpt-5.6-sol_xhigh",
+          "gpt-5.5_xhigh",
+          "gpt-4o_t0"
+        ]
+      },
+      "stage": "scenario"
+    }
+  ],
+  "created_at": "2026-09-24T12:24:14.008406+00:00",
+  "graph_coverage_rankings": [
+    {
+      "compatibility_mode": "constrained",
+      "metric": "reference_node_coverage_count",
+      "product": "gripper",
+      "ranking_high_to_low": [
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh",
+        "gpt-4o_t0"
+      ],
+      "stage": "requirements-end-to-end",
+      "threshold": 0.87878219,
+      "values": {
+        "gpt-4o_t0": 1.42,
+        "gpt-5.5_xhigh": 7.9,
+        "gpt-5.6-sol_xhigh": 7.72
+      }
+    },
+    {
+      "compatibility_mode": "constrained",
+      "metric": "reference_node_coverage_count",
+      "product": "gripper",
+      "ranking_high_to_low": [
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh",
+        "gpt-4o_t0"
+      ],
+      "stage": "requirements-isolated",
+      "threshold": 0.87878219,
+      "values": {
+        "gpt-4o_t0": 9.04,
+        "gpt-5.5_xhigh": 11.16,
+        "gpt-5.6-sol_xhigh": 11.02
+      }
+    },
+    {
+      "compatibility_mode": "constrained",
+      "metric": "reference_node_coverage_count",
+      "product": "gripper",
+      "ranking_high_to_low": [
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh",
+        "gpt-4o_t0"
+      ],
+      "stage": "scenario",
+      "threshold": 0.85015178,
+      "values": {
+        "gpt-4o_t0": 2.66,
+        "gpt-5.5_xhigh": 3.5,
+        "gpt-5.6-sol_xhigh": 2.98
+      }
+    },
+    {
+      "compatibility_mode": "unconstrained",
+      "metric": "reference_node_coverage_count",
+      "product": "gripper",
+      "ranking_high_to_low": [
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh",
+        "gpt-4o_t0"
+      ],
+      "stage": "scenario",
+      "threshold": 0.85015178,
+      "values": {
+        "gpt-4o_t0": 2.66,
+        "gpt-5.5_xhigh": 3.5,
+        "gpt-5.6-sol_xhigh": 2.98
+      }
+    },
+    {
+      "compatibility_mode": "constrained",
+      "metric": "reference_node_coverage_count",
+      "product": "juicer",
+      "ranking_high_to_low": [
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh",
+        "gpt-4o_t0",
+        "singlecall"
+      ],
+      "stage": "requirements-end-to-end",
+      "threshold": 0.874759345,
+      "values": {
+        "gpt-4o_t0": 6.8,
+        "gpt-5.5_xhigh": 9.12,
+        "gpt-5.6-sol_xhigh": 7.1,
+        "singlecall": 3.4
+      }
+    },
+    {
+      "compatibility_mode": "constrained",
+      "metric": "reference_node_coverage_count",
+      "product": "juicer",
+      "ranking_high_to_low": [
+        "gpt-5.6-sol_xhigh",
+        "gpt-5.5_xhigh",
+        "gpt-4o_t0"
+      ],
+      "stage": "requirements-isolated",
+      "threshold": 0.874759345,
+      "values": {
+        "gpt-4o_t0": 10.72,
+        "gpt-5.5_xhigh": 11.08,
+        "gpt-5.6-sol_xhigh": 11.4
+      }
+    },
+    {
+      "compatibility_mode": "constrained",
+      "metric": "reference_node_coverage_count",
+      "product": "juicer",
+      "ranking_high_to_low": [
+        "gpt-5.6-sol_xhigh",
+        "gpt-5.5_xhigh",
+        "gpt-4o_t0"
+      ],
+      "stage": "scenario",
+      "threshold": 0.877206135,
+      "values": {
+        "gpt-4o_t0": 1.66,
+        "gpt-5.5_xhigh": 3.92,
+        "gpt-5.6-sol_xhigh": 3.96
+      }
+    },
+    {
+      "compatibility_mode": "unconstrained",
+      "metric": "reference_node_coverage_count",
+      "product": "juicer",
+      "ranking_high_to_low": [
+        "gpt-5.6-sol_xhigh",
+        "gpt-5.5_xhigh",
+        "gpt-4o_t0"
+      ],
+      "stage": "scenario",
+      "threshold": 0.877206135,
+      "values": {
+        "gpt-4o_t0": 1.66,
+        "gpt-5.5_xhigh": 3.92,
+        "gpt-5.6-sol_xhigh": 3.96
+      }
+    }
+  ],
+  "hungarian_audit": {
+    "affected_summary_rows": [
+      {
+        "all_coverage_envelopes_passed": true,
+        "arm": "gpt-4o_t0",
+        "compatibility_mode": "constrained",
+        "edge_connected_component_count_per_trial": {
+          "max": 9.0,
+          "mean": 6.8,
+          "median": 7.0,
+          "min": 4.0
+        },
+        "edge_count_per_trial": {
+          "max": 9.0,
+          "mean": 6.82,
+          "median": 7.0,
+          "min": 4.0
+        },
+        "edge_density_per_trial": {
+          "max": 0.140625,
+          "mean": 0.1065625,
+          "median": 0.109375,
+          "min": 0.0625
+        },
+        "generated_ambiguity_rate_per_trial": {
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "generated_entity_count": 800,
+        "generated_node_support_fraction_per_trial": {
+          "max": 0.5625,
+          "mean": 0.42625,
+          "median": 0.4375,
+          "min": 0.25
+        },
+        "hungarian_total_undercount": 10,
+        "hungarian_undercount_per_trial": {
+          "max": 2.0,
+          "mean": 0.2,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "hungarian_undercount_trial_count": 9,
+        "maximum_hungarian_trial_undercount": 2,
+        "maximum_similarity_hungarian_count_per_trial": {
+          "max": 9.0,
+          "mean": 6.6,
+          "median": 7.0,
+          "min": 4.0
+        },
+        "nearest_reference_occupancy_count_per_trial": {
+          "max": 9.0,
+          "mean": 6.8,
+          "median": 7.0,
+          "min": 4.0
+        },
+        "omitted_reference_count_per_trial": {
+          "max": 12.0,
+          "mean": 9.2,
+          "median": 9.0,
+          "min": 7.0
+        },
+        "product": "juicer",
+        "reference_node_coverage_count_per_trial": {
+          "max": 9.0,
+          "mean": 6.8,
+          "median": 7.0,
+          "min": 4.0
+        },
+        "reference_node_coverage_fraction_per_trial": {
+          "max": 0.5625,
+          "mean": 0.425,
+          "median": 0.4375,
+          "min": 0.25
+        },
+        "reference_redundancy_rate_per_trial": {
+          "max": 0.0625,
+          "mean": 0.00125,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "stage": "requirements-end-to-end",
+        "stored_nearest_label_mismatch_count": 0,
+        "supported_entity_count": 341,
+        "threshold": 0.874759345,
+        "threshold_maximum_cardinality_count_per_trial": {
+          "max": 9.0,
+          "mean": 6.8,
+          "median": 7.0,
+          "min": 4.0
+        },
+        "trial_count": 50,
+        "unsupported_generated_count_per_trial": {
+          "max": 12.0,
+          "mean": 9.18,
+          "median": 9.0,
+          "min": 7.0
+        }
+      },
+      {
+        "all_coverage_envelopes_passed": true,
+        "arm": "gpt-5.5_xhigh",
+        "compatibility_mode": "constrained",
+        "edge_connected_component_count_per_trial": {
+          "max": 13.0,
+          "mean": 9.12,
+          "median": 9.0,
+          "min": 5.0
+        },
+        "edge_count_per_trial": {
+          "max": 13.0,
+          "mean": 9.12,
+          "median": 9.0,
+          "min": 5.0
+        },
+        "edge_density_per_trial": {
+          "max": 0.203125,
+          "mean": 0.1425,
+          "median": 0.140625,
+          "min": 0.078125
+        },
+        "generated_ambiguity_rate_per_trial": {
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "generated_entity_count": 800,
+        "generated_node_support_fraction_per_trial": {
+          "max": 0.8125,
+          "mean": 0.57,
+          "median": 0.5625,
+          "min": 0.3125
+        },
+        "hungarian_total_undercount": 15,
+        "hungarian_undercount_per_trial": {
+          "max": 2.0,
+          "mean": 0.3,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "hungarian_undercount_trial_count": 12,
+        "maximum_hungarian_trial_undercount": 2,
+        "maximum_similarity_hungarian_count_per_trial": {
+          "max": 13.0,
+          "mean": 8.82,
+          "median": 9.0,
+          "min": 5.0
+        },
+        "nearest_reference_occupancy_count_per_trial": {
+          "max": 13.0,
+          "mean": 9.12,
+          "median": 9.0,
+          "min": 5.0
+        },
+        "omitted_reference_count_per_trial": {
+          "max": 11.0,
+          "mean": 6.88,
+          "median": 7.0,
+          "min": 3.0
+        },
+        "product": "juicer",
+        "reference_node_coverage_count_per_trial": {
+          "max": 13.0,
+          "mean": 9.12,
+          "median": 9.0,
+          "min": 5.0
+        },
+        "reference_node_coverage_fraction_per_trial": {
+          "max": 0.8125,
+          "mean": 0.57,
+          "median": 0.5625,
+          "min": 0.3125
+        },
+        "reference_redundancy_rate_per_trial": {
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "stage": "requirements-end-to-end",
+        "stored_nearest_label_mismatch_count": 0,
+        "supported_entity_count": 456,
+        "threshold": 0.874759345,
+        "threshold_maximum_cardinality_count_per_trial": {
+          "max": 13.0,
+          "mean": 9.12,
+          "median": 9.0,
+          "min": 5.0
+        },
+        "trial_count": 50,
+        "unsupported_generated_count_per_trial": {
+          "max": 11.0,
+          "mean": 6.88,
+          "median": 7.0,
+          "min": 3.0
+        }
+      },
+      {
+        "all_coverage_envelopes_passed": true,
+        "arm": "gpt-5.6-sol_xhigh",
+        "compatibility_mode": "constrained",
+        "edge_connected_component_count_per_trial": {
+          "max": 10.0,
+          "mean": 7.06,
+          "median": 7.0,
+          "min": 3.0
+        },
+        "edge_count_per_trial": {
+          "max": 10.0,
+          "mean": 7.16,
+          "median": 7.0,
+          "min": 3.0
+        },
+        "edge_density_per_trial": {
+          "max": 0.15625,
+          "mean": 0.111875,
+          "median": 0.109375,
+          "min": 0.046875
+        },
+        "generated_ambiguity_rate_per_trial": {
+          "max": 0.0625,
+          "mean": 0.0025,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "generated_entity_count": 800,
+        "generated_node_support_fraction_per_trial": {
+          "max": 0.625,
+          "mean": 0.445,
+          "median": 0.4375,
+          "min": 0.1875
+        },
+        "hungarian_total_undercount": 15,
+        "hungarian_undercount_per_trial": {
+          "max": 2.0,
+          "mean": 0.3,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "hungarian_undercount_trial_count": 14,
+        "maximum_hungarian_trial_undercount": 2,
+        "maximum_similarity_hungarian_count_per_trial": {
+          "max": 10.0,
+          "mean": 6.76,
+          "median": 7.0,
+          "min": 3.0
+        },
+        "nearest_reference_occupancy_count_per_trial": {
+          "max": 10.0,
+          "mean": 7.06,
+          "median": 7.0,
+          "min": 3.0
+        },
+        "omitted_reference_count_per_trial": {
+          "max": 13.0,
+          "mean": 8.9,
+          "median": 9.0,
+          "min": 6.0
+        },
+        "product": "juicer",
+        "reference_node_coverage_count_per_trial": {
+          "max": 10.0,
+          "mean": 7.1,
+          "median": 7.0,
+          "min": 3.0
+        },
+        "reference_node_coverage_fraction_per_trial": {
+          "max": 0.625,
+          "mean": 0.44375,
+          "median": 0.4375,
+          "min": 0.1875
+        },
+        "reference_redundancy_rate_per_trial": {
+          "max": 0.0625,
+          "mean": 0.00375,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "stage": "requirements-end-to-end",
+        "stored_nearest_label_mismatch_count": 0,
+        "supported_entity_count": 356,
+        "threshold": 0.874759345,
+        "threshold_maximum_cardinality_count_per_trial": {
+          "max": 10.0,
+          "mean": 7.06,
+          "median": 7.0,
+          "min": 3.0
+        },
+        "trial_count": 50,
+        "unsupported_generated_count_per_trial": {
+          "max": 13.0,
+          "mean": 8.88,
+          "median": 9.0,
+          "min": 6.0
+        }
+      },
+      {
+        "all_coverage_envelopes_passed": true,
+        "arm": "singlecall",
+        "compatibility_mode": "constrained",
+        "edge_connected_component_count_per_trial": {
+          "max": 9.0,
+          "mean": 3.3,
+          "median": 3.0,
+          "min": 0.0
+        },
+        "edge_count_per_trial": {
+          "max": 9.0,
+          "mean": 3.4,
+          "median": 3.0,
+          "min": 0.0
+        },
+        "edge_density_per_trial": {
+          "max": 0.140625,
+          "mean": 0.053125,
+          "median": 0.046875,
+          "min": 0.0
+        },
+        "generated_ambiguity_rate_per_trial": {
+          "max": 0.0625,
+          "mean": 0.00625,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "generated_entity_count": 800,
+        "generated_node_support_fraction_per_trial": {
+          "max": 0.5625,
+          "mean": 0.20625,
+          "median": 0.1875,
+          "min": 0.0
+        },
+        "hungarian_total_undercount": 11,
+        "hungarian_undercount_per_trial": {
+          "max": 2.0,
+          "mean": 0.22,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "hungarian_undercount_trial_count": 10,
+        "maximum_hungarian_trial_undercount": 2,
+        "maximum_similarity_hungarian_count_per_trial": {
+          "max": 8.0,
+          "mean": 3.08,
+          "median": 3.0,
+          "min": 0.0
+        },
+        "nearest_reference_occupancy_count_per_trial": {
+          "max": 9.0,
+          "mean": 3.3,
+          "median": 3.0,
+          "min": 0.0
+        },
+        "omitted_reference_count_per_trial": {
+          "max": 16.0,
+          "mean": 12.6,
+          "median": 13.0,
+          "min": 7.0
+        },
+        "product": "juicer",
+        "reference_node_coverage_count_per_trial": {
+          "max": 9.0,
+          "mean": 3.4,
+          "median": 3.0,
+          "min": 0.0
+        },
+        "reference_node_coverage_fraction_per_trial": {
+          "max": 0.5625,
+          "mean": 0.2125,
+          "median": 0.1875,
+          "min": 0.0
+        },
+        "reference_redundancy_rate_per_trial": {
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "stage": "requirements-end-to-end",
+        "stored_nearest_label_mismatch_count": 1,
+        "supported_entity_count": 165,
+        "threshold": 0.874759345,
+        "threshold_maximum_cardinality_count_per_trial": {
+          "max": 9.0,
+          "mean": 3.3,
+          "median": 3.0,
+          "min": 0.0
+        },
+        "trial_count": 50,
+        "unsupported_generated_count_per_trial": {
+          "max": 16.0,
+          "mean": 12.7,
+          "median": 13.0,
+          "min": 7.0
+        }
+      },
+      {
+        "all_coverage_envelopes_passed": true,
+        "arm": "gpt-5.5_xhigh",
+        "compatibility_mode": "constrained",
+        "edge_connected_component_count_per_trial": {
+          "max": 13.0,
+          "mean": 11.08,
+          "median": 11.0,
+          "min": 10.0
+        },
+        "edge_count_per_trial": {
+          "max": 13.0,
+          "mean": 11.12,
+          "median": 11.0,
+          "min": 10.0
+        },
+        "edge_density_per_trial": {
+          "max": 0.203125,
+          "mean": 0.17375,
+          "median": 0.171875,
+          "min": 0.15625
+        },
+        "generated_ambiguity_rate_per_trial": {
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "generated_entity_count": 800,
+        "generated_node_support_fraction_per_trial": {
+          "max": 0.8125,
+          "mean": 0.695,
+          "median": 0.6875,
+          "min": 0.625
+        },
+        "hungarian_total_undercount": 24,
+        "hungarian_undercount_per_trial": {
+          "max": 1.0,
+          "mean": 0.48,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "hungarian_undercount_trial_count": 24,
+        "maximum_hungarian_trial_undercount": 1,
+        "maximum_similarity_hungarian_count_per_trial": {
+          "max": 13.0,
+          "mean": 10.6,
+          "median": 11.0,
+          "min": 9.0
+        },
+        "nearest_reference_occupancy_count_per_trial": {
+          "max": 13.0,
+          "mean": 11.08,
+          "median": 11.0,
+          "min": 10.0
+        },
+        "omitted_reference_count_per_trial": {
+          "max": 6.0,
+          "mean": 4.92,
+          "median": 5.0,
+          "min": 3.0
+        },
+        "product": "juicer",
+        "reference_node_coverage_count_per_trial": {
+          "max": 13.0,
+          "mean": 11.08,
+          "median": 11.0,
+          "min": 10.0
+        },
+        "reference_node_coverage_fraction_per_trial": {
+          "max": 0.8125,
+          "mean": 0.6925,
+          "median": 0.6875,
+          "min": 0.625
+        },
+        "reference_redundancy_rate_per_trial": {
+          "max": 0.0625,
+          "mean": 0.0025,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "stage": "requirements-isolated",
+        "stored_nearest_label_mismatch_count": 0,
+        "supported_entity_count": 556,
+        "threshold": 0.874759345,
+        "threshold_maximum_cardinality_count_per_trial": {
+          "max": 13.0,
+          "mean": 11.08,
+          "median": 11.0,
+          "min": 10.0
+        },
+        "trial_count": 50,
+        "unsupported_generated_count_per_trial": {
+          "max": 6.0,
+          "mean": 4.88,
+          "median": 5.0,
+          "min": 3.0
+        }
+      },
+      {
+        "all_coverage_envelopes_passed": true,
+        "arm": "gpt-5.6-sol_xhigh",
+        "compatibility_mode": "constrained",
+        "edge_connected_component_count_per_trial": {
+          "max": 13.0,
+          "mean": 11.38,
+          "median": 11.0,
+          "min": 9.0
+        },
+        "edge_count_per_trial": {
+          "max": 14.0,
+          "mean": 11.88,
+          "median": 12.0,
+          "min": 10.0
+        },
+        "edge_density_per_trial": {
+          "max": 0.21875,
+          "mean": 0.185625,
+          "median": 0.1875,
+          "min": 0.15625
+        },
+        "generated_ambiguity_rate_per_trial": {
+          "max": 0.0625,
+          "mean": 0.00125,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "generated_entity_count": 800,
+        "generated_node_support_fraction_per_trial": {
+          "max": 0.875,
+          "mean": 0.74125,
+          "median": 0.75,
+          "min": 0.625
+        },
+        "hungarian_total_undercount": 25,
+        "hungarian_undercount_per_trial": {
+          "max": 2.0,
+          "mean": 0.5,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "hungarian_undercount_trial_count": 22,
+        "maximum_hungarian_trial_undercount": 2,
+        "maximum_similarity_hungarian_count_per_trial": {
+          "max": 13.0,
+          "mean": 10.9,
+          "median": 11.0,
+          "min": 8.0
+        },
+        "nearest_reference_occupancy_count_per_trial": {
+          "max": 13.0,
+          "mean": 11.4,
+          "median": 11.0,
+          "min": 9.0
+        },
+        "omitted_reference_count_per_trial": {
+          "max": 7.0,
+          "mean": 4.6,
+          "median": 5.0,
+          "min": 3.0
+        },
+        "product": "juicer",
+        "reference_node_coverage_count_per_trial": {
+          "max": 13.0,
+          "mean": 11.4,
+          "median": 11.0,
+          "min": 9.0
+        },
+        "reference_node_coverage_fraction_per_trial": {
+          "max": 0.8125,
+          "mean": 0.7125,
+          "median": 0.6875,
+          "min": 0.5625
+        },
+        "reference_redundancy_rate_per_trial": {
+          "max": 0.125,
+          "mean": 0.02875,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "stage": "requirements-isolated",
+        "stored_nearest_label_mismatch_count": 0,
+        "supported_entity_count": 593,
+        "threshold": 0.874759345,
+        "threshold_maximum_cardinality_count_per_trial": {
+          "max": 13.0,
+          "mean": 11.4,
+          "median": 11.0,
+          "min": 9.0
+        },
+        "trial_count": 50,
+        "unsupported_generated_count_per_trial": {
+          "max": 6.0,
+          "mean": 4.14,
+          "median": 4.0,
+          "min": 2.0
+        }
+      },
+      {
+        "all_coverage_envelopes_passed": true,
+        "arm": "gpt-4o_t0",
+        "compatibility_mode": "constrained",
+        "edge_connected_component_count_per_trial": {
+          "max": 5.0,
+          "mean": 1.42,
+          "median": 1.0,
+          "min": 0.0
+        },
+        "edge_count_per_trial": {
+          "max": 5.0,
+          "mean": 1.42,
+          "median": 1.0,
+          "min": 0.0
+        },
+        "edge_density_per_trial": {
+          "max": 0.078125,
+          "mean": 0.0221875,
+          "median": 0.015625,
+          "min": 0.0
+        },
+        "generated_ambiguity_rate_per_trial": {
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "generated_entity_count": 800,
+        "generated_node_support_fraction_per_trial": {
+          "max": 0.3125,
+          "mean": 0.08875,
+          "median": 0.0625,
+          "min": 0.0
+        },
+        "hungarian_total_undercount": 5,
+        "hungarian_undercount_per_trial": {
+          "max": 1.0,
+          "mean": 0.1,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "hungarian_undercount_trial_count": 5,
+        "maximum_hungarian_trial_undercount": 1,
+        "maximum_similarity_hungarian_count_per_trial": {
+          "max": 5.0,
+          "mean": 1.32,
+          "median": 1.0,
+          "min": 0.0
+        },
+        "nearest_reference_occupancy_count_per_trial": {
+          "max": 5.0,
+          "mean": 1.42,
+          "median": 1.0,
+          "min": 0.0
+        },
+        "omitted_reference_count_per_trial": {
+          "max": 16.0,
+          "mean": 14.58,
+          "median": 15.0,
+          "min": 11.0
+        },
+        "product": "gripper",
+        "reference_node_coverage_count_per_trial": {
+          "max": 5.0,
+          "mean": 1.42,
+          "median": 1.0,
+          "min": 0.0
+        },
+        "reference_node_coverage_fraction_per_trial": {
+          "max": 0.3125,
+          "mean": 0.08875,
+          "median": 0.0625,
+          "min": 0.0
+        },
+        "reference_redundancy_rate_per_trial": {
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "stage": "requirements-end-to-end",
+        "stored_nearest_label_mismatch_count": 0,
+        "supported_entity_count": 71,
+        "threshold": 0.87878219,
+        "threshold_maximum_cardinality_count_per_trial": {
+          "max": 5.0,
+          "mean": 1.42,
+          "median": 1.0,
+          "min": 0.0
+        },
+        "trial_count": 50,
+        "unsupported_generated_count_per_trial": {
+          "max": 16.0,
+          "mean": 14.58,
+          "median": 15.0,
+          "min": 11.0
+        }
+      },
+      {
+        "all_coverage_envelopes_passed": true,
+        "arm": "gpt-5.5_xhigh",
+        "compatibility_mode": "constrained",
+        "edge_connected_component_count_per_trial": {
+          "max": 11.0,
+          "mean": 7.84,
+          "median": 8.0,
+          "min": 5.0
+        },
+        "edge_count_per_trial": {
+          "max": 11.0,
+          "mean": 7.98,
+          "median": 8.0,
+          "min": 5.0
+        },
+        "edge_density_per_trial": {
+          "max": 0.171875,
+          "mean": 0.1246875,
+          "median": 0.125,
+          "min": 0.078125
+        },
+        "generated_ambiguity_rate_per_trial": {
+          "max": 0.0625,
+          "mean": 0.00375,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "generated_entity_count": 800,
+        "generated_node_support_fraction_per_trial": {
+          "max": 0.6875,
+          "mean": 0.495,
+          "median": 0.5,
+          "min": 0.3125
+        },
+        "hungarian_total_undercount": 23,
+        "hungarian_undercount_per_trial": {
+          "max": 2.0,
+          "mean": 0.46,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "hungarian_undercount_trial_count": 19,
+        "maximum_hungarian_trial_undercount": 2,
+        "maximum_similarity_hungarian_count_per_trial": {
+          "max": 10.0,
+          "mean": 7.38,
+          "median": 7.0,
+          "min": 5.0
+        },
+        "nearest_reference_occupancy_count_per_trial": {
+          "max": 11.0,
+          "mean": 7.84,
+          "median": 8.0,
+          "min": 5.0
+        },
+        "omitted_reference_count_per_trial": {
+          "max": 11.0,
+          "mean": 8.1,
+          "median": 8.0,
+          "min": 5.0
+        },
+        "product": "gripper",
+        "reference_node_coverage_count_per_trial": {
+          "max": 11.0,
+          "mean": 7.9,
+          "median": 8.0,
+          "min": 5.0
+        },
+        "reference_node_coverage_fraction_per_trial": {
+          "max": 0.6875,
+          "mean": 0.49375,
+          "median": 0.5,
+          "min": 0.3125
+        },
+        "reference_redundancy_rate_per_trial": {
+          "max": 0.0625,
+          "mean": 0.005,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "stage": "requirements-end-to-end",
+        "stored_nearest_label_mismatch_count": 0,
+        "supported_entity_count": 396,
+        "threshold": 0.87878219,
+        "threshold_maximum_cardinality_count_per_trial": {
+          "max": 11.0,
+          "mean": 7.84,
+          "median": 8.0,
+          "min": 5.0
+        },
+        "trial_count": 50,
+        "unsupported_generated_count_per_trial": {
+          "max": 11.0,
+          "mean": 8.08,
+          "median": 8.0,
+          "min": 5.0
+        }
+      },
+      {
+        "all_coverage_envelopes_passed": true,
+        "arm": "gpt-5.6-sol_xhigh",
+        "compatibility_mode": "constrained",
+        "edge_connected_component_count_per_trial": {
+          "max": 10.0,
+          "mean": 7.62,
+          "median": 8.0,
+          "min": 4.0
+        },
+        "edge_count_per_trial": {
+          "max": 10.0,
+          "mean": 7.84,
+          "median": 8.0,
+          "min": 4.0
+        },
+        "edge_density_per_trial": {
+          "max": 0.15625,
+          "mean": 0.1225,
+          "median": 0.125,
+          "min": 0.0625
+        },
+        "generated_ambiguity_rate_per_trial": {
+          "max": 0.0625,
+          "mean": 0.00625,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "generated_entity_count": 800,
+        "generated_node_support_fraction_per_trial": {
+          "max": 0.625,
+          "mean": 0.48375,
+          "median": 0.5,
+          "min": 0.25
+        },
+        "hungarian_total_undercount": 15,
+        "hungarian_undercount_per_trial": {
+          "max": 2.0,
+          "mean": 0.3,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "hungarian_undercount_trial_count": 14,
+        "maximum_hungarian_trial_undercount": 2,
+        "maximum_similarity_hungarian_count_per_trial": {
+          "max": 10.0,
+          "mean": 7.32,
+          "median": 7.0,
+          "min": 4.0
+        },
+        "nearest_reference_occupancy_count_per_trial": {
+          "max": 10.0,
+          "mean": 7.62,
+          "median": 8.0,
+          "min": 4.0
+        },
+        "omitted_reference_count_per_trial": {
+          "max": 12.0,
+          "mean": 8.28,
+          "median": 8.0,
+          "min": 6.0
+        },
+        "product": "gripper",
+        "reference_node_coverage_count_per_trial": {
+          "max": 10.0,
+          "mean": 7.72,
+          "median": 8.0,
+          "min": 4.0
+        },
+        "reference_node_coverage_fraction_per_trial": {
+          "max": 0.625,
+          "mean": 0.4825,
+          "median": 0.5,
+          "min": 0.25
+        },
+        "reference_redundancy_rate_per_trial": {
+          "max": 0.0625,
+          "mean": 0.0075,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "stage": "requirements-end-to-end",
+        "stored_nearest_label_mismatch_count": 0,
+        "supported_entity_count": 387,
+        "threshold": 0.87878219,
+        "threshold_maximum_cardinality_count_per_trial": {
+          "max": 10.0,
+          "mean": 7.62,
+          "median": 8.0,
+          "min": 4.0
+        },
+        "trial_count": 50,
+        "unsupported_generated_count_per_trial": {
+          "max": 12.0,
+          "mean": 8.26,
+          "median": 8.0,
+          "min": 6.0
+        }
+      },
+      {
+        "all_coverage_envelopes_passed": true,
+        "arm": "gpt-5.5_xhigh",
+        "compatibility_mode": "constrained",
+        "edge_connected_component_count_per_trial": {
+          "max": 12.0,
+          "mean": 11.16,
+          "median": 11.0,
+          "min": 10.0
+        },
+        "edge_count_per_trial": {
+          "max": 13.0,
+          "mean": 11.54,
+          "median": 11.5,
+          "min": 10.0
+        },
+        "edge_density_per_trial": {
+          "max": 0.203125,
+          "mean": 0.1803125,
+          "median": 0.1796875,
+          "min": 0.15625
+        },
+        "generated_ambiguity_rate_per_trial": {
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "generated_entity_count": 800,
+        "generated_node_support_fraction_per_trial": {
+          "max": 0.8125,
+          "mean": 0.72125,
+          "median": 0.71875,
+          "min": 0.625
+        },
+        "hungarian_total_undercount": 15,
+        "hungarian_undercount_per_trial": {
+          "max": 1.0,
+          "mean": 0.3,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "hungarian_undercount_trial_count": 15,
+        "maximum_hungarian_trial_undercount": 1,
+        "maximum_similarity_hungarian_count_per_trial": {
+          "max": 12.0,
+          "mean": 10.86,
+          "median": 11.0,
+          "min": 10.0
+        },
+        "nearest_reference_occupancy_count_per_trial": {
+          "max": 12.0,
+          "mean": 11.16,
+          "median": 11.0,
+          "min": 10.0
+        },
+        "omitted_reference_count_per_trial": {
+          "max": 6.0,
+          "mean": 4.84,
+          "median": 5.0,
+          "min": 4.0
+        },
+        "product": "gripper",
+        "reference_node_coverage_count_per_trial": {
+          "max": 12.0,
+          "mean": 11.16,
+          "median": 11.0,
+          "min": 10.0
+        },
+        "reference_node_coverage_fraction_per_trial": {
+          "max": 0.75,
+          "mean": 0.6975,
+          "median": 0.6875,
+          "min": 0.625
+        },
+        "reference_redundancy_rate_per_trial": {
+          "max": 0.0625,
+          "mean": 0.02375,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "stage": "requirements-isolated",
+        "stored_nearest_label_mismatch_count": 0,
+        "supported_entity_count": 577,
+        "threshold": 0.87878219,
+        "threshold_maximum_cardinality_count_per_trial": {
+          "max": 12.0,
+          "mean": 11.16,
+          "median": 11.0,
+          "min": 10.0
+        },
+        "trial_count": 50,
+        "unsupported_generated_count_per_trial": {
+          "max": 6.0,
+          "mean": 4.46,
+          "median": 4.5,
+          "min": 3.0
+        }
+      },
+      {
+        "all_coverage_envelopes_passed": true,
+        "arm": "gpt-5.6-sol_xhigh",
+        "compatibility_mode": "constrained",
+        "edge_connected_component_count_per_trial": {
+          "max": 13.0,
+          "mean": 11.02,
+          "median": 11.0,
+          "min": 9.0
+        },
+        "edge_count_per_trial": {
+          "max": 13.0,
+          "mean": 11.12,
+          "median": 11.0,
+          "min": 9.0
+        },
+        "edge_density_per_trial": {
+          "max": 0.203125,
+          "mean": 0.17375,
+          "median": 0.171875,
+          "min": 0.140625
+        },
+        "generated_ambiguity_rate_per_trial": {
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "generated_entity_count": 800,
+        "generated_node_support_fraction_per_trial": {
+          "max": 0.8125,
+          "mean": 0.695,
+          "median": 0.6875,
+          "min": 0.5625
+        },
+        "hungarian_total_undercount": 6,
+        "hungarian_undercount_per_trial": {
+          "max": 1.0,
+          "mean": 0.12,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "hungarian_undercount_trial_count": 6,
+        "maximum_hungarian_trial_undercount": 1,
+        "maximum_similarity_hungarian_count_per_trial": {
+          "max": 13.0,
+          "mean": 10.9,
+          "median": 11.0,
+          "min": 9.0
+        },
+        "nearest_reference_occupancy_count_per_trial": {
+          "max": 13.0,
+          "mean": 11.02,
+          "median": 11.0,
+          "min": 9.0
+        },
+        "omitted_reference_count_per_trial": {
+          "max": 7.0,
+          "mean": 4.98,
+          "median": 5.0,
+          "min": 3.0
+        },
+        "product": "gripper",
+        "reference_node_coverage_count_per_trial": {
+          "max": 13.0,
+          "mean": 11.02,
+          "median": 11.0,
+          "min": 9.0
+        },
+        "reference_node_coverage_fraction_per_trial": {
+          "max": 0.8125,
+          "mean": 0.68875,
+          "median": 0.6875,
+          "min": 0.5625
+        },
+        "reference_redundancy_rate_per_trial": {
+          "max": 0.0625,
+          "mean": 0.00625,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "stage": "requirements-isolated",
+        "stored_nearest_label_mismatch_count": 0,
+        "supported_entity_count": 556,
+        "threshold": 0.87878219,
+        "threshold_maximum_cardinality_count_per_trial": {
+          "max": 13.0,
+          "mean": 11.02,
+          "median": 11.0,
+          "min": 9.0
+        },
+        "trial_count": 50,
+        "unsupported_generated_count_per_trial": {
+          "max": 7.0,
+          "mean": 4.88,
+          "median": 5.0,
+          "min": 3.0
+        }
+      }
+    ],
+    "affected_trial_count": 150,
+    "correction_needed": true,
+    "total_pair_undercount": 164
+  },
+  "interpretation": {
+    "accuracy_limit": "None establishes engineering accuracy or completeness because the references are pilot-generated medoids.",
+    "nearest_occupancy": "Operational coverage induced by the existing nearest-medoid assignment.",
+    "threshold_graph": "Potential reference reach. It is optimistic and can be inflated by generic broad outputs or correlated medoids.",
+    "threshold_maximum_cardinality": "Conservative unique above-threshold coverage."
+  },
+  "no_api_or_embedding_calls": true,
+  "primary_summary": [
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-4o_t0",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 9.0,
+        "mean": 6.8,
+        "median": 7.0,
+        "min": 4.0
+      },
+      "edge_count_per_trial": {
+        "max": 9.0,
+        "mean": 6.82,
+        "median": 7.0,
+        "min": 4.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.140625,
+        "mean": 0.1065625,
+        "median": 0.109375,
+        "min": 0.0625
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 800,
+      "generated_node_support_fraction_per_trial": {
+        "max": 0.5625,
+        "mean": 0.42625,
+        "median": 0.4375,
+        "min": 0.25
+      },
+      "hungarian_total_undercount": 10,
+      "hungarian_undercount_per_trial": {
+        "max": 2.0,
+        "mean": 0.2,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 9,
+      "maximum_hungarian_trial_undercount": 2,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 9.0,
+        "mean": 6.6,
+        "median": 7.0,
+        "min": 4.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 9.0,
+        "mean": 6.8,
+        "median": 7.0,
+        "min": 4.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 12.0,
+        "mean": 9.2,
+        "median": 9.0,
+        "min": 7.0
+      },
+      "product": "juicer",
+      "reference_node_coverage_count_per_trial": {
+        "max": 9.0,
+        "mean": 6.8,
+        "median": 7.0,
+        "min": 4.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 0.5625,
+        "mean": 0.425,
+        "median": 0.4375,
+        "min": 0.25
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.00125,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "requirements-end-to-end",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 341,
+      "threshold": 0.874759345,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 9.0,
+        "mean": 6.8,
+        "median": 7.0,
+        "min": 4.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 12.0,
+        "mean": 9.18,
+        "median": 9.0,
+        "min": 7.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.5_xhigh",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 13.0,
+        "mean": 9.12,
+        "median": 9.0,
+        "min": 5.0
+      },
+      "edge_count_per_trial": {
+        "max": 13.0,
+        "mean": 9.12,
+        "median": 9.0,
+        "min": 5.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.203125,
+        "mean": 0.1425,
+        "median": 0.140625,
+        "min": 0.078125
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 800,
+      "generated_node_support_fraction_per_trial": {
+        "max": 0.8125,
+        "mean": 0.57,
+        "median": 0.5625,
+        "min": 0.3125
+      },
+      "hungarian_total_undercount": 15,
+      "hungarian_undercount_per_trial": {
+        "max": 2.0,
+        "mean": 0.3,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 12,
+      "maximum_hungarian_trial_undercount": 2,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 13.0,
+        "mean": 8.82,
+        "median": 9.0,
+        "min": 5.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 13.0,
+        "mean": 9.12,
+        "median": 9.0,
+        "min": 5.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 11.0,
+        "mean": 6.88,
+        "median": 7.0,
+        "min": 3.0
+      },
+      "product": "juicer",
+      "reference_node_coverage_count_per_trial": {
+        "max": 13.0,
+        "mean": 9.12,
+        "median": 9.0,
+        "min": 5.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 0.8125,
+        "mean": 0.57,
+        "median": 0.5625,
+        "min": 0.3125
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "requirements-end-to-end",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 456,
+      "threshold": 0.874759345,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 13.0,
+        "mean": 9.12,
+        "median": 9.0,
+        "min": 5.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 11.0,
+        "mean": 6.88,
+        "median": 7.0,
+        "min": 3.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.6-sol_xhigh",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 10.0,
+        "mean": 7.06,
+        "median": 7.0,
+        "min": 3.0
+      },
+      "edge_count_per_trial": {
+        "max": 10.0,
+        "mean": 7.16,
+        "median": 7.0,
+        "min": 3.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.15625,
+        "mean": 0.111875,
+        "median": 0.109375,
+        "min": 0.046875
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.0025,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 800,
+      "generated_node_support_fraction_per_trial": {
+        "max": 0.625,
+        "mean": 0.445,
+        "median": 0.4375,
+        "min": 0.1875
+      },
+      "hungarian_total_undercount": 15,
+      "hungarian_undercount_per_trial": {
+        "max": 2.0,
+        "mean": 0.3,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 14,
+      "maximum_hungarian_trial_undercount": 2,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 10.0,
+        "mean": 6.76,
+        "median": 7.0,
+        "min": 3.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 10.0,
+        "mean": 7.06,
+        "median": 7.0,
+        "min": 3.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 13.0,
+        "mean": 8.9,
+        "median": 9.0,
+        "min": 6.0
+      },
+      "product": "juicer",
+      "reference_node_coverage_count_per_trial": {
+        "max": 10.0,
+        "mean": 7.1,
+        "median": 7.0,
+        "min": 3.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 0.625,
+        "mean": 0.44375,
+        "median": 0.4375,
+        "min": 0.1875
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.00375,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "requirements-end-to-end",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 356,
+      "threshold": 0.874759345,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 10.0,
+        "mean": 7.06,
+        "median": 7.0,
+        "min": 3.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 13.0,
+        "mean": 8.88,
+        "median": 9.0,
+        "min": 6.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "singlecall",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 9.0,
+        "mean": 3.3,
+        "median": 3.0,
+        "min": 0.0
+      },
+      "edge_count_per_trial": {
+        "max": 9.0,
+        "mean": 3.4,
+        "median": 3.0,
+        "min": 0.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.140625,
+        "mean": 0.053125,
+        "median": 0.046875,
+        "min": 0.0
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.00625,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 800,
+      "generated_node_support_fraction_per_trial": {
+        "max": 0.5625,
+        "mean": 0.20625,
+        "median": 0.1875,
+        "min": 0.0
+      },
+      "hungarian_total_undercount": 11,
+      "hungarian_undercount_per_trial": {
+        "max": 2.0,
+        "mean": 0.22,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 10,
+      "maximum_hungarian_trial_undercount": 2,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 8.0,
+        "mean": 3.08,
+        "median": 3.0,
+        "min": 0.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 9.0,
+        "mean": 3.3,
+        "median": 3.0,
+        "min": 0.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 16.0,
+        "mean": 12.6,
+        "median": 13.0,
+        "min": 7.0
+      },
+      "product": "juicer",
+      "reference_node_coverage_count_per_trial": {
+        "max": 9.0,
+        "mean": 3.4,
+        "median": 3.0,
+        "min": 0.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 0.5625,
+        "mean": 0.2125,
+        "median": 0.1875,
+        "min": 0.0
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "requirements-end-to-end",
+      "stored_nearest_label_mismatch_count": 1,
+      "supported_entity_count": 165,
+      "threshold": 0.874759345,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 9.0,
+        "mean": 3.3,
+        "median": 3.0,
+        "min": 0.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 16.0,
+        "mean": 12.7,
+        "median": 13.0,
+        "min": 7.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-4o_t0",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 13.0,
+        "mean": 10.7,
+        "median": 11.0,
+        "min": 8.0
+      },
+      "edge_count_per_trial": {
+        "max": 13.0,
+        "mean": 10.78,
+        "median": 11.0,
+        "min": 8.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.203125,
+        "mean": 0.1684375,
+        "median": 0.171875,
+        "min": 0.125
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.00125,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 800,
+      "generated_node_support_fraction_per_trial": {
+        "max": 0.8125,
+        "mean": 0.6725,
+        "median": 0.6875,
+        "min": 0.5
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 13.0,
+        "mean": 10.7,
+        "median": 11.0,
+        "min": 8.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 13.0,
+        "mean": 10.7,
+        "median": 11.0,
+        "min": 8.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 8.0,
+        "mean": 5.28,
+        "median": 5.0,
+        "min": 3.0
+      },
+      "product": "juicer",
+      "reference_node_coverage_count_per_trial": {
+        "max": 13.0,
+        "mean": 10.72,
+        "median": 11.0,
+        "min": 8.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 0.8125,
+        "mean": 0.67,
+        "median": 0.6875,
+        "min": 0.5
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.00375,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "requirements-isolated",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 538,
+      "threshold": 0.874759345,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 13.0,
+        "mean": 10.7,
+        "median": 11.0,
+        "min": 8.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 8.0,
+        "mean": 5.24,
+        "median": 5.0,
+        "min": 3.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.5_xhigh",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.08,
+        "median": 11.0,
+        "min": 10.0
+      },
+      "edge_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.12,
+        "median": 11.0,
+        "min": 10.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.203125,
+        "mean": 0.17375,
+        "median": 0.171875,
+        "min": 0.15625
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 800,
+      "generated_node_support_fraction_per_trial": {
+        "max": 0.8125,
+        "mean": 0.695,
+        "median": 0.6875,
+        "min": 0.625
+      },
+      "hungarian_total_undercount": 24,
+      "hungarian_undercount_per_trial": {
+        "max": 1.0,
+        "mean": 0.48,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 24,
+      "maximum_hungarian_trial_undercount": 1,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 13.0,
+        "mean": 10.6,
+        "median": 11.0,
+        "min": 9.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.08,
+        "median": 11.0,
+        "min": 10.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 6.0,
+        "mean": 4.92,
+        "median": 5.0,
+        "min": 3.0
+      },
+      "product": "juicer",
+      "reference_node_coverage_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.08,
+        "median": 11.0,
+        "min": 10.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 0.8125,
+        "mean": 0.6925,
+        "median": 0.6875,
+        "min": 0.625
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.0025,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "requirements-isolated",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 556,
+      "threshold": 0.874759345,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.08,
+        "median": 11.0,
+        "min": 10.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 6.0,
+        "mean": 4.88,
+        "median": 5.0,
+        "min": 3.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.6-sol_xhigh",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.38,
+        "median": 11.0,
+        "min": 9.0
+      },
+      "edge_count_per_trial": {
+        "max": 14.0,
+        "mean": 11.88,
+        "median": 12.0,
+        "min": 10.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.21875,
+        "mean": 0.185625,
+        "median": 0.1875,
+        "min": 0.15625
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.00125,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 800,
+      "generated_node_support_fraction_per_trial": {
+        "max": 0.875,
+        "mean": 0.74125,
+        "median": 0.75,
+        "min": 0.625
+      },
+      "hungarian_total_undercount": 25,
+      "hungarian_undercount_per_trial": {
+        "max": 2.0,
+        "mean": 0.5,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 22,
+      "maximum_hungarian_trial_undercount": 2,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 13.0,
+        "mean": 10.9,
+        "median": 11.0,
+        "min": 8.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.4,
+        "median": 11.0,
+        "min": 9.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 7.0,
+        "mean": 4.6,
+        "median": 5.0,
+        "min": 3.0
+      },
+      "product": "juicer",
+      "reference_node_coverage_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.4,
+        "median": 11.0,
+        "min": 9.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 0.8125,
+        "mean": 0.7125,
+        "median": 0.6875,
+        "min": 0.5625
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.125,
+        "mean": 0.02875,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "requirements-isolated",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 593,
+      "threshold": 0.874759345,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.4,
+        "median": 11.0,
+        "min": 9.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 6.0,
+        "mean": 4.14,
+        "median": 4.0,
+        "min": 2.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-4o_t0",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 4.0,
+        "mean": 1.66,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "edge_count_per_trial": {
+        "max": 4.0,
+        "mean": 1.66,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "edge_density_per_trial": {
+        "max": 1.0,
+        "mean": 0.415,
+        "median": 0.5,
+        "min": 0.0
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 200,
+      "generated_node_support_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.415,
+        "median": 0.5,
+        "min": 0.0
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 4.0,
+        "mean": 1.66,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 4.0,
+        "mean": 1.66,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.34,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "product": "juicer",
+      "reference_node_coverage_count_per_trial": {
+        "max": 4.0,
+        "mean": 1.66,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.415,
+        "median": 0.5,
+        "min": 0.0
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "scenario",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 83,
+      "threshold": 0.877206135,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 4.0,
+        "mean": 1.66,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.34,
+        "median": 2.0,
+        "min": 0.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-4o_t0",
+      "compatibility_mode": "unconstrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 4.0,
+        "mean": 1.66,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "edge_count_per_trial": {
+        "max": 4.0,
+        "mean": 1.66,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.25,
+        "mean": 0.10375,
+        "median": 0.125,
+        "min": 0.0
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 200,
+      "generated_node_support_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.415,
+        "median": 0.5,
+        "min": 0.0
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 4.0,
+        "mean": 1.66,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 4.0,
+        "mean": 1.66,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.34,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "product": "juicer",
+      "reference_node_coverage_count_per_trial": {
+        "max": 4.0,
+        "mean": 1.66,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.415,
+        "median": 0.5,
+        "min": 0.0
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "scenario",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 83,
+      "threshold": 0.877206135,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 4.0,
+        "mean": 1.66,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.34,
+        "median": 2.0,
+        "min": 0.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.5_xhigh",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.92,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "edge_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.92,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "edge_density_per_trial": {
+        "max": 1.0,
+        "mean": 0.98,
+        "median": 1.0,
+        "min": 0.75
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 200,
+      "generated_node_support_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.98,
+        "median": 1.0,
+        "min": 0.75
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.92,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.92,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 1.0,
+        "mean": 0.08,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "product": "juicer",
+      "reference_node_coverage_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.92,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.98,
+        "median": 1.0,
+        "min": 0.75
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "scenario",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 196,
+      "threshold": 0.877206135,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.92,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 1.0,
+        "mean": 0.08,
+        "median": 0.0,
+        "min": 0.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.5_xhigh",
+      "compatibility_mode": "unconstrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.92,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "edge_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.92,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.25,
+        "mean": 0.245,
+        "median": 0.25,
+        "min": 0.1875
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 200,
+      "generated_node_support_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.98,
+        "median": 1.0,
+        "min": 0.75
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.92,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.92,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 1.0,
+        "mean": 0.08,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "product": "juicer",
+      "reference_node_coverage_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.92,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.98,
+        "median": 1.0,
+        "min": 0.75
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "scenario",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 196,
+      "threshold": 0.877206135,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.92,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 1.0,
+        "mean": 0.08,
+        "median": 0.0,
+        "min": 0.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.6-sol_xhigh",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.96,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "edge_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.96,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "edge_density_per_trial": {
+        "max": 1.0,
+        "mean": 0.99,
+        "median": 1.0,
+        "min": 0.75
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 200,
+      "generated_node_support_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.99,
+        "median": 1.0,
+        "min": 0.75
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.96,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.96,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 1.0,
+        "mean": 0.04,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "product": "juicer",
+      "reference_node_coverage_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.96,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.99,
+        "median": 1.0,
+        "min": 0.75
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "scenario",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 198,
+      "threshold": 0.877206135,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.96,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 1.0,
+        "mean": 0.04,
+        "median": 0.0,
+        "min": 0.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.6-sol_xhigh",
+      "compatibility_mode": "unconstrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.96,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "edge_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.96,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.25,
+        "mean": 0.2475,
+        "median": 0.25,
+        "min": 0.1875
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 200,
+      "generated_node_support_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.99,
+        "median": 1.0,
+        "min": 0.75
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.96,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.96,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 1.0,
+        "mean": 0.04,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "product": "juicer",
+      "reference_node_coverage_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.96,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.99,
+        "median": 1.0,
+        "min": 0.75
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "scenario",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 198,
+      "threshold": 0.877206135,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.96,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 1.0,
+        "mean": 0.04,
+        "median": 0.0,
+        "min": 0.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-4o_t0",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 5.0,
+        "mean": 1.42,
+        "median": 1.0,
+        "min": 0.0
+      },
+      "edge_count_per_trial": {
+        "max": 5.0,
+        "mean": 1.42,
+        "median": 1.0,
+        "min": 0.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.078125,
+        "mean": 0.0221875,
+        "median": 0.015625,
+        "min": 0.0
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 800,
+      "generated_node_support_fraction_per_trial": {
+        "max": 0.3125,
+        "mean": 0.08875,
+        "median": 0.0625,
+        "min": 0.0
+      },
+      "hungarian_total_undercount": 5,
+      "hungarian_undercount_per_trial": {
+        "max": 1.0,
+        "mean": 0.1,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 5,
+      "maximum_hungarian_trial_undercount": 1,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 5.0,
+        "mean": 1.32,
+        "median": 1.0,
+        "min": 0.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 5.0,
+        "mean": 1.42,
+        "median": 1.0,
+        "min": 0.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 16.0,
+        "mean": 14.58,
+        "median": 15.0,
+        "min": 11.0
+      },
+      "product": "gripper",
+      "reference_node_coverage_count_per_trial": {
+        "max": 5.0,
+        "mean": 1.42,
+        "median": 1.0,
+        "min": 0.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 0.3125,
+        "mean": 0.08875,
+        "median": 0.0625,
+        "min": 0.0
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "requirements-end-to-end",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 71,
+      "threshold": 0.87878219,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 5.0,
+        "mean": 1.42,
+        "median": 1.0,
+        "min": 0.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 16.0,
+        "mean": 14.58,
+        "median": 15.0,
+        "min": 11.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.5_xhigh",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 11.0,
+        "mean": 7.84,
+        "median": 8.0,
+        "min": 5.0
+      },
+      "edge_count_per_trial": {
+        "max": 11.0,
+        "mean": 7.98,
+        "median": 8.0,
+        "min": 5.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.171875,
+        "mean": 0.1246875,
+        "median": 0.125,
+        "min": 0.078125
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.00375,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 800,
+      "generated_node_support_fraction_per_trial": {
+        "max": 0.6875,
+        "mean": 0.495,
+        "median": 0.5,
+        "min": 0.3125
+      },
+      "hungarian_total_undercount": 23,
+      "hungarian_undercount_per_trial": {
+        "max": 2.0,
+        "mean": 0.46,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 19,
+      "maximum_hungarian_trial_undercount": 2,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 10.0,
+        "mean": 7.38,
+        "median": 7.0,
+        "min": 5.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 11.0,
+        "mean": 7.84,
+        "median": 8.0,
+        "min": 5.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 11.0,
+        "mean": 8.1,
+        "median": 8.0,
+        "min": 5.0
+      },
+      "product": "gripper",
+      "reference_node_coverage_count_per_trial": {
+        "max": 11.0,
+        "mean": 7.9,
+        "median": 8.0,
+        "min": 5.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 0.6875,
+        "mean": 0.49375,
+        "median": 0.5,
+        "min": 0.3125
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.005,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "requirements-end-to-end",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 396,
+      "threshold": 0.87878219,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 11.0,
+        "mean": 7.84,
+        "median": 8.0,
+        "min": 5.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 11.0,
+        "mean": 8.08,
+        "median": 8.0,
+        "min": 5.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.6-sol_xhigh",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 10.0,
+        "mean": 7.62,
+        "median": 8.0,
+        "min": 4.0
+      },
+      "edge_count_per_trial": {
+        "max": 10.0,
+        "mean": 7.84,
+        "median": 8.0,
+        "min": 4.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.15625,
+        "mean": 0.1225,
+        "median": 0.125,
+        "min": 0.0625
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.00625,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 800,
+      "generated_node_support_fraction_per_trial": {
+        "max": 0.625,
+        "mean": 0.48375,
+        "median": 0.5,
+        "min": 0.25
+      },
+      "hungarian_total_undercount": 15,
+      "hungarian_undercount_per_trial": {
+        "max": 2.0,
+        "mean": 0.3,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 14,
+      "maximum_hungarian_trial_undercount": 2,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 10.0,
+        "mean": 7.32,
+        "median": 7.0,
+        "min": 4.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 10.0,
+        "mean": 7.62,
+        "median": 8.0,
+        "min": 4.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 12.0,
+        "mean": 8.28,
+        "median": 8.0,
+        "min": 6.0
+      },
+      "product": "gripper",
+      "reference_node_coverage_count_per_trial": {
+        "max": 10.0,
+        "mean": 7.72,
+        "median": 8.0,
+        "min": 4.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 0.625,
+        "mean": 0.4825,
+        "median": 0.5,
+        "min": 0.25
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.0075,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "requirements-end-to-end",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 387,
+      "threshold": 0.87878219,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 10.0,
+        "mean": 7.62,
+        "median": 8.0,
+        "min": 4.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 12.0,
+        "mean": 8.26,
+        "median": 8.0,
+        "min": 6.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-4o_t0",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 11.0,
+        "mean": 8.94,
+        "median": 9.0,
+        "min": 7.0
+      },
+      "edge_count_per_trial": {
+        "max": 13.0,
+        "mean": 9.42,
+        "median": 9.0,
+        "min": 7.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.203125,
+        "mean": 0.1471875,
+        "median": 0.140625,
+        "min": 0.109375
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.00625,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 800,
+      "generated_node_support_fraction_per_trial": {
+        "max": 0.75,
+        "mean": 0.5825,
+        "median": 0.5625,
+        "min": 0.4375
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 11.0,
+        "mean": 9.04,
+        "median": 9.0,
+        "min": 7.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 11.0,
+        "mean": 8.96,
+        "median": 9.0,
+        "min": 7.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 9.0,
+        "mean": 6.96,
+        "median": 7.0,
+        "min": 5.0
+      },
+      "product": "gripper",
+      "reference_node_coverage_count_per_trial": {
+        "max": 11.0,
+        "mean": 9.04,
+        "median": 9.0,
+        "min": 7.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 0.6875,
+        "mean": 0.565,
+        "median": 0.5625,
+        "min": 0.4375
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.02125,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "requirements-isolated",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 466,
+      "threshold": 0.87878219,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 11.0,
+        "mean": 9.04,
+        "median": 9.0,
+        "min": 7.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 9.0,
+        "mean": 6.68,
+        "median": 7.0,
+        "min": 4.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.5_xhigh",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 12.0,
+        "mean": 11.16,
+        "median": 11.0,
+        "min": 10.0
+      },
+      "edge_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.54,
+        "median": 11.5,
+        "min": 10.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.203125,
+        "mean": 0.1803125,
+        "median": 0.1796875,
+        "min": 0.15625
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 800,
+      "generated_node_support_fraction_per_trial": {
+        "max": 0.8125,
+        "mean": 0.72125,
+        "median": 0.71875,
+        "min": 0.625
+      },
+      "hungarian_total_undercount": 15,
+      "hungarian_undercount_per_trial": {
+        "max": 1.0,
+        "mean": 0.3,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 15,
+      "maximum_hungarian_trial_undercount": 1,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 12.0,
+        "mean": 10.86,
+        "median": 11.0,
+        "min": 10.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 12.0,
+        "mean": 11.16,
+        "median": 11.0,
+        "min": 10.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 6.0,
+        "mean": 4.84,
+        "median": 5.0,
+        "min": 4.0
+      },
+      "product": "gripper",
+      "reference_node_coverage_count_per_trial": {
+        "max": 12.0,
+        "mean": 11.16,
+        "median": 11.0,
+        "min": 10.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 0.75,
+        "mean": 0.6975,
+        "median": 0.6875,
+        "min": 0.625
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.02375,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "requirements-isolated",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 577,
+      "threshold": 0.87878219,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 12.0,
+        "mean": 11.16,
+        "median": 11.0,
+        "min": 10.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 6.0,
+        "mean": 4.46,
+        "median": 4.5,
+        "min": 3.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.6-sol_xhigh",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.02,
+        "median": 11.0,
+        "min": 9.0
+      },
+      "edge_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.12,
+        "median": 11.0,
+        "min": 9.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.203125,
+        "mean": 0.17375,
+        "median": 0.171875,
+        "min": 0.140625
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 800,
+      "generated_node_support_fraction_per_trial": {
+        "max": 0.8125,
+        "mean": 0.695,
+        "median": 0.6875,
+        "min": 0.5625
+      },
+      "hungarian_total_undercount": 6,
+      "hungarian_undercount_per_trial": {
+        "max": 1.0,
+        "mean": 0.12,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 6,
+      "maximum_hungarian_trial_undercount": 1,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 13.0,
+        "mean": 10.9,
+        "median": 11.0,
+        "min": 9.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.02,
+        "median": 11.0,
+        "min": 9.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 7.0,
+        "mean": 4.98,
+        "median": 5.0,
+        "min": 3.0
+      },
+      "product": "gripper",
+      "reference_node_coverage_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.02,
+        "median": 11.0,
+        "min": 9.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 0.8125,
+        "mean": 0.68875,
+        "median": 0.6875,
+        "min": 0.5625
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.00625,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "requirements-isolated",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 556,
+      "threshold": 0.87878219,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.02,
+        "median": 11.0,
+        "min": 9.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 7.0,
+        "mean": 4.88,
+        "median": 5.0,
+        "min": 3.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-4o_t0",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.66,
+        "median": 3.0,
+        "min": 1.0
+      },
+      "edge_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.66,
+        "median": 3.0,
+        "min": 1.0
+      },
+      "edge_density_per_trial": {
+        "max": 1.0,
+        "mean": 0.665,
+        "median": 0.75,
+        "min": 0.25
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 200,
+      "generated_node_support_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.665,
+        "median": 0.75,
+        "min": 0.25
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.66,
+        "median": 3.0,
+        "min": 1.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.66,
+        "median": 3.0,
+        "min": 1.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 3.0,
+        "mean": 1.34,
+        "median": 1.0,
+        "min": 0.0
+      },
+      "product": "gripper",
+      "reference_node_coverage_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.66,
+        "median": 3.0,
+        "min": 1.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.665,
+        "median": 0.75,
+        "min": 0.25
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "scenario",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 133,
+      "threshold": 0.85015178,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.66,
+        "median": 3.0,
+        "min": 1.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 3.0,
+        "mean": 1.34,
+        "median": 1.0,
+        "min": 0.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-4o_t0",
+      "compatibility_mode": "unconstrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.66,
+        "median": 3.0,
+        "min": 1.0
+      },
+      "edge_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.66,
+        "median": 3.0,
+        "min": 1.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.25,
+        "mean": 0.16625,
+        "median": 0.1875,
+        "min": 0.0625
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 200,
+      "generated_node_support_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.665,
+        "median": 0.75,
+        "min": 0.25
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.66,
+        "median": 3.0,
+        "min": 1.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.66,
+        "median": 3.0,
+        "min": 1.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 3.0,
+        "mean": 1.34,
+        "median": 1.0,
+        "min": 0.0
+      },
+      "product": "gripper",
+      "reference_node_coverage_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.66,
+        "median": 3.0,
+        "min": 1.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.665,
+        "median": 0.75,
+        "min": 0.25
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "scenario",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 133,
+      "threshold": 0.85015178,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.66,
+        "median": 3.0,
+        "min": 1.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 3.0,
+        "mean": 1.34,
+        "median": 1.0,
+        "min": 0.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.5_xhigh",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.5,
+        "median": 4.0,
+        "min": 2.0
+      },
+      "edge_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.5,
+        "median": 4.0,
+        "min": 2.0
+      },
+      "edge_density_per_trial": {
+        "max": 1.0,
+        "mean": 0.875,
+        "median": 1.0,
+        "min": 0.5
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 200,
+      "generated_node_support_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.875,
+        "median": 1.0,
+        "min": 0.5
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.5,
+        "median": 4.0,
+        "min": 2.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.5,
+        "median": 4.0,
+        "min": 2.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 2.0,
+        "mean": 0.5,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "product": "gripper",
+      "reference_node_coverage_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.5,
+        "median": 4.0,
+        "min": 2.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.875,
+        "median": 1.0,
+        "min": 0.5
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "scenario",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 175,
+      "threshold": 0.85015178,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.5,
+        "median": 4.0,
+        "min": 2.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 2.0,
+        "mean": 0.5,
+        "median": 0.0,
+        "min": 0.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.5_xhigh",
+      "compatibility_mode": "unconstrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.5,
+        "median": 4.0,
+        "min": 2.0
+      },
+      "edge_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.5,
+        "median": 4.0,
+        "min": 2.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.25,
+        "mean": 0.21875,
+        "median": 0.25,
+        "min": 0.125
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 200,
+      "generated_node_support_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.875,
+        "median": 1.0,
+        "min": 0.5
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.5,
+        "median": 4.0,
+        "min": 2.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.5,
+        "median": 4.0,
+        "min": 2.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 2.0,
+        "mean": 0.5,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "product": "gripper",
+      "reference_node_coverage_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.5,
+        "median": 4.0,
+        "min": 2.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.875,
+        "median": 1.0,
+        "min": 0.5
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "scenario",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 175,
+      "threshold": 0.85015178,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.5,
+        "median": 4.0,
+        "min": 2.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 2.0,
+        "mean": 0.5,
+        "median": 0.0,
+        "min": 0.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.6-sol_xhigh",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.98,
+        "median": 3.0,
+        "min": 2.0
+      },
+      "edge_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.98,
+        "median": 3.0,
+        "min": 2.0
+      },
+      "edge_density_per_trial": {
+        "max": 1.0,
+        "mean": 0.745,
+        "median": 0.75,
+        "min": 0.5
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 200,
+      "generated_node_support_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.745,
+        "median": 0.75,
+        "min": 0.5
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.98,
+        "median": 3.0,
+        "min": 2.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.98,
+        "median": 3.0,
+        "min": 2.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 2.0,
+        "mean": 1.02,
+        "median": 1.0,
+        "min": 0.0
+      },
+      "product": "gripper",
+      "reference_node_coverage_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.98,
+        "median": 3.0,
+        "min": 2.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.745,
+        "median": 0.75,
+        "min": 0.5
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "scenario",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 149,
+      "threshold": 0.85015178,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.98,
+        "median": 3.0,
+        "min": 2.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 2.0,
+        "mean": 1.02,
+        "median": 1.0,
+        "min": 0.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.6-sol_xhigh",
+      "compatibility_mode": "unconstrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.98,
+        "median": 3.0,
+        "min": 2.0
+      },
+      "edge_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.98,
+        "median": 3.0,
+        "min": 2.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.25,
+        "mean": 0.18625,
+        "median": 0.1875,
+        "min": 0.125
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 200,
+      "generated_node_support_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.745,
+        "median": 0.75,
+        "min": 0.5
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.98,
+        "median": 3.0,
+        "min": 2.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.98,
+        "median": 3.0,
+        "min": 2.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 2.0,
+        "mean": 1.02,
+        "median": 1.0,
+        "min": 0.0
+      },
+      "product": "gripper",
+      "reference_node_coverage_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.98,
+        "median": 3.0,
+        "min": 2.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.745,
+        "median": 0.75,
+        "min": 0.5
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "scenario",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 149,
+      "threshold": 0.85015178,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.98,
+        "median": 3.0,
+        "min": 2.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 2.0,
+        "mean": 1.02,
+        "median": 1.0,
+        "min": 0.0
+      }
+    }
+  ],
+  "product_specific_primary_thresholds": {
+    "gripper": {
+      "requirement": 0.87878219,
+      "scenario": 0.85015178
+    },
+    "juicer": {
+      "requirement": 0.874759345,
+      "scenario": 0.877206135
+    }
+  },
+  "ranking_stability": [
+    {
+      "all_sensitivity_rankings": [
+        {
+          "ranking_high_to_low": [
+            "gpt-5.5_xhigh",
+            "gpt-5.6-sol_xhigh",
+            "gpt-4o_t0"
+          ],
+          "threshold": 0.85878219
+        }
+      ],
+      "compatibility_mode": "constrained",
+      "exact_ranking_stable": true,
+      "primary_ranking": [
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh",
+        "gpt-4o_t0"
+      ],
+      "product": "gripper",
+      "stage": "requirements-end-to-end"
+    },
+    {
+      "all_sensitivity_rankings": [
+        {
+          "ranking_high_to_low": [
+            "gpt-5.5_xhigh",
+            "gpt-5.6-sol_xhigh",
+            "gpt-4o_t0"
+          ],
+          "threshold": 0.85878219
+        }
+      ],
+      "compatibility_mode": "constrained",
+      "exact_ranking_stable": true,
+      "primary_ranking": [
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh",
+        "gpt-4o_t0"
+      ],
+      "product": "gripper",
+      "stage": "requirements-isolated"
+    },
+    {
+      "all_sensitivity_rankings": [
+        {
+          "ranking_high_to_low": [
+            "gpt-5.5_xhigh",
+            "gpt-5.6-sol_xhigh",
+            "gpt-4o_t0"
+          ],
+          "threshold": 0.83015178
+        }
+      ],
+      "compatibility_mode": "constrained",
+      "exact_ranking_stable": true,
+      "primary_ranking": [
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh",
+        "gpt-4o_t0"
+      ],
+      "product": "gripper",
+      "stage": "scenario"
+    },
+    {
+      "all_sensitivity_rankings": [
+        {
+          "ranking_high_to_low": [
+            "gpt-5.5_xhigh",
+            "gpt-5.6-sol_xhigh",
+            "gpt-4o_t0"
+          ],
+          "threshold": 0.83015178
+        }
+      ],
+      "compatibility_mode": "unconstrained",
+      "exact_ranking_stable": true,
+      "primary_ranking": [
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh",
+        "gpt-4o_t0"
+      ],
+      "product": "gripper",
+      "stage": "scenario"
+    },
+    {
+      "all_sensitivity_rankings": [
+        {
+          "ranking_high_to_low": [
+            "gpt-5.5_xhigh",
+            "gpt-5.6-sol_xhigh",
+            "gpt-4o_t0",
+            "singlecall"
+          ],
+          "threshold": 0.854759345
+        }
+      ],
+      "compatibility_mode": "constrained",
+      "exact_ranking_stable": true,
+      "primary_ranking": [
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh",
+        "gpt-4o_t0",
+        "singlecall"
+      ],
+      "product": "juicer",
+      "stage": "requirements-end-to-end"
+    },
+    {
+      "all_sensitivity_rankings": [
+        {
+          "ranking_high_to_low": [
+            "gpt-5.6-sol_xhigh",
+            "gpt-5.5_xhigh",
+            "gpt-4o_t0"
+          ],
+          "threshold": 0.854759345
+        }
+      ],
+      "compatibility_mode": "constrained",
+      "exact_ranking_stable": true,
+      "primary_ranking": [
+        "gpt-5.6-sol_xhigh",
+        "gpt-5.5_xhigh",
+        "gpt-4o_t0"
+      ],
+      "product": "juicer",
+      "stage": "requirements-isolated"
+    },
+    {
+      "all_sensitivity_rankings": [
+        {
+          "ranking_high_to_low": [
+            "gpt-5.6-sol_xhigh",
+            "gpt-5.5_xhigh",
+            "gpt-4o_t0"
+          ],
+          "threshold": 0.857206135
+        }
+      ],
+      "compatibility_mode": "constrained",
+      "exact_ranking_stable": true,
+      "primary_ranking": [
+        "gpt-5.6-sol_xhigh",
+        "gpt-5.5_xhigh",
+        "gpt-4o_t0"
+      ],
+      "product": "juicer",
+      "stage": "scenario"
+    },
+    {
+      "all_sensitivity_rankings": [
+        {
+          "ranking_high_to_low": [
+            "gpt-5.6-sol_xhigh",
+            "gpt-5.5_xhigh",
+            "gpt-4o_t0"
+          ],
+          "threshold": 0.857206135
+        }
+      ],
+      "compatibility_mode": "unconstrained",
+      "exact_ranking_stable": true,
+      "primary_ranking": [
+        "gpt-5.6-sol_xhigh",
+        "gpt-5.5_xhigh",
+        "gpt-4o_t0"
+      ],
+      "product": "juicer",
+      "stage": "scenario"
+    }
+  ],
+  "sensitivity_rankings": [
+    {
+      "compatibility_mode": "constrained",
+      "metric": "reference_node_coverage_count",
+      "product": "gripper",
+      "ranking_high_to_low": [
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh",
+        "gpt-4o_t0"
+      ],
+      "stage": "requirements-end-to-end",
+      "threshold": 0.85878219,
+      "values": {
+        "gpt-4o_t0": 1.356,
+        "gpt-5.5_xhigh": 7.804,
+        "gpt-5.6-sol_xhigh": 7.44
+      }
+    },
+    {
+      "compatibility_mode": "constrained",
+      "metric": "reference_node_coverage_count",
+      "product": "gripper",
+      "ranking_high_to_low": [
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh",
+        "gpt-4o_t0"
+      ],
+      "stage": "requirements-isolated",
+      "threshold": 0.85878219,
+      "values": {
+        "gpt-4o_t0": 8.812,
+        "gpt-5.5_xhigh": 10.968,
+        "gpt-5.6-sol_xhigh": 10.828
+      }
+    },
+    {
+      "compatibility_mode": "constrained",
+      "metric": "reference_node_coverage_count",
+      "product": "gripper",
+      "ranking_high_to_low": [
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh",
+        "gpt-4o_t0"
+      ],
+      "stage": "scenario",
+      "threshold": 0.83015178,
+      "values": {
+        "gpt-4o_t0": 2.492,
+        "gpt-5.5_xhigh": 3.516,
+        "gpt-5.6-sol_xhigh": 2.92
+      }
+    },
+    {
+      "compatibility_mode": "unconstrained",
+      "metric": "reference_node_coverage_count",
+      "product": "gripper",
+      "ranking_high_to_low": [
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh",
+        "gpt-4o_t0"
+      ],
+      "stage": "scenario",
+      "threshold": 0.83015178,
+      "values": {
+        "gpt-4o_t0": 2.492,
+        "gpt-5.5_xhigh": 3.516,
+        "gpt-5.6-sol_xhigh": 2.928
+      }
+    },
+    {
+      "compatibility_mode": "constrained",
+      "metric": "reference_node_coverage_count",
+      "product": "juicer",
+      "ranking_high_to_low": [
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh",
+        "gpt-4o_t0",
+        "singlecall"
+      ],
+      "stage": "requirements-end-to-end",
+      "threshold": 0.854759345,
+      "values": {
+        "gpt-4o_t0": 6.672,
+        "gpt-5.5_xhigh": 9.008,
+        "gpt-5.6-sol_xhigh": 6.96,
+        "singlecall": 3.42
+      }
+    },
+    {
+      "compatibility_mode": "constrained",
+      "metric": "reference_node_coverage_count",
+      "product": "juicer",
+      "ranking_high_to_low": [
+        "gpt-5.6-sol_xhigh",
+        "gpt-5.5_xhigh",
+        "gpt-4o_t0"
+      ],
+      "stage": "requirements-isolated",
+      "threshold": 0.854759345,
+      "values": {
+        "gpt-4o_t0": 10.804,
+        "gpt-5.5_xhigh": 10.948,
+        "gpt-5.6-sol_xhigh": 11.26
+      }
+    },
+    {
+      "compatibility_mode": "constrained",
+      "metric": "reference_node_coverage_count",
+      "product": "juicer",
+      "ranking_high_to_low": [
+        "gpt-5.6-sol_xhigh",
+        "gpt-5.5_xhigh",
+        "gpt-4o_t0"
+      ],
+      "stage": "scenario",
+      "threshold": 0.857206135,
+      "values": {
+        "gpt-4o_t0": 1.572,
+        "gpt-5.5_xhigh": 3.908,
+        "gpt-5.6-sol_xhigh": 3.932
+      }
+    },
+    {
+      "compatibility_mode": "unconstrained",
+      "metric": "reference_node_coverage_count",
+      "product": "juicer",
+      "ranking_high_to_low": [
+        "gpt-5.6-sol_xhigh",
+        "gpt-5.5_xhigh",
+        "gpt-4o_t0"
+      ],
+      "stage": "scenario",
+      "threshold": 0.857206135,
+      "values": {
+        "gpt-4o_t0": 1.572,
+        "gpt-5.5_xhigh": 3.908,
+        "gpt-5.6-sol_xhigh": 3.932
+      }
+    }
+  ],
+  "shared_model_primary_summary": [
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-4o_t0",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 9.0,
+        "mean": 6.8,
+        "median": 7.0,
+        "min": 4.0
+      },
+      "edge_count_per_trial": {
+        "max": 9.0,
+        "mean": 6.82,
+        "median": 7.0,
+        "min": 4.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.140625,
+        "mean": 0.1065625,
+        "median": 0.109375,
+        "min": 0.0625
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 800,
+      "generated_node_support_fraction_per_trial": {
+        "max": 0.5625,
+        "mean": 0.42625,
+        "median": 0.4375,
+        "min": 0.25
+      },
+      "hungarian_total_undercount": 10,
+      "hungarian_undercount_per_trial": {
+        "max": 2.0,
+        "mean": 0.2,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 9,
+      "maximum_hungarian_trial_undercount": 2,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 9.0,
+        "mean": 6.6,
+        "median": 7.0,
+        "min": 4.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 9.0,
+        "mean": 6.8,
+        "median": 7.0,
+        "min": 4.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 12.0,
+        "mean": 9.2,
+        "median": 9.0,
+        "min": 7.0
+      },
+      "product": "juicer",
+      "reference_node_coverage_count_per_trial": {
+        "max": 9.0,
+        "mean": 6.8,
+        "median": 7.0,
+        "min": 4.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 0.5625,
+        "mean": 0.425,
+        "median": 0.4375,
+        "min": 0.25
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.00125,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "requirements-end-to-end",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 341,
+      "threshold": 0.874759345,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 9.0,
+        "mean": 6.8,
+        "median": 7.0,
+        "min": 4.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 12.0,
+        "mean": 9.18,
+        "median": 9.0,
+        "min": 7.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.5_xhigh",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 13.0,
+        "mean": 9.12,
+        "median": 9.0,
+        "min": 5.0
+      },
+      "edge_count_per_trial": {
+        "max": 13.0,
+        "mean": 9.12,
+        "median": 9.0,
+        "min": 5.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.203125,
+        "mean": 0.1425,
+        "median": 0.140625,
+        "min": 0.078125
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 800,
+      "generated_node_support_fraction_per_trial": {
+        "max": 0.8125,
+        "mean": 0.57,
+        "median": 0.5625,
+        "min": 0.3125
+      },
+      "hungarian_total_undercount": 15,
+      "hungarian_undercount_per_trial": {
+        "max": 2.0,
+        "mean": 0.3,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 12,
+      "maximum_hungarian_trial_undercount": 2,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 13.0,
+        "mean": 8.82,
+        "median": 9.0,
+        "min": 5.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 13.0,
+        "mean": 9.12,
+        "median": 9.0,
+        "min": 5.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 11.0,
+        "mean": 6.88,
+        "median": 7.0,
+        "min": 3.0
+      },
+      "product": "juicer",
+      "reference_node_coverage_count_per_trial": {
+        "max": 13.0,
+        "mean": 9.12,
+        "median": 9.0,
+        "min": 5.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 0.8125,
+        "mean": 0.57,
+        "median": 0.5625,
+        "min": 0.3125
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "requirements-end-to-end",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 456,
+      "threshold": 0.874759345,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 13.0,
+        "mean": 9.12,
+        "median": 9.0,
+        "min": 5.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 11.0,
+        "mean": 6.88,
+        "median": 7.0,
+        "min": 3.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.6-sol_xhigh",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 10.0,
+        "mean": 7.06,
+        "median": 7.0,
+        "min": 3.0
+      },
+      "edge_count_per_trial": {
+        "max": 10.0,
+        "mean": 7.16,
+        "median": 7.0,
+        "min": 3.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.15625,
+        "mean": 0.111875,
+        "median": 0.109375,
+        "min": 0.046875
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.0025,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 800,
+      "generated_node_support_fraction_per_trial": {
+        "max": 0.625,
+        "mean": 0.445,
+        "median": 0.4375,
+        "min": 0.1875
+      },
+      "hungarian_total_undercount": 15,
+      "hungarian_undercount_per_trial": {
+        "max": 2.0,
+        "mean": 0.3,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 14,
+      "maximum_hungarian_trial_undercount": 2,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 10.0,
+        "mean": 6.76,
+        "median": 7.0,
+        "min": 3.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 10.0,
+        "mean": 7.06,
+        "median": 7.0,
+        "min": 3.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 13.0,
+        "mean": 8.9,
+        "median": 9.0,
+        "min": 6.0
+      },
+      "product": "juicer",
+      "reference_node_coverage_count_per_trial": {
+        "max": 10.0,
+        "mean": 7.1,
+        "median": 7.0,
+        "min": 3.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 0.625,
+        "mean": 0.44375,
+        "median": 0.4375,
+        "min": 0.1875
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.00375,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "requirements-end-to-end",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 356,
+      "threshold": 0.874759345,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 10.0,
+        "mean": 7.06,
+        "median": 7.0,
+        "min": 3.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 13.0,
+        "mean": 8.88,
+        "median": 9.0,
+        "min": 6.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-4o_t0",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 13.0,
+        "mean": 10.7,
+        "median": 11.0,
+        "min": 8.0
+      },
+      "edge_count_per_trial": {
+        "max": 13.0,
+        "mean": 10.78,
+        "median": 11.0,
+        "min": 8.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.203125,
+        "mean": 0.1684375,
+        "median": 0.171875,
+        "min": 0.125
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.00125,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 800,
+      "generated_node_support_fraction_per_trial": {
+        "max": 0.8125,
+        "mean": 0.6725,
+        "median": 0.6875,
+        "min": 0.5
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 13.0,
+        "mean": 10.7,
+        "median": 11.0,
+        "min": 8.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 13.0,
+        "mean": 10.7,
+        "median": 11.0,
+        "min": 8.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 8.0,
+        "mean": 5.28,
+        "median": 5.0,
+        "min": 3.0
+      },
+      "product": "juicer",
+      "reference_node_coverage_count_per_trial": {
+        "max": 13.0,
+        "mean": 10.72,
+        "median": 11.0,
+        "min": 8.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 0.8125,
+        "mean": 0.67,
+        "median": 0.6875,
+        "min": 0.5
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.00375,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "requirements-isolated",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 538,
+      "threshold": 0.874759345,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 13.0,
+        "mean": 10.7,
+        "median": 11.0,
+        "min": 8.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 8.0,
+        "mean": 5.24,
+        "median": 5.0,
+        "min": 3.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.5_xhigh",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.08,
+        "median": 11.0,
+        "min": 10.0
+      },
+      "edge_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.12,
+        "median": 11.0,
+        "min": 10.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.203125,
+        "mean": 0.17375,
+        "median": 0.171875,
+        "min": 0.15625
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 800,
+      "generated_node_support_fraction_per_trial": {
+        "max": 0.8125,
+        "mean": 0.695,
+        "median": 0.6875,
+        "min": 0.625
+      },
+      "hungarian_total_undercount": 24,
+      "hungarian_undercount_per_trial": {
+        "max": 1.0,
+        "mean": 0.48,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 24,
+      "maximum_hungarian_trial_undercount": 1,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 13.0,
+        "mean": 10.6,
+        "median": 11.0,
+        "min": 9.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.08,
+        "median": 11.0,
+        "min": 10.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 6.0,
+        "mean": 4.92,
+        "median": 5.0,
+        "min": 3.0
+      },
+      "product": "juicer",
+      "reference_node_coverage_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.08,
+        "median": 11.0,
+        "min": 10.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 0.8125,
+        "mean": 0.6925,
+        "median": 0.6875,
+        "min": 0.625
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.0025,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "requirements-isolated",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 556,
+      "threshold": 0.874759345,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.08,
+        "median": 11.0,
+        "min": 10.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 6.0,
+        "mean": 4.88,
+        "median": 5.0,
+        "min": 3.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.6-sol_xhigh",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.38,
+        "median": 11.0,
+        "min": 9.0
+      },
+      "edge_count_per_trial": {
+        "max": 14.0,
+        "mean": 11.88,
+        "median": 12.0,
+        "min": 10.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.21875,
+        "mean": 0.185625,
+        "median": 0.1875,
+        "min": 0.15625
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.00125,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 800,
+      "generated_node_support_fraction_per_trial": {
+        "max": 0.875,
+        "mean": 0.74125,
+        "median": 0.75,
+        "min": 0.625
+      },
+      "hungarian_total_undercount": 25,
+      "hungarian_undercount_per_trial": {
+        "max": 2.0,
+        "mean": 0.5,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 22,
+      "maximum_hungarian_trial_undercount": 2,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 13.0,
+        "mean": 10.9,
+        "median": 11.0,
+        "min": 8.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.4,
+        "median": 11.0,
+        "min": 9.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 7.0,
+        "mean": 4.6,
+        "median": 5.0,
+        "min": 3.0
+      },
+      "product": "juicer",
+      "reference_node_coverage_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.4,
+        "median": 11.0,
+        "min": 9.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 0.8125,
+        "mean": 0.7125,
+        "median": 0.6875,
+        "min": 0.5625
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.125,
+        "mean": 0.02875,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "requirements-isolated",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 593,
+      "threshold": 0.874759345,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.4,
+        "median": 11.0,
+        "min": 9.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 6.0,
+        "mean": 4.14,
+        "median": 4.0,
+        "min": 2.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-4o_t0",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 4.0,
+        "mean": 1.66,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "edge_count_per_trial": {
+        "max": 4.0,
+        "mean": 1.66,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "edge_density_per_trial": {
+        "max": 1.0,
+        "mean": 0.415,
+        "median": 0.5,
+        "min": 0.0
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 200,
+      "generated_node_support_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.415,
+        "median": 0.5,
+        "min": 0.0
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 4.0,
+        "mean": 1.66,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 4.0,
+        "mean": 1.66,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.34,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "product": "juicer",
+      "reference_node_coverage_count_per_trial": {
+        "max": 4.0,
+        "mean": 1.66,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.415,
+        "median": 0.5,
+        "min": 0.0
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "scenario",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 83,
+      "threshold": 0.877206135,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 4.0,
+        "mean": 1.66,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.34,
+        "median": 2.0,
+        "min": 0.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-4o_t0",
+      "compatibility_mode": "unconstrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 4.0,
+        "mean": 1.66,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "edge_count_per_trial": {
+        "max": 4.0,
+        "mean": 1.66,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.25,
+        "mean": 0.10375,
+        "median": 0.125,
+        "min": 0.0
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 200,
+      "generated_node_support_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.415,
+        "median": 0.5,
+        "min": 0.0
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 4.0,
+        "mean": 1.66,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 4.0,
+        "mean": 1.66,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.34,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "product": "juicer",
+      "reference_node_coverage_count_per_trial": {
+        "max": 4.0,
+        "mean": 1.66,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.415,
+        "median": 0.5,
+        "min": 0.0
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "scenario",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 83,
+      "threshold": 0.877206135,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 4.0,
+        "mean": 1.66,
+        "median": 2.0,
+        "min": 0.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.34,
+        "median": 2.0,
+        "min": 0.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.5_xhigh",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.92,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "edge_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.92,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "edge_density_per_trial": {
+        "max": 1.0,
+        "mean": 0.98,
+        "median": 1.0,
+        "min": 0.75
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 200,
+      "generated_node_support_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.98,
+        "median": 1.0,
+        "min": 0.75
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.92,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.92,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 1.0,
+        "mean": 0.08,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "product": "juicer",
+      "reference_node_coverage_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.92,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.98,
+        "median": 1.0,
+        "min": 0.75
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "scenario",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 196,
+      "threshold": 0.877206135,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.92,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 1.0,
+        "mean": 0.08,
+        "median": 0.0,
+        "min": 0.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.5_xhigh",
+      "compatibility_mode": "unconstrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.92,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "edge_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.92,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.25,
+        "mean": 0.245,
+        "median": 0.25,
+        "min": 0.1875
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 200,
+      "generated_node_support_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.98,
+        "median": 1.0,
+        "min": 0.75
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.92,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.92,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 1.0,
+        "mean": 0.08,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "product": "juicer",
+      "reference_node_coverage_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.92,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.98,
+        "median": 1.0,
+        "min": 0.75
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "scenario",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 196,
+      "threshold": 0.877206135,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.92,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 1.0,
+        "mean": 0.08,
+        "median": 0.0,
+        "min": 0.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.6-sol_xhigh",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.96,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "edge_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.96,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "edge_density_per_trial": {
+        "max": 1.0,
+        "mean": 0.99,
+        "median": 1.0,
+        "min": 0.75
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 200,
+      "generated_node_support_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.99,
+        "median": 1.0,
+        "min": 0.75
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.96,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.96,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 1.0,
+        "mean": 0.04,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "product": "juicer",
+      "reference_node_coverage_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.96,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.99,
+        "median": 1.0,
+        "min": 0.75
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "scenario",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 198,
+      "threshold": 0.877206135,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.96,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 1.0,
+        "mean": 0.04,
+        "median": 0.0,
+        "min": 0.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.6-sol_xhigh",
+      "compatibility_mode": "unconstrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.96,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "edge_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.96,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.25,
+        "mean": 0.2475,
+        "median": 0.25,
+        "min": 0.1875
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 200,
+      "generated_node_support_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.99,
+        "median": 1.0,
+        "min": 0.75
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.96,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.96,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 1.0,
+        "mean": 0.04,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "product": "juicer",
+      "reference_node_coverage_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.96,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.99,
+        "median": 1.0,
+        "min": 0.75
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "scenario",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 198,
+      "threshold": 0.877206135,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.96,
+        "median": 4.0,
+        "min": 3.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 1.0,
+        "mean": 0.04,
+        "median": 0.0,
+        "min": 0.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-4o_t0",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 5.0,
+        "mean": 1.42,
+        "median": 1.0,
+        "min": 0.0
+      },
+      "edge_count_per_trial": {
+        "max": 5.0,
+        "mean": 1.42,
+        "median": 1.0,
+        "min": 0.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.078125,
+        "mean": 0.0221875,
+        "median": 0.015625,
+        "min": 0.0
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 800,
+      "generated_node_support_fraction_per_trial": {
+        "max": 0.3125,
+        "mean": 0.08875,
+        "median": 0.0625,
+        "min": 0.0
+      },
+      "hungarian_total_undercount": 5,
+      "hungarian_undercount_per_trial": {
+        "max": 1.0,
+        "mean": 0.1,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 5,
+      "maximum_hungarian_trial_undercount": 1,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 5.0,
+        "mean": 1.32,
+        "median": 1.0,
+        "min": 0.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 5.0,
+        "mean": 1.42,
+        "median": 1.0,
+        "min": 0.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 16.0,
+        "mean": 14.58,
+        "median": 15.0,
+        "min": 11.0
+      },
+      "product": "gripper",
+      "reference_node_coverage_count_per_trial": {
+        "max": 5.0,
+        "mean": 1.42,
+        "median": 1.0,
+        "min": 0.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 0.3125,
+        "mean": 0.08875,
+        "median": 0.0625,
+        "min": 0.0
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "requirements-end-to-end",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 71,
+      "threshold": 0.87878219,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 5.0,
+        "mean": 1.42,
+        "median": 1.0,
+        "min": 0.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 16.0,
+        "mean": 14.58,
+        "median": 15.0,
+        "min": 11.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.5_xhigh",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 11.0,
+        "mean": 7.84,
+        "median": 8.0,
+        "min": 5.0
+      },
+      "edge_count_per_trial": {
+        "max": 11.0,
+        "mean": 7.98,
+        "median": 8.0,
+        "min": 5.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.171875,
+        "mean": 0.1246875,
+        "median": 0.125,
+        "min": 0.078125
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.00375,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 800,
+      "generated_node_support_fraction_per_trial": {
+        "max": 0.6875,
+        "mean": 0.495,
+        "median": 0.5,
+        "min": 0.3125
+      },
+      "hungarian_total_undercount": 23,
+      "hungarian_undercount_per_trial": {
+        "max": 2.0,
+        "mean": 0.46,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 19,
+      "maximum_hungarian_trial_undercount": 2,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 10.0,
+        "mean": 7.38,
+        "median": 7.0,
+        "min": 5.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 11.0,
+        "mean": 7.84,
+        "median": 8.0,
+        "min": 5.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 11.0,
+        "mean": 8.1,
+        "median": 8.0,
+        "min": 5.0
+      },
+      "product": "gripper",
+      "reference_node_coverage_count_per_trial": {
+        "max": 11.0,
+        "mean": 7.9,
+        "median": 8.0,
+        "min": 5.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 0.6875,
+        "mean": 0.49375,
+        "median": 0.5,
+        "min": 0.3125
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.005,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "requirements-end-to-end",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 396,
+      "threshold": 0.87878219,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 11.0,
+        "mean": 7.84,
+        "median": 8.0,
+        "min": 5.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 11.0,
+        "mean": 8.08,
+        "median": 8.0,
+        "min": 5.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.6-sol_xhigh",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 10.0,
+        "mean": 7.62,
+        "median": 8.0,
+        "min": 4.0
+      },
+      "edge_count_per_trial": {
+        "max": 10.0,
+        "mean": 7.84,
+        "median": 8.0,
+        "min": 4.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.15625,
+        "mean": 0.1225,
+        "median": 0.125,
+        "min": 0.0625
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.00625,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 800,
+      "generated_node_support_fraction_per_trial": {
+        "max": 0.625,
+        "mean": 0.48375,
+        "median": 0.5,
+        "min": 0.25
+      },
+      "hungarian_total_undercount": 15,
+      "hungarian_undercount_per_trial": {
+        "max": 2.0,
+        "mean": 0.3,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 14,
+      "maximum_hungarian_trial_undercount": 2,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 10.0,
+        "mean": 7.32,
+        "median": 7.0,
+        "min": 4.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 10.0,
+        "mean": 7.62,
+        "median": 8.0,
+        "min": 4.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 12.0,
+        "mean": 8.28,
+        "median": 8.0,
+        "min": 6.0
+      },
+      "product": "gripper",
+      "reference_node_coverage_count_per_trial": {
+        "max": 10.0,
+        "mean": 7.72,
+        "median": 8.0,
+        "min": 4.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 0.625,
+        "mean": 0.4825,
+        "median": 0.5,
+        "min": 0.25
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.0075,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "requirements-end-to-end",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 387,
+      "threshold": 0.87878219,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 10.0,
+        "mean": 7.62,
+        "median": 8.0,
+        "min": 4.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 12.0,
+        "mean": 8.26,
+        "median": 8.0,
+        "min": 6.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-4o_t0",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 11.0,
+        "mean": 8.94,
+        "median": 9.0,
+        "min": 7.0
+      },
+      "edge_count_per_trial": {
+        "max": 13.0,
+        "mean": 9.42,
+        "median": 9.0,
+        "min": 7.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.203125,
+        "mean": 0.1471875,
+        "median": 0.140625,
+        "min": 0.109375
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.00625,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 800,
+      "generated_node_support_fraction_per_trial": {
+        "max": 0.75,
+        "mean": 0.5825,
+        "median": 0.5625,
+        "min": 0.4375
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 11.0,
+        "mean": 9.04,
+        "median": 9.0,
+        "min": 7.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 11.0,
+        "mean": 8.96,
+        "median": 9.0,
+        "min": 7.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 9.0,
+        "mean": 6.96,
+        "median": 7.0,
+        "min": 5.0
+      },
+      "product": "gripper",
+      "reference_node_coverage_count_per_trial": {
+        "max": 11.0,
+        "mean": 9.04,
+        "median": 9.0,
+        "min": 7.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 0.6875,
+        "mean": 0.565,
+        "median": 0.5625,
+        "min": 0.4375
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.02125,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "requirements-isolated",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 466,
+      "threshold": 0.87878219,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 11.0,
+        "mean": 9.04,
+        "median": 9.0,
+        "min": 7.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 9.0,
+        "mean": 6.68,
+        "median": 7.0,
+        "min": 4.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.5_xhigh",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 12.0,
+        "mean": 11.16,
+        "median": 11.0,
+        "min": 10.0
+      },
+      "edge_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.54,
+        "median": 11.5,
+        "min": 10.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.203125,
+        "mean": 0.1803125,
+        "median": 0.1796875,
+        "min": 0.15625
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 800,
+      "generated_node_support_fraction_per_trial": {
+        "max": 0.8125,
+        "mean": 0.72125,
+        "median": 0.71875,
+        "min": 0.625
+      },
+      "hungarian_total_undercount": 15,
+      "hungarian_undercount_per_trial": {
+        "max": 1.0,
+        "mean": 0.3,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 15,
+      "maximum_hungarian_trial_undercount": 1,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 12.0,
+        "mean": 10.86,
+        "median": 11.0,
+        "min": 10.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 12.0,
+        "mean": 11.16,
+        "median": 11.0,
+        "min": 10.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 6.0,
+        "mean": 4.84,
+        "median": 5.0,
+        "min": 4.0
+      },
+      "product": "gripper",
+      "reference_node_coverage_count_per_trial": {
+        "max": 12.0,
+        "mean": 11.16,
+        "median": 11.0,
+        "min": 10.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 0.75,
+        "mean": 0.6975,
+        "median": 0.6875,
+        "min": 0.625
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.02375,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "requirements-isolated",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 577,
+      "threshold": 0.87878219,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 12.0,
+        "mean": 11.16,
+        "median": 11.0,
+        "min": 10.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 6.0,
+        "mean": 4.46,
+        "median": 4.5,
+        "min": 3.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.6-sol_xhigh",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.02,
+        "median": 11.0,
+        "min": 9.0
+      },
+      "edge_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.12,
+        "median": 11.0,
+        "min": 9.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.203125,
+        "mean": 0.17375,
+        "median": 0.171875,
+        "min": 0.140625
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 800,
+      "generated_node_support_fraction_per_trial": {
+        "max": 0.8125,
+        "mean": 0.695,
+        "median": 0.6875,
+        "min": 0.5625
+      },
+      "hungarian_total_undercount": 6,
+      "hungarian_undercount_per_trial": {
+        "max": 1.0,
+        "mean": 0.12,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 6,
+      "maximum_hungarian_trial_undercount": 1,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 13.0,
+        "mean": 10.9,
+        "median": 11.0,
+        "min": 9.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.02,
+        "median": 11.0,
+        "min": 9.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 7.0,
+        "mean": 4.98,
+        "median": 5.0,
+        "min": 3.0
+      },
+      "product": "gripper",
+      "reference_node_coverage_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.02,
+        "median": 11.0,
+        "min": 9.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 0.8125,
+        "mean": 0.68875,
+        "median": 0.6875,
+        "min": 0.5625
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0625,
+        "mean": 0.00625,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "requirements-isolated",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 556,
+      "threshold": 0.87878219,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 13.0,
+        "mean": 11.02,
+        "median": 11.0,
+        "min": 9.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 7.0,
+        "mean": 4.88,
+        "median": 5.0,
+        "min": 3.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-4o_t0",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.66,
+        "median": 3.0,
+        "min": 1.0
+      },
+      "edge_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.66,
+        "median": 3.0,
+        "min": 1.0
+      },
+      "edge_density_per_trial": {
+        "max": 1.0,
+        "mean": 0.665,
+        "median": 0.75,
+        "min": 0.25
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 200,
+      "generated_node_support_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.665,
+        "median": 0.75,
+        "min": 0.25
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.66,
+        "median": 3.0,
+        "min": 1.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.66,
+        "median": 3.0,
+        "min": 1.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 3.0,
+        "mean": 1.34,
+        "median": 1.0,
+        "min": 0.0
+      },
+      "product": "gripper",
+      "reference_node_coverage_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.66,
+        "median": 3.0,
+        "min": 1.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.665,
+        "median": 0.75,
+        "min": 0.25
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "scenario",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 133,
+      "threshold": 0.85015178,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.66,
+        "median": 3.0,
+        "min": 1.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 3.0,
+        "mean": 1.34,
+        "median": 1.0,
+        "min": 0.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-4o_t0",
+      "compatibility_mode": "unconstrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.66,
+        "median": 3.0,
+        "min": 1.0
+      },
+      "edge_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.66,
+        "median": 3.0,
+        "min": 1.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.25,
+        "mean": 0.16625,
+        "median": 0.1875,
+        "min": 0.0625
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 200,
+      "generated_node_support_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.665,
+        "median": 0.75,
+        "min": 0.25
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.66,
+        "median": 3.0,
+        "min": 1.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.66,
+        "median": 3.0,
+        "min": 1.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 3.0,
+        "mean": 1.34,
+        "median": 1.0,
+        "min": 0.0
+      },
+      "product": "gripper",
+      "reference_node_coverage_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.66,
+        "median": 3.0,
+        "min": 1.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.665,
+        "median": 0.75,
+        "min": 0.25
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "scenario",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 133,
+      "threshold": 0.85015178,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.66,
+        "median": 3.0,
+        "min": 1.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 3.0,
+        "mean": 1.34,
+        "median": 1.0,
+        "min": 0.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.5_xhigh",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.5,
+        "median": 4.0,
+        "min": 2.0
+      },
+      "edge_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.5,
+        "median": 4.0,
+        "min": 2.0
+      },
+      "edge_density_per_trial": {
+        "max": 1.0,
+        "mean": 0.875,
+        "median": 1.0,
+        "min": 0.5
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 200,
+      "generated_node_support_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.875,
+        "median": 1.0,
+        "min": 0.5
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.5,
+        "median": 4.0,
+        "min": 2.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.5,
+        "median": 4.0,
+        "min": 2.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 2.0,
+        "mean": 0.5,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "product": "gripper",
+      "reference_node_coverage_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.5,
+        "median": 4.0,
+        "min": 2.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.875,
+        "median": 1.0,
+        "min": 0.5
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "scenario",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 175,
+      "threshold": 0.85015178,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.5,
+        "median": 4.0,
+        "min": 2.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 2.0,
+        "mean": 0.5,
+        "median": 0.0,
+        "min": 0.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.5_xhigh",
+      "compatibility_mode": "unconstrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.5,
+        "median": 4.0,
+        "min": 2.0
+      },
+      "edge_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.5,
+        "median": 4.0,
+        "min": 2.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.25,
+        "mean": 0.21875,
+        "median": 0.25,
+        "min": 0.125
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 200,
+      "generated_node_support_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.875,
+        "median": 1.0,
+        "min": 0.5
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.5,
+        "median": 4.0,
+        "min": 2.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.5,
+        "median": 4.0,
+        "min": 2.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 2.0,
+        "mean": 0.5,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "product": "gripper",
+      "reference_node_coverage_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.5,
+        "median": 4.0,
+        "min": 2.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.875,
+        "median": 1.0,
+        "min": 0.5
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "scenario",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 175,
+      "threshold": 0.85015178,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 4.0,
+        "mean": 3.5,
+        "median": 4.0,
+        "min": 2.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 2.0,
+        "mean": 0.5,
+        "median": 0.0,
+        "min": 0.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.6-sol_xhigh",
+      "compatibility_mode": "constrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.98,
+        "median": 3.0,
+        "min": 2.0
+      },
+      "edge_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.98,
+        "median": 3.0,
+        "min": 2.0
+      },
+      "edge_density_per_trial": {
+        "max": 1.0,
+        "mean": 0.745,
+        "median": 0.75,
+        "min": 0.5
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 200,
+      "generated_node_support_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.745,
+        "median": 0.75,
+        "min": 0.5
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.98,
+        "median": 3.0,
+        "min": 2.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.98,
+        "median": 3.0,
+        "min": 2.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 2.0,
+        "mean": 1.02,
+        "median": 1.0,
+        "min": 0.0
+      },
+      "product": "gripper",
+      "reference_node_coverage_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.98,
+        "median": 3.0,
+        "min": 2.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.745,
+        "median": 0.75,
+        "min": 0.5
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "scenario",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 149,
+      "threshold": 0.85015178,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.98,
+        "median": 3.0,
+        "min": 2.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 2.0,
+        "mean": 1.02,
+        "median": 1.0,
+        "min": 0.0
+      }
+    },
+    {
+      "all_coverage_envelopes_passed": true,
+      "arm": "gpt-5.6-sol_xhigh",
+      "compatibility_mode": "unconstrained",
+      "edge_connected_component_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.98,
+        "median": 3.0,
+        "min": 2.0
+      },
+      "edge_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.98,
+        "median": 3.0,
+        "min": 2.0
+      },
+      "edge_density_per_trial": {
+        "max": 0.25,
+        "mean": 0.18625,
+        "median": 0.1875,
+        "min": 0.125
+      },
+      "generated_ambiguity_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "generated_entity_count": 200,
+      "generated_node_support_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.745,
+        "median": 0.75,
+        "min": 0.5
+      },
+      "hungarian_total_undercount": 0,
+      "hungarian_undercount_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "hungarian_undercount_trial_count": 0,
+      "maximum_hungarian_trial_undercount": 0,
+      "maximum_similarity_hungarian_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.98,
+        "median": 3.0,
+        "min": 2.0
+      },
+      "nearest_reference_occupancy_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.98,
+        "median": 3.0,
+        "min": 2.0
+      },
+      "omitted_reference_count_per_trial": {
+        "max": 2.0,
+        "mean": 1.02,
+        "median": 1.0,
+        "min": 0.0
+      },
+      "product": "gripper",
+      "reference_node_coverage_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.98,
+        "median": 3.0,
+        "min": 2.0
+      },
+      "reference_node_coverage_fraction_per_trial": {
+        "max": 1.0,
+        "mean": 0.745,
+        "median": 0.75,
+        "min": 0.5
+      },
+      "reference_redundancy_rate_per_trial": {
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "stage": "scenario",
+      "stored_nearest_label_mismatch_count": 0,
+      "supported_entity_count": 149,
+      "threshold": 0.85015178,
+      "threshold_maximum_cardinality_count_per_trial": {
+        "max": 4.0,
+        "mean": 2.98,
+        "median": 3.0,
+        "min": 2.0
+      },
+      "trial_count": 50,
+      "unsupported_generated_count_per_trial": {
+        "max": 2.0,
+        "mean": 1.02,
+        "median": 1.0,
+        "min": 0.0
+      }
+    }
+  ],
+  "shared_threshold_primary_claim": false,
+  "study": "JUICER and GRIPPER threshold bipartite coverage",
+  "valid_coverage_envelope": "nearest-reference occupancy <= threshold maximum-cardinality one-to-one coverage <= threshold-graph reference coverage; maximum-cardinality is also <= generated-node support. There is no general valid ordering between nearest occupancy and the historical maximum-similarity Hungarian-then-threshold count."
+}

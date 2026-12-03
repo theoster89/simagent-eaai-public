@@ -1,0 +1,113 @@
+{
+  "scenario_id": "SC_003",
+  "scenario_name": "User accidentally knocks the juicer from a kitchen counter while moving it",
+  "requirements": [
+    {
+      "scenario_id": "SC_003",
+      "scenario_name": "User accidentally knocks the juicer from a kitchen counter while moving it",
+      "scenario_description": "After juicing, a user slides or lifts the heavy assembly to wipe the counter, catches the raised lever on an arm or nearby object, and knocks the juicer over the counter edge onto a ceramic-tile floor. The first contact may occur at a base corner, the protruding lever, the TopHolder, or the funnel rim, followed by secondary impacts. Representative consequence inputs are: \"drop_height\": \"0.85-1.0 m\"; \"assumed_assembly_mass\": \"5-8 kg pending measurement\"; \"impact_velocity\": \"4.1-4.4 m/s\"; \"potential_impact_energy\": \"42-78 J\"; \"ambient_temperature\": \"20-25 °C\". Transient impact analysis should evaluate cracking of cast-iron parts, permanent bending or denting of aluminum components, damage at welded or bolted column attachments, pivot-pin displacement, VertRod misalignment, and chipping or peeling of the powder coating. Residual distortion should be assessed because an apparently intact juicer could later bind, release unexpectedly, expose sharp edges, or shed a heavy component during the next use.",
+      "req_id": "SC_003_REQ_001",
+      "category": "Dynamic",
+      "requirement": "Withstand primary and secondary impact shocks from an accidental fall onto a rigid floor in all credible contact orientations without catastrophic fracture of cast-iron load-bearing parts or functionally damaging permanent deformation of aluminum components.",
+      "priority": 1,
+      "failure_modes": [
+        "Brittle fracture of the base, lever, or TopHolder",
+        "Permanent bending or denting of the funnel and other aluminum components",
+        "Loss of the structural load path",
+        "Release of hazardous fragments"
+      ],
+      "applicable_standards": [
+        "IEC 60335-1: Household and similar electrical appliances — Safety — Part 1: General requirements",
+        "IEC 60068-2-75: Environmental testing — Tests — Test Eh: Hammer tests"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "IEC-60335-1.pdf"
+      ],
+      "source_location": [
+        "IEC-60335-1.pdf Chunk #74; IEC 60335-1, Clause 21.1"
+      ]
+    },
+    {
+      "scenario_id": "SC_003",
+      "scenario_name": "User accidentally knocks the juicer from a kitchen counter while moving it",
+      "scenario_description": "After juicing, a user slides or lifts the heavy assembly to wipe the counter, catches the raised lever on an arm or nearby object, and knocks the juicer over the counter edge onto a ceramic-tile floor. The first contact may occur at a base corner, the protruding lever, the TopHolder, or the funnel rim, followed by secondary impacts. Representative consequence inputs are: \"drop_height\": \"0.85-1.0 m\"; \"assumed_assembly_mass\": \"5-8 kg pending measurement\"; \"impact_velocity\": \"4.1-4.4 m/s\"; \"potential_impact_energy\": \"42-78 J\"; \"ambient_temperature\": \"20-25 °C\". Transient impact analysis should evaluate cracking of cast-iron parts, permanent bending or denting of aluminum components, damage at welded or bolted column attachments, pivot-pin displacement, VertRod misalignment, and chipping or peeling of the powder coating. Residual distortion should be assessed because an apparently intact juicer could later bind, release unexpectedly, expose sharp edges, or shed a heavy component during the next use.",
+      "req_id": "SC_003_REQ_002",
+      "category": "Contact/Interface",
+      "requirement": "Maintain the integrity and retention of welded joints, bolted column attachments, pivot-pin interfaces, and mounted upper components under impact reaction loads so that no heavy or load-bearing component detaches or migrates from its intended position.",
+      "priority": 1,
+      "failure_modes": [
+        "Weld cracking or separation",
+        "Bolt loosening or attachment pull-out",
+        "Pivot-pin displacement",
+        "Column detachment",
+        "Shedding of the lever or upper assembly"
+      ],
+      "applicable_standards": [
+        "IEC 60335-1: Household and similar electrical appliances — Safety — Part 1: General requirements"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "IEC-60335-1.pdf"
+      ],
+      "source_location": [
+        "IEC-60335-1.pdf Chunk #74; IEC 60335-1, Clause 21.1"
+      ]
+    },
+    {
+      "scenario_id": "SC_003",
+      "scenario_name": "User accidentally knocks the juicer from a kitchen counter while moving it",
+      "scenario_description": "After juicing, a user slides or lifts the heavy assembly to wipe the counter, catches the raised lever on an arm or nearby object, and knocks the juicer over the counter edge onto a ceramic-tile floor. The first contact may occur at a base corner, the protruding lever, the TopHolder, or the funnel rim, followed by secondary impacts. Representative consequence inputs are: \"drop_height\": \"0.85-1.0 m\"; \"assumed_assembly_mass\": \"5-8 kg pending measurement\"; \"impact_velocity\": \"4.1-4.4 m/s\"; \"potential_impact_energy\": \"42-78 J\"; \"ambient_temperature\": \"20-25 °C\". Transient impact analysis should evaluate cracking of cast-iron parts, permanent bending or denting of aluminum components, damage at welded or bolted column attachments, pivot-pin displacement, VertRod misalignment, and chipping or peeling of the powder coating. Residual distortion should be assessed because an apparently intact juicer could later bind, release unexpectedly, expose sharp edges, or shed a heavy component during the next use.",
+      "req_id": "SC_003_REQ_003",
+      "category": "Safety",
+      "requirement": "Maintain safe lever, pivot, and VertRod alignment and operating clearances after impact so that residual distortion cannot cause binding, uncontrolled release, hazardous motion, pinch conditions, or latent failure during subsequent use.",
+      "priority": 1,
+      "failure_modes": [
+        "VertRod misalignment",
+        "Lever or guide binding",
+        "Unexpected release of stored user-applied load",
+        "Creation of pinch or crush hazards",
+        "Delayed structural failure during subsequent operation"
+      ],
+      "applicable_standards": [
+        "IEC 60335-1: Household and similar electrical appliances — Safety — Part 1: General requirements"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "IEC-60335-1.pdf"
+      ],
+      "source_location": [
+        "IEC-60335-1.pdf Chunk #73; IEC 60335-1, Clause 20.2",
+        "IEC-60335-1.pdf Chunk #74; IEC 60335-1, Clause 21.1"
+      ]
+    },
+    {
+      "scenario_id": "SC_003",
+      "scenario_name": "User accidentally knocks the juicer from a kitchen counter while moving it",
+      "scenario_description": "After juicing, a user slides or lifts the heavy assembly to wipe the counter, catches the raised lever on an arm or nearby object, and knocks the juicer over the counter edge onto a ceramic-tile floor. The first contact may occur at a base corner, the protruding lever, the TopHolder, or the funnel rim, followed by secondary impacts. Representative consequence inputs are: \"drop_height\": \"0.85-1.0 m\"; \"assumed_assembly_mass\": \"5-8 kg pending measurement\"; \"impact_velocity\": \"4.1-4.4 m/s\"; \"potential_impact_energy\": \"42-78 J\"; \"ambient_temperature\": \"20-25 °C\". Transient impact analysis should evaluate cracking of cast-iron parts, permanent bending or denting of aluminum components, damage at welded or bolted column attachments, pivot-pin displacement, VertRod misalignment, and chipping or peeling of the powder coating. Residual distortion should be assessed because an apparently intact juicer could later bind, release unexpectedly, expose sharp edges, or shed a heavy component during the next use.",
+      "req_id": "SC_003_REQ_004",
+      "category": "Material",
+      "requirement": "Resist impact-induced cracking, chipping, peeling, and loss of adhesion of the powder coating so that the underlying cast-iron substrate remains protected and coating debris is not released into food or splash zones.",
+      "priority": 2,
+      "failure_modes": [
+        "Powder-coating cracking or delamination",
+        "Exposure and subsequent corrosion of cast iron",
+        "Release of coating chips",
+        "Contamination of food or splash zones",
+        "Formation of sharp coating edges"
+      ],
+      "applicable_standards": [
+        "NSF/ANSI 51-2017: Food Equipment Materials",
+        "ASTM D2794: Standard Test Method for Resistance of Organic Coatings to the Effects of Rapid Deformation"
+      ],
+      "source_nature": "standard",
+      "source": [
+        "NFS-ANSI-51.pdf"
+      ],
+      "source_location": [
+        "NFS-ANSI-51.pdf Chunk #19; NSF/ANSI 51, Clause 10"
+      ]
+    }
+  ],
+  "summary": "The accidental-fall analysis must address multi-orientation impact fracture and deformation, retention of joints and heavy components, preservation of safe mechanism alignment, and impact resistance of the protective powder coating. **Confidence: 0.96**"
+}

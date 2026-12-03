@@ -1,0 +1,221 @@
+{
+  "table_6": {
+    "juicer/requirements-end-to-end/gpt-4o_t0": {
+      "trials": 50,
+      "generated": 800,
+      "aligned_entities": 341,
+      "entity_alignment": 0.42625,
+      "mean_occupancy": 6.8,
+      "mean_graph_reach": 6.8,
+      "mean_one_to_one": 6.8,
+      "off_reference_pct": 57.375
+    },
+    "juicer/requirements-end-to-end/gpt-5.5_xhigh": {
+      "trials": 50,
+      "generated": 800,
+      "aligned_entities": 456,
+      "entity_alignment": 0.57,
+      "mean_occupancy": 9.12,
+      "mean_graph_reach": 9.12,
+      "mean_one_to_one": 9.12,
+      "off_reference_pct": 43.00000000000001
+    },
+    "juicer/requirements-end-to-end/gpt-5.6-sol_xhigh": {
+      "trials": 50,
+      "generated": 800,
+      "aligned_entities": 356,
+      "entity_alignment": 0.445,
+      "mean_occupancy": 7.06,
+      "mean_graph_reach": 7.1,
+      "mean_one_to_one": 7.06,
+      "off_reference_pct": 55.49999999999999
+    },
+    "juicer/requirements-isolated/gpt-4o_t0": {
+      "trials": 50,
+      "generated": 800,
+      "aligned_entities": 538,
+      "entity_alignment": 0.6725,
+      "mean_occupancy": 10.7,
+      "mean_graph_reach": 10.72,
+      "mean_one_to_one": 10.7,
+      "off_reference_pct": 32.75
+    },
+    "juicer/requirements-isolated/gpt-5.5_xhigh": {
+      "trials": 50,
+      "generated": 800,
+      "aligned_entities": 556,
+      "entity_alignment": 0.695,
+      "mean_occupancy": 11.08,
+      "mean_graph_reach": 11.08,
+      "mean_one_to_one": 11.08,
+      "off_reference_pct": 30.500000000000004
+    },
+    "juicer/requirements-isolated/gpt-5.6-sol_xhigh": {
+      "trials": 50,
+      "generated": 800,
+      "aligned_entities": 593,
+      "entity_alignment": 0.74125,
+      "mean_occupancy": 11.4,
+      "mean_graph_reach": 11.4,
+      "mean_one_to_one": 11.4,
+      "off_reference_pct": 25.875000000000004
+    },
+    "gripper/requirements-end-to-end/gpt-4o_t0": {
+      "trials": 50,
+      "generated": 800,
+      "aligned_entities": 71,
+      "entity_alignment": 0.08875,
+      "mean_occupancy": 1.42,
+      "mean_graph_reach": 1.42,
+      "mean_one_to_one": 1.42,
+      "off_reference_pct": 91.125
+    },
+    "gripper/requirements-end-to-end/gpt-5.5_xhigh": {
+      "trials": 50,
+      "generated": 800,
+      "aligned_entities": 396,
+      "entity_alignment": 0.495,
+      "mean_occupancy": 7.84,
+      "mean_graph_reach": 7.9,
+      "mean_one_to_one": 7.84,
+      "off_reference_pct": 50.5
+    },
+    "gripper/requirements-end-to-end/gpt-5.6-sol_xhigh": {
+      "trials": 50,
+      "generated": 800,
+      "aligned_entities": 387,
+      "entity_alignment": 0.48375,
+      "mean_occupancy": 7.62,
+      "mean_graph_reach": 7.72,
+      "mean_one_to_one": 7.62,
+      "off_reference_pct": 51.625
+    },
+    "gripper/requirements-isolated/gpt-4o_t0": {
+      "trials": 50,
+      "generated": 800,
+      "aligned_entities": 466,
+      "entity_alignment": 0.5825,
+      "mean_occupancy": 8.96,
+      "mean_graph_reach": 9.04,
+      "mean_one_to_one": 9.04,
+      "off_reference_pct": 41.75
+    },
+    "gripper/requirements-isolated/gpt-5.5_xhigh": {
+      "trials": 50,
+      "generated": 800,
+      "aligned_entities": 577,
+      "entity_alignment": 0.72125,
+      "mean_occupancy": 11.16,
+      "mean_graph_reach": 11.16,
+      "mean_one_to_one": 11.16,
+      "off_reference_pct": 27.875000000000007
+    },
+    "gripper/requirements-isolated/gpt-5.6-sol_xhigh": {
+      "trials": 50,
+      "generated": 800,
+      "aligned_entities": 556,
+      "entity_alignment": 0.695,
+      "mean_occupancy": 11.02,
+      "mean_graph_reach": 11.02,
+      "mean_one_to_one": 11.02,
+      "off_reference_pct": 30.500000000000004
+    }
+  },
+  "section_4_2": {
+    "juicer": {
+      "end_to_end_gap": 2.3199999999999994,
+      "isolated_gap": 0.7000000000000011,
+      "narrowing_pct": 69.8275862068965
+    },
+    "gripper": {
+      "end_to_end_gap": 6.42,
+      "isolated_gap": 2.120000000000001,
+      "narrowing_pct": 66.97819314641742
+    },
+    "gain_range": [
+      1.9600000000000009,
+      7.619999999999999
+    ],
+    "isolated_range": [
+      9.04,
+      11.4
+    ]
+  },
+  "fig_6_juicer_end_to_end": {
+    "gpt-4o_t0": {
+      "trials": 50,
+      "generated": 800,
+      "aligned_entities": 341,
+      "entity_alignment": 0.42625,
+      "mean_occupancy": 6.8,
+      "mean_graph_reach": 6.8,
+      "mean_one_to_one": 6.8,
+      "off_reference_pct": 57.375
+    },
+    "gpt-5.5_xhigh": {
+      "trials": 50,
+      "generated": 800,
+      "aligned_entities": 456,
+      "entity_alignment": 0.57,
+      "mean_occupancy": 9.12,
+      "mean_graph_reach": 9.12,
+      "mean_one_to_one": 9.12,
+      "off_reference_pct": 43.00000000000001
+    },
+    "gpt-5.6-sol_xhigh": {
+      "trials": 50,
+      "generated": 800,
+      "aligned_entities": 356,
+      "entity_alignment": 0.445,
+      "mean_occupancy": 7.06,
+      "mean_graph_reach": 7.1,
+      "mean_one_to_one": 7.06,
+      "off_reference_pct": 55.49999999999999
+    },
+    "singlecall": {
+      "trials": 50,
+      "generated": 800,
+      "aligned_entities": 165,
+      "entity_alignment": 0.20625,
+      "mean_occupancy": 3.3,
+      "mean_graph_reach": 3.4,
+      "mean_one_to_one": 3.3
+    }
+  },
+  "table_7": {
+    "loop_rag": {
+      "entity_alignment_pct": 44.5,
+      "one_to_one_coverage_pct": 44.125,
+      "trials": 50,
+      "requirements": 800
+    },
+    "loop_norag": {
+      "entity_alignment_pct": 48.375,
+      "one_to_one_coverage_pct": 48.25,
+      "trials": 50,
+      "requirements": 800
+    },
+    "single_rag": {
+      "entity_alignment_pct": 48.125,
+      "one_to_one_coverage_pct": 48.0,
+      "trials": 50,
+      "requirements": 800
+    },
+    "single_norag": {
+      "entity_alignment_pct": 49.0,
+      "one_to_one_coverage_pct": 49.0,
+      "trials": 50,
+      "requirements": 800
+    }
+  },
+  "eq_d8_bounds": {
+    "juicer": {
+      "rows": 650,
+      "violations": 0
+    },
+    "gripper": {
+      "rows": 600,
+      "violations": 0
+    }
+  }
+}

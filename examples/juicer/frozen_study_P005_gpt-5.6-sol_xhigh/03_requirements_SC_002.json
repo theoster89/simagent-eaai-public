@@ -1,0 +1,126 @@
+{
+  "scenario_id": "SC_002",
+  "scenario_name": "User leans with both hands on the lever to crush an oversized grapefruit",
+  "requirements": [
+    {
+      "scenario_id": "SC_002",
+      "scenario_name": "User leans with both hands on the lever to crush an oversized grapefruit",
+      "scenario_description": "When an oversized or unusually hard grapefruit becomes wedged between the funnel and extractor, an adult responds by gripping the lever with both hands and leaning body weight onto it instead of removing or repositioning the fruit. The jam can stop the extractor before the lever reaches its normal endpoint, concentrating force at an unfavorable lever angle and potentially introducing an off-axis component if the user stands to one side. Representative consequence inputs are: \"ambient_temperature\": \"20-25 °C\"; \"downward_user_force\": \"400-700 N\"; \"off_axis_force\": \"50-150 N\"; \"force_duration\": \"2-10 s\"; \"estimated_extractor_reaction\": \"1.6*10^3-5.6*10^3 N\". These values represent foreseeable body-weight-assisted misuse and require confirmation using the actual lever ratio. Simulation should examine jammed-fruit contact, cast-iron lever and TopHolder hotspots, connector and pivot forces, local buckling of the 2 mm aluminum columns, movement at welded or bolted attachments, and base lift or sliding. Sudden fruit rupture or component release should also be considered because it can cause abrupt lever motion and hand entry into the closing region.",
+      "req_id": "SC_002_REQ_001",
+      "category": "Structural",
+      "requirement": "Withstand foreseeable body-weight-assisted loading against a jammed fruit, including unfavorable lever geometry and eccentric loading, without fracture, gross collapse, local column buckling, or deformation that compromises safety.",
+      "priority": 1,
+      "failure_modes": [
+        "Cast lever or TopHolder fracture",
+        "Local buckling of support columns",
+        "Permanent deformation causing mechanism collapse or misalignment",
+        "Sudden loss of load-carrying capacity"
+      ],
+      "applicable_standards": [
+        "IEC 60335-1: Household and similar electrical appliances - Safety - Part 1: General requirements",
+        "ISO 12100: Safety of machinery - General principles for design - Risk assessment and risk reduction"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "IEC-60335-1.pdf",
+        "IEC-Guide-50.pdf"
+      ],
+      "source_location": [
+        "IEC-60335-1.pdf Chunk #61; IEC 60335-1, 19.1",
+        "IEC-60335-1.pdf Chunk #74; IEC 60335-1, 21.1",
+        "IEC-Guide-50.pdf Chunk #21; ISO/IEC Guide 50, 7.2.5"
+      ]
+    },
+    {
+      "scenario_id": "SC_002",
+      "scenario_name": "User leans with both hands on the lever to crush an oversized grapefruit",
+      "scenario_description": "When an oversized or unusually hard grapefruit becomes wedged between the funnel and extractor, an adult responds by gripping the lever with both hands and leaning body weight onto it instead of removing or repositioning the fruit. The jam can stop the extractor before the lever reaches its normal endpoint, concentrating force at an unfavorable lever angle and potentially introducing an off-axis component if the user stands to one side. Representative consequence inputs are: \"ambient_temperature\": \"20-25 °C\"; \"downward_user_force\": \"400-700 N\"; \"off_axis_force\": \"50-150 N\"; \"force_duration\": \"2-10 s\"; \"estimated_extractor_reaction\": \"1.6*10^3-5.6*10^3 N\". These values represent foreseeable body-weight-assisted misuse and require confirmation using the actual lever ratio. Simulation should examine jammed-fruit contact, cast-iron lever and TopHolder hotspots, connector and pivot forces, local buckling of the 2 mm aluminum columns, movement at welded or bolted attachments, and base lift or sliding. Sudden fruit rupture or component release should also be considered because it can cause abrupt lever motion and hand entry into the closing region.",
+      "req_id": "SC_002_REQ_002",
+      "category": "Contact/Interface",
+      "requirement": "Maintain joint engagement, mechanism alignment, and a continuous load path through the extractor contact, lever pivots, pins, connectors, TopHolder, columns, and welded or bolted attachments under combined compression, bending, shear, and torsional reactions.",
+      "priority": 1,
+      "failure_modes": [
+        "Pivot pin shear or pull-out",
+        "Bearing failure or tear-out around joint holes",
+        "Connector separation",
+        "Weld fracture or fastener loosening",
+        "Mechanism binding caused by joint displacement"
+      ],
+      "applicable_standards": [
+        "IEC 60335-1: Household and similar electrical appliances - Safety - Part 1: General requirements",
+        "ISO 12100: Safety of machinery - General principles for design - Risk assessment and risk reduction"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "IEC-60335-1.pdf",
+        "ISO-12100.pdf"
+      ],
+      "source_location": [
+        "IEC-60335-1.pdf Chunk #61; IEC 60335-1, 19.1",
+        "IEC-60335-1.pdf Chunk #74; IEC 60335-1, 21.1",
+        "ISO-12100.pdf Chunk #13"
+      ]
+    },
+    {
+      "scenario_id": "SC_002",
+      "scenario_name": "User leans with both hands on the lever to crush an oversized grapefruit",
+      "scenario_description": "When an oversized or unusually hard grapefruit becomes wedged between the funnel and extractor, an adult responds by gripping the lever with both hands and leaning body weight onto it instead of removing or repositioning the fruit. The jam can stop the extractor before the lever reaches its normal endpoint, concentrating force at an unfavorable lever angle and potentially introducing an off-axis component if the user stands to one side. Representative consequence inputs are: \"ambient_temperature\": \"20-25 °C\"; \"downward_user_force\": \"400-700 N\"; \"off_axis_force\": \"50-150 N\"; \"force_duration\": \"2-10 s\"; \"estimated_extractor_reaction\": \"1.6*10^3-5.6*10^3 N\". These values represent foreseeable body-weight-assisted misuse and require confirmation using the actual lever ratio. Simulation should examine jammed-fruit contact, cast-iron lever and TopHolder hotspots, connector and pivot forces, local buckling of the 2 mm aluminum columns, movement at welded or bolted attachments, and base lift or sliding. Sudden fruit rupture or component release should also be considered because it can cause abrupt lever motion and hand entry into the closing region.",
+      "req_id": "SC_002_REQ_003",
+      "category": "Safety",
+      "requirement": "Maintain countertop stability against sliding, rocking, base lift, and overturning when body-weight-assisted lever loading includes an off-axis component and is applied before the normal mechanism endpoint.",
+      "priority": 1,
+      "failure_modes": [
+        "Base sliding across the countertop",
+        "Partial base lift",
+        "Juicer overturning toward the user",
+        "Loss of user balance",
+        "Spillage or impact injury following instability"
+      ],
+      "applicable_standards": [
+        "IEC 60335-1: Household and similar electrical appliances - Safety - Part 1: General requirements",
+        "ISO/IEC Guide 50: Safety aspects - Guidelines for child safety in standards and other specifications"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "IEC-60335-1.pdf",
+        "IEC-Guide-50.pdf"
+      ],
+      "source_location": [
+        "IEC-60335-1.pdf Chunk #72; IEC 60335-1, Clause 20",
+        "IEC-Guide-50.pdf Chunk #21; ISO/IEC Guide 50, 7.2.5"
+      ]
+    },
+    {
+      "scenario_id": "SC_002",
+      "scenario_name": "User leans with both hands on the lever to crush an oversized grapefruit",
+      "scenario_description": "When an oversized or unusually hard grapefruit becomes wedged between the funnel and extractor, an adult responds by gripping the lever with both hands and leaning body weight onto it instead of removing or repositioning the fruit. The jam can stop the extractor before the lever reaches its normal endpoint, concentrating force at an unfavorable lever angle and potentially introducing an off-axis component if the user stands to one side. Representative consequence inputs are: \"ambient_temperature\": \"20-25 °C\"; \"downward_user_force\": \"400-700 N\"; \"off_axis_force\": \"50-150 N\"; \"force_duration\": \"2-10 s\"; \"estimated_extractor_reaction\": \"1.6*10^3-5.6*10^3 N\". These values represent foreseeable body-weight-assisted misuse and require confirmation using the actual lever ratio. Simulation should examine jammed-fruit contact, cast-iron lever and TopHolder hotspots, connector and pivot forces, local buckling of the 2 mm aluminum columns, movement at welded or bolted attachments, and base lift or sliding. Sudden fruit rupture or component release should also be considered because it can cause abrupt lever motion and hand entry into the closing region.",
+      "req_id": "SC_002_REQ_004",
+      "category": "Dynamic",
+      "requirement": "Safely accommodate sudden fruit rupture, jam release, or component release so that stored elastic energy does not cause uncontrolled lever or extractor motion, detached-part ejection, or hazardous hand entry into the closing region.",
+      "priority": 1,
+      "failure_modes": [
+        "Rapid lever acceleration toward the user",
+        "Hand or finger pinch and crush injury",
+        "Ejection of fruit or fractured components",
+        "Impact injury from released mechanism parts",
+        "Secondary instability caused by abrupt unloading"
+      ],
+      "applicable_standards": [
+        "IEC 60335-1: Household and similar electrical appliances - Safety - Part 1: General requirements",
+        "ISO 12100: Safety of machinery - General principles for design - Risk assessment and risk reduction"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "IEC-60335-1.pdf",
+        "ISO-12100.pdf"
+      ],
+      "source_location": [
+        "IEC-60335-1.pdf Chunk #61; IEC 60335-1, 19.1",
+        "IEC-60335-1.pdf Chunk #73; IEC 60335-1, 20.2",
+        "ISO-12100.pdf Chunk #13"
+      ]
+    }
+  ],
+  "summary": "The scenario requires overload-resistant primary structure, secure joints and load paths, stability against eccentric user loading, and protection from hazardous transient motion when the jam or fruit releases suddenly.",
+  "confidence": "Confidence: 0.95"
+}

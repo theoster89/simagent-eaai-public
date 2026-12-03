@@ -1,0 +1,333 @@
+{
+  "bundle": "isolated_reference_recompute",
+  "embedding_model": "text-embedding-3-large",
+  "file_count": 52,
+  "files": [
+    {
+      "arcname": "00_reference_sets/gripper_v3/pilot_medoids.json",
+      "bytes": 16399,
+      "sha256": "0db0e11dec1bfb047a33c51b5306399d37073a75890ebffa921d071a8f6f017c",
+      "source": "Output Files/Repeatability/gripper_repeatability_v3/clusters/pilot_medoids.json"
+    },
+    {
+      "arcname": "00_reference_sets/gripper_v3/pilot_requirement_medoids.json",
+      "bytes": 43174,
+      "sha256": "72066e58db4fea51766f024587435db9c37ceaa3b572d6d17f0e6d043b39b7ca",
+      "source": "Output Files/Repeatability/gripper_repeatability_v3/clusters/pilot_requirement_medoids.json"
+    },
+    {
+      "arcname": "00_reference_sets/juicer_v2/pilot_medoids.json",
+      "bytes": 16203,
+      "sha256": "658921bbb21e8066e1f5916aaadd8bd614c219277e3a8a95b229c8020e06ae6a",
+      "source": "Output Files/Repeatability/juicer_repeatability_v2/clusters/pilot_medoids.json"
+    },
+    {
+      "arcname": "00_reference_sets/juicer_v2/pilot_requirement_medoids.json",
+      "bytes": 38924,
+      "sha256": "87b9fde48f532e3e47e32e7669410466a2678f5c4724daaee455e3468182c6c3",
+      "source": "Output Files/Repeatability/juicer_repeatability_v2/clusters/pilot_requirement_medoids.json"
+    },
+    {
+      "arcname": "01_assignments/gripper_v3/requirement_assignments_requirements-end-to-end_confirmatory.jsonl",
+      "bytes": 905378,
+      "sha256": "0d612a4ac1f620ecdfdc9e2209f2488e7a8fb955988b6803f508925bd792a757",
+      "source": "Output Files/Repeatability/gripper_repeatability_v3/clusters/requirement_assignments_requirements-end-to-end_confirmatory.jsonl"
+    },
+    {
+      "arcname": "01_assignments/gripper_v3/requirement_assignments_requirements-isolated_confirmatory.jsonl",
+      "bytes": 906132,
+      "sha256": "8a5ec45bea76274713945f9b36fab2e6be3078f6d5b56ebe4b88bf5b78ec2b0d",
+      "source": "Output Files/Repeatability/gripper_repeatability_v3/clusters/requirement_assignments_requirements-isolated_confirmatory.jsonl"
+    },
+    {
+      "arcname": "01_assignments/gripper_v3/scenario_assignments_confirmatory.jsonl",
+      "bytes": 198380,
+      "sha256": "65ae7af4fbcd11a311ed83d1e8a0230257f542dbed6830e14cb3ab51462eebc9",
+      "source": "Output Files/Repeatability/gripper_repeatability_v3/clusters/scenario_assignments_confirmatory.jsonl"
+    },
+    {
+      "arcname": "01_assignments/juicer_v2/requirement_assignments_requirements-end-to-end_confirmatory.jsonl",
+      "bytes": 908031,
+      "sha256": "e451c2c1640b6822cb2bcdaffa3dd805da96271833e16d0d2bd35d62b45e1d34",
+      "source": "Output Files/Repeatability/juicer_repeatability_v2/clusters/requirement_assignments_requirements-end-to-end_confirmatory.jsonl"
+    },
+    {
+      "arcname": "01_assignments/juicer_v2/requirement_assignments_requirements-isolated_confirmatory.jsonl",
+      "bytes": 908574,
+      "sha256": "5bf2b4b9d8dd29260b189e0397d19010070adb522c873c22c7ca21b62287d3c0",
+      "source": "Output Files/Repeatability/juicer_repeatability_v2/clusters/requirement_assignments_requirements-isolated_confirmatory.jsonl"
+    },
+    {
+      "arcname": "01_assignments/juicer_v2/scenario_assignments_confirmatory.jsonl",
+      "bytes": 198991,
+      "sha256": "09d536fa93109834fc666675541e3e25e85313d17a7cd3da05dfbd2075ded93d",
+      "source": "Output Files/Repeatability/juicer_repeatability_v2/clusters/scenario_assignments_confirmatory.jsonl"
+    },
+    {
+      "arcname": "01_assignments/singlecall/singlecall_requirement_assignments.json",
+      "bytes": 423736,
+      "sha256": "c017b0bd7e48c89401a8c49f9ce7e1b8d7d96d4ccf3cb307fe3571791e00f468",
+      "source": "Output Files/Repeatability/singlecall_assessment/clusters/singlecall_requirement_assignments.json"
+    },
+    {
+      "arcname": "01_assignments/singlecall/singlecall_scenario_assignments.json",
+      "bytes": 91480,
+      "sha256": "e15ccbd8cb18b3f3e03276d7ce35dbdbddcc699bdde87f5ce375a4f8cb1250b0",
+      "source": "Output Files/Repeatability/singlecall_assessment/clusters/singlecall_scenario_assignments.json"
+    },
+    {
+      "arcname": "02_similarity_matrices/gripper_bipartite_coverage.json",
+      "bytes": 5726804,
+      "sha256": "575188d877f9dd5efcc967a619b6c6d830bed9704dcc3b005979274661858e27",
+      "source": "Output Files/Repeatability/gripper_repeatability_v3/reports/bipartite_coverage.json"
+    },
+    {
+      "arcname": "02_similarity_matrices/juicer_bipartite_coverage.json",
+      "bytes": 6575263,
+      "sha256": "431ac0c9b3d4eaf377671b2567648745742609e1fe73bc4c4d8b376e3c5f71db",
+      "source": "Output Files/Repeatability/singlecall_assessment/reports/bipartite_coverage.json"
+    },
+    {
+      "arcname": "03_computed_metrics/cross_product/bipartite_coverage_comparison.json",
+      "bytes": 178446,
+      "sha256": "0941200fce666a79e8335e19386c695eb64f1161e6b110a23283e30e17ca9292",
+      "source": "Output Files/Repeatability/cross_product_analysis/bipartite_coverage_comparison.json"
+    },
+    {
+      "arcname": "03_computed_metrics/cross_product/bipartite_coverage_primary_summary.csv",
+      "bytes": 2802,
+      "sha256": "ad30b7699209925bca3204af2d7a1fd8987cff9b4490e01f08738cad8538d5d9",
+      "source": "Output Files/Repeatability/cross_product_analysis/bipartite_coverage_primary_summary.csv"
+    },
+    {
+      "arcname": "03_computed_metrics/cross_product/bipartite_coverage_sensitivity.csv",
+      "bytes": 2909,
+      "sha256": "d1a5de125bdb454ed38b6c36c0d2b2b093914fd292f46b763a01a92ea3635b2e",
+      "source": "Output Files/Repeatability/cross_product_analysis/bipartite_coverage_sensitivity.csv"
+    },
+    {
+      "arcname": "03_computed_metrics/cross_product/juicer_gripper_coverage_threshold_sensitivity.csv",
+      "bytes": 8522,
+      "sha256": "5cb591278314af7206f101b6ffbf0ff66a33ce45570f05135d35bf265b4458f4",
+      "source": "Output Files/Repeatability/cross_product_analysis/juicer_gripper_coverage_threshold_sensitivity.csv"
+    },
+    {
+      "arcname": "03_computed_metrics/cross_product/juicer_gripper_cross_product_analysis.json",
+      "bytes": 50020,
+      "sha256": "5c43ef170432ce8498f68daf0fa04def32b7d88f70e0f9f8c136448c471fb528",
+      "source": "Output Files/Repeatability/cross_product_analysis/juicer_gripper_cross_product_analysis.json"
+    },
+    {
+      "arcname": "03_computed_metrics/cross_product/juicer_gripper_primary_metrics.csv",
+      "bytes": 1258,
+      "sha256": "a3c0f5804ed195e4996afc995a7a253edf32518e5094aac40d2c019b356ba5b5",
+      "source": "Output Files/Repeatability/cross_product_analysis/juicer_gripper_primary_metrics.csv"
+    },
+    {
+      "arcname": "03_computed_metrics/cross_product/juicer_gripper_threshold_sensitivity.csv",
+      "bytes": 7838,
+      "sha256": "e0b03cbf58fcb52a5347e13f9b9f227ae59e882ba56e0234e67f0009bfe167c0",
+      "source": "Output Files/Repeatability/cross_product_analysis/juicer_gripper_threshold_sensitivity.csv"
+    },
+    {
+      "arcname": "03_computed_metrics/gripper/bipartite_coverage_trials.csv",
+      "bytes": 120280,
+      "sha256": "1acadf98b1bc6d1b8acd33975336582987d579fc3c15e7e598c1758e01498421",
+      "source": "Output Files/Repeatability/gripper_repeatability_v3/reports/bipartite_coverage_trials.csv"
+    },
+    {
+      "arcname": "03_computed_metrics/gripper/gripper_requirement_coverage.json",
+      "bytes": 781130,
+      "sha256": "e20a878a1d27339842176b3465b03f921e8f49d8ff2c5fe40a17dfc871a6ff83",
+      "source": "Output Files/Repeatability/gripper_repeatability_v3/reports/gripper_requirement_coverage.json"
+    },
+    {
+      "arcname": "03_computed_metrics/gripper/gripper_requirement_coverage.md",
+      "bytes": 1640,
+      "sha256": "7c69526c4d87e8a7c97f18dd76027206fa25117b8d042492ca417cdd2477702a",
+      "source": "Output Files/Repeatability/gripper_repeatability_v3/reports/gripper_requirement_coverage.md"
+    },
+    {
+      "arcname": "03_computed_metrics/gripper/gripper_requirement_coverage_trials.csv",
+      "bytes": 28597,
+      "sha256": "0c555f0983eabcf4d256c9f3eab0dcc73a06f6a66495cdf72bb98e214d22395c",
+      "source": "Output Files/Repeatability/gripper_repeatability_v3/reports/gripper_requirement_coverage_trials.csv"
+    },
+    {
+      "arcname": "03_computed_metrics/juicer/bipartite_coverage_trials.csv",
+      "bytes": 127943,
+      "sha256": "dcd38009f9c974eb5dd9c5c1151198698b83f88186b25f42a75ec0d4e08ab197",
+      "source": "Output Files/Repeatability/singlecall_assessment/reports/bipartite_coverage_trials.csv"
+    },
+    {
+      "arcname": "03_computed_metrics/juicer/coverage_metrics_summary.json",
+      "bytes": 14967,
+      "sha256": "32d057f326c874abc09588f8f7dce9cc32685fd6c3545851451a2fc0094fe691",
+      "source": "Output Files/Repeatability/singlecall_assessment/reports/coverage_metrics_summary.json"
+    },
+    {
+      "arcname": "03_computed_metrics/juicer/one_to_one_coverage.json",
+      "bytes": 351816,
+      "sha256": "7e43347364b806bb41c8bcb81af3a5ad6712ace08b813806e94e3583bb7eee3a",
+      "source": "Output Files/Repeatability/singlecall_assessment/reports/one_to_one_coverage.json"
+    },
+    {
+      "arcname": "03_computed_metrics/juicer/reference_coverage.json",
+      "bytes": 171304,
+      "sha256": "cf1396a06fa28d50727aff4f426bd40584205e5eb058dc02ade9291917bf2a77",
+      "source": "Output Files/Repeatability/singlecall_assessment/reports/reference_coverage.json"
+    },
+    {
+      "arcname": "03_computed_metrics/juicer/reference_coverage_trials.csv",
+      "bytes": 9771,
+      "sha256": "783b180748af35317998a31906570c31a5b1f0b3a4db655138a9ff9187ccd5b0",
+      "source": "Output Files/Repeatability/singlecall_assessment/reports/reference_coverage_trials.csv"
+    },
+    {
+      "arcname": "04_reference_sensitivity/REFERENCE_SENSITIVITY.md",
+      "bytes": 29996,
+      "sha256": "ff58b97db3c8d645e0078b7f23a4b0c118d173ae3852b17222b5129fdc78ea62",
+      "source": "Output Files/Repeatability/reference_sensitivity/REFERENCE_SENSITIVITY.md"
+    },
+    {
+      "arcname": "04_reference_sensitivity/alternative_medoids_alt_v005_v009.json",
+      "bytes": 89861,
+      "sha256": "8799b4c2c37c60546db6e235366ee4c688eb603cb430aced6d353ae787e6c549",
+      "source": "Output Files/Repeatability/reference_sensitivity/alternative_medoids_alt_v005_v009.json"
+    },
+    {
+      "arcname": "04_reference_sensitivity/alternative_medoids_alt_v010_v014.json",
+      "bytes": 89881,
+      "sha256": "7e55850a334aa3861dba8fc174fb987d8544b01cf4e5cc60e757f73d2eb0b26f",
+      "source": "Output Files/Repeatability/reference_sensitivity/alternative_medoids_alt_v010_v014.json"
+    },
+    {
+      "arcname": "04_reference_sensitivity/alternative_medoids_alt_v050_v054.json",
+      "bytes": 87752,
+      "sha256": "12c4404c026938c12aafd0a07853c3148fd01c3b719906d8dcb2edf7409c2755",
+      "source": "Output Files/Repeatability/reference_sensitivity/alternative_medoids_alt_v050_v054.json"
+    },
+    {
+      "arcname": "04_reference_sensitivity/coverage_by_reference_set.csv",
+      "bytes": 3832,
+      "sha256": "6d3bd03fd159821021705b36fc5c19a6927a8bd40f2f71fed57950f82835bc64",
+      "source": "Output Files/Repeatability/reference_sensitivity/coverage_by_reference_set.csv"
+    },
+    {
+      "arcname": "04_reference_sensitivity/factorial_by_reference_set.csv",
+      "bytes": 5591,
+      "sha256": "c35b4a62b5b58f06e5df09581b084a79f4a675b2d28ae83cdff294108d3af74f",
+      "source": "Output Files/Repeatability/reference_sensitivity/factorial_by_reference_set.csv"
+    },
+    {
+      "arcname": "04_reference_sensitivity/family_decomposition.csv",
+      "bytes": 5160,
+      "sha256": "c6630103c1169cf7d5c4ae0f9469eb7e8df468e6044bff1a96ab3b2193f82edb",
+      "source": "Output Files/Repeatability/reference_sensitivity/family_decomposition.csv"
+    },
+    {
+      "arcname": "04_reference_sensitivity/per_trial_metrics_by_reference_set.csv",
+      "bytes": 34851,
+      "sha256": "5eee8cf114246e7e79223fc621a483e5eb9b36fefee5c27c7732bd6ef8e24634",
+      "source": "Output Files/Repeatability/reference_sensitivity/per_trial_metrics_by_reference_set.csv"
+    },
+    {
+      "arcname": "04_reference_sensitivity/reference_sensitivity_results.json",
+      "bytes": 737822,
+      "sha256": "824d49434f8085ff124f851a9e2ca15db59c660a1da254ad3e9352fa6f1e6ab7",
+      "source": "Output Files/Repeatability/reference_sensitivity/reference_sensitivity_results.json"
+    },
+    {
+      "arcname": "05_code/experiments/juicer_repeatability/analyze.py",
+      "bytes": 41514,
+      "sha256": "f598775136f1b66f44bdf8a9f7dbbfe95d48c52e6482c3cbd4d5e79ef024db5c",
+      "source": "experiments/juicer_repeatability/analyze.py"
+    },
+    {
+      "arcname": "05_code/experiments/juicer_repeatability/architecture_ablation/analysis.py",
+      "bytes": 71914,
+      "sha256": "bf63f5a8b0e606ce86971fb75c489a822744c5a212ec485067b81a00ab41be2b",
+      "source": "experiments/juicer_repeatability/architecture_ablation/analysis.py"
+    },
+    {
+      "arcname": "05_code/experiments/juicer_repeatability/bipartite_coverage.py",
+      "bytes": 55490,
+      "sha256": "53a43f56674053aec36c070598d8a5494ee50182556f2013c3891c455597162b",
+      "source": "experiments/juicer_repeatability/bipartite_coverage.py"
+    },
+    {
+      "arcname": "05_code/experiments/juicer_repeatability/common.py",
+      "bytes": 20911,
+      "sha256": "f618b0af44831b33d1be34028083660ffcaf5ccd112d898f6a9a041996e324c3",
+      "source": "experiments/juicer_repeatability/common.py"
+    },
+    {
+      "arcname": "05_code/experiments/juicer_repeatability/one_to_one_coverage.py",
+      "bytes": 19333,
+      "sha256": "bc5ba9d9fb77665c4251c030399edeca4efbaf4d97c88c5635566489385832fa",
+      "source": "experiments/juicer_repeatability/one_to_one_coverage.py"
+    },
+    {
+      "arcname": "05_code/experiments/juicer_repeatability/reference_coverage.py",
+      "bytes": 7911,
+      "sha256": "c4cd0128d02d0d36caa6832ad1bd64d623e44d1a83b361796d22da01d29e191c",
+      "source": "experiments/juicer_repeatability/reference_coverage.py"
+    },
+    {
+      "arcname": "05_code/experiments/juicer_repeatability/reference_sensitivity.py",
+      "bytes": 123903,
+      "sha256": "3f7d0522e331d054b7f6efb451e5d18c155a50b497a1ea0e51b7c0d2e26e7947",
+      "source": "experiments/juicer_repeatability/reference_sensitivity.py"
+    },
+    {
+      "arcname": "05_code/experiments/juicer_repeatability/statistics.py",
+      "bytes": 27456,
+      "sha256": "1585847bdda3e8506ce1fa8bd1d041dae0f31df06af2742523a179009b60c382",
+      "source": "experiments/juicer_repeatability/statistics.py"
+    },
+    {
+      "arcname": "05_code/experiments/requirement_ablation/analysis.py",
+      "bytes": 9457,
+      "sha256": "c229e83a089eeae781a3431d4358710fbdce461991034cd9882a208d2f020dfb",
+      "source": "experiments/requirement_ablation/analysis.py"
+    },
+    {
+      "arcname": "05_code/experiments/requirement_ablation/core.py",
+      "bytes": 39995,
+      "sha256": "cf19953b2cf9d3a05a7d4489db454073e181e9b653726e9e35b85dc67f9f3e0e",
+      "source": "experiments/requirement_ablation/core.py"
+    },
+    {
+      "arcname": "06_methods/BIPARTITE_REFERENCE_COVERAGE.md",
+      "bytes": 7644,
+      "sha256": "b80b531019c0fe10e2261b9373b5b287707caf3141e16fbfe8c8d662775bc834",
+      "source": "paper/BIPARTITE_REFERENCE_COVERAGE.md"
+    },
+    {
+      "arcname": "06_methods/HUNGARIAN_COVERAGE_CORRECTION.md",
+      "bytes": 3067,
+      "sha256": "a1b02afaac4128e615c6407db7515956aa7d45ede7651f650a25fe7a4d3cafa6",
+      "source": "paper/HUNGARIAN_COVERAGE_CORRECTION.md"
+    },
+    {
+      "arcname": "06_methods/JUICER_COVERAGE_METRICS.md",
+      "bytes": 5534,
+      "sha256": "5d36fd74eec0bc48654b8d6713d04e8943efdfc61df8e60e26d1207af27ca49f",
+      "source": "paper/JUICER_COVERAGE_METRICS.md"
+    }
+  ],
+  "generated_on": "2026-10-03T22:16:50.731071+00:00",
+  "read_only_access": true,
+  "thresholds": {
+    "gripper": {
+      "requirement": 0.87878219,
+      "scenario": 0.85015178
+    },
+    "juicer": {
+      "requirement": 0.874759345,
+      "scenario": 0.877206135
+    }
+  },
+  "uncompressed_bytes": 20335587,
+  "zero_api_model_embedding_calls": true
+}

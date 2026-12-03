@@ -1,0 +1,5718 @@
+{
+  "juicer_repeatability_v2": {
+    "scenario": {
+      "richness": [
+        {
+          "config_id": "gpt-4o_t0",
+          "observed_clusters": 5,
+          "sample_size": 200,
+          "singletons": 0,
+          "doubletons": 0,
+          "chao1_bias_corrected": 5.0,
+          "good_turing_unseen_probability": 0.0
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "observed_clusters": 5,
+          "sample_size": 200,
+          "singletons": 0,
+          "doubletons": 0,
+          "chao1_bias_corrected": 5.0,
+          "good_turing_unseen_probability": 0.0
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "observed_clusters": 6,
+          "sample_size": 200,
+          "singletons": 2,
+          "doubletons": 0,
+          "chao1_bias_corrected": 7.0,
+          "good_turing_unseen_probability": 0.01
+        }
+      ],
+      "rarefaction": [
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 1,
+          "expected_clusters": 0.9999999999993741
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 10,
+          "expected_clusters": 4.175398724020905
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 20,
+          "expected_clusters": 4.67905303147897
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 30,
+          "expected_clusters": 4.839831196369869
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 40,
+          "expected_clusters": 4.919972165782566
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 50,
+          "expected_clusters": 4.961611968166997
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 60,
+          "expected_clusters": 4.9825171898526515
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 70,
+          "expected_clusters": 4.992505745871391
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 80,
+          "expected_clusters": 4.997006932600801
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 90,
+          "expected_clusters": 4.998900585187869
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 100,
+          "expected_clusters": 4.999634777128168
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 110,
+          "expected_clusters": 4.999892713359219
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 120,
+          "expected_clusters": 4.999972981059199
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 130,
+          "expected_clusters": 4.999994420066417
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 140,
+          "expected_clusters": 4.999999116274118
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 150,
+          "expected_clusters": 4.999999903675361
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 160,
+          "expected_clusters": 4.999999994038523
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 170,
+          "expected_clusters": 4.999999999859131
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 180,
+          "expected_clusters": 4.999999999999567
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 190,
+          "expected_clusters": 5.0
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 200,
+          "expected_clusters": 5.0
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 1,
+          "expected_clusters": 0.9999999999995541
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 10,
+          "expected_clusters": 3.9621835061798616
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 20,
+          "expected_clusters": 4.335409763937571
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 30,
+          "expected_clusters": 4.480360843924006
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 40,
+          "expected_clusters": 4.593487402309593
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 50,
+          "expected_clusters": 4.686784983758514
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 60,
+          "expected_clusters": 4.763011095453823
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 70,
+          "expected_clusters": 4.824396865017042
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 80,
+          "expected_clusters": 4.873006472138285
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 90,
+          "expected_clusters": 4.910749177358877
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 100,
+          "expected_clusters": 4.939379639313319
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 110,
+          "expected_clusters": 4.960497921077468
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 120,
+          "expected_clusters": 4.9755494902601
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 130,
+          "expected_clusters": 4.985825219003803
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 140,
+          "expected_clusters": 4.992461383984992
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 150,
+          "expected_clusters": 4.996439666413903
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 160,
+          "expected_clusters": 4.998587152034593
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 170,
+          "expected_clusters": 4.999576331124937
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 180,
+          "expected_clusters": 4.999925098496636
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 190,
+          "expected_clusters": 4.9999967534952106
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 200,
+          "expected_clusters": 5.0
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 1,
+          "expected_clusters": 0.9999999999996163
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 10,
+          "expected_clusters": 3.8842363150921217
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 20,
+          "expected_clusters": 4.190310734689895
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 30,
+          "expected_clusters": 4.299646648899592
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 40,
+          "expected_clusters": 4.399989847998347
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 50,
+          "expected_clusters": 4.4999997786884025
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 60,
+          "expected_clusters": 4.599999996508748
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 70,
+          "expected_clusters": 4.699999999962317
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 80,
+          "expected_clusters": 4.799999999999804
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 90,
+          "expected_clusters": 4.899999999999903
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 100,
+          "expected_clusters": 4.999999999999945
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 110,
+          "expected_clusters": 5.099999999999895
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 120,
+          "expected_clusters": 5.199999999999944
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 130,
+          "expected_clusters": 5.299999999999969
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 140,
+          "expected_clusters": 5.3999999999999275
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 150,
+          "expected_clusters": 5.499999999999959
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 160,
+          "expected_clusters": 5.599999999999978
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 170,
+          "expected_clusters": 5.699999999999973
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 180,
+          "expected_clusters": 5.799999999999985
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 190,
+          "expected_clusters": 5.899999999999993
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 200,
+          "expected_clusters": 6.0
+        }
+      ],
+      "matches_stored": {
+        "richness": true,
+        "rarefaction": true
+      }
+    },
+    "requirements-end-to-end": {
+      "richness": [
+        {
+          "config_id": "gpt-4o_t0",
+          "observed_clusters": 84,
+          "sample_size": 800,
+          "singletons": 31,
+          "doubletons": 12,
+          "chao1_bias_corrected": 119.76923076923077,
+          "good_turing_unseen_probability": 0.03875
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "observed_clusters": 73,
+          "sample_size": 800,
+          "singletons": 21,
+          "doubletons": 13,
+          "chao1_bias_corrected": 88.0,
+          "good_turing_unseen_probability": 0.02625
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "observed_clusters": 80,
+          "sample_size": 800,
+          "singletons": 26,
+          "doubletons": 12,
+          "chao1_bias_corrected": 105.0,
+          "good_turing_unseen_probability": 0.0325
+        }
+      ],
+      "rarefaction": [
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 1,
+          "expected_clusters": 0.9999999999332276
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 10,
+          "expected_clusters": 8.584743702367488
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 20,
+          "expected_clusters": 14.81277729536392
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 30,
+          "expected_clusters": 19.55201134591099
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 40,
+          "expected_clusters": 23.32256293260251
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 50,
+          "expected_clusters": 26.44066633793249
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 60,
+          "expected_clusters": 29.102335281015172
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 70,
+          "expected_clusters": 31.43205046942714
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 80,
+          "expected_clusters": 33.51118044036478
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 90,
+          "expected_clusters": 35.39466472250657
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 100,
+          "expected_clusters": 37.1208915650866
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 110,
+          "expected_clusters": 38.71761750502102
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 120,
+          "expected_clusters": 40.2055717405038
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 130,
+          "expected_clusters": 41.60069456573741
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 140,
+          "expected_clusters": 42.91556018731185
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 150,
+          "expected_clusters": 44.16030487854694
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 160,
+          "expected_clusters": 45.34324935258522
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 170,
+          "expected_clusters": 46.47132788877455
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 180,
+          "expected_clusters": 47.55039232903481
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 190,
+          "expected_clusters": 48.585432965811115
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 200,
+          "expected_clusters": 49.58074281476624
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 210,
+          "expected_clusters": 50.5400423704626
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 220,
+          "expected_clusters": 51.46657614828566
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 230,
+          "expected_clusters": 52.363188662003715
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 240,
+          "expected_clusters": 53.232385129748714
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 250,
+          "expected_clusters": 54.076380644645425
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 260,
+          "expected_clusters": 54.89714049627073
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 270,
+          "expected_clusters": 55.69641360415652
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 280,
+          "expected_clusters": 56.475760518361035
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 290,
+          "expected_clusters": 57.23657707904403
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 300,
+          "expected_clusters": 57.98011456590274
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 310,
+          "expected_clusters": 58.70749697707044
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 320,
+          "expected_clusters": 59.41973593551891
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 330,
+          "expected_clusters": 60.117743615367075
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 340,
+          "expected_clusters": 60.80234400087263
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 350,
+          "expected_clusters": 61.47428273029694
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 360,
+          "expected_clusters": 62.13423572942323
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 370,
+          "expected_clusters": 62.782816804634145
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 380,
+          "expected_clusters": 63.42058433545145
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 390,
+          "expected_clusters": 64.0480471848081
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 400,
+          "expected_clusters": 64.66566992704259
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 410,
+          "expected_clusters": 65.27387747856633
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 420,
+          "expected_clusters": 65.87305920459983
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 430,
+          "expected_clusters": 66.46357256488668
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 440,
+          "expected_clusters": 67.0457463535938
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 450,
+          "expected_clusters": 67.61988358082901
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 460,
+          "expected_clusters": 68.18626403794049
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 470,
+          "expected_clusters": 68.74514658306225
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 480,
+          "expected_clusters": 69.29677117939562
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 490,
+          "expected_clusters": 69.84136071450848
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 500,
+          "expected_clusters": 70.37912262583643
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 510,
+          "expected_clusters": 70.9102503545485
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 520,
+          "expected_clusters": 71.43492464732545
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 530,
+          "expected_clusters": 71.95331472344976
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 540,
+          "expected_clusters": 72.46557932241537
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 550,
+          "expected_clusters": 72.97186764570282
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 560,
+          "expected_clusters": 73.47232020468473
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 570,
+          "expected_clusters": 73.96706958522631
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 580,
+          "expected_clusters": 74.45624113834154
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 590,
+          "expected_clusters": 74.93995360524809
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 600,
+          "expected_clusters": 75.41831968406638
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 610,
+          "expected_clusters": 75.89144654464893
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 620,
+          "expected_clusters": 76.35943629726063
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 630,
+          "expected_clusters": 76.82238642010977
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 640,
+          "expected_clusters": 77.28039015023556
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 650,
+          "expected_clusters": 77.73353684161724
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 660,
+          "expected_clusters": 78.1819122940309
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 670,
+          "expected_clusters": 78.6255990556778
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 680,
+          "expected_clusters": 79.06467670233722
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 690,
+          "expected_clusters": 79.49922209539538
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 700,
+          "expected_clusters": 79.92930962092697
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 710,
+          "expected_clusters": 80.35501141166526
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 720,
+          "expected_clusters": 80.77639755357002
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 730,
+          "expected_clusters": 81.19353627845506
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 740,
+          "expected_clusters": 81.60649414401327
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 750,
+          "expected_clusters": 82.0153362024135
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 760,
+          "expected_clusters": 82.42012615852276
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 770,
+          "expected_clusters": 82.82092651870056
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 780,
+          "expected_clusters": 83.21779873101123
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 790,
+          "expected_clusters": 83.61080331761148
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 800,
+          "expected_clusters": 84.0
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 1,
+          "expected_clusters": 0.9999999999494922
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 10,
+          "expected_clusters": 8.440766257965887
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 20,
+          "expected_clusters": 14.32350711010598
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 30,
+          "expected_clusters": 18.63905613062971
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 40,
+          "expected_clusters": 21.972349405452317
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 50,
+          "expected_clusters": 24.67187544534685
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 60,
+          "expected_clusters": 26.947976839765644
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 70,
+          "expected_clusters": 28.92985758150597
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 80,
+          "expected_clusters": 30.698676755159426
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 90,
+          "expected_clusters": 32.30681347944889
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 100,
+          "expected_clusters": 33.78913791539555
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 110,
+          "expected_clusters": 35.169656632479054
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 120,
+          "expected_clusters": 36.46547401941437
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 130,
+          "expected_clusters": 37.6891886562351
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 140,
+          "expected_clusters": 38.850370101129776
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 150,
+          "expected_clusters": 39.9564894624094
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 160,
+          "expected_clusters": 41.01352081688691
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 170,
+          "expected_clusters": 42.02634063741622
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 180,
+          "expected_clusters": 42.99900054205836
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 190,
+          "expected_clusters": 43.934918617062266
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 200,
+          "expected_clusters": 44.83701700383378
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 210,
+          "expected_clusters": 45.7078230649054
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 220,
+          "expected_clusters": 46.54954522510435
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 230,
+          "expected_clusters": 47.364130786367255
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 240,
+          "expected_clusters": 48.153310645263645
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 250,
+          "expected_clusters": 48.91863432605593
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 260,
+          "expected_clusters": 49.66149774684546
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 270,
+          "expected_clusters": 50.383165464050926
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 280,
+          "expected_clusters": 51.08478867755151
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 290,
+          "expected_clusters": 51.76741994969742
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 300,
+          "expected_clusters": 52.4320253552215
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 310,
+          "expected_clusters": 53.079494606008275
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 320,
+          "expected_clusters": 53.71064956623045
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 330,
+          "expected_clusters": 54.32625147739341
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 340,
+          "expected_clusters": 54.92700714050636
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 350,
+          "expected_clusters": 55.513574247760474
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 360,
+          "expected_clusters": 56.086566013853286
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 370,
+          "expected_clusters": 56.64655522610651
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 380,
+          "expected_clusters": 57.19407780696577
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 390,
+          "expected_clusters": 57.72963596425797
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 400,
+          "expected_clusters": 58.25370098994271
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 410,
+          "expected_clusters": 58.76671575647901
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 420,
+          "expected_clusters": 59.26909695150652
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 430,
+          "expected_clusters": 59.76123708421638
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 440,
+          "expected_clusters": 60.24350629179852
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 450,
+          "expected_clusters": 60.71625396945336
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 460,
+          "expected_clusters": 61.179810244500565
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 470,
+          "expected_clusters": 61.63448731185442
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 480,
+          "expected_clusters": 62.08058064616431
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 490,
+          "expected_clusters": 62.518370103729275
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 500,
+          "expected_clusters": 62.94812092586661
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 510,
+          "expected_clusters": 63.37008465400932
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 520,
+          "expected_clusters": 63.78449996559727
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 530,
+          "expected_clusters": 64.1915934389299
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 540,
+          "expected_clusters": 64.59158025412339
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 550,
+          "expected_clusters": 64.98466483670045
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 560,
+          "expected_clusters": 65.37104144957586
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 570,
+          "expected_clusters": 65.75089473857643
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 580,
+          "expected_clusters": 66.12440023611053
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 590,
+          "expected_clusters": 66.49172482715427
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 600,
+          "expected_clusters": 66.85302718117941
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 610,
+          "expected_clusters": 67.2084581533083
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 620,
+          "expected_clusters": 67.5581611576079
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 630,
+          "expected_clusters": 67.90227251505368
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 640,
+          "expected_clusters": 68.24092177846224
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 650,
+          "expected_clusters": 68.5742320363227
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 660,
+          "expected_clusters": 68.90232019728855
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 670,
+          "expected_clusters": 69.22529725679397
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 680,
+          "expected_clusters": 69.54326854710506
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 690,
+          "expected_clusters": 69.85633397187033
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 700,
+          "expected_clusters": 70.16458822613049
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 710,
+          "expected_clusters": 70.4681210025291
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 720,
+          "expected_clusters": 70.76701718438704
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 730,
+          "expected_clusters": 71.06135702614277
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 740,
+          "expected_clusters": 71.35121632158136
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 750,
+          "expected_clusters": 71.6366665601697
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 760,
+          "expected_clusters": 71.91777507174055
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 770,
+          "expected_clusters": 72.1946051597051
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 780,
+          "expected_clusters": 72.46721622291531
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 790,
+          "expected_clusters": 72.73566386625416
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 800,
+          "expected_clusters": 73.0
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 1,
+          "expected_clusters": 0.9999999999360129
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 10,
+          "expected_clusters": 8.635380388019334
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 20,
+          "expected_clusters": 14.941826518168973
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 30,
+          "expected_clusters": 19.719875852914196
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 40,
+          "expected_clusters": 23.474050143182318
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 50,
+          "expected_clusters": 26.526662001959913
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 60,
+          "expected_clusters": 29.086834014704447
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 70,
+          "expected_clusters": 31.292594032862155
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 80,
+          "expected_clusters": 33.23673889461466
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 90,
+          "expected_clusters": 34.982870558294856
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 100,
+          "expected_clusters": 36.57544715684166
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 110,
+          "expected_clusters": 38.04616171609794
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 120,
+          "expected_clusters": 39.418046884003694
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 130,
+          "expected_clusters": 40.70815631430415
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 140,
+          "expected_clusters": 41.929344167991914
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 150,
+          "expected_clusters": 43.091465381446206
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 160,
+          "expected_clusters": 44.20219850211819
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 170,
+          "expected_clusters": 45.26761884553553
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 180,
+          "expected_clusters": 46.29260392652357
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 190,
+          "expected_clusters": 47.28112447573633
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 200,
+          "expected_clusters": 48.23645622727062
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 210,
+          "expected_clusters": 49.16133604190862
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 220,
+          "expected_clusters": 50.05807837880428
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 230,
+          "expected_clusters": 50.92866315170161
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 240,
+          "expected_clusters": 51.77480268122333
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 250,
+          "expected_clusters": 52.597993202197166
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 260,
+          "expected_clusters": 53.39955483906032
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 270,
+          "expected_clusters": 54.18066288586443
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 280,
+          "expected_clusters": 54.94237247154038
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 290,
+          "expected_clusters": 55.68563815037983
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 300,
+          "expected_clusters": 56.41132956931651
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 310,
+          "expected_clusters": 57.120244080508904
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 320,
+          "expected_clusters": 57.81311695944509
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 330,
+          "expected_clusters": 58.49062973433095
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 340,
+          "expected_clusters": 59.153417016964646
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 350,
+          "expected_clusters": 59.802072138138456
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 360,
+          "expected_clusters": 60.4371518237467
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 370,
+          "expected_clusters": 61.05918009823589
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 380,
+          "expected_clusters": 61.66865156169787
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 390,
+          "expected_clusters": 62.266034157467644
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 400,
+          "expected_clusters": 62.85177152343159
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 410,
+          "expected_clusters": 63.426285001468734
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 420,
+          "expected_clusters": 63.98997536537677
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 430,
+          "expected_clusters": 64.5432243156877
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 440,
+          "expected_clusters": 65.08639578119593
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 450,
+          "expected_clusters": 65.61983705908517
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 460,
+          "expected_clusters": 66.14387982031452
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 470,
+          "expected_clusters": 66.65884100170356
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 480,
+          "expected_clusters": 67.16502360274107
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 490,
+          "expected_clusters": 67.6627174017233
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 500,
+          "expected_clusters": 68.15219960351276
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 510,
+          "expected_clusters": 68.63373542907414
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 520,
+          "expected_clusters": 69.1075786552064
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 530,
+          "expected_clusters": 69.5739721116061
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 540,
+          "expected_clusters": 70.03314814107677
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 550,
+          "expected_clusters": 70.4853290279328
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 560,
+          "expected_clusters": 70.93072739875292
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 570,
+          "expected_clusters": 71.36954659897401
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 580,
+          "expected_clusters": 71.80198104829027
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 590,
+          "expected_clusters": 72.22821657742496
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 600,
+          "expected_clusters": 72.64843074834552
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 610,
+          "expected_clusters": 73.06279315974874
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 620,
+          "expected_clusters": 73.47146573936548
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 630,
+          "expected_clusters": 73.87460302435304
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 640,
+          "expected_clusters": 74.27235243093268
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 650,
+          "expected_clusters": 74.66485451415741
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 660,
+          "expected_clusters": 75.05224321865177
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 670,
+          "expected_clusters": 75.43464612096166
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 680,
+          "expected_clusters": 75.81218466411228
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 690,
+          "expected_clusters": 76.18497438480722
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 700,
+          "expected_clusters": 76.55312513370522
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 710,
+          "expected_clusters": 76.91674128905501
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 720,
+          "expected_clusters": 77.27592196398193
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 730,
+          "expected_clusters": 77.63076120761563
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 740,
+          "expected_clusters": 77.98134820023395
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 750,
+          "expected_clusters": 78.32776744254525
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 760,
+          "expected_clusters": 78.67009893920273
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 770,
+          "expected_clusters": 79.00841837661947
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 780,
+          "expected_clusters": 79.34279729513088
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 790,
+          "expected_clusters": 79.67330325553077
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 800,
+          "expected_clusters": 80.0
+        }
+      ],
+      "matches_stored": {
+        "richness": true,
+        "rarefaction": true
+      }
+    },
+    "requirements-isolated": {
+      "richness": [
+        {
+          "config_id": "gpt-4o_t0",
+          "observed_clusters": 30,
+          "sample_size": 800,
+          "singletons": 1,
+          "doubletons": 5,
+          "chao1_bias_corrected": 30.0,
+          "good_turing_unseen_probability": 0.00125
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "observed_clusters": 27,
+          "sample_size": 800,
+          "singletons": 6,
+          "doubletons": 1,
+          "chao1_bias_corrected": 34.5,
+          "good_turing_unseen_probability": 0.0075
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "observed_clusters": 23,
+          "sample_size": 800,
+          "singletons": 3,
+          "doubletons": 0,
+          "chao1_bias_corrected": 26.0,
+          "good_turing_unseen_probability": 0.00375
+        }
+      ],
+      "rarefaction": [
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 1,
+          "expected_clusters": 0.9999999999809651
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 10,
+          "expected_clusters": 7.943726585055098
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 20,
+          "expected_clusters": 12.650746280213085
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 30,
+          "expected_clusters": 15.533460535569017
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 40,
+          "expected_clusters": 17.38247018148086
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 50,
+          "expected_clusters": 18.639571343844914
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 60,
+          "expected_clusters": 19.551689874531213
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 70,
+          "expected_clusters": 20.25724027237342
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 80,
+          "expected_clusters": 20.834344639696457
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 90,
+          "expected_clusters": 21.32764197412342
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 100,
+          "expected_clusters": 21.763141660358365
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 110,
+          "expected_clusters": 22.15643286414407
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 120,
+          "expected_clusters": 22.517217717607267
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 130,
+          "expected_clusters": 22.851817815589516
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 140,
+          "expected_clusters": 23.164566284126582
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 150,
+          "expected_clusters": 23.458587714364427
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 160,
+          "expected_clusters": 23.736241508404905
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 170,
+          "expected_clusters": 23.99937939907352
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 180,
+          "expected_clusters": 24.249499539110595
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 190,
+          "expected_clusters": 24.487842236394858
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 200,
+          "expected_clusters": 24.715452093573145
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 210,
+          "expected_clusters": 24.9332202595093
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 220,
+          "expected_clusters": 25.141914482916217
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 230,
+          "expected_clusters": 25.34220136835978
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 240,
+          "expected_clusters": 25.534663421404634
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 250,
+          "expected_clusters": 25.719812456365368
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 260,
+          "expected_clusters": 25.898100362734695
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 270,
+          "expected_clusters": 26.069927888179592
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 280,
+          "expected_clusters": 26.23565189143337
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 290,
+          "expected_clusters": 26.395591389394887
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 300,
+          "expected_clusters": 26.55003263813009
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 310,
+          "expected_clusters": 26.699233429696243
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 320,
+          "expected_clusters": 26.843426745697258
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 330,
+          "expected_clusters": 26.98282387853223
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 340,
+          "expected_clusters": 27.117617108922513
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 350,
+          "expected_clusters": 27.247982011114686
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 360,
+          "expected_clusters": 27.37407944388563
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 370,
+          "expected_clusters": 27.496057275111664
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 380,
+          "expected_clusters": 27.6140518793168
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 390,
+          "expected_clusters": 27.72818944104624
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 400,
+          "expected_clusters": 27.838587091596832
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 410,
+          "expected_clusters": 27.945353902252197
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 420,
+          "expected_clusters": 28.048591753684995
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 430,
+          "expected_clusters": 28.148396098212416
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 440,
+          "expected_clusters": 28.24485662922842
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 450,
+          "expected_clusters": 28.33805787004185
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 460,
+          "expected_clusters": 28.42807969271791
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 470,
+          "expected_clusters": 28.51499777601705
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 480,
+          "expected_clusters": 28.598884010353224
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 490,
+          "expected_clusters": 28.679806856606895
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 500,
+          "expected_clusters": 28.757831664743268
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 510,
+          "expected_clusters": 28.83302095741545
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 520,
+          "expected_clusters": 28.905434683034304
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 530,
+          "expected_clusters": 28.9751304422295
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 540,
+          "expected_clusters": 29.04216369108635
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 550,
+          "expected_clusters": 29.10658792411919
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 560,
+          "expected_clusters": 29.168454839541734
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 570,
+          "expected_clusters": 29.22781448905154
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 580,
+          "expected_clusters": 29.28471541405169
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 590,
+          "expected_clusters": 29.33920476997573
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 600,
+          "expected_clusters": 29.391328440145994
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 610,
+          "expected_clusters": 29.441131140404686
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 620,
+          "expected_clusters": 29.488656515589053
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 630,
+          "expected_clusters": 29.533947228766117
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 640,
+          "expected_clusters": 29.577045044028893
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 650,
+          "expected_clusters": 29.617990903536878
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 660,
+          "expected_clusters": 29.656824999403376
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 670,
+          "expected_clusters": 29.69358684095004
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 680,
+          "expected_clusters": 29.728315317790557
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 690,
+          "expected_clusters": 29.76104875915084
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 700,
+          "expected_clusters": 29.791824989795447
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 710,
+          "expected_clusters": 29.820681382893163
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 720,
+          "expected_clusters": 29.847654910132427
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 730,
+          "expected_clusters": 29.8727821893753
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 740,
+          "expected_clusters": 29.896099530125834
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 750,
+          "expected_clusters": 29.91764297707694
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 760,
+          "expected_clusters": 29.937448351993346
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 770,
+          "expected_clusters": 29.955551294183394
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 780,
+          "expected_clusters": 29.971987299809307
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 790,
+          "expected_clusters": 29.986791760283705
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 800,
+          "expected_clusters": 30.0
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 1,
+          "expected_clusters": 0.9999999999769591
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 10,
+          "expected_clusters": 7.80918356727664
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 20,
+          "expected_clusters": 12.218077813816244
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 30,
+          "expected_clusters": 14.76332188130409
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 40,
+          "expected_clusters": 16.28736562124428
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 50,
+          "expected_clusters": 17.250018010298003
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 60,
+          "expected_clusters": 17.901411679886174
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 70,
+          "expected_clusters": 18.377404940547702
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 80,
+          "expected_clusters": 18.751869463352868
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 90,
+          "expected_clusters": 19.06517489246354
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 100,
+          "expected_clusters": 19.339620010390323
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 110,
+          "expected_clusters": 19.58775208118184
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 120,
+          "expected_clusters": 19.816835462948916
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 130,
+          "expected_clusters": 20.03124701286106
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 140,
+          "expected_clusters": 20.233760692900685
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 150,
+          "expected_clusters": 20.426239174438244
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 160,
+          "expected_clusters": 20.61000944330917
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 170,
+          "expected_clusters": 20.786069883278266
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 180,
+          "expected_clusters": 20.955207089567626
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 190,
+          "expected_clusters": 21.11806387395317
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 200,
+          "expected_clusters": 21.275180461198495
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 210,
+          "expected_clusters": 21.427020612264336
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 220,
+          "expected_clusters": 21.573989000352064
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 230,
+          "expected_clusters": 21.716443308186847
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 240,
+          "expected_clusters": 21.85470299526832
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 250,
+          "expected_clusters": 21.98905586571668
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 260,
+          "expected_clusters": 22.11976311876568
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 270,
+          "expected_clusters": 22.247063311207206
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 280,
+          "expected_clusters": 22.37117551449363
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 290,
+          "expected_clusters": 22.49230186023827
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 300,
+          "expected_clusters": 22.61062961206601
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 310,
+          "expected_clusters": 22.726332865126682
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 320,
+          "expected_clusters": 22.83957394959944
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 330,
+          "expected_clusters": 22.9505045969197
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 340,
+          "expected_clusters": 23.05926691467289
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 350,
+          "expected_clusters": 23.165994206606356
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 360,
+          "expected_clusters": 23.270811666802544
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 370,
+          "expected_clusters": 23.37383697168462
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 380,
+          "expected_clusters": 23.475180788795956
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 390,
+          "expected_clusters": 23.574947217925203
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 400,
+          "expected_clusters": 23.67323417724532
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 410,
+          "expected_clusters": 23.770133744747255
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 420,
+          "expected_clusters": 23.865732463418095
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 430,
+          "expected_clusters": 23.96011161695651
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 440,
+          "expected_clusters": 24.05334748163702
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 450,
+          "expected_clusters": 24.145511558737944
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 460,
+          "expected_clusters": 24.236670791198428
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 470,
+          "expected_clusters": 24.326887767352577
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 480,
+          "expected_clusters": 24.416220914076856
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 490,
+          "expected_clusters": 24.504724681142925
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 500,
+          "expected_clusters": 24.59244971822558
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 510,
+          "expected_clusters": 24.67944304568155
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 520,
+          "expected_clusters": 24.765748219960958
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 530,
+          "expected_clusters": 24.851405494329025
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 540,
+          "expected_clusters": 24.936451975387506
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 550,
+          "expected_clusters": 25.02092177579523
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 560,
+          "expected_clusters": 25.104846163471027
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 570,
+          "expected_clusters": 25.188253707485277
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 580,
+          "expected_clusters": 25.271170420792707
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 590,
+          "expected_clusters": 25.353619899930234
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 600,
+          "expected_clusters": 25.435623461746264
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 610,
+          "expected_clusters": 25.517200277221917
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 620,
+          "expected_clusters": 25.59836750242443
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 630,
+          "expected_clusters": 25.67914040661242
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 640,
+          "expected_clusters": 25.75953249751962
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 650,
+          "expected_clusters": 25.839555643817253
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 660,
+          "expected_clusters": 25.919220194771956
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 670,
+          "expected_clusters": 25.99853509709539
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 680,
+          "expected_clusters": 26.077508008996375
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 690,
+          "expected_clusters": 26.15614541142756
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 700,
+          "expected_clusters": 26.23445271653767
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 710,
+          "expected_clusters": 26.312434373320507
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 720,
+          "expected_clusters": 26.390093970467767
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 730,
+          "expected_clusters": 26.46743433642158
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 740,
+          "expected_clusters": 26.54445763662921
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 750,
+          "expected_clusters": 26.62116546799881
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 760,
+          "expected_clusters": 26.697558950556065
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 770,
+          "expected_clusters": 26.77363881630276
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 780,
+          "expected_clusters": 26.849405495276457
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 790,
+          "expected_clusters": 26.924859198811223
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 800,
+          "expected_clusters": 27.0
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 1,
+          "expected_clusters": 0.9999999999780934
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 10,
+          "expected_clusters": 7.756239961655816
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 20,
+          "expected_clusters": 12.044265968642534
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 30,
+          "expected_clusters": 14.448278409137297
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 40,
+          "expected_clusters": 15.832318645983573
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 50,
+          "expected_clusters": 16.664832159766892
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 60,
+          "expected_clusters": 17.19839725715835
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 70,
+          "expected_clusters": 17.568564640212145
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 80,
+          "expected_clusters": 17.847838886255676
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 90,
+          "expected_clusters": 18.0749595065101
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 100,
+          "expected_clusters": 18.270677591003214
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 110,
+          "expected_clusters": 18.446201370601177
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 120,
+          "expected_clusters": 18.607689758784467
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 130,
+          "expected_clusters": 18.758629975756484
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 140,
+          "expected_clusters": 18.901089739195612
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 150,
+          "expected_clusters": 19.03637454288539
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 160,
+          "expected_clusters": 19.16537222145166
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 170,
+          "expected_clusters": 19.288733923052508
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 180,
+          "expected_clusters": 19.406969808671466
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 190,
+          "expected_clusters": 19.52050038535903
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 200,
+          "expected_clusters": 19.629684741767623
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 210,
+          "expected_clusters": 19.73483670559463
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 220,
+          "expected_clusters": 19.836234621771492
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 230,
+          "expected_clusters": 19.93412769931359
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 240,
+          "expected_clusters": 20.028740456585627
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 250,
+          "expected_clusters": 20.120276064561832
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 260,
+          "expected_clusters": 20.208919011514517
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 270,
+          "expected_clusters": 20.29483731806449
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 280,
+          "expected_clusters": 20.37818443059476
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 290,
+          "expected_clusters": 20.459100867871218
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 300,
+          "expected_clusters": 20.537715667501473
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 310,
+          "expected_clusters": 20.614147663467094
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 320,
+          "expected_clusters": 20.688506617347713
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 330,
+          "expected_clusters": 20.760894220783417
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 340,
+          "expected_clusters": 20.83140498360537
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 350,
+          "expected_clusters": 20.900127019980772
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 360,
+          "expected_clusters": 20.96714274334898
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 370,
+          "expected_clusters": 21.032529479900937
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 380,
+          "expected_clusters": 21.09636000924806
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 390,
+          "expected_clusters": 21.15870304019491
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 400,
+          "expected_clusters": 21.21962362878138
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 410,
+          "expected_clusters": 21.279183545069934
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 420,
+          "expected_clusters": 21.33744159458228
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 430,
+          "expected_clusters": 21.394453899693787
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 440,
+          "expected_clusters": 21.45027414582898
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 450,
+          "expected_clusters": 21.504953796760983
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 460,
+          "expected_clusters": 21.55854228294428
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 470,
+          "expected_clusters": 21.611087166350874
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 480,
+          "expected_clusters": 21.662634284952556
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 490,
+          "expected_clusters": 21.71322787961318
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 500,
+          "expected_clusters": 21.762910705868705
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 510,
+          "expected_clusters": 21.81172413277556
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 520,
+          "expected_clusters": 21.859708230748215
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 530,
+          "expected_clusters": 21.906901850077993
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 540,
+          "expected_clusters": 21.953342691597857
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 550,
+          "expected_clusters": 21.999067370781503
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 560,
+          "expected_clusters": 22.04411147638346
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 570,
+          "expected_clusters": 22.088509624570566
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 580,
+          "expected_clusters": 22.1322955093583
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 590,
+          "expected_clusters": 22.175501950051114
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 600,
+          "expected_clusters": 22.21816093626416
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 610,
+          "expected_clusters": 22.260303671019138
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 620,
+          "expected_clusters": 22.301960612321082
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 630,
+          "expected_clusters": 22.343161513548363
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 640,
+          "expected_clusters": 22.383935462933323
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 650,
+          "expected_clusters": 22.424310922348255
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 660,
+          "expected_clusters": 22.46431576557692
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 670,
+          "expected_clusters": 22.503977316205354
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 680,
+          "expected_clusters": 22.543322385242686
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 690,
+          "expected_clusters": 22.58237730854832
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 700,
+          "expected_clusters": 22.621167984131098
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 710,
+          "expected_clusters": 22.659719909359723
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 720,
+          "expected_clusters": 22.698058218119318
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 730,
+          "expected_clusters": 22.73620771793329
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 740,
+          "expected_clusters": 22.774192927065954
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 750,
+          "expected_clusters": 22.812038111614363
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 760,
+          "expected_clusters": 22.84976732259453
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 770,
+          "expected_clusters": 22.887404433025488
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 780,
+          "expected_clusters": 22.92497317501233
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 790,
+          "expected_clusters": 22.96249717682881
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 800,
+          "expected_clusters": 23.0
+        }
+      ],
+      "matches_stored": {
+        "richness": true,
+        "rarefaction": true
+      }
+    }
+  },
+  "gripper_repeatability_v3": {
+    "scenario": {
+      "richness": [
+        {
+          "config_id": "gpt-4o_t0",
+          "observed_clusters": 6,
+          "sample_size": 200,
+          "singletons": 0,
+          "doubletons": 0,
+          "chao1_bias_corrected": 6.0,
+          "good_turing_unseen_probability": 0.0
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "observed_clusters": 8,
+          "sample_size": 200,
+          "singletons": 1,
+          "doubletons": 0,
+          "chao1_bias_corrected": 8.0,
+          "good_turing_unseen_probability": 0.005
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "observed_clusters": 8,
+          "sample_size": 200,
+          "singletons": 0,
+          "doubletons": 1,
+          "chao1_bias_corrected": 8.0,
+          "good_turing_unseen_probability": 0.0
+        }
+      ],
+      "rarefaction": [
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 1,
+          "expected_clusters": 0.9999999999992182
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 10,
+          "expected_clusters": 4.7154067327986775
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 20,
+          "expected_clusters": 5.558346655200117
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 30,
+          "expected_clusters": 5.812431069828957
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 40,
+          "expected_clusters": 5.914312593271618
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 50,
+          "expected_clusters": 5.960549437226769
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 60,
+          "expected_clusters": 5.982338325911584
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 70,
+          "expected_clusters": 5.992479269860981
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 80,
+          "expected_clusters": 5.997003573032684
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 90,
+          "expected_clusters": 5.99890023165587
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 100,
+          "expected_clusters": 5.999634747599364
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 110,
+          "expected_clusters": 5.999892711514774
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 120,
+          "expected_clusters": 5.999972980979978
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 130,
+          "expected_clusters": 5.9999944200643505
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 140,
+          "expected_clusters": 5.9999991162740915
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 150,
+          "expected_clusters": 5.999999903675361
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 160,
+          "expected_clusters": 5.999999994038523
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 170,
+          "expected_clusters": 5.999999999859131
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 180,
+          "expected_clusters": 5.999999999999567
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 190,
+          "expected_clusters": 6.0
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 200,
+          "expected_clusters": 6.0
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 1,
+          "expected_clusters": 0.9999999999994933
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 10,
+          "expected_clusters": 4.716124527156053
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 20,
+          "expected_clusters": 5.693638673350005
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 30,
+          "expected_clusters": 6.153483080614375
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 40,
+          "expected_clusters": 6.461511260385442
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 50,
+          "expected_clusters": 6.693352529702119
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 60,
+          "expected_clusters": 6.878058936493094
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 70,
+          "expected_clusters": 7.030636047719909
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 80,
+          "expected_clusters": 7.159943231610712
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 90,
+          "expected_clusters": 7.271704002890377
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 100,
+          "expected_clusters": 7.36986758286364
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 110,
+          "expected_clusters": 7.457280165902423
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 120,
+          "expected_clusters": 7.53605372061307
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 130,
+          "expected_clusters": 7.6077970164975035
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 140,
+          "expected_clusters": 7.673776384085568
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 150,
+          "expected_clusters": 7.735033165409174
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 160,
+          "expected_clusters": 7.792469376160385
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 170,
+          "expected_clusters": 7.846907894984505
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 180,
+          "expected_clusters": 7.899131989813134
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 190,
+          "expected_clusters": 7.949908634026944
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 200,
+          "expected_clusters": 8.0
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 1,
+          "expected_clusters": 0.9999999999992399
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 10,
+          "expected_clusters": 4.591334068020589
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 20,
+          "expected_clusters": 5.507443997502552
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 30,
+          "expected_clusters": 5.970241091265878
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 40,
+          "expected_clusters": 6.309647102500003
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 50,
+          "expected_clusters": 6.587801934097568
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 60,
+          "expected_clusters": 6.825754977618439
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 70,
+          "expected_clusters": 7.032702816408575
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 80,
+          "expected_clusters": 7.213229243060402
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 90,
+          "expected_clusters": 7.370020132498529
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 100,
+          "expected_clusters": 7.50500780855672
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 110,
+          "expected_clusters": 7.619846115848069
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 120,
+          "expected_clusters": 7.716095176065744
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 130,
+          "expected_clusters": 7.79528699194981
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 140,
+          "expected_clusters": 7.858946242747312
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 150,
+          "expected_clusters": 7.90859601020094
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 160,
+          "expected_clusters": 7.945759098520165
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 170,
+          "expected_clusters": 7.97195827622962
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 180,
+          "expected_clusters": 7.9887163088168105
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 190,
+          "expected_clusters": 7.997555961626313
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 200,
+          "expected_clusters": 8.0
+        }
+      ],
+      "matches_stored": {
+        "richness": true,
+        "rarefaction": true
+      }
+    },
+    "requirements-end-to-end": {
+      "richness": [
+        {
+          "config_id": "gpt-4o_t0",
+          "observed_clusters": 129,
+          "sample_size": 800,
+          "singletons": 51,
+          "doubletons": 20,
+          "chao1_bias_corrected": 189.71428571428572,
+          "good_turing_unseen_probability": 0.06375
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "observed_clusters": 95,
+          "sample_size": 800,
+          "singletons": 37,
+          "doubletons": 15,
+          "chao1_bias_corrected": 136.625,
+          "good_turing_unseen_probability": 0.04625
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "observed_clusters": 90,
+          "sample_size": 800,
+          "singletons": 38,
+          "doubletons": 12,
+          "chao1_bias_corrected": 144.0769230769231,
+          "good_turing_unseen_probability": 0.0475
+        }
+      ],
+      "rarefaction": [
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 1,
+          "expected_clusters": 0.999999999889368
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 10,
+          "expected_clusters": 8.954983499808286
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 20,
+          "expected_clusters": 16.094770241971304
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 30,
+          "expected_clusters": 21.998801759255834
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 40,
+          "expected_clusters": 27.035015345476005
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 50,
+          "expected_clusters": 31.440965744791683
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 60,
+          "expected_clusters": 35.37326408567839
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 70,
+          "expected_clusters": 38.937769509334665
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 80,
+          "expected_clusters": 42.208092714446416
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 90,
+          "expected_clusters": 45.23699904685807
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 100,
+          "expected_clusters": 48.06349206123645
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 110,
+          "expected_clusters": 50.717262223417904
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 120,
+          "expected_clusters": 53.221521365612816
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 130,
+          "expected_clusters": 55.59484176214662
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 140,
+          "expected_clusters": 57.85237584580871
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 150,
+          "expected_clusters": 60.00668581310591
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 160,
+          "expected_clusters": 62.068323619553766
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 170,
+          "expected_clusters": 64.04624812256854
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 180,
+          "expected_clusters": 65.94813350104425
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 190,
+          "expected_clusters": 67.7806031822239
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 200,
+          "expected_clusters": 69.54941130104922
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 210,
+          "expected_clusters": 71.25958616207257
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 220,
+          "expected_clusters": 72.9155454440175
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 230,
+          "expected_clusters": 74.52118987914257
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 240,
+          "expected_clusters": 76.07998019219059
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 250,
+          "expected_clusters": 77.5950007927111
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 260,
+          "expected_clusters": 79.06901283839314
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 270,
+          "expected_clusters": 80.50449867271985
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 280,
+          "expected_clusters": 81.9036992034498
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 290,
+          "expected_clusters": 83.26864546244951
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 300,
+          "expected_clusters": 84.60118534370791
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 310,
+          "expected_clusters": 85.90300632791879
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 320,
+          "expected_clusters": 87.17565485407651
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 330,
+          "expected_clusters": 88.4205528810249
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 340,
+          "expected_clusters": 89.63901208754693
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 350,
+          "expected_clusters": 90.83224608307542
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 360,
+          "expected_clusters": 92.00138093737195
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 370,
+          "expected_clusters": 93.14746428843665
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 380,
+          "expected_clusters": 94.2714732430604
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 390,
+          "expected_clusters": 95.37432125099102
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 400,
+          "expected_clusters": 96.45686410443615
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 410,
+          "expected_clusters": 97.51990518989443
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 420,
+          "expected_clusters": 98.56420010006207
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 430,
+          "expected_clusters": 99.590460695956
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 440,
+          "expected_clusters": 100.59935869646192
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 450,
+          "expected_clusters": 101.59152885959068
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 460,
+          "expected_clusters": 102.56757181113073
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 470,
+          "expected_clusters": 103.52805656720929
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 480,
+          "expected_clusters": 104.47352279114114
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 490,
+          "expected_clusters": 105.40448281852757
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 500,
+          "expected_clusters": 106.32142348009062
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 510,
+          "expected_clusters": 107.22480774746809
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 520,
+          "expected_clusters": 108.115076223633
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 530,
+          "expected_clusters": 108.9926484968478
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 540,
+          "expected_clusters": 109.85792437424192
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 550,
+          "expected_clusters": 110.71128500930904
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 560,
+          "expected_clusters": 111.55309393560333
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 570,
+          "expected_clusters": 112.38369801733552
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 580,
+          "expected_clusters": 113.20342832626356
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 590,
+          "expected_clusters": 114.01260095323848
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 600,
+          "expected_clusters": 114.81151776154225
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 610,
+          "expected_clusters": 115.60046708844658
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 620,
+          "expected_clusters": 116.37972440064839
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 630,
+          "expected_clusters": 117.14955290849456
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 640,
+          "expected_clusters": 117.91020414348633
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 650,
+          "expected_clusters": 118.66191850285661
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 660,
+          "expected_clusters": 119.4049257647598
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 670,
+          "expected_clusters": 120.13944557706671
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 680,
+          "expected_clusters": 120.86568792254887
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 690,
+          "expected_clusters": 121.58385356278391
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 700,
+          "expected_clusters": 122.29413446301017
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 710,
+          "expected_clusters": 122.99671419975529
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 720,
+          "expected_clusters": 123.69176835299348
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 730,
+          "expected_clusters": 124.37946488429503
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 740,
+          "expected_clusters": 125.0599645023316
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 750,
+          "expected_clusters": 125.73342101692552
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 760,
+          "expected_clusters": 126.39998168270381
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 770,
+          "expected_clusters": 127.05978753331264
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 780,
+          "expected_clusters": 127.71297370704836
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 790,
+          "expected_clusters": 128.35966976465767
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 800,
+          "expected_clusters": 129.0
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 1,
+          "expected_clusters": 0.9999999999214064
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 10,
+          "expected_clusters": 8.597953653774807
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 20,
+          "expected_clusters": 14.866870068643458
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 30,
+          "expected_clusters": 19.67294432969479
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 40,
+          "expected_clusters": 23.53492474792956
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 50,
+          "expected_clusters": 26.767438440706414
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 60,
+          "expected_clusters": 29.56451959168402
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 70,
+          "expected_clusters": 32.048365830092095
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 80,
+          "expected_clusters": 34.29789468666075
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 90,
+          "expected_clusters": 36.3655623974487
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 100,
+          "expected_clusters": 38.2873501362833
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 110,
+          "expected_clusters": 40.08875851740625
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 120,
+          "expected_clusters": 41.78845646897611
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 130,
+          "expected_clusters": 43.40054027645635
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 140,
+          "expected_clusters": 44.93595999852804
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 150,
+          "expected_clusters": 46.40344011511619
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 160,
+          "expected_clusters": 47.81008782895226
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 170,
+          "expected_clusters": 49.161804791310104
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 180,
+          "expected_clusters": 50.463572531139334
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 190,
+          "expected_clusters": 51.719654962360686
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 200,
+          "expected_clusters": 52.933745243959734
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 210,
+          "expected_clusters": 54.10907448959243
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 220,
+          "expected_clusters": 55.248493785231645
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 230,
+          "expected_clusters": 56.35453717359375
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 240,
+          "expected_clusters": 57.42947082675698
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 250,
+          "expected_clusters": 58.475332032276015
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 260,
+          "expected_clusters": 59.49396055354898
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 270,
+          "expected_clusters": 60.48702419955781
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 280,
+          "expected_clusters": 61.45603994019815
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 290,
+          "expected_clusters": 62.40239155011661
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 300,
+          "expected_clusters": 63.32734451400111
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 310,
+          "expected_clusters": 64.23205874557196
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 320,
+          "expected_clusters": 65.11759954058883
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 330,
+          "expected_clusters": 65.98494708711311
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 340,
+          "expected_clusters": 66.83500478410359
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 350,
+          "expected_clusters": 67.6686065653571
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 360,
+          "expected_clusters": 68.48652338395006
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 370,
+          "expected_clusters": 69.28946898272673
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 380,
+          "expected_clusters": 70.07810505053385
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 390,
+          "expected_clusters": 70.8530458464403
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 400,
+          "expected_clusters": 71.61486235950412
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 410,
+          "expected_clusters": 72.36408605980716
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 420,
+          "expected_clusters": 73.10121228806351
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 430,
+          "expected_clusters": 73.82670332327575
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 440,
+          "expected_clusters": 74.54099116289373
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 450,
+          "expected_clusters": 75.24448004435024
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 460,
+          "expected_clusters": 75.93754873388357
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 470,
+          "expected_clusters": 76.62055260471296
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 480,
+          "expected_clusters": 77.29382552455847
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 490,
+          "expected_clusters": 77.95768156986375
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 500,
+          "expected_clusters": 78.61241658251895
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 510,
+          "expected_clusters": 79.25830958320081
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 520,
+          "expected_clusters": 79.8956240540324
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 530,
+          "expected_clusters": 80.52460910223303
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 540,
+          "expected_clusters": 81.14550051516557
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 550,
+          "expected_clusters": 81.7585217165297
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 560,
+          "expected_clusters": 82.36388463249979
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 570,
+          "expected_clusters": 82.96179047586588
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 580,
+          "expected_clusters": 83.55243045561197
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 590,
+          "expected_clusters": 84.13598641885785
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 600,
+          "expected_clusters": 84.71263143138867
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 610,
+          "expected_clusters": 85.28253030261344
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 620,
+          "expected_clusters": 85.84584006032524
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 630,
+          "expected_clusters": 86.40271038014922
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 640,
+          "expected_clusters": 86.9532839742872
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 650,
+          "expected_clusters": 87.49769694366121
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 660,
+          "expected_clusters": 88.03607909736083
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 670,
+          "expected_clusters": 88.56855424286643
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 680,
+          "expected_clusters": 89.09524045032552
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 690,
+          "expected_clusters": 89.61625029377608
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 700,
+          "expected_clusters": 90.13169107206987
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 710,
+          "expected_clusters": 90.64166501188873
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 720,
+          "expected_clusters": 91.14626945511795
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 730,
+          "expected_clusters": 91.64559703255537
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 740,
+          "expected_clusters": 92.13973582578026
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 750,
+          "expected_clusters": 92.62876951879596
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 760,
+          "expected_clusters": 93.11277754088816
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 770,
+          "expected_clusters": 93.59183520198326
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 780,
+          "expected_clusters": 94.0660138216353
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 790,
+          "expected_clusters": 94.53538085262103
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 800,
+          "expected_clusters": 95.0
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 1,
+          "expected_clusters": 0.999999999922457
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 10,
+          "expected_clusters": 8.510718131038459
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 20,
+          "expected_clusters": 14.573747790676338
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 30,
+          "expected_clusters": 19.12623293763205
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 40,
+          "expected_clusters": 22.7200157996191
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 50,
+          "expected_clusters": 25.685095878402638
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 60,
+          "expected_clusters": 28.22260050553155
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 70,
+          "expected_clusters": 30.457940373897628
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 80,
+          "expected_clusters": 32.4714076154521
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 90,
+          "expected_clusters": 34.31594209544676
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 100,
+          "expected_clusters": 36.02755982037308
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 110,
+          "expected_clusters": 37.63155672907598
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 120,
+          "expected_clusters": 39.14625943357146
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 130,
+          "expected_clusters": 40.58533640092536
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 140,
+          "expected_clusters": 41.95925333241173
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 150,
+          "expected_clusters": 43.27621184047931
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 160,
+          "expected_clusters": 44.54277047783043
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 170,
+          "expected_clusters": 45.764266452567604
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 180,
+          "expected_clusters": 46.94510944196585
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 190,
+          "expected_clusters": 48.08899135313257
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 200,
+          "expected_clusters": 49.19903948572029
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 210,
+          "expected_clusters": 50.27793065624464
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 220,
+          "expected_clusters": 51.327977769636796
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 230,
+          "expected_clusters": 52.35119652436118
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 240,
+          "expected_clusters": 53.34935751322367
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 250,
+          "expected_clusters": 54.3240274010226
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 260,
+          "expected_clusters": 55.27660180776332
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 270,
+          "expected_clusters": 56.208331808105115
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 280,
+          "expected_clusters": 57.120345461780595
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 290,
+          "expected_clusters": 58.0136654356788
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 300,
+          "expected_clusters": 58.889223524679934
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 310,
+          "expected_clusters": 59.747872692064
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 320,
+          "expected_clusters": 60.590397111763366
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 330,
+          "expected_clusters": 61.41752059049115
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 340,
+          "expected_clusters": 62.22991366845579
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 350,
+          "expected_clusters": 63.02819963646024
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 360,
+          "expected_clusters": 63.81295965890928
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 370,
+          "expected_clusters": 64.58473715690565
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 380,
+          "expected_clusters": 65.34404157459362
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 390,
+          "expected_clusters": 66.09135162998372
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 400,
+          "expected_clusters": 66.82711813291037
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 410,
+          "expected_clusters": 67.55176643764285
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 420,
+          "expected_clusters": 68.2656985864173
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 430,
+          "expected_clusters": 68.96929518999042
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 440,
+          "expected_clusters": 69.66291708431349
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 450,
+          "expected_clusters": 70.34690679522124
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 460,
+          "expected_clusters": 71.02158983871793
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 470,
+          "expected_clusters": 71.68727587950497
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 480,
+          "expected_clusters": 72.34425976742651
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 490,
+          "expected_clusters": 72.99282246815125
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 500,
+          "expected_clusters": 73.63323190228618
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 510,
+          "expected_clusters": 74.2657437049724
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 520,
+          "expected_clusters": 74.89060191626173
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 530,
+          "expected_clusters": 75.50803961126645
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 540,
+          "expected_clusters": 76.11827947762673
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 550,
+          "expected_clusters": 76.72153434704502
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 560,
+          "expected_clusters": 77.31800768660565
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 570,
+          "expected_clusters": 77.90789405481885
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 580,
+          "expected_clusters": 78.49137952669723
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 590,
+          "expected_clusters": 79.06864209169022
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 600,
+          "expected_clusters": 79.63985202764965
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 610,
+          "expected_clusters": 80.20517225368494
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 620,
+          "expected_clusters": 80.76475866438247
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 630,
+          "expected_clusters": 81.31876044747864
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 640,
+          "expected_clusters": 81.8673203869081
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 650,
+          "expected_clusters": 82.41057515276059
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 660,
+          "expected_clusters": 82.94865557960948
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 670,
+          "expected_clusters": 83.4816869343719
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 680,
+          "expected_clusters": 84.00978917480215
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 690,
+          "expected_clusters": 84.53307719947097
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 700,
+          "expected_clusters": 85.05166109008564
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 710,
+          "expected_clusters": 85.56564634677993
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 720,
+          "expected_clusters": 86.07513411701696
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 730,
+          "expected_clusters": 86.58022141860006
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 740,
+          "expected_clusters": 87.08100135726669
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 750,
+          "expected_clusters": 87.57756333926692
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 760,
+          "expected_clusters": 88.06999327928797
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 770,
+          "expected_clusters": 88.55837380405693
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 780,
+          "expected_clusters": 89.04278445192283
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 790,
+          "expected_clusters": 89.5233018686939
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 800,
+          "expected_clusters": 90.0
+        }
+      ],
+      "matches_stored": {
+        "richness": true,
+        "rarefaction": true
+      }
+    },
+    "requirements-isolated": {
+      "richness": [
+        {
+          "config_id": "gpt-4o_t0",
+          "observed_clusters": 32,
+          "sample_size": 800,
+          "singletons": 3,
+          "doubletons": 4,
+          "chao1_bias_corrected": 32.6,
+          "good_turing_unseen_probability": 0.00375
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "observed_clusters": 27,
+          "sample_size": 800,
+          "singletons": 3,
+          "doubletons": 2,
+          "chao1_bias_corrected": 28.0,
+          "good_turing_unseen_probability": 0.00375
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "observed_clusters": 31,
+          "sample_size": 800,
+          "singletons": 3,
+          "doubletons": 1,
+          "chao1_bias_corrected": 32.5,
+          "good_turing_unseen_probability": 0.00375
+        }
+      ],
+      "rarefaction": [
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 1,
+          "expected_clusters": 0.9999999999788207
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 10,
+          "expected_clusters": 8.037710356852317
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 20,
+          "expected_clusters": 12.95972757710506
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 30,
+          "expected_clusters": 16.08888986377155
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 40,
+          "expected_clusters": 18.171350696249334
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 50,
+          "expected_clusters": 19.629891467825114
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 60,
+          "expected_clusters": 20.70607413982099
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 70,
+          "expected_clusters": 21.539747417568687
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 80,
+          "expected_clusters": 22.21341811744725
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 90,
+          "expected_clusters": 22.77700048319988
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 100,
+          "expected_clusters": 23.2616434664735
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 110,
+          "expected_clusters": 23.68749129247427
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 120,
+          "expected_clusters": 24.068075556788827
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 130,
+          "expected_clusters": 24.41283347130424
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 140,
+          "expected_clusters": 24.728578571149672
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 150,
+          "expected_clusters": 25.020380666313777
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 160,
+          "expected_clusters": 25.292108131581216
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 170,
+          "expected_clusters": 25.54677353562068
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 180,
+          "expected_clusters": 25.78676190498724
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 190,
+          "expected_clusters": 26.013986852204084
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 200,
+          "expected_clusters": 26.230000872343552
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 210,
+          "expected_clusters": 26.436075490274686
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 220,
+          "expected_clusters": 26.633260888173076
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 230,
+          "expected_clusters": 26.82243112303821
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 240,
+          "expected_clusters": 27.004318944750864
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 250,
+          "expected_clusters": 27.179542935283074
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 260,
+          "expected_clusters": 27.34862887114585
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 270,
+          "expected_clusters": 27.512026674038303
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 280,
+          "expected_clusters": 27.670123951353972
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 290,
+          "expected_clusters": 27.823256874678766
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 300,
+          "expected_clusters": 27.97171896346958
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 310,
+          "expected_clusters": 28.115768209050856
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 320,
+          "expected_clusters": 28.255632875979227
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 330,
+          "expected_clusters": 28.391516244006993
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 340,
+          "expected_clusters": 28.523600497650342
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 350,
+          "expected_clusters": 28.652049927094282
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 360,
+          "expected_clusters": 28.77701357057872
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 370,
+          "expected_clusters": 28.89862740237211
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 380,
+          "expected_clusters": 29.017016149718764
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 390,
+          "expected_clusters": 29.132294806016027
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 400,
+          "expected_clusters": 29.244569894605934
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 410,
+          "expected_clusters": 29.353940527243182
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 420,
+          "expected_clusters": 29.46049929317506
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 430,
+          "expected_clusters": 29.564333008097126
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 440,
+          "expected_clusters": 29.66552334701777
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 450,
+          "expected_clusters": 29.764147380662664
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 460,
+          "expected_clusters": 29.86027803164967
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 470,
+          "expected_clusters": 29.95398446373493
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 480,
+          "expected_clusters": 30.045332415163987
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 490,
+          "expected_clusters": 30.134384485202812
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 500,
+          "expected_clusters": 30.221200381377965
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 510,
+          "expected_clusters": 30.305837133658702
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 520,
+          "expected_clusters": 30.388349280725855
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 530,
+          "expected_clusters": 30.468789032614257
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 540,
+          "expected_clusters": 30.547206413250706
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 550,
+          "expected_clusters": 30.62364938583171
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 560,
+          "expected_clusters": 30.698163963467696
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 570,
+          "expected_clusters": 30.770794307101742
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 580,
+          "expected_clusters": 30.841582812371332
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 590,
+          "expected_clusters": 30.91057018680588
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 600,
+          "expected_clusters": 30.977795518503545
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 610,
+          "expected_clusters": 31.043296337251103
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 620,
+          "expected_clusters": 31.107108668896096
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 630,
+          "expected_clusters": 31.16926708364469
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 640,
+          "expected_clusters": 31.2298047388723
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 650,
+          "expected_clusters": 31.288753416936665
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 660,
+          "expected_clusters": 31.3461435584345
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 670,
+          "expected_clusters": 31.402004291281408
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 680,
+          "expected_clusters": 31.456363455965406
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 690,
+          "expected_clusters": 31.509247627286342
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 700,
+          "expected_clusters": 31.560682132881322
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 710,
+          "expected_clusters": 31.610691068810834
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 720,
+          "expected_clusters": 31.65929731247668
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 730,
+          "expected_clusters": 31.706522533129412
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 740,
+          "expected_clusters": 31.75238720022135
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 750,
+          "expected_clusters": 31.796910589855216
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 760,
+          "expected_clusters": 31.840110789577917
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 770,
+          "expected_clusters": 31.882004701767332
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 780,
+          "expected_clusters": 31.922608045859274
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 790,
+          "expected_clusters": 31.961935359661197
+        },
+        {
+          "config_id": "gpt-4o_t0",
+          "sample_size": 800,
+          "expected_clusters": 32.0
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 1,
+          "expected_clusters": 0.9999999999785872
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 10,
+          "expected_clusters": 7.94917476438327
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 20,
+          "expected_clusters": 12.65592701856874
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 30,
+          "expected_clusters": 15.516293563424833
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 40,
+          "expected_clusters": 17.31631258551944
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 50,
+          "expected_clusters": 18.499880332273165
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 60,
+          "expected_clusters": 19.31897727071692
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 70,
+          "expected_clusters": 19.917758774116848
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 80,
+          "expected_clusters": 20.379588782559637
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 90,
+          "expected_clusters": 20.753363156938168
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 100,
+          "expected_clusters": 21.068276260198097
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 110,
+          "expected_clusters": 21.342140135868217
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 120,
+          "expected_clusters": 21.58610192347721
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 130,
+          "expected_clusters": 21.80734275078263
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 140,
+          "expected_clusters": 22.010639370844594
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 150,
+          "expected_clusters": 22.19928016319263
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 160,
+          "expected_clusters": 22.37561091930634
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 170,
+          "expected_clusters": 22.54136571973426
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 180,
+          "expected_clusters": 22.697871262828095
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 190,
+          "expected_clusters": 22.84617548534576
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 200,
+          "expected_clusters": 22.987130121548073
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 210,
+          "expected_clusters": 23.121444751430197
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 220,
+          "expected_clusters": 23.249722897671678
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 230,
+          "expected_clusters": 23.372486631087504
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 240,
+          "expected_clusters": 23.49019370192946
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 250,
+          "expected_clusters": 23.603249735004276
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 260,
+          "expected_clusters": 23.712017115814294
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 270,
+          "expected_clusters": 23.816821625122913
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 280,
+          "expected_clusters": 23.917957517975516
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 290,
+          "expected_clusters": 24.015691510498858
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 300,
+          "expected_clusters": 24.110265986454607
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 310,
+          "expected_clusters": 24.201901635887307
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 320,
+          "expected_clusters": 24.29079967195722
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 330,
+          "expected_clusters": 24.377143727637375
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 340,
+          "expected_clusters": 24.461101503904903
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 350,
+          "expected_clusters": 24.542826220564685
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 360,
+          "expected_clusters": 24.622457906677987
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 370,
+          "expected_clusters": 24.70012455793119
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 380,
+          "expected_clusters": 24.77594318129434
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 390,
+          "expected_clusters": 24.850020742594918
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 400,
+          "expected_clusters": 24.922455029189535
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 410,
+          "expected_clusters": 24.99333543740484
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 420,
+          "expected_clusters": 25.06274369267921
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 430,
+          "expected_clusters": 25.13075450895078
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 440,
+          "expected_clusters": 25.19743619291169
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 450,
+          "expected_clusters": 25.26285119790939
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 460,
+          "expected_clusters": 25.327056631760104
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 470,
+          "expected_clusters": 25.39010472220722
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 480,
+          "expected_clusters": 25.452043243420345
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 490,
+          "expected_clusters": 25.512915906573205
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 500,
+          "expected_clusters": 25.572762717289084
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 510,
+          "expected_clusters": 25.631620302499684
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 520,
+          "expected_clusters": 25.689522209045965
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 530,
+          "expected_clusters": 25.74649917617802
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 540,
+          "expected_clusters": 25.802579383920317
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 550,
+          "expected_clusters": 25.857788679136714
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 560,
+          "expected_clusters": 25.912150780976916
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 570,
+          "expected_clusters": 25.965687467255105
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 580,
+          "expected_clusters": 26.018418743195852
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 590,
+          "expected_clusters": 26.070362993880284
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 600,
+          "expected_clusters": 26.12153712161195
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 610,
+          "expected_clusters": 26.171956669339902
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 620,
+          "expected_clusters": 26.2216359311928
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 630,
+          "expected_clusters": 26.270588051095448
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 640,
+          "expected_clusters": 26.318825110381525
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 650,
+          "expected_clusters": 26.366358205241557
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 660,
+          "expected_clusters": 26.413197514802555
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 670,
+          "expected_clusters": 26.459352360576325
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 680,
+          "expected_clusters": 26.50483125797892
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 690,
+          "expected_clusters": 26.549641960576622
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 700,
+          "expected_clusters": 26.593791497690876
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 710,
+          "expected_clusters": 26.637286205956443
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 720,
+          "expected_clusters": 26.680131755411413
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 730,
+          "expected_clusters": 26.7223331706717
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 740,
+          "expected_clusters": 26.763894847730004
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 750,
+          "expected_clusters": 26.804820566903967
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 760,
+          "expected_clusters": 26.845113502448598
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 770,
+          "expected_clusters": 26.884776229340662
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 780,
+          "expected_clusters": 26.923810727736324
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 790,
+          "expected_clusters": 26.96221838560001
+        },
+        {
+          "config_id": "gpt-5.5_xhigh",
+          "sample_size": 800,
+          "expected_clusters": 27.0
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 1,
+          "expected_clusters": 0.9999999999746363
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 10,
+          "expected_clusters": 8.016167853409858
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 20,
+          "expected_clusters": 12.88779388652657
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 30,
+          "expected_clusters": 15.95907924393618
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 40,
+          "expected_clusters": 17.988327702773283
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 50,
+          "expected_clusters": 19.404262793898138
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 60,
+          "expected_clusters": 20.450461177135395
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 70,
+          "expected_clusters": 21.26647674179588
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 80,
+          "expected_clusters": 21.93329926037418
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 90,
+          "expected_clusters": 22.49879813752899
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 100,
+          "expected_clusters": 22.991968890444426
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 110,
+          "expected_clusters": 23.430928571416672
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 120,
+          "expected_clusters": 23.827424323816388
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 130,
+          "expected_clusters": 24.189395371233772
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 140,
+          "expected_clusters": 24.522445207632984
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 150,
+          "expected_clusters": 24.830700371642905
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 160,
+          "expected_clusters": 25.11732105889254
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 170,
+          "expected_clusters": 25.384811802714722
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 180,
+          "expected_clusters": 25.63521557846508
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 190,
+          "expected_clusters": 25.870238643403816
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 200,
+          "expected_clusters": 26.091333308371144
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 210,
+          "expected_clusters": 26.29975452762394
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 220,
+          "expected_clusters": 26.496599767147288
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 230,
+          "expected_clusters": 26.68283790929159
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 240,
+          "expected_clusters": 26.859330781531717
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 250,
+          "expected_clusters": 27.02684959932338
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 260,
+          "expected_clusters": 27.186087819593176
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 270,
+          "expected_clusters": 27.33767140475244
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 280,
+          "expected_clusters": 27.4821671793744
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 290,
+          "expected_clusters": 27.620089753489655
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 300,
+          "expected_clusters": 27.751907347609986
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 310,
+          "expected_clusters": 27.878046760214055
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 320,
+          "expected_clusters": 27.99889765332319
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 330,
+          "expected_clusters": 28.11481628624965
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 340,
+          "expected_clusters": 28.22612879541479
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 350,
+          "expected_clusters": 28.333134095071557
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 360,
+          "expected_clusters": 28.43610645703426
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 370,
+          "expected_clusters": 28.535297815474628
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 380,
+          "expected_clusters": 28.630939833663906
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 390,
+          "expected_clusters": 28.723245762877458
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 400,
+          "expected_clusters": 28.812412118528936
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 410,
+          "expected_clusters": 28.898620194592823
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 420,
+          "expected_clusters": 28.982037434303862
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 430,
+          "expected_clusters": 29.062818672584783
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 440,
+          "expected_clusters": 29.141107263689456
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 450,
+          "expected_clusters": 29.217036105800297
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 460,
+          "expected_clusters": 29.29072857299402
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 470,
+          "expected_clusters": 29.36229936372932
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 480,
+          "expected_clusters": 29.43185527404084
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 490,
+          "expected_clusters": 29.49949590268776
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 500,
+          "expected_clusters": 29.565314294756334
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 510,
+          "expected_clusters": 29.629397529520627
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 520,
+          "expected_clusters": 29.691827257755932
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 530,
+          "expected_clusters": 29.752680193175426
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 540,
+          "expected_clusters": 29.81202856216494
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 550,
+          "expected_clusters": 29.869940515586475
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 560,
+          "expected_clusters": 29.926480506031893
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 570,
+          "expected_clusters": 29.981709633570144
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 580,
+          "expected_clusters": 30.03568596273127
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 590,
+          "expected_clusters": 30.08846481321031
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 600,
+          "expected_clusters": 30.1400990265193
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 610,
+          "expected_clusters": 30.19063921061181
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 620,
+          "expected_clusters": 30.24013396431047
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 630,
+          "expected_clusters": 30.288630083192043
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 640,
+          "expected_clusters": 30.336172748441005
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 650,
+          "expected_clusters": 30.382805700033504
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 660,
+          "expected_clusters": 30.428571395504353
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 670,
+          "expected_clusters": 30.473511155430117
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 680,
+          "expected_clusters": 30.517665296674018
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 690,
+          "expected_clusters": 30.561073254343043
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 700,
+          "expected_clusters": 30.60377369334149
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 710,
+          "expected_clusters": 30.64580461032865
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 720,
+          "expected_clusters": 30.68720342683696
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 730,
+          "expected_clusters": 30.728007074250563
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 740,
+          "expected_clusters": 30.76825207130297
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 750,
+          "expected_clusters": 30.807974594712572
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 760,
+          "expected_clusters": 30.847210543543497
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 770,
+          "expected_clusters": 30.885995597853004
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 780,
+          "expected_clusters": 30.924365272164472
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 790,
+          "expected_clusters": 30.962354964288107
+        },
+        {
+          "config_id": "gpt-5.6-sol_xhigh",
+          "sample_size": 800,
+          "expected_clusters": 31.0
+        }
+      ],
+      "matches_stored": {
+        "richness": true,
+        "rarefaction": true
+      }
+    }
+  }
+}

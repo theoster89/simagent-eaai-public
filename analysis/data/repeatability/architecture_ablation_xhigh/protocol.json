@@ -1,0 +1,147 @@
+{
+  "cells": {
+    "loop_no_rag": {
+      "calls": 200,
+      "fresh": true
+    },
+    "loop_rag": {
+      "calls": 200,
+      "reuse": "PASS"
+    },
+    "single_no_rag": {
+      "calls": 50,
+      "fresh": true
+    },
+    "single_rag": {
+      "calls": 50,
+      "fresh": true
+    }
+  },
+  "estimate": {
+    "assumed_output_tokens": 2400000,
+    "by_arm": {
+      "loop_no_rag": {
+        "calls": 200,
+        "input_tokens": 1903468
+      },
+      "single_no_rag": {
+        "calls": 50,
+        "input_tokens": 1252083
+      },
+      "single_rag": {
+        "calls": 50,
+        "input_tokens": 10262720
+      }
+    },
+    "calls": 300,
+    "estimated_usd": 40.77,
+    "input_tokens": 13418271,
+    "largest_call": {
+      "arm": "single_rag",
+      "characters": 823695,
+      "stable_id": "single_rag:P043:ALL",
+      "tokens_chars_div_4": 205924
+    },
+    "method": "ceil(prompt characters / 4); output assumes 8000 tokens/call",
+    "pricing_assumption_usd_per_million": {
+      "input": 1.25,
+      "output": 10.0
+    }
+  },
+  "experiment_id": "architecture_ablation_xhigh",
+  "factors": {
+    "batching": [
+      "loop_per_scenario",
+      "single_joint_call"
+    ],
+    "retrieval": [
+      "frozen_scenario_rag",
+      "no_rag"
+    ]
+  },
+  "gate_status": "PASS",
+  "historical_single_no_rag_max": "exploratory only; not reused",
+  "model_config": {
+    "max_output_tokens": 128000,
+    "model": "gpt-5.6-sol",
+    "reasoning": {
+      "effort": "xhigh"
+    },
+    "store": false,
+    "temperature": null
+  },
+  "no_rag_source_contract": {
+    "source": [
+      "unavailable"
+    ],
+    "source_location": [
+      "unavailable"
+    ],
+    "source_nature": [
+      "inferred",
+      "llm_knowledge"
+    ]
+  },
+  "real_call_double_guard": [
+    "--execute",
+    "--allow-real-calls"
+  ],
+  "real_execution_authorized_by_user": true,
+  "residual_factors": [
+    "joint-call cross-scenario context interaction",
+    "call count and cost",
+    "prompt length and attention allocation"
+  ],
+  "trials": [
+    "P005",
+    "P006",
+    "P007",
+    "P008",
+    "P009",
+    "P010",
+    "P011",
+    "P012",
+    "P013",
+    "P014",
+    "P015",
+    "P016",
+    "P017",
+    "P018",
+    "P019",
+    "P020",
+    "P021",
+    "P022",
+    "P023",
+    "P024",
+    "P025",
+    "P026",
+    "P027",
+    "P028",
+    "P029",
+    "P030",
+    "P031",
+    "P032",
+    "P033",
+    "P034",
+    "P035",
+    "P036",
+    "P037",
+    "P038",
+    "P039",
+    "P040",
+    "P041",
+    "P042",
+    "P043",
+    "P044",
+    "P045",
+    "P046",
+    "P047",
+    "P048",
+    "P049",
+    "P050",
+    "P051",
+    "P052",
+    "P053",
+    "P054"
+  ]
+}

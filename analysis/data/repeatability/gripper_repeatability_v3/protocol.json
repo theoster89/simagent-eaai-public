@@ -1,0 +1,104 @@
+{
+  "created_at": "2026-09-21T13:19:19.861661+00:00",
+  "design": {
+    "clustering": "average-linkage agglomerative at separately pilot-locked scenario and requirement thresholds",
+    "confirmatory_perturbations_per_configuration": 100,
+    "embedding_model": "text-embedding-3-large",
+    "end_to_end_requirements_per_trial": 16,
+    "multiple_comparison_correction": "Holm",
+    "novelty_null_probability": 0.05,
+    "paired_perturbations": true,
+    "pilot_excluded_from_confirmatory_statistics": true,
+    "pilot_perturbations_per_configuration": 5,
+    "requirement_scopes": [
+      "end_to_end",
+      "isolated"
+    ],
+    "requirements_per_scenario": 4,
+    "scenario_count_per_trial": 4,
+    "similarity": "cosine"
+  },
+  "execution_gate": "collection commands are dry-run unless --execute is supplied; the full run requires an additional --confirm-full token",
+  "experiment_id": "gripper_repeatability_v3",
+  "models": [
+    {
+      "family": "gpt-4o",
+      "id": "gpt-4o_t0",
+      "label": "GPT-4o · T=0",
+      "max_output_tokens": 16384,
+      "model": "gpt-4o-2024-11-20",
+      "reasoning_effort": null,
+      "temperature": 0.0
+    },
+    {
+      "family": "gpt-5.5",
+      "id": "gpt-5.5_xhigh",
+      "label": "GPT-5.5 · xhigh",
+      "max_output_tokens": 128000,
+      "model": "gpt-5.5-2026-04-23",
+      "reasoning_effort": "xhigh",
+      "temperature": null
+    },
+    {
+      "family": "gpt-5.6-sol",
+      "id": "gpt-5.6-sol_xhigh",
+      "label": "GPT-5.6 Sol · xhigh",
+      "max_output_tokens": 128000,
+      "model": "gpt-5.6-sol",
+      "reasoning_effort": "xhigh",
+      "temperature": null
+    }
+  ],
+  "perturbations_sha256": "75b47891bf4f583e0db0e2bb7672c31b251c7532e68c20bd4bb62b343d294684",
+  "primary_outcomes": [
+    "scenario semantic cluster count, reference 4",
+    "end-to-end hierarchical requirement cluster count, reference 16",
+    "isolated hierarchical requirement cluster count, reference 16",
+    "per-perturbation probability of at least one novel concept",
+    "probability of exact one-to-one reference-cluster coverage"
+  ],
+  "research_question": "How stable are four generated scenarios and four requirements per scenario under paired, semantically equivalent input perturbations?",
+  "secondary_outcomes": [
+    "omission and within-run duplicate probabilities",
+    "invalid JSON and incorrect count rates",
+    "pairwise semantic similarity",
+    "cluster accumulation and threshold sensitivity",
+    "Chao1 richness and Good-Turing unseen-cluster probability",
+    "latency and token usage"
+  ],
+  "snapshot_hashes": {
+    "info_variables.json": "7e234138df6a922b5fe2d6b100d99822382c3c47bc497a86548ebb3601792977",
+    "prompt_templates.json": "c7f6c1132b10628a837fb7411cfa42b282629d2703da35d933b0f27694675a47",
+    "ri_reference_bundles.json": "d6bf79dcbc22a3737b79f6472bb49d1d217fa83a8f0c0fc81b6f543171dee2ed",
+    "source_graph.json": "909adaaca653a04d3a68ffd8e33487d8f59f4a6b4d0cb5e603f8d539bbc4f246",
+    "ssi_rag_snapshot.json": "1d155d86dcc43d73a4e9bb66d9d621c1ca18b6c7bea7e3359ed7e3b657db09fb"
+  },
+  "source_files": [
+    {
+      "path": "saved_graph_config_gripper.json",
+      "sha256": "93496148a91d189af50e24830284de7dad343b7e85e45ed10d6485c62ab6beb2",
+      "size_bytes": 501701
+    },
+    {
+      "path": "Output Files/Checkpoints/checkpoint_Standard_Scenario_Identifier_20260612_114632.json",
+      "sha256": "92d2fa558378b22f9164fcc521c4b7cbb935d27204f73e6513dc70c39558dccd",
+      "size_bytes": 12448
+    },
+    {
+      "path": "Output Files/Checkpoints/checkpoint_RAG_Standard_Scenario_Identifier_20260612_114632.json",
+      "sha256": "a9d5a8c1a0f2f197a7fa3a4a09f3940921aa054ac5d4234e5372c98f21bbd0f5",
+      "size_bytes": 123463
+    },
+    {
+      "path": "Output Files/Checkpoints/checkpoint_RAG_Requirement_Identification_20260612_114800.json",
+      "sha256": "5c8094bdd616ed213a62b86fe4b69b80b7c3254f980eacfdb8f40b1e9f4e3076",
+      "size_bytes": 2579874
+    }
+  ],
+  "source_scope": {
+    "assembly": "the info_C_1 assembly frozen inside the workflow snapshot",
+    "knowledge_bases": "the RAG databases configured by the workflow; retrieved evidence is frozen before model comparison",
+    "workflow": "saved_graph_config_gripper.json"
+  },
+  "status": "prepared"
+}

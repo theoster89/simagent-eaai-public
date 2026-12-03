@@ -1,0 +1,7 @@
+product,model,scenario_threshold,requirement_threshold,scenario_clusters,scenario_excess_per_reference,e2e_requirement_clusters,e2e_excess_per_reference,isolated_requirement_clusters,isolated_excess_per_reference,e2e_entity_novel_fraction,isolated_entity_novel_fraction,isolation_novelty_absolute_drop,isolation_novelty_ratio,e2e_distinct_coverage_mean,isolated_distinct_coverage_mean,e2e_hungarian_coverage_mean,isolated_hungarian_coverage_mean
+juicer,gpt-4o_t0,0.877206135,0.874759345,5,0.25,84,4.25,30,0.875,0.57375,0.3275,0.24624999999999997,0.5708061002178649,6.8,10.7,6.6,10.7
+juicer,gpt-5.5_xhigh,0.877206135,0.874759345,5,0.25,73,3.5625,27,0.6875,0.43,0.305,0.125,0.7093023255813954,9.12,11.08,8.82,10.6
+juicer,gpt-5.6-sol_xhigh,0.877206135,0.874759345,6,0.5,80,4.0,23,0.4375,0.555,0.25875,0.29625000000000007,0.4662162162162161,7.06,11.4,6.76,10.9
+gripper,gpt-4o_t0,0.85015178,0.87878219,6,0.5,129,7.0625,32,1.0,0.91125,0.4175,0.49375,0.45816186556927296,1.42,8.96,1.32,9.04
+gripper,gpt-5.5_xhigh,0.85015178,0.87878219,8,1.0,95,4.9375,27,0.6875,0.505,0.27875,0.22625,0.551980198019802,7.84,11.16,7.38,10.86
+gripper,gpt-5.6-sol_xhigh,0.85015178,0.87878219,8,1.0,90,4.625,31,0.9375,0.51625,0.305,0.21125,0.5907990314769975,7.62,11.02,7.32,10.9

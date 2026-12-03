@@ -1,0 +1,90 @@
+{
+  "loop_rag": {
+    "requirements": 800,
+    "technical_validity": 89.125,
+    "technical_validity_full_count": 713,
+    "relevance_to_parent_scenario": 100.0,
+    "relevance_to_parent_scenario_full_count": 800,
+    "category_correctness": 98.5,
+    "category_correctness_full_count": 788,
+    "failure_mode_plausibility": 97.375,
+    "failure_mode_plausibility_full_count": 779,
+    "priority_sanity": 96.0,
+    "priority_sanity_full_count": 768,
+    "simulatability": 58.0,
+    "simulatability_full_count": 464,
+    "all_six": 89.83333333333333
+  },
+  "loop_norag": {
+    "requirements": 800,
+    "technical_validity": 90.875,
+    "technical_validity_full_count": 727,
+    "relevance_to_parent_scenario": 99.75,
+    "relevance_to_parent_scenario_full_count": 798,
+    "category_correctness": 99.25,
+    "category_correctness_full_count": 794,
+    "failure_mode_plausibility": 97.625,
+    "failure_mode_plausibility_full_count": 781,
+    "priority_sanity": 97.625,
+    "priority_sanity_full_count": 781,
+    "simulatability": 58.25,
+    "simulatability_full_count": 466,
+    "all_six": 90.5625
+  },
+  "single_rag": {
+    "requirements": 800,
+    "technical_validity": 89.125,
+    "technical_validity_full_count": 713,
+    "relevance_to_parent_scenario": 100.0,
+    "relevance_to_parent_scenario_full_count": 800,
+    "category_correctness": 99.25,
+    "category_correctness_full_count": 794,
+    "failure_mode_plausibility": 97.0,
+    "failure_mode_plausibility_full_count": 776,
+    "priority_sanity": 97.125,
+    "priority_sanity_full_count": 777,
+    "simulatability": 58.125,
+    "simulatability_full_count": 465,
+    "all_six": 90.10416666666667
+  },
+  "single_norag": {
+    "requirements": 800,
+    "technical_validity": 85.625,
+    "technical_validity_full_count": 685,
+    "relevance_to_parent_scenario": 100.0,
+    "relevance_to_parent_scenario_full_count": 800,
+    "category_correctness": 99.25,
+    "category_correctness_full_count": 794,
+    "failure_mode_plausibility": 97.0,
+    "failure_mode_plausibility_full_count": 776,
+    "priority_sanity": 98.125,
+    "priority_sanity_full_count": 785,
+    "simulatability": 57.25,
+    "simulatability_full_count": 458,
+    "all_six": 89.54166666666667
+  },
+  "c2": {
+    "requirements": 800,
+    "technical_validity": 88.5,
+    "technical_validity_full_count": 708,
+    "relevance_to_parent_scenario": 100.0,
+    "relevance_to_parent_scenario_full_count": 800,
+    "category_correctness": 99.375,
+    "category_correctness_full_count": 795,
+    "failure_mode_plausibility": 95.5,
+    "failure_mode_plausibility_full_count": 764,
+    "priority_sanity": 97.375,
+    "priority_sanity_full_count": 779,
+    "simulatability": 58.0,
+    "simulatability_full_count": 464,
+    "all_six": 89.79166666666667
+  },
+  "abstract": {
+    "technical_validity_loop_norag": 90.9,
+    "technical_validity_single_norag": 85.6,
+    "simulatability_range": [
+      57.3,
+      58.3
+    ]
+  }
+}

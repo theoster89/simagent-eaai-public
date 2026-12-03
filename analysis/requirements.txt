@@ -1,0 +1,7 @@
+# Replay environment for analysis/scripts (Python 3.12.10). These are the versions the compute
+# scripts were last run with; compute/ needs only numpy and scipy, the figure renderers also need
+# matplotlib and pillow.
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
+pillow==12.3.0

@@ -1,0 +1,366 @@
+{
+  "audit_date": "2026-09-24",
+  "scope": {
+    "directory": "paper/figures/cross_product",
+    "figure_ids": [
+      "cross_fig01",
+      "cross_fig02",
+      "cross_fig03",
+      "cross_fig04",
+      "cross_fig05",
+      "cross_fig06"
+    ],
+    "partial_audit_files_found_before_start": [],
+    "data_or_api_modified": false,
+    "candidate_figure_created": false
+  },
+  "verdict": {
+    "data": "PASS",
+    "presentation": "PASS",
+    "artifact_integrity": "PASS",
+    "qualification": "Two source-metadata defects do not affect plotted values: figure_source_manifest.json still says the cross-product figures are source-only, and the rank record's generic tie warning says ties are present although neither plotted rank comparison has ties."
+  },
+  "design": {
+    "products": [
+      "juicer",
+      "gripper"
+    ],
+    "models_in_fixed_order": [
+      "gpt-4o_t0",
+      "gpt-5.5_xhigh",
+      "gpt-5.6-sol_xhigh"
+    ],
+    "display_labels": {
+      "gpt-4o_t0": "GPT-4o",
+      "gpt-5.5_xhigh": "GPT-5.5",
+      "gpt-5.6-sol_xhigh": "GPT-5.6 Sol"
+    },
+    "stages": [
+      "scenario",
+      "requirements-end-to-end",
+      "requirements-isolated"
+    ],
+    "n_trials_per_product_model_stage": 50,
+    "entities_per_model_stage": {
+      "scenario": 200,
+      "requirements-end-to-end": 800,
+      "requirements-isolated": 800
+    },
+    "reference_denominators": {
+      "scenario": 4,
+      "requirements-end-to-end": 16,
+      "requirements-isolated": 16
+    },
+    "product_specific_thresholds": {
+      "juicer": {
+        "scenario": 0.877206135,
+        "requirements-end-to-end": 0.874759345,
+        "requirements-isolated": 0.874759345
+      },
+      "gripper": {
+        "scenario": 0.85015178,
+        "requirements-end-to-end": 0.87878219,
+        "requirements-isolated": 0.87878219
+      }
+    },
+    "all_reports_confirmatory": true,
+    "equal_n_verified_from": [
+      "report.per_configuration[].trial_count",
+      "report.richness[].sample_size"
+    ]
+  },
+  "formulas": {
+    "normalized_excess_fig02": "(observed_clusters - reference_count) / reference_count",
+    "cluster_inflation_ratio_fig06": "observed_clusters / reference_count",
+    "entity_match_fig03": "1 - e2e_entity_novel_fraction",
+    "isolation_collapse_fig04": "e2e_entity_novel_fraction - isolated_entity_novel_fraction",
+    "rank_replication_fig05": "Pearson correlation of independently assigned ascending ranks, equivalent to Spearman rho here"
+  },
+  "figures": [
+    {
+      "id": "cross_fig01",
+      "data_verdict": "PASS",
+      "presentation_verdict": "PASS",
+      "field_trace": {
+        "primary_csv": [
+          "scenario_clusters",
+          "e2e_requirement_clusters",
+          "isolated_requirement_clusters",
+          "scenario_threshold",
+          "requirement_threshold"
+        ],
+        "confirmatory_reports": [
+          "phase",
+          "stage",
+          "threshold",
+          "per_configuration[config_id].trial_count",
+          "richness[config_id].sample_size",
+          "richness[config_id].observed_clusters"
+        ]
+      },
+      "panels": {
+        "juicer/scenario": [5, 5, 6],
+        "juicer/requirements-end-to-end": [84, 73, 80],
+        "juicer/requirements-isolated": [30, 27, 23],
+        "gripper/scenario": [6, 8, 8],
+        "gripper/requirements-end-to-end": [129, 95, 90],
+        "gripper/requirements-isolated": [32, 27, 31]
+      },
+      "checks": {
+        "all_18_bars_match_reports_and_csv": true,
+        "product_stage_model_mapping": true,
+        "equal_n": true,
+        "product_specific_thresholds": true,
+        "raw_counts_stratified_not_pooled": true
+      }
+    },
+    {
+      "id": "cross_fig02",
+      "data_verdict": "PASS",
+      "presentation_verdict": "PASS",
+      "field_trace": {
+        "counts": [
+          "scenario_clusters",
+          "e2e_requirement_clusters",
+          "isolated_requirement_clusters"
+        ],
+        "stored_cross_checks": [
+          "scenario_excess_per_reference",
+          "e2e_excess_per_reference",
+          "isolated_excess_per_reference",
+          "cross_analysis.flat_rows[]"
+        ]
+      },
+      "panels_in_model_order": {
+        "juicer/scenario": [0.25, 0.25, 0.5],
+        "juicer/requirements-end-to-end": [4.25, 3.5625, 4.0],
+        "juicer/requirements-isolated": [0.875, 0.6875, 0.4375],
+        "gripper/scenario": [0.5, 1.0, 1.0],
+        "gripper/requirements-end-to-end": [7.0625, 4.9375, 4.625],
+        "gripper/requirements-isolated": [1.0, 0.6875, 0.9375]
+      },
+      "checks": {
+        "all_18_values_recomputed": true,
+        "all_stored_values_match": true,
+        "scenario_denominator_4": true,
+        "requirement_denominator_16": true,
+        "metric_is_excess_over_reference_not_observed_over_reference": true
+      }
+    },
+    {
+      "id": "cross_fig03",
+      "data_verdict": "PASS",
+      "presentation_verdict": "PASS",
+      "field_trace": {
+        "novelty": "primary_metrics.e2e_entity_novel_fraction",
+        "independent_cross_check": "bipartite_coverage_primary_summary.support_fraction_mean where stage=requirements-end-to-end and compatibility_mode=constrained",
+        "analysis_cross_check": "cross_analysis.rank_agreement[metric=requirements-end-to-end_entity_match_fraction]"
+      },
+      "values": [
+        {"product": "juicer", "model": "gpt-4o_t0", "novel_fraction": 0.57375, "match_fraction": 0.42625},
+        {"product": "juicer", "model": "gpt-5.5_xhigh", "novel_fraction": 0.43, "match_fraction": 0.57},
+        {"product": "juicer", "model": "gpt-5.6-sol_xhigh", "novel_fraction": 0.555, "match_fraction": 0.445},
+        {"product": "gripper", "model": "gpt-4o_t0", "novel_fraction": 0.91125, "match_fraction": 0.08875},
+        {"product": "gripper", "model": "gpt-5.5_xhigh", "novel_fraction": 0.505, "match_fraction": 0.495},
+        {"product": "gripper", "model": "gpt-5.6-sol_xhigh", "novel_fraction": 0.51625, "match_fraction": 0.48375}
+      ],
+      "checks": {
+        "all_six_values_recomputed": true,
+        "all_match_bipartite_support_fraction": true,
+        "ordering_in_each_observed_product": "gpt-5.5_xhigh > gpt-5.6-sol_xhigh > gpt-4o_t0",
+        "reference_alignment_not_accuracy_is_annotated": true
+      }
+    },
+    {
+      "id": "cross_fig04",
+      "data_verdict": "PASS",
+      "presentation_verdict": "PASS",
+      "field_trace": {
+        "end_to_end": "primary_metrics.e2e_entity_novel_fraction",
+        "isolated": "primary_metrics.isolated_entity_novel_fraction",
+        "stored_cross_check": "primary_metrics.isolation_novelty_absolute_drop and cross_analysis.flat_rows[]"
+      },
+      "values": [
+        {"product": "juicer", "model": "gpt-4o_t0", "e2e": 0.57375, "isolated": 0.3275, "drop": 0.24625},
+        {"product": "juicer", "model": "gpt-5.5_xhigh", "e2e": 0.43, "isolated": 0.305, "drop": 0.125},
+        {"product": "juicer", "model": "gpt-5.6-sol_xhigh", "e2e": 0.555, "isolated": 0.25875, "drop": 0.29625},
+        {"product": "gripper", "model": "gpt-4o_t0", "e2e": 0.91125, "isolated": 0.4175, "drop": 0.49375},
+        {"product": "gripper", "model": "gpt-5.5_xhigh", "e2e": 0.505, "isolated": 0.27875, "drop": 0.22625},
+        {"product": "gripper", "model": "gpt-5.6-sol_xhigh", "e2e": 0.51625, "isolated": 0.305, "drop": 0.21125}
+      ],
+      "checks": {
+        "all_12_endpoints_recomputed": true,
+        "all_six_drop_labels_recomputed": true,
+        "all_six_cells_decline": true,
+        "magnitude_described_as_product_and_model_dependent": true
+      }
+    },
+    {
+      "id": "cross_fig05",
+      "data_verdict": "PASS",
+      "presentation_verdict": "PASS",
+      "field_trace": {
+        "cluster_inputs": "cross_analysis.flat_rows[].e2e_requirement_clusters",
+        "match_inputs": "1 - cross_analysis.flat_rows[].e2e_entity_novel_fraction",
+        "stored_results": "cross_analysis.rank_agreement[]"
+      },
+      "fixed_model_order": [
+        "gpt-4o_t0",
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh"
+      ],
+      "cluster_rank_recomputation": {
+        "juicer_values": [84, 73, 80],
+        "gripper_values": [129, 95, 90],
+        "juicer_ascending_ranks": [3, 1, 2],
+        "gripper_ascending_ranks": [3, 2, 1],
+        "rho": 0.5
+      },
+      "entity_match_rank_recomputation": {
+        "juicer_values": [0.42625, 0.57, 0.445],
+        "gripper_values": [0.08875, 0.495, 0.48375],
+        "juicer_ascending_ranks": [1, 3, 2],
+        "gripper_ascending_ranks": [1, 3, 2],
+        "rho": 1.0
+      },
+      "checks": {
+        "both_rho_values_recomputed": true,
+        "n_models": 3,
+        "descriptive_only_annotation": true,
+        "no_inferential_p_value_plotted": true,
+        "no_causal_claim": true,
+        "no_generalized_ranking_claim": true
+      }
+    },
+    {
+      "id": "cross_fig06",
+      "data_verdict": "PASS",
+      "presentation_verdict": "PASS",
+      "field_trace": {
+        "csv": [
+          "product",
+          "stage",
+          "model",
+          "threshold",
+          "cluster_count",
+          "reference_count",
+          "excess_clusters",
+          "cluster_inflation_ratio"
+        ],
+        "json_cross_check": "cross_analysis.threshold_sensitivity[]",
+        "primary_line_markers": [
+          "primary_metrics.scenario_threshold",
+          "primary_metrics.requirement_threshold"
+        ]
+      },
+      "panel_inventory": {
+        "juicer/scenario": {
+          "rows": 21,
+          "reference": 4,
+          "thresholds": [0.84, 0.85015178, 0.86, 0.87, 0.877206135, 0.88, 0.89]
+        },
+        "juicer/requirements-end-to-end": {
+          "rows": 21,
+          "reference": 16,
+          "thresholds": [0.85, 0.86, 0.87, 0.874759345, 0.87878219, 0.88, 0.89]
+        },
+        "juicer/requirements-isolated": {
+          "rows": 21,
+          "reference": 16,
+          "thresholds": [0.85, 0.86, 0.87, 0.874759345, 0.87878219, 0.88, 0.89]
+        },
+        "gripper/scenario": {
+          "rows": 21,
+          "reference": 4,
+          "thresholds": [0.84, 0.85015178, 0.86, 0.87, 0.877206135, 0.88, 0.89]
+        },
+        "gripper/requirements-end-to-end": {
+          "rows": 21,
+          "reference": 16,
+          "thresholds": [0.85, 0.86, 0.87, 0.874759345, 0.87878219, 0.88, 0.89]
+        },
+        "gripper/requirements-isolated": {
+          "rows": 21,
+          "reference": 16,
+          "thresholds": [0.85, 0.86, 0.87, 0.874759345, 0.87878219, 0.88, 0.89]
+        }
+      },
+      "checks": {
+        "rows_recomputed": 126,
+        "unique_product_stage_model_threshold_cells": 126,
+        "all_ratios_equal_cluster_count_over_reference_count": true,
+        "all_excess_counts_equal_cluster_count_minus_reference_count": true,
+        "csv_and_json_rows_exactly_equal": true,
+        "dashed_own_and_dotted_other_thresholds_correct": true,
+        "sensitivity_only_annotation": true
+      }
+    }
+  ],
+  "artifact_verification": {
+    "expected_files": 18,
+    "files_found": 18,
+    "all_manifest_byte_sizes_match": true,
+    "all_manifest_sha256_match": true,
+    "all_pdf_headers_and_eof_markers_valid": true,
+    "all_pdfs_single_page": true,
+    "all_pdfs_have_zero_raster_image_objects": true,
+    "all_svgs_have_zero_image_elements": true,
+    "all_svgs_use_native_text_annotations": true,
+    "all_pngs_round_to_300_dpi": true,
+    "records": [
+      {"id": "cross_fig01", "svg": {"bytes": 47253, "text_elements": 97}, "pdf": {"bytes": 21637, "pages": 1, "image_objects": 0, "font_objects": 6}, "png": {"bytes": 300887, "pixels": [2845, 2046], "dpi": [299.9994, 299.9994]}},
+      {"id": "cross_fig02", "svg": {"bytes": 42410, "text_elements": 85}, "pdf": {"bytes": 21388, "pages": 1, "image_objects": 0, "font_objects": 6}, "png": {"bytes": 271246, "pixels": [2876, 2046], "dpi": [299.9994, 299.9994]}},
+      {"id": "cross_fig03", "svg": {"bytes": 12059, "text_elements": 21}, "pdf": {"bytes": 15455, "pages": 1, "image_objects": 0, "font_objects": 3}, "png": {"bytes": 152987, "pixels": [2243, 1325], "dpi": [299.9994, 299.9994]}},
+      {"id": "cross_fig04", "svg": {"bytes": 16316, "text_elements": 26}, "pdf": {"bytes": 23473, "pages": 1, "image_objects": 0, "font_objects": 9}, "png": {"bytes": 182482, "pixels": [2499, 1377], "dpi": [299.9994, 299.9994]}},
+      {"id": "cross_fig05", "svg": {"bytes": 8072, "text_elements": 15}, "pdf": {"bytes": 14647, "pages": 1, "image_objects": 0, "font_objects": 3}, "png": {"bytes": 106464, "pixels": [2009, 1299], "dpi": [299.9994, 299.9994]}},
+      {"id": "cross_fig06", "svg": {"bytes": 67144, "text_elements": 94}, "pdf": {"bytes": 26748, "pages": 1, "image_objects": 0, "font_objects": 6}, "png": {"bytes": 440335, "pixels": [2947, 2195], "dpi": [299.9994, 299.9994]}}
+    ]
+  },
+  "source_integrity": {
+    "manifest_source_records_checked": 11,
+    "all_source_byte_sizes_match": true,
+    "all_source_sha256_match": true,
+    "forbidden_source_path_hits": [],
+    "excluded_from_plotted_data": [
+      "dry-run outputs",
+      "stale report versions",
+      "incomplete 2x2 architecture results",
+      "human-SME accuracy results"
+    ]
+  },
+  "metadata_findings": [
+    {
+      "severity": "low",
+      "file": "Output Files/Repeatability/cross_product_analysis/figure_source_manifest.json",
+      "finding": "The status says cross-product figures remain source-only although the audited figures now exist. The file is not used for plotted values."
+    },
+    {
+      "severity": "low",
+      "file": "Output Files/Repeatability/cross_product_analysis/juicer_gripper_cross_product_analysis.json",
+      "finding": "The requirement_e2e_cluster_count interpretation_limit says ties are present, but the plotted vectors [84,73,80] and [129,95,90] have no ties. This generic note is not rendered."
+    }
+  ],
+  "strengths": [
+    "Primary count panels remain product-stratified at independently calibrated thresholds.",
+    "Every primary count is backed by a confirmatory report with equal trial and entity counts.",
+    "Normalization denominators and the distinction between excess/reference and observed/reference are correct.",
+    "Entity-match values have an independent bipartite-support cross-check.",
+    "Rank agreement is visibly labeled descriptive with n_models=3.",
+    "All three export formats are internally consistent with the manifest and remain vector-native where applicable."
+  ],
+  "limitations": [
+    "Only two non-random products and three fixed models were observed.",
+    "Products have different medoids, corpora, embedding distributions, and calibrated thresholds.",
+    "Entity observations are nested within trials; plotted fractions are descriptive.",
+    "Reference medoids are pilot-derived controls, not ground truth.",
+    "The sensitivity grid assesses threshold dependence but does not establish cross-product metric equivalence."
+  ],
+  "prohibited_conclusions": [
+    "Do not pool raw product-specific cluster counts into one primary estimate.",
+    "Do not claim that one common numeric threshold makes products directly comparable.",
+    "Do not interpret reference match or low novelty as engineering accuracy, quality, or completeness.",
+    "Do not infer a causal effect of model, product, or isolation from these descriptive figures.",
+    "Do not generalize the observed model ranking beyond these two products and three models.",
+    "Do not treat rho=1 with n_models=3 as inferential evidence of universal rank stability."
+  ]
+}

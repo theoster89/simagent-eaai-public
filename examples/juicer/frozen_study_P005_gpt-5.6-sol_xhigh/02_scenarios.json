@@ -1,0 +1,73 @@
+{
+  "scenarios": [
+    {
+      "sc_id": "SC_001",
+      "category": "Normal Operation",
+      "scenario": "Adult operator presses a halved orange with the lever during kitchen preparation",
+      "scenario_description": "During breakfast or food preparation, an adult places an orange half in the aluminum funnel with the cut face toward the outlet, grips the cast-iron lever, and lowers it until the extractor compresses the fruit. The juicer is used on a dry, level kitchen counter while juice drains through the funnel into a container supported by the holder. Representative consequence inputs for simulation are: \"ambient_temperature\": \"20-25 °C\"; \"counter_height\": \"0.85-0.95 m\"; \"hand_force\": \"100-250 N\"; \"lever_rotation\": \"60-100°\"; \"operation_rate\": \"3-10 cycles/min\"; \"estimated_extractor_reaction\": \"500 N to 2.0*10^3 N\". The extractor reaction is an estimate requiring confirmation from the actual lever geometry and fruit compression data. Analysis should capture nonlinear fruit contact, force transfer through ConnectorL and ConnectorR, pivot reactions at the TopHolder, bending of the 2 mm aluminum column shells, and possible sliding or rocking of the cast-iron base. User-clearance assessment should cover the lever pivot, connector pivots, and the closing gap between the extractor and funnel.",
+      "rationale": "This is the juicer's primary intended use and exercises every force-transmitting component: lever, TopHolder, connectors, VertRod, extractor, funnel, columns, holder, and base. The lever movement and repeated hand effort also make operator posture, required effort, and access to the exposed pinch regions central to the application.",
+      "source_nature": "inferred",
+      "inference_rationale": "ISO 12100 states that machinery design should account for user strength, posture, movement amplitude, cyclic actions, and lever travel and effort. IEC 60335-1 addresses user protection from moving parts during normal use. These principles were mapped to the supplied manual-juicer mechanism, where an operator repeatedly moves an exposed lever and connected extractor around several revolute and cylindrical joints. The numerical forces and motion ranges are application-specific engineering estimates rather than values prescribed by the cited standards.",
+      "sources": [
+        "ISO-12100.pdf",
+        "IEC-60335-1.pdf"
+      ],
+      "source_location": [
+        "ISO-12100.pdf Chunk #34; ISO 12100:2010, 5.5.2.8",
+        "IEC-60335-1.pdf Chunk #73; IEC 60335-1, 20.2"
+      ]
+    },
+    {
+      "sc_id": "SC_002",
+      "category": "Misuse",
+      "scenario": "User leans with both hands on the lever to crush an oversized grapefruit",
+      "scenario_description": "When an oversized or unusually hard grapefruit becomes wedged between the funnel and extractor, an adult responds by gripping the lever with both hands and leaning body weight onto it instead of removing or repositioning the fruit. The jam can stop the extractor before the lever reaches its normal endpoint, concentrating force at an unfavorable lever angle and potentially introducing an off-axis component if the user stands to one side. Representative consequence inputs are: \"ambient_temperature\": \"20-25 °C\"; \"downward_user_force\": \"400-700 N\"; \"off_axis_force\": \"50-150 N\"; \"force_duration\": \"2-10 s\"; \"estimated_extractor_reaction\": \"1.6*10^3-5.6*10^3 N\". These values represent foreseeable body-weight-assisted misuse and require confirmation using the actual lever ratio. Simulation should examine jammed-fruit contact, cast-iron lever and TopHolder hotspots, connector and pivot forces, local buckling of the 2 mm aluminum columns, movement at welded or bolted attachments, and base lift or sliding. Sudden fruit rupture or component release should also be considered because it can cause abrupt lever motion and hand entry into the closing region.",
+      "rationale": "A long manual lever invites users to apply body weight when a large citrus fruit does not yield. This foreseeable misuse can generate several times the intended operating force and directly challenges the cast components, thin aluminum columns, five pivot joints, and the product's ability to remain on the counter without a sudden hazardous release.",
+      "source_nature": "inferred",
+      "inference_rationale": "IEC 60335-1 requires mechanical hazards arising from abnormal or careless operation to be reduced as far as practicable. IEC Guide 50 further states that products should tolerate foreseeable overloads without collapsing and should account for destabilizing user actions. The supplied juicer has a force-multiplying lever and can become obstructed by fruit, so body-weight-assisted pressing is a direct application-specific translation of those principles. The force range was estimated from a substantial fraction of adult body weight and then multiplied by an assumed lever ratio.",
+      "sources": [
+        "IEC-60335-1.pdf",
+        "IEC-Guide-50.pdf"
+      ],
+      "source_location": [
+        "IEC-60335-1.pdf Chunk #61; IEC 60335-1, 19.1",
+        "IEC-Guide-50.pdf Chunk #21; IEC Guide 50, 7.2.5"
+      ]
+    },
+    {
+      "sc_id": "SC_003",
+      "category": "Accidental",
+      "scenario": "User accidentally knocks the juicer from a kitchen counter while moving it",
+      "scenario_description": "After juicing, a user slides or lifts the heavy assembly to wipe the counter, catches the raised lever on an arm or nearby object, and knocks the juicer over the counter edge onto a ceramic-tile floor. The first contact may occur at a base corner, the protruding lever, the TopHolder, or the funnel rim, followed by secondary impacts. Representative consequence inputs are: \"drop_height\": \"0.85-1.0 m\"; \"assumed_assembly_mass\": \"5-8 kg pending measurement\"; \"impact_velocity\": \"4.1-4.4 m/s\"; \"potential_impact_energy\": \"42-78 J\"; \"ambient_temperature\": \"20-25 °C\". Transient impact analysis should evaluate cracking of cast-iron parts, permanent bending or denting of aluminum components, damage at welded or bolted column attachments, pivot-pin displacement, VertRod misalignment, and chipping or peeling of the powder coating. Residual distortion should be assessed because an apparently intact juicer could later bind, release unexpectedly, expose sharp edges, or shed a heavy component during the next use.",
+      "rationale": "The assembly combines a heavy cast-iron base with tall columns and a protruding lever, making a counter-edge fall credible during repositioning or cleaning. Impact can damage the exact parts that guide and multiply user force, while coating damage can expose the cast iron to later corrosion.",
+      "source_nature": "inferred",
+      "inference_rationale": "IEC 60335-1 identifies rough handling and impacts to protruding levers and handles as relevant to mechanical integrity. NSF/ANSI 51 addresses impact-related cracking, chipping, and peeling of organic coatings used on food equipment. These sources were combined with the juicer's cast-iron lever, powder-coated cast parts, and countertop use to define a realistic accidental fall. The fall height follows common counter geometry, while mass and resulting energy are stated as assumptions because assembly mass was not supplied.",
+      "sources": [
+        "IEC-60335-1.pdf",
+        "NFS-ANSI-51.pdf"
+      ],
+      "source_location": [
+        "IEC-60335-1.pdf Chunk #74; IEC 60335-1, 21.1",
+        "NFS-ANSI-51.pdf Chunk #19; NSF/ANSI 51, Clause 10"
+      ]
+    },
+    {
+      "sc_id": "SC_004",
+      "category": "Environmental Exposure",
+      "scenario": "Juicer remains wet with citrus juice after rinsing and is stored overnight",
+      "scenario_description": "Following use, the owner rinses the funnel and extractor under running water but does not fully remove pulp, dry the pivot regions, or drain moisture trapped around the columns and holder. Acidic juice and rinse water remain in crevices at the funnel attachment, VertRod guide, lever pivots, connector pivots, fasteners, and interfaces between aluminum and cast iron while the juicer is stored overnight in a humid kitchen. Representative exposure inputs are: \"rinse_water_temperature\": \"15-50 °C\"; \"residual_juice_pH\": \"2-4\"; \"storage_temperature\": \"18-30 °C\"; \"relative_humidity\": \"70-95%\"; \"wet_duration\": \"8-24 h per occurrence\"; \"occurrence_frequency\": \"up to 365 times/year\". Environmental simulation should examine capillary water ingress, wetting and drying, galvanic coupling between aluminum and ferrous parts, coating defects, crevice corrosion, corrosion-product expansion, and progressive loss of pivot clearance. The resulting mechanical consequences include a sticking VertRod, increased lever effort, seized pivots, weakened attachments, and unexpected release when the user forces a partially corroded mechanism.",
+      "rationale": "Citrus juice is acidic, and this juicer contains polished aluminum directly adjacent to powder-coated cast iron at multiple joints. Incomplete drying can therefore affect both food-zone components and the force-transmitting mechanism, particularly where liquid can enter the 2 mm shell columns or remain around pivots and fasteners.",
+      "source_nature": "inferred",
+      "inference_rationale": "IEC 60335-1 requires ferrous parts whose rusting could impair safety to be protected. EN 1999-1-1 explains that water ingress into hollow aluminum sections and contact between aluminum and other metals at joints can produce corrosion or electrochemical attack. These material principles were translated to the supplied mixed-metal juicer and its realistic exposure to acidic citrus juice, tap water, and humid storage after cleaning. The pH and storage ranges are application estimates and are not prescribed by the cited standards.",
+      "sources": [
+        "IEC-60335-1.pdf",
+        "EUROCODE EN 1999.pdf"
+      ],
+      "source_location": [
+        "IEC-60335-1.pdf Chunk #126; IEC 60335-1, Clause 31",
+        "EUROCODE EN 1999.pdf Chunk #132; EN 1999-1-1, Annex D"
+      ]
+    }
+  ],
+  "Confidence": 0.94
+}

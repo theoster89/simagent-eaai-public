@@ -1,0 +1,1417 @@
+{
+  "arms": {
+    "c2": {
+      "fabricated_standard_rate": {
+        "count": 739,
+        "n": 800,
+        "note": "RAG-confounded diagnostic; NOT part of the accuracy score.",
+        "rate": 0.92375,
+        "wilson_ci95": {
+          "high": 0.9401831593644846,
+          "low": 0.903266743051205
+        }
+      },
+      "label": "C2 no-loop-edge",
+      "n_requirements": 800,
+      "n_scenarios": 200,
+      "per_criterion": {
+        "applicable_standards_appropriateness": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.28625,
+            "1": 0.69875,
+            "2": 0.015
+          },
+          "mean_0_2": 0.72875,
+          "mean_ci95": {
+            "high": 0.7625,
+            "low": 0.695
+          },
+          "n": 800,
+          "retained": false
+        },
+        "category_correctness": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.00625,
+            "2": 0.99375
+          },
+          "mean_0_2": 1.99375,
+          "mean_ci95": {
+            "high": 1.99875,
+            "low": 1.9875
+          },
+          "n": 800,
+          "retained": true
+        },
+        "failure_mode_plausibility": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.045,
+            "2": 0.955
+          },
+          "mean_0_2": 1.955,
+          "mean_ci95": {
+            "high": 1.96875,
+            "low": 1.94
+          },
+          "n": 800,
+          "retained": true
+        },
+        "grounding_consistency": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.2275,
+            "1": 0.77,
+            "2": 0.0025
+          },
+          "mean_0_2": 0.775,
+          "mean_ci95": {
+            "high": 0.80375,
+            "low": 0.745
+          },
+          "n": 800,
+          "retained": false
+        },
+        "lifecycle_clarity": {
+          "entity_type": "scenario",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 1.0
+          },
+          "mean_0_2": 2.0,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 2.0
+          },
+          "n": 200,
+          "retained": true
+        },
+        "non_hallucination": {
+          "entity_type": "scenario",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.86,
+            "2": 0.14
+          },
+          "mean_0_2": 1.14,
+          "mean_ci95": {
+            "high": 1.19,
+            "low": 1.09
+          },
+          "n": 200,
+          "retained": true
+        },
+        "plausibility": {
+          "entity_type": "scenario",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 1.0
+          },
+          "mean_0_2": 2.0,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 2.0
+          },
+          "n": 200,
+          "retained": true
+        },
+        "priority_sanity": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.02625,
+            "2": 0.97375
+          },
+          "mean_0_2": 1.97375,
+          "mean_ci95": {
+            "high": 1.98375,
+            "low": 1.9625
+          },
+          "n": 800,
+          "retained": true
+        },
+        "product_specificity": {
+          "entity_type": "scenario",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 1.0
+          },
+          "mean_0_2": 2.0,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 2.0
+          },
+          "n": 200,
+          "retained": true
+        },
+        "relevance_to_parent_scenario": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 1.0
+          },
+          "mean_0_2": 2.0,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 2.0
+          },
+          "n": 800,
+          "retained": true
+        },
+        "simulatability": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.42,
+            "2": 0.58
+          },
+          "mean_0_2": 1.58,
+          "mean_ci95": {
+            "high": 1.615,
+            "low": 1.545
+          },
+          "n": 800,
+          "retained": true
+        },
+        "technical_validity": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.115,
+            "2": 0.885
+          },
+          "mean_0_2": 1.885,
+          "mean_ci95": {
+            "high": 1.90625,
+            "low": 1.8625
+          },
+          "n": 800,
+          "retained": true
+        }
+      },
+      "trial_level_accuracy": {
+        "n_trials": 50,
+        "overall": {
+          "ci95": {
+            "high": 0.9407500000000002,
+            "low": 0.9347083333333334
+          },
+          "mean": 0.9376666666666666,
+          "sd": 0.011038738220313033
+        },
+        "requirement": {
+          "ci95": {
+            "high": 0.9523958333333333,
+            "low": 0.9455208333333333
+          },
+          "mean": 0.9489583333333332,
+          "sd": 0.012494684243859133
+        },
+        "scenario": {
+          "ci95": {
+            "high": 0.899375,
+            "low": 0.88625
+          },
+          "mean": 0.8925,
+          "sd": 0.02375738338508941
+        }
+      }
+    },
+    "loop_norag": {
+      "fabricated_standard_rate": {
+        "count": 574,
+        "n": 800,
+        "note": "RAG-confounded diagnostic; NOT part of the accuracy score.",
+        "rate": 0.7175,
+        "wilson_ci95": {
+          "high": 0.7476010617124312,
+          "low": 0.6853201271380999
+        }
+      },
+      "label": "Loop+NoRAG (B)",
+      "n_requirements": 800,
+      "n_scenarios": 200,
+      "per_criterion": {
+        "applicable_standards_appropriateness": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.15625,
+            "1": 0.7,
+            "2": 0.14375
+          },
+          "mean_0_2": 0.9875,
+          "mean_ci95": {
+            "high": 1.025,
+            "low": 0.95
+          },
+          "n": 800,
+          "retained": false
+        },
+        "category_correctness": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0075,
+            "2": 0.9925
+          },
+          "mean_0_2": 1.9925,
+          "mean_ci95": {
+            "high": 1.9975,
+            "low": 1.98625
+          },
+          "n": 800,
+          "retained": true
+        },
+        "failure_mode_plausibility": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.02375,
+            "2": 0.97625
+          },
+          "mean_0_2": 1.97625,
+          "mean_ci95": {
+            "high": 1.98625,
+            "low": 1.965
+          },
+          "n": 800,
+          "retained": true
+        },
+        "grounding_consistency": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 1.0,
+            "2": 0.0
+          },
+          "mean_0_2": 1.0,
+          "mean_ci95": {
+            "high": 1.0,
+            "low": 1.0
+          },
+          "n": 800,
+          "retained": false
+        },
+        "lifecycle_clarity": {
+          "entity_type": "scenario",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 1.0
+          },
+          "mean_0_2": 2.0,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 2.0
+          },
+          "n": 200,
+          "retained": true
+        },
+        "non_hallucination": {
+          "entity_type": "scenario",
+          "level_rates": {
+            "0": 0.005,
+            "1": 0.955,
+            "2": 0.04
+          },
+          "mean_0_2": 1.035,
+          "mean_ci95": {
+            "high": 1.065,
+            "low": 1.01
+          },
+          "n": 200,
+          "retained": true
+        },
+        "plausibility": {
+          "entity_type": "scenario",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 1.0
+          },
+          "mean_0_2": 2.0,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 2.0
+          },
+          "n": 200,
+          "retained": true
+        },
+        "priority_sanity": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.02375,
+            "2": 0.97625
+          },
+          "mean_0_2": 1.97625,
+          "mean_ci95": {
+            "high": 1.98625,
+            "low": 1.965
+          },
+          "n": 800,
+          "retained": true
+        },
+        "product_specificity": {
+          "entity_type": "scenario",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 1.0
+          },
+          "mean_0_2": 2.0,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 2.0
+          },
+          "n": 200,
+          "retained": true
+        },
+        "relevance_to_parent_scenario": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0025,
+            "2": 0.9975
+          },
+          "mean_0_2": 1.9975,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 1.99375
+          },
+          "n": 800,
+          "retained": true
+        },
+        "simulatability": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.4175,
+            "2": 0.5825
+          },
+          "mean_0_2": 1.5825,
+          "mean_ci95": {
+            "high": 1.61625,
+            "low": 1.5475
+          },
+          "n": 800,
+          "retained": true
+        },
+        "technical_validity": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.09125,
+            "2": 0.90875
+          },
+          "mean_0_2": 1.90875,
+          "mean_ci95": {
+            "high": 1.92875,
+            "low": 1.8875
+          },
+          "n": 800,
+          "retained": true
+        }
+      },
+      "trial_level_accuracy": {
+        "n_trials": 50,
+        "overall": {
+          "ci95": {
+            "high": 0.9408333333333334,
+            "low": 0.9353333333333335
+          },
+          "mean": 0.9381250000000001,
+          "sd": 0.010059787964973583
+        },
+        "requirement": {
+          "ci95": {
+            "high": 0.9561458333333333,
+            "low": 0.9493749999999999
+          },
+          "mean": 0.9528125,
+          "sd": 0.012379396222029384
+        },
+        "scenario": {
+          "ci95": {
+            "high": 0.88375,
+            "low": 0.875625
+          },
+          "mean": 0.879375,
+          "sd": 0.0141314212422718
+        }
+      }
+    },
+    "loop_rag": {
+      "fabricated_standard_rate": {
+        "count": 672,
+        "n": 800,
+        "note": "RAG-confounded diagnostic; NOT part of the accuracy score.",
+        "rate": 0.84,
+        "wilson_ci95": {
+          "high": 0.8637704768369969,
+          "low": 0.8129798873431433
+        }
+      },
+      "label": "Loop+RAG (A)",
+      "n_requirements": 800,
+      "n_scenarios": 200,
+      "per_criterion": {
+        "applicable_standards_appropriateness": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.225,
+            "1": 0.67375,
+            "2": 0.10125
+          },
+          "mean_0_2": 0.87625,
+          "mean_ci95": {
+            "high": 0.915,
+            "low": 0.8375
+          },
+          "n": 800,
+          "retained": false
+        },
+        "category_correctness": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.015,
+            "2": 0.985
+          },
+          "mean_0_2": 1.985,
+          "mean_ci95": {
+            "high": 1.9925,
+            "low": 1.97625
+          },
+          "n": 800,
+          "retained": true
+        },
+        "failure_mode_plausibility": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.02625,
+            "2": 0.97375
+          },
+          "mean_0_2": 1.97375,
+          "mean_ci95": {
+            "high": 1.98375,
+            "low": 1.9625
+          },
+          "n": 800,
+          "retained": true
+        },
+        "grounding_consistency": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.11125,
+            "1": 0.88125,
+            "2": 0.0075
+          },
+          "mean_0_2": 0.89625,
+          "mean_ci95": {
+            "high": 0.91875,
+            "low": 0.8725
+          },
+          "n": 800,
+          "retained": false
+        },
+        "lifecycle_clarity": {
+          "entity_type": "scenario",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 1.0
+          },
+          "mean_0_2": 2.0,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 2.0
+          },
+          "n": 200,
+          "retained": true
+        },
+        "non_hallucination": {
+          "entity_type": "scenario",
+          "level_rates": {
+            "0": 0.005,
+            "1": 0.89,
+            "2": 0.105
+          },
+          "mean_0_2": 1.1,
+          "mean_ci95": {
+            "high": 1.145,
+            "low": 1.06
+          },
+          "n": 200,
+          "retained": true
+        },
+        "plausibility": {
+          "entity_type": "scenario",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.005,
+            "2": 0.995
+          },
+          "mean_0_2": 1.995,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 1.985
+          },
+          "n": 200,
+          "retained": true
+        },
+        "priority_sanity": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.04,
+            "2": 0.96
+          },
+          "mean_0_2": 1.96,
+          "mean_ci95": {
+            "high": 1.9725,
+            "low": 1.94625
+          },
+          "n": 800,
+          "retained": true
+        },
+        "product_specificity": {
+          "entity_type": "scenario",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 1.0
+          },
+          "mean_0_2": 2.0,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 2.0
+          },
+          "n": 200,
+          "retained": true
+        },
+        "relevance_to_parent_scenario": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 1.0
+          },
+          "mean_0_2": 2.0,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 2.0
+          },
+          "n": 800,
+          "retained": true
+        },
+        "simulatability": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.42,
+            "2": 0.58
+          },
+          "mean_0_2": 1.58,
+          "mean_ci95": {
+            "high": 1.61375,
+            "low": 1.54625
+          },
+          "n": 800,
+          "retained": true
+        },
+        "technical_validity": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.10875,
+            "2": 0.89125
+          },
+          "mean_0_2": 1.89125,
+          "mean_ci95": {
+            "high": 1.9125,
+            "low": 1.87
+          },
+          "n": 800,
+          "retained": true
+        }
+      },
+      "trial_level_accuracy": {
+        "n_trials": 50,
+        "overall": {
+          "ci95": {
+            "high": 0.9392916666666667,
+            "low": 0.9340416666666667
+          },
+          "mean": 0.9367083333333334,
+          "sd": 0.00967046679351806
+        },
+        "requirement": {
+          "ci95": {
+            "high": 0.9519791666666667,
+            "low": 0.94625
+          },
+          "mean": 0.9491666666666666,
+          "sd": 0.010604179613880882
+        },
+        "scenario": {
+          "ci95": {
+            "high": 0.8925,
+            "low": 0.88125
+          },
+          "mean": 0.886875,
+          "sd": 0.021769973821851085
+        }
+      }
+    },
+    "single_norag": {
+      "fabricated_standard_rate": {
+        "count": 615,
+        "n": 800,
+        "note": "RAG-confounded diagnostic; NOT part of the accuracy score.",
+        "rate": 0.76875,
+        "wilson_ci95": {
+          "high": 0.7966411245053701,
+          "low": 0.7382902295340793
+        }
+      },
+      "label": "Single+NoRAG (D)",
+      "n_requirements": 800,
+      "n_scenarios": 200,
+      "per_criterion": {
+        "applicable_standards_appropriateness": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.14125,
+            "1": 0.7225,
+            "2": 0.13625
+          },
+          "mean_0_2": 0.995,
+          "mean_ci95": {
+            "high": 1.03125,
+            "low": 0.9575
+          },
+          "n": 800,
+          "retained": false
+        },
+        "category_correctness": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0075,
+            "2": 0.9925
+          },
+          "mean_0_2": 1.9925,
+          "mean_ci95": {
+            "high": 1.9975,
+            "low": 1.98625
+          },
+          "n": 800,
+          "retained": true
+        },
+        "failure_mode_plausibility": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.03,
+            "2": 0.97
+          },
+          "mean_0_2": 1.97,
+          "mean_ci95": {
+            "high": 1.98125,
+            "low": 1.9575
+          },
+          "n": 800,
+          "retained": true
+        },
+        "grounding_consistency": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.00625,
+            "1": 0.99375,
+            "2": 0.0
+          },
+          "mean_0_2": 0.99375,
+          "mean_ci95": {
+            "high": 0.99875,
+            "low": 0.9875
+          },
+          "n": 800,
+          "retained": false
+        },
+        "lifecycle_clarity": {
+          "entity_type": "scenario",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 1.0
+          },
+          "mean_0_2": 2.0,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 2.0
+          },
+          "n": 200,
+          "retained": true
+        },
+        "non_hallucination": {
+          "entity_type": "scenario",
+          "level_rates": {
+            "0": 0.005,
+            "1": 0.945,
+            "2": 0.05
+          },
+          "mean_0_2": 1.045,
+          "mean_ci95": {
+            "high": 1.08,
+            "low": 1.015
+          },
+          "n": 200,
+          "retained": true
+        },
+        "plausibility": {
+          "entity_type": "scenario",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 1.0
+          },
+          "mean_0_2": 2.0,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 2.0
+          },
+          "n": 200,
+          "retained": true
+        },
+        "priority_sanity": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.01875,
+            "2": 0.98125
+          },
+          "mean_0_2": 1.98125,
+          "mean_ci95": {
+            "high": 1.99,
+            "low": 1.97125
+          },
+          "n": 800,
+          "retained": true
+        },
+        "product_specificity": {
+          "entity_type": "scenario",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 1.0
+          },
+          "mean_0_2": 2.0,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 2.0
+          },
+          "n": 200,
+          "retained": true
+        },
+        "relevance_to_parent_scenario": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 1.0
+          },
+          "mean_0_2": 2.0,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 2.0
+          },
+          "n": 800,
+          "retained": true
+        },
+        "simulatability": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.4275,
+            "2": 0.5725
+          },
+          "mean_0_2": 1.5725,
+          "mean_ci95": {
+            "high": 1.60625,
+            "low": 1.5375
+          },
+          "n": 800,
+          "retained": true
+        },
+        "technical_validity": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.14375,
+            "2": 0.85625
+          },
+          "mean_0_2": 1.85625,
+          "mean_ci95": {
+            "high": 1.88,
+            "low": 1.83125
+          },
+          "n": 800,
+          "retained": true
+        }
+      },
+      "trial_level_accuracy": {
+        "n_trials": 50,
+        "overall": {
+          "ci95": {
+            "high": 0.9373333333333334,
+            "low": 0.9311666666666667
+          },
+          "mean": 0.9342916666666669,
+          "sd": 0.011342448940118044
+        },
+        "requirement": {
+          "ci95": {
+            "high": 0.9513541666666667,
+            "low": 0.9438541666666667
+          },
+          "mean": 0.9477083333333333,
+          "sd": 0.013798422775391226
+        },
+        "scenario": {
+          "ci95": {
+            "high": 0.885625,
+            "low": 0.87625
+          },
+          "mean": 0.880625,
+          "sd": 0.016329768891224894
+        }
+      }
+    },
+    "single_rag": {
+      "fabricated_standard_rate": {
+        "count": 691,
+        "n": 800,
+        "note": "RAG-confounded diagnostic; NOT part of the accuracy score.",
+        "rate": 0.86375,
+        "wilson_ci95": {
+          "high": 0.8857904194434097,
+          "low": 0.8382329481169611
+        }
+      },
+      "label": "Single+RAG (C)",
+      "n_requirements": 800,
+      "n_scenarios": 200,
+      "per_criterion": {
+        "applicable_standards_appropriateness": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.2975,
+            "1": 0.63,
+            "2": 0.0725
+          },
+          "mean_0_2": 0.775,
+          "mean_ci95": {
+            "high": 0.81375,
+            "low": 0.735
+          },
+          "n": 800,
+          "retained": false
+        },
+        "category_correctness": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0075,
+            "2": 0.9925
+          },
+          "mean_0_2": 1.9925,
+          "mean_ci95": {
+            "high": 1.9975,
+            "low": 1.98625
+          },
+          "n": 800,
+          "retained": true
+        },
+        "failure_mode_plausibility": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.03,
+            "2": 0.97
+          },
+          "mean_0_2": 1.97,
+          "mean_ci95": {
+            "high": 1.98125,
+            "low": 1.9575
+          },
+          "n": 800,
+          "retained": true
+        },
+        "grounding_consistency": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.12125,
+            "1": 0.8725,
+            "2": 0.00625
+          },
+          "mean_0_2": 0.885,
+          "mean_ci95": {
+            "high": 0.9075,
+            "low": 0.86125
+          },
+          "n": 800,
+          "retained": false
+        },
+        "lifecycle_clarity": {
+          "entity_type": "scenario",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 1.0
+          },
+          "mean_0_2": 2.0,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 2.0
+          },
+          "n": 200,
+          "retained": true
+        },
+        "non_hallucination": {
+          "entity_type": "scenario",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.875,
+            "2": 0.125
+          },
+          "mean_0_2": 1.125,
+          "mean_ci95": {
+            "high": 1.17,
+            "low": 1.08
+          },
+          "n": 200,
+          "retained": true
+        },
+        "plausibility": {
+          "entity_type": "scenario",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 1.0
+          },
+          "mean_0_2": 2.0,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 2.0
+          },
+          "n": 200,
+          "retained": true
+        },
+        "priority_sanity": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.02875,
+            "2": 0.97125
+          },
+          "mean_0_2": 1.97125,
+          "mean_ci95": {
+            "high": 1.9825,
+            "low": 1.95875
+          },
+          "n": 800,
+          "retained": true
+        },
+        "product_specificity": {
+          "entity_type": "scenario",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 1.0
+          },
+          "mean_0_2": 2.0,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 2.0
+          },
+          "n": 200,
+          "retained": true
+        },
+        "relevance_to_parent_scenario": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 1.0
+          },
+          "mean_0_2": 2.0,
+          "mean_ci95": {
+            "high": 2.0,
+            "low": 2.0
+          },
+          "n": 800,
+          "retained": true
+        },
+        "simulatability": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.41875,
+            "2": 0.58125
+          },
+          "mean_0_2": 1.58125,
+          "mean_ci95": {
+            "high": 1.615,
+            "low": 1.54875
+          },
+          "n": 800,
+          "retained": true
+        },
+        "technical_validity": {
+          "entity_type": "requirement",
+          "level_rates": {
+            "0": 0.0,
+            "1": 0.10875,
+            "2": 0.89125
+          },
+          "mean_0_2": 1.89125,
+          "mean_ci95": {
+            "high": 1.9125,
+            "low": 1.86875
+          },
+          "n": 800,
+          "retained": true
+        }
+      },
+      "trial_level_accuracy": {
+        "n_trials": 50,
+        "overall": {
+          "ci95": {
+            "high": 0.9415416666666667,
+            "low": 0.9354583333333334
+          },
+          "mean": 0.9385416666666667,
+          "sd": 0.011129917828163815
+        },
+        "requirement": {
+          "ci95": {
+            "high": 0.9539609375000001,
+            "low": 0.9471875
+          },
+          "mean": 0.9505208333333335,
+          "sd": 0.0123722389496398
+        },
+        "scenario": {
+          "ci95": {
+            "high": 0.896875,
+            "low": 0.885
+          },
+          "mean": 0.890625,
+          "sd": 0.021175966474341827
+        }
+      }
+    }
+  },
+  "artifact_kind": "ablation_assessor_accuracy_analysis",
+  "assessor": "gpt-6-astra (effort=max)",
+  "assessor_trust_caveat": "ASSESSOR-INTERNAL. The GPT-6-Astra assessor is NOT validated as a human stand-in on any criterion (Layers 1-2: SME inter-rater and SME-vs-assessor agreement are weak and underpowered; reference-standard kappa floors are not met). These arm differences describe the assessor's own scoring and must be read alongside the Layer 1-2 reliability findings, not as human-validated quality.",
+  "c2_contrasts": {
+    "direction": "C2 minus comparator (positive = C2 higher)",
+    "method": "paired over P005-P054; block bootstrap CI + sign-flip p (seed 24092026)",
+    "overall": {
+      "loop_norag": {
+        "c2_mean": 0.9376666666666666,
+        "ci95": [
+          -0.004250000000000036,
+          0.0034583333333333232
+        ],
+        "ci_excludes_zero": false,
+        "comparator_mean": 0.9381250000000001,
+        "mean_diff": -0.00045833333333336943,
+        "p_value_sign_flip": 0.8337116628833712
+      },
+      "loop_rag": {
+        "c2_mean": 0.9376666666666666,
+        "ci95": [
+          -0.002666666666666686,
+          0.004625000000000026
+        ],
+        "ci_excludes_zero": false,
+        "comparator_mean": 0.9367083333333334,
+        "mean_diff": 0.0009583333333333454,
+        "p_value_sign_flip": 0.6252437475625243
+      },
+      "single_norag": {
+        "c2_mean": 0.9376666666666666,
+        "ci95": [
+          -0.0006666666666667242,
+          0.007541666666666666
+        ],
+        "ci_excludes_zero": false,
+        "comparator_mean": 0.9342916666666669,
+        "mean_diff": 0.003374999999999977,
+        "p_value_sign_flip": 0.11994880051199489
+      },
+      "single_rag": {
+        "c2_mean": 0.9376666666666666,
+        "ci95": [
+          -0.004500000000000068,
+          0.002708333333333295
+        ],
+        "ci_excludes_zero": false,
+        "comparator_mean": 0.9385416666666667,
+        "mean_diff": -0.0008750000000000524,
+        "p_value_sign_flip": 0.6592934070659293
+      }
+    },
+    "requirement": {
+      "loop_norag": {
+        "c2_mean": 0.9489583333333332,
+        "ci95": [
+          -0.008229166666666668,
+          0.0007291666666666762
+        ],
+        "ci_excludes_zero": false,
+        "comparator_mean": 0.9528125,
+        "mean_diff": -0.0038541666666666585,
+        "p_value_sign_flip": 0.11419885801141988
+      },
+      "loop_rag": {
+        "c2_mean": 0.9489583333333332,
+        "ci95": [
+          -0.0045833333333333455,
+          0.0042708333333333305
+        ],
+        "ci_excludes_zero": false,
+        "comparator_mean": 0.9491666666666666,
+        "mean_diff": -0.00020833333333333703,
+        "p_value_sign_flip": 0.963020369796302
+      },
+      "single_norag": {
+        "c2_mean": 0.9489583333333332,
+        "ci95": [
+          -0.0036458333333333304,
+          0.006145833333333339
+        ],
+        "ci_excludes_zero": false,
+        "comparator_mean": 0.9477083333333333,
+        "mean_diff": 0.0012500000000000022,
+        "p_value_sign_flip": 0.6505334946650534
+      },
+      "single_rag": {
+        "c2_mean": 0.9489583333333332,
+        "ci95": [
+          -0.005625000000000007,
+          0.002395833333333337
+        ],
+        "ci_excludes_zero": false,
+        "comparator_mean": 0.9505208333333335,
+        "mean_diff": -0.0015625000000000044,
+        "p_value_sign_flip": 0.4846951530484695
+      }
+    }
+  },
+  "cellA_note": "Cell A (loop_rag) = agentic end-to-end; reused from the FINAL single-call-vs-agentic judge dataset (not re-judged).",
+  "ci_convention": {
+    "factorial_simple_c2": "block bootstrap over perturbation blocks + two-sided paired sign-flip, seed 24092026 (identical to the coverage branch)",
+    "per_arm_means_and_per_criterion": "bootstrap percentile CI, 10000 resamples, seed base 20261004; Wilson for proportions"
+  },
+  "criteria_policy": {
+    "excluded_rag_confounded": [
+      "grounding_consistency",
+      "applicable_standards_appropriateness"
+    ],
+    "exclusion_rationale": "Confounded with the RAG corpus and retrieval, not model requirement quality: grounding_consistency scores stated source provenance (depends on what retrieval surfaced); applicable_standards_appropriateness scores cited standards, but the retrieval corpus lacks the relevant standards. Both are reported per criterion for transparency but do not enter the accuracy score; fabricated_standard is a related RAG diagnostic, also excluded.",
+    "requirement_criteria_in_score": [
+      "technical_validity",
+      "relevance_to_parent_scenario",
+      "category_correctness",
+      "failure_mode_plausibility",
+      "priority_sanity",
+      "simulatability"
+    ],
+    "scenario_criteria": [
+      "plausibility",
+      "product_specificity",
+      "non_hallucination",
+      "lifecycle_clarity"
+    ],
+    "scoring": "per-entity 0-1 = mean(retained 0-2 criteria)/2; trial = mean per-entity"
+  },
+  "factorial": {
+    "overall_accuracy": {
+      "interaction": {
+        "ci95": [
+          -0.010791666666666757,
+          -0.0005416666666666981
+        ],
+        "ci_excludes_zero": true,
+        "estimate": -0.005666666666666744,
+        "p_value_sign_flip": 0.03934960650393496,
+        "paired_trials": 50
+      },
+      "iteration_main_effect": {
+        "ci95": [
+          -0.0011250000000000394,
+          0.003083333333333327
+        ],
+        "ci_excludes_zero": false,
+        "estimate": 0.000999999999999983,
+        "p_value_sign_flip": 0.3691663083369166,
+        "paired_trials": 50
+      },
+      "metric": "overall_accuracy",
+      "rag_main_effect": {
+        "ci95": [
+          -0.001416666666666674,
+          0.004208333333333319
+        ],
+        "ci_excludes_zero": false,
+        "estimate": 0.0014166666666666594,
+        "p_value_sign_flip": 0.34474655253447467,
+        "paired_trials": 50
+      },
+      "simple_effects": {
+        "loop_within_norag": {
+          "ci95": [
+            0.0005416666666666604,
+            0.0070416666666667125
+          ],
+          "ci_excludes_zero": true,
+          "contrast": "loop_norag minus single_norag",
+          "estimate": 0.0038333333333333466,
+          "p_value_sign_flip": 0.02833971660283397
+        },
+        "loop_within_rag": {
+          "ci95": [
+            -0.005125000000000089,
+            0.001541666666666608
+          ],
+          "ci_excludes_zero": false,
+          "contrast": "loop_rag minus single_rag",
+          "estimate": -0.001833333333333398,
+          "p_value_sign_flip": 0.3055069449305507
+        },
+        "rag_within_loop": {
+          "ci95": [
+            -0.0044583333333333775,
+            0.0016666666666666208
+          ],
+          "ci_excludes_zero": false,
+          "contrast": "loop_rag minus loop_norag",
+          "estimate": -0.001416666666666715,
+          "p_value_sign_flip": 0.3947460525394746
+        },
+        "rag_within_single": {
+          "ci95": [
+            -0.00024999999999998136,
+            0.008666666666666703
+          ],
+          "ci_excludes_zero": false,
+          "contrast": "single_rag minus single_norag",
+          "estimate": 0.004250000000000029,
+          "p_value_sign_flip": 0.07505924940750593
+        }
+      },
+      "unit": "trial accuracy (0-1)"
+    },
+    "requirement_accuracy": {
+      "interaction": {
+        "ci95": [
+          -0.012604166666666649,
+          -0.00041666666666668296
+        ],
+        "ci_excludes_zero": true,
+        "estimate": -0.006458333333333328,
+        "p_value_sign_flip": 0.04658953410465895,
+        "paired_trials": 50
+      },
+      "iteration_main_effect": {
+        "ci95": [
+          -0.000729166666666663,
+          0.0043750000000000065
+        ],
+        "ci_excludes_zero": false,
+        "estimate": 0.0018750000000000034,
+        "p_value_sign_flip": 0.17370826291737082,
+        "paired_trials": 50
+      },
+      "metric": "requirement_accuracy",
+      "rag_main_effect": {
+        "ci95": [
+          -0.003854166666666652,
+          0.0029687499999999935
+        ],
+        "ci_excludes_zero": false,
+        "estimate": -0.00041666666666666073,
+        "p_value_sign_flip": 0.8381216187838122,
+        "paired_trials": 50
+      },
+      "simple_effects": {
+        "loop_within_norag": {
+          "ci95": [
+            0.0010416666666666673,
+            0.008958333333333323
+          ],
+          "ci_excludes_zero": true,
+          "contrast": "loop_norag minus single_norag",
+          "estimate": 0.0051041666666666605,
+          "p_value_sign_flip": 0.01803981960180398
+        },
+        "loop_within_rag": {
+          "ci95": [
+            -0.005312499999999998,
+            0.0026041666666666696
+          ],
+          "ci_excludes_zero": false,
+          "contrast": "loop_rag minus single_rag",
+          "estimate": -0.0013541666666666674,
+          "p_value_sign_flip": 0.5469745302546974
+        },
+        "rag_within_loop": {
+          "ci95": [
+            -0.007291666666666665,
+            0.00010416666666668073
+          ],
+          "ci_excludes_zero": false,
+          "contrast": "loop_rag minus loop_norag",
+          "estimate": -0.0036458333333333217,
+          "p_value_sign_flip": 0.07760922390776093
+        },
+        "rag_within_single": {
+          "ci95": [
+            -0.0022916666666666606,
+            0.00802083333333335
+          ],
+          "ci_excludes_zero": false,
+          "contrast": "single_rag minus single_norag",
+          "estimate": 0.002812500000000007,
+          "p_value_sign_flip": 0.3214567854321457
+        }
+      },
+      "unit": "trial accuracy (0-1)"
+    },
+    "sign_conventions": {
+      "ci": "95% clustered bootstrap over perturbation blocks (seed 24092026); p = two-sided paired sign-flip",
+      "interaction": "(loop_rag - loop_norag) - (single_rag - single_norag)",
+      "iteration_main_effect": "mean(Loop) - mean(Single); positive favours Loop",
+      "rag_main_effect": "mean(RAG) - mean(NoRAG); positive favours RAG"
+    }
+  },
+  "scope": "2x2 (A/B/C/D) + C2 architecture ablation, GPT-6-Astra effort=max accuracy",
+  "self_check": {
+    "cellA_full8_reproduces_FINAL_agentic": true,
+    "max_abs_trial_diff": 0.0,
+    "note": "confirms Cell A judge responses + loader match the FINAL agentic dataset; the reported ablation score drops the 2 RAG-confounded criteria."
+  },
+  "status": "FINAL"
+}

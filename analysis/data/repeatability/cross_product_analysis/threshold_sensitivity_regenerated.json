@@ -1,0 +1,1530 @@
+{
+  "cross_product_sweep": [
+    {
+      "product": "juicer",
+      "stage": "scenario",
+      "model": "gpt-4o_t0",
+      "threshold": "0.84",
+      "cluster_count": "4",
+      "reference_count": "4",
+      "excess_clusters": "0",
+      "cluster_inflation_ratio": "1.0",
+      "cluster_count_regenerated": 4
+    },
+    {
+      "product": "juicer",
+      "stage": "scenario",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.84",
+      "cluster_count": "5",
+      "reference_count": "4",
+      "excess_clusters": "1",
+      "cluster_inflation_ratio": "1.25",
+      "cluster_count_regenerated": 5
+    },
+    {
+      "product": "juicer",
+      "stage": "scenario",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.84",
+      "cluster_count": "6",
+      "reference_count": "4",
+      "excess_clusters": "2",
+      "cluster_inflation_ratio": "1.5",
+      "cluster_count_regenerated": 6
+    },
+    {
+      "product": "juicer",
+      "stage": "scenario",
+      "model": "gpt-4o_t0",
+      "threshold": "0.85015178",
+      "cluster_count": "4",
+      "reference_count": "4",
+      "excess_clusters": "0",
+      "cluster_inflation_ratio": "1.0",
+      "cluster_count_regenerated": 4
+    },
+    {
+      "product": "juicer",
+      "stage": "scenario",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.85015178",
+      "cluster_count": "5",
+      "reference_count": "4",
+      "excess_clusters": "1",
+      "cluster_inflation_ratio": "1.25",
+      "cluster_count_regenerated": 5
+    },
+    {
+      "product": "juicer",
+      "stage": "scenario",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.85015178",
+      "cluster_count": "6",
+      "reference_count": "4",
+      "excess_clusters": "2",
+      "cluster_inflation_ratio": "1.5",
+      "cluster_count_regenerated": 6
+    },
+    {
+      "product": "juicer",
+      "stage": "scenario",
+      "model": "gpt-4o_t0",
+      "threshold": "0.86",
+      "cluster_count": "4",
+      "reference_count": "4",
+      "excess_clusters": "0",
+      "cluster_inflation_ratio": "1.0",
+      "cluster_count_regenerated": 4
+    },
+    {
+      "product": "juicer",
+      "stage": "scenario",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.86",
+      "cluster_count": "5",
+      "reference_count": "4",
+      "excess_clusters": "1",
+      "cluster_inflation_ratio": "1.25",
+      "cluster_count_regenerated": 5
+    },
+    {
+      "product": "juicer",
+      "stage": "scenario",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.86",
+      "cluster_count": "6",
+      "reference_count": "4",
+      "excess_clusters": "2",
+      "cluster_inflation_ratio": "1.5",
+      "cluster_count_regenerated": 6
+    },
+    {
+      "product": "juicer",
+      "stage": "scenario",
+      "model": "gpt-4o_t0",
+      "threshold": "0.87",
+      "cluster_count": "5",
+      "reference_count": "4",
+      "excess_clusters": "1",
+      "cluster_inflation_ratio": "1.25",
+      "cluster_count_regenerated": 5
+    },
+    {
+      "product": "juicer",
+      "stage": "scenario",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.87",
+      "cluster_count": "5",
+      "reference_count": "4",
+      "excess_clusters": "1",
+      "cluster_inflation_ratio": "1.25",
+      "cluster_count_regenerated": 5
+    },
+    {
+      "product": "juicer",
+      "stage": "scenario",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.87",
+      "cluster_count": "6",
+      "reference_count": "4",
+      "excess_clusters": "2",
+      "cluster_inflation_ratio": "1.5",
+      "cluster_count_regenerated": 6
+    },
+    {
+      "product": "juicer",
+      "stage": "scenario",
+      "model": "gpt-4o_t0",
+      "threshold": "0.877206135",
+      "cluster_count": "5",
+      "reference_count": "4",
+      "excess_clusters": "1",
+      "cluster_inflation_ratio": "1.25",
+      "cluster_count_regenerated": 5
+    },
+    {
+      "product": "juicer",
+      "stage": "scenario",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.877206135",
+      "cluster_count": "5",
+      "reference_count": "4",
+      "excess_clusters": "1",
+      "cluster_inflation_ratio": "1.25",
+      "cluster_count_regenerated": 5
+    },
+    {
+      "product": "juicer",
+      "stage": "scenario",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.877206135",
+      "cluster_count": "6",
+      "reference_count": "4",
+      "excess_clusters": "2",
+      "cluster_inflation_ratio": "1.5",
+      "cluster_count_regenerated": 6
+    },
+    {
+      "product": "juicer",
+      "stage": "scenario",
+      "model": "gpt-4o_t0",
+      "threshold": "0.88",
+      "cluster_count": "5",
+      "reference_count": "4",
+      "excess_clusters": "1",
+      "cluster_inflation_ratio": "1.25",
+      "cluster_count_regenerated": 5
+    },
+    {
+      "product": "juicer",
+      "stage": "scenario",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.88",
+      "cluster_count": "5",
+      "reference_count": "4",
+      "excess_clusters": "1",
+      "cluster_inflation_ratio": "1.25",
+      "cluster_count_regenerated": 5
+    },
+    {
+      "product": "juicer",
+      "stage": "scenario",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.88",
+      "cluster_count": "6",
+      "reference_count": "4",
+      "excess_clusters": "2",
+      "cluster_inflation_ratio": "1.5",
+      "cluster_count_regenerated": 6
+    },
+    {
+      "product": "juicer",
+      "stage": "scenario",
+      "model": "gpt-4o_t0",
+      "threshold": "0.89",
+      "cluster_count": "6",
+      "reference_count": "4",
+      "excess_clusters": "2",
+      "cluster_inflation_ratio": "1.5",
+      "cluster_count_regenerated": 6
+    },
+    {
+      "product": "juicer",
+      "stage": "scenario",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.89",
+      "cluster_count": "5",
+      "reference_count": "4",
+      "excess_clusters": "1",
+      "cluster_inflation_ratio": "1.25",
+      "cluster_count_regenerated": 5
+    },
+    {
+      "product": "juicer",
+      "stage": "scenario",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.89",
+      "cluster_count": "6",
+      "reference_count": "4",
+      "excess_clusters": "2",
+      "cluster_inflation_ratio": "1.5",
+      "cluster_count_regenerated": 6
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-4o_t0",
+      "threshold": "0.85",
+      "cluster_count": "55",
+      "reference_count": "16",
+      "excess_clusters": "39",
+      "cluster_inflation_ratio": "3.4375",
+      "cluster_count_regenerated": 55
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.85",
+      "cluster_count": "47",
+      "reference_count": "16",
+      "excess_clusters": "31",
+      "cluster_inflation_ratio": "2.9375",
+      "cluster_count_regenerated": 47
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.85",
+      "cluster_count": "42",
+      "reference_count": "16",
+      "excess_clusters": "26",
+      "cluster_inflation_ratio": "2.625",
+      "cluster_count_regenerated": 42
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-4o_t0",
+      "threshold": "0.86",
+      "cluster_count": "66",
+      "reference_count": "16",
+      "excess_clusters": "50",
+      "cluster_inflation_ratio": "4.125",
+      "cluster_count_regenerated": 66
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.86",
+      "cluster_count": "58",
+      "reference_count": "16",
+      "excess_clusters": "42",
+      "cluster_inflation_ratio": "3.625",
+      "cluster_count_regenerated": 58
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.86",
+      "cluster_count": "61",
+      "reference_count": "16",
+      "excess_clusters": "45",
+      "cluster_inflation_ratio": "3.8125",
+      "cluster_count_regenerated": 61
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-4o_t0",
+      "threshold": "0.87",
+      "cluster_count": "78",
+      "reference_count": "16",
+      "excess_clusters": "62",
+      "cluster_inflation_ratio": "4.875",
+      "cluster_count_regenerated": 78
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.87",
+      "cluster_count": "71",
+      "reference_count": "16",
+      "excess_clusters": "55",
+      "cluster_inflation_ratio": "4.4375",
+      "cluster_count_regenerated": 71
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.87",
+      "cluster_count": "74",
+      "reference_count": "16",
+      "excess_clusters": "58",
+      "cluster_inflation_ratio": "4.625",
+      "cluster_count_regenerated": 74
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-4o_t0",
+      "threshold": "0.874759345",
+      "cluster_count": "84",
+      "reference_count": "16",
+      "excess_clusters": "68",
+      "cluster_inflation_ratio": "5.25",
+      "cluster_count_regenerated": 84
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.874759345",
+      "cluster_count": "73",
+      "reference_count": "16",
+      "excess_clusters": "57",
+      "cluster_inflation_ratio": "4.5625",
+      "cluster_count_regenerated": 73
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.874759345",
+      "cluster_count": "80",
+      "reference_count": "16",
+      "excess_clusters": "64",
+      "cluster_inflation_ratio": "5.0",
+      "cluster_count_regenerated": 80
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-4o_t0",
+      "threshold": "0.87878219",
+      "cluster_count": "87",
+      "reference_count": "16",
+      "excess_clusters": "71",
+      "cluster_inflation_ratio": "5.4375",
+      "cluster_count_regenerated": 87
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.87878219",
+      "cluster_count": "81",
+      "reference_count": "16",
+      "excess_clusters": "65",
+      "cluster_inflation_ratio": "5.0625",
+      "cluster_count_regenerated": 81
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.87878219",
+      "cluster_count": "91",
+      "reference_count": "16",
+      "excess_clusters": "75",
+      "cluster_inflation_ratio": "5.6875",
+      "cluster_count_regenerated": 91
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-4o_t0",
+      "threshold": "0.88",
+      "cluster_count": "90",
+      "reference_count": "16",
+      "excess_clusters": "74",
+      "cluster_inflation_ratio": "5.625",
+      "cluster_count_regenerated": 90
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.88",
+      "cluster_count": "84",
+      "reference_count": "16",
+      "excess_clusters": "68",
+      "cluster_inflation_ratio": "5.25",
+      "cluster_count_regenerated": 84
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.88",
+      "cluster_count": "94",
+      "reference_count": "16",
+      "excess_clusters": "78",
+      "cluster_inflation_ratio": "5.875",
+      "cluster_count_regenerated": 94
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-4o_t0",
+      "threshold": "0.89",
+      "cluster_count": "102",
+      "reference_count": "16",
+      "excess_clusters": "86",
+      "cluster_inflation_ratio": "6.375",
+      "cluster_count_regenerated": 102
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.89",
+      "cluster_count": "112",
+      "reference_count": "16",
+      "excess_clusters": "96",
+      "cluster_inflation_ratio": "7.0",
+      "cluster_count_regenerated": 112
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.89",
+      "cluster_count": "126",
+      "reference_count": "16",
+      "excess_clusters": "110",
+      "cluster_inflation_ratio": "7.875",
+      "cluster_count_regenerated": 126
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-isolated",
+      "model": "gpt-4o_t0",
+      "threshold": "0.85",
+      "cluster_count": "27",
+      "reference_count": "16",
+      "excess_clusters": "11",
+      "cluster_inflation_ratio": "1.6875",
+      "cluster_count_regenerated": 27
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.85",
+      "cluster_count": "23",
+      "reference_count": "16",
+      "excess_clusters": "7",
+      "cluster_inflation_ratio": "1.4375",
+      "cluster_count_regenerated": 23
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.85",
+      "cluster_count": "20",
+      "reference_count": "16",
+      "excess_clusters": "4",
+      "cluster_inflation_ratio": "1.25",
+      "cluster_count_regenerated": 20
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-isolated",
+      "model": "gpt-4o_t0",
+      "threshold": "0.86",
+      "cluster_count": "29",
+      "reference_count": "16",
+      "excess_clusters": "13",
+      "cluster_inflation_ratio": "1.8125",
+      "cluster_count_regenerated": 29
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.86",
+      "cluster_count": "24",
+      "reference_count": "16",
+      "excess_clusters": "8",
+      "cluster_inflation_ratio": "1.5",
+      "cluster_count_regenerated": 24
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.86",
+      "cluster_count": "20",
+      "reference_count": "16",
+      "excess_clusters": "4",
+      "cluster_inflation_ratio": "1.25",
+      "cluster_count_regenerated": 20
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-isolated",
+      "model": "gpt-4o_t0",
+      "threshold": "0.87",
+      "cluster_count": "29",
+      "reference_count": "16",
+      "excess_clusters": "13",
+      "cluster_inflation_ratio": "1.8125",
+      "cluster_count_regenerated": 29
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.87",
+      "cluster_count": "26",
+      "reference_count": "16",
+      "excess_clusters": "10",
+      "cluster_inflation_ratio": "1.625",
+      "cluster_count_regenerated": 26
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.87",
+      "cluster_count": "23",
+      "reference_count": "16",
+      "excess_clusters": "7",
+      "cluster_inflation_ratio": "1.4375",
+      "cluster_count_regenerated": 23
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-isolated",
+      "model": "gpt-4o_t0",
+      "threshold": "0.874759345",
+      "cluster_count": "30",
+      "reference_count": "16",
+      "excess_clusters": "14",
+      "cluster_inflation_ratio": "1.875",
+      "cluster_count_regenerated": 30
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.874759345",
+      "cluster_count": "27",
+      "reference_count": "16",
+      "excess_clusters": "11",
+      "cluster_inflation_ratio": "1.6875",
+      "cluster_count_regenerated": 27
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.874759345",
+      "cluster_count": "23",
+      "reference_count": "16",
+      "excess_clusters": "7",
+      "cluster_inflation_ratio": "1.4375",
+      "cluster_count_regenerated": 23
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-isolated",
+      "model": "gpt-4o_t0",
+      "threshold": "0.87878219",
+      "cluster_count": "33",
+      "reference_count": "16",
+      "excess_clusters": "17",
+      "cluster_inflation_ratio": "2.0625",
+      "cluster_count_regenerated": 33
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.87878219",
+      "cluster_count": "30",
+      "reference_count": "16",
+      "excess_clusters": "14",
+      "cluster_inflation_ratio": "1.875",
+      "cluster_count_regenerated": 30
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.87878219",
+      "cluster_count": "25",
+      "reference_count": "16",
+      "excess_clusters": "9",
+      "cluster_inflation_ratio": "1.5625",
+      "cluster_count_regenerated": 25
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-isolated",
+      "model": "gpt-4o_t0",
+      "threshold": "0.88",
+      "cluster_count": "33",
+      "reference_count": "16",
+      "excess_clusters": "17",
+      "cluster_inflation_ratio": "2.0625",
+      "cluster_count_regenerated": 33
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.88",
+      "cluster_count": "30",
+      "reference_count": "16",
+      "excess_clusters": "14",
+      "cluster_inflation_ratio": "1.875",
+      "cluster_count_regenerated": 30
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.88",
+      "cluster_count": "25",
+      "reference_count": "16",
+      "excess_clusters": "9",
+      "cluster_inflation_ratio": "1.5625",
+      "cluster_count_regenerated": 25
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-isolated",
+      "model": "gpt-4o_t0",
+      "threshold": "0.89",
+      "cluster_count": "39",
+      "reference_count": "16",
+      "excess_clusters": "23",
+      "cluster_inflation_ratio": "2.4375",
+      "cluster_count_regenerated": 39
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.89",
+      "cluster_count": "34",
+      "reference_count": "16",
+      "excess_clusters": "18",
+      "cluster_inflation_ratio": "2.125",
+      "cluster_count_regenerated": 34
+    },
+    {
+      "product": "juicer",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.89",
+      "cluster_count": "29",
+      "reference_count": "16",
+      "excess_clusters": "13",
+      "cluster_inflation_ratio": "1.8125",
+      "cluster_count_regenerated": 29
+    },
+    {
+      "product": "gripper",
+      "stage": "scenario",
+      "model": "gpt-4o_t0",
+      "threshold": "0.84",
+      "cluster_count": "5",
+      "reference_count": "4",
+      "excess_clusters": "1",
+      "cluster_inflation_ratio": "1.25",
+      "cluster_count_regenerated": 5
+    },
+    {
+      "product": "gripper",
+      "stage": "scenario",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.84",
+      "cluster_count": "6",
+      "reference_count": "4",
+      "excess_clusters": "2",
+      "cluster_inflation_ratio": "1.5",
+      "cluster_count_regenerated": 6
+    },
+    {
+      "product": "gripper",
+      "stage": "scenario",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.84",
+      "cluster_count": "8",
+      "reference_count": "4",
+      "excess_clusters": "4",
+      "cluster_inflation_ratio": "2.0",
+      "cluster_count_regenerated": 8
+    },
+    {
+      "product": "gripper",
+      "stage": "scenario",
+      "model": "gpt-4o_t0",
+      "threshold": "0.85015178",
+      "cluster_count": "6",
+      "reference_count": "4",
+      "excess_clusters": "2",
+      "cluster_inflation_ratio": "1.5",
+      "cluster_count_regenerated": 6
+    },
+    {
+      "product": "gripper",
+      "stage": "scenario",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.85015178",
+      "cluster_count": "8",
+      "reference_count": "4",
+      "excess_clusters": "4",
+      "cluster_inflation_ratio": "2.0",
+      "cluster_count_regenerated": 8
+    },
+    {
+      "product": "gripper",
+      "stage": "scenario",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.85015178",
+      "cluster_count": "8",
+      "reference_count": "4",
+      "excess_clusters": "4",
+      "cluster_inflation_ratio": "2.0",
+      "cluster_count_regenerated": 8
+    },
+    {
+      "product": "gripper",
+      "stage": "scenario",
+      "model": "gpt-4o_t0",
+      "threshold": "0.86",
+      "cluster_count": "6",
+      "reference_count": "4",
+      "excess_clusters": "2",
+      "cluster_inflation_ratio": "1.5",
+      "cluster_count_regenerated": 6
+    },
+    {
+      "product": "gripper",
+      "stage": "scenario",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.86",
+      "cluster_count": "8",
+      "reference_count": "4",
+      "excess_clusters": "4",
+      "cluster_inflation_ratio": "2.0",
+      "cluster_count_regenerated": 8
+    },
+    {
+      "product": "gripper",
+      "stage": "scenario",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.86",
+      "cluster_count": "13",
+      "reference_count": "4",
+      "excess_clusters": "9",
+      "cluster_inflation_ratio": "3.25",
+      "cluster_count_regenerated": 13
+    },
+    {
+      "product": "gripper",
+      "stage": "scenario",
+      "model": "gpt-4o_t0",
+      "threshold": "0.87",
+      "cluster_count": "6",
+      "reference_count": "4",
+      "excess_clusters": "2",
+      "cluster_inflation_ratio": "1.5",
+      "cluster_count_regenerated": 6
+    },
+    {
+      "product": "gripper",
+      "stage": "scenario",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.87",
+      "cluster_count": "10",
+      "reference_count": "4",
+      "excess_clusters": "6",
+      "cluster_inflation_ratio": "2.5",
+      "cluster_count_regenerated": 10
+    },
+    {
+      "product": "gripper",
+      "stage": "scenario",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.87",
+      "cluster_count": "16",
+      "reference_count": "4",
+      "excess_clusters": "12",
+      "cluster_inflation_ratio": "4.0",
+      "cluster_count_regenerated": 16
+    },
+    {
+      "product": "gripper",
+      "stage": "scenario",
+      "model": "gpt-4o_t0",
+      "threshold": "0.877206135",
+      "cluster_count": "6",
+      "reference_count": "4",
+      "excess_clusters": "2",
+      "cluster_inflation_ratio": "1.5",
+      "cluster_count_regenerated": 6
+    },
+    {
+      "product": "gripper",
+      "stage": "scenario",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.877206135",
+      "cluster_count": "12",
+      "reference_count": "4",
+      "excess_clusters": "8",
+      "cluster_inflation_ratio": "3.0",
+      "cluster_count_regenerated": 12
+    },
+    {
+      "product": "gripper",
+      "stage": "scenario",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.877206135",
+      "cluster_count": "18",
+      "reference_count": "4",
+      "excess_clusters": "14",
+      "cluster_inflation_ratio": "4.5",
+      "cluster_count_regenerated": 18
+    },
+    {
+      "product": "gripper",
+      "stage": "scenario",
+      "model": "gpt-4o_t0",
+      "threshold": "0.88",
+      "cluster_count": "6",
+      "reference_count": "4",
+      "excess_clusters": "2",
+      "cluster_inflation_ratio": "1.5",
+      "cluster_count_regenerated": 6
+    },
+    {
+      "product": "gripper",
+      "stage": "scenario",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.88",
+      "cluster_count": "12",
+      "reference_count": "4",
+      "excess_clusters": "8",
+      "cluster_inflation_ratio": "3.0",
+      "cluster_count_regenerated": 12
+    },
+    {
+      "product": "gripper",
+      "stage": "scenario",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.88",
+      "cluster_count": "21",
+      "reference_count": "4",
+      "excess_clusters": "17",
+      "cluster_inflation_ratio": "5.25",
+      "cluster_count_regenerated": 21
+    },
+    {
+      "product": "gripper",
+      "stage": "scenario",
+      "model": "gpt-4o_t0",
+      "threshold": "0.89",
+      "cluster_count": "8",
+      "reference_count": "4",
+      "excess_clusters": "4",
+      "cluster_inflation_ratio": "2.0",
+      "cluster_count_regenerated": 8
+    },
+    {
+      "product": "gripper",
+      "stage": "scenario",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.89",
+      "cluster_count": "15",
+      "reference_count": "4",
+      "excess_clusters": "11",
+      "cluster_inflation_ratio": "3.75",
+      "cluster_count_regenerated": 15
+    },
+    {
+      "product": "gripper",
+      "stage": "scenario",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.89",
+      "cluster_count": "32",
+      "reference_count": "4",
+      "excess_clusters": "28",
+      "cluster_inflation_ratio": "8.0",
+      "cluster_count_regenerated": 32
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-4o_t0",
+      "threshold": "0.85",
+      "cluster_count": "83",
+      "reference_count": "16",
+      "excess_clusters": "67",
+      "cluster_inflation_ratio": "5.1875",
+      "cluster_count_regenerated": 83
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.85",
+      "cluster_count": "51",
+      "reference_count": "16",
+      "excess_clusters": "35",
+      "cluster_inflation_ratio": "3.1875",
+      "cluster_count_regenerated": 51
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.85",
+      "cluster_count": "48",
+      "reference_count": "16",
+      "excess_clusters": "32",
+      "cluster_inflation_ratio": "3.0",
+      "cluster_count_regenerated": 48
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-4o_t0",
+      "threshold": "0.86",
+      "cluster_count": "91",
+      "reference_count": "16",
+      "excess_clusters": "75",
+      "cluster_inflation_ratio": "5.6875",
+      "cluster_count_regenerated": 91
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.86",
+      "cluster_count": "65",
+      "reference_count": "16",
+      "excess_clusters": "49",
+      "cluster_inflation_ratio": "4.0625",
+      "cluster_count_regenerated": 65
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.86",
+      "cluster_count": "62",
+      "reference_count": "16",
+      "excess_clusters": "46",
+      "cluster_inflation_ratio": "3.875",
+      "cluster_count_regenerated": 62
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-4o_t0",
+      "threshold": "0.87",
+      "cluster_count": "108",
+      "reference_count": "16",
+      "excess_clusters": "92",
+      "cluster_inflation_ratio": "6.75",
+      "cluster_count_regenerated": 108
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.87",
+      "cluster_count": "77",
+      "reference_count": "16",
+      "excess_clusters": "61",
+      "cluster_inflation_ratio": "4.8125",
+      "cluster_count_regenerated": 77
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.87",
+      "cluster_count": "71",
+      "reference_count": "16",
+      "excess_clusters": "55",
+      "cluster_inflation_ratio": "4.4375",
+      "cluster_count_regenerated": 71
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-4o_t0",
+      "threshold": "0.874759345",
+      "cluster_count": "117",
+      "reference_count": "16",
+      "excess_clusters": "101",
+      "cluster_inflation_ratio": "7.3125",
+      "cluster_count_regenerated": 117
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.874759345",
+      "cluster_count": "87",
+      "reference_count": "16",
+      "excess_clusters": "71",
+      "cluster_inflation_ratio": "5.4375",
+      "cluster_count_regenerated": 87
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.874759345",
+      "cluster_count": "77",
+      "reference_count": "16",
+      "excess_clusters": "61",
+      "cluster_inflation_ratio": "4.8125",
+      "cluster_count_regenerated": 77
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-4o_t0",
+      "threshold": "0.87878219",
+      "cluster_count": "129",
+      "reference_count": "16",
+      "excess_clusters": "113",
+      "cluster_inflation_ratio": "8.0625",
+      "cluster_count_regenerated": 129
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.87878219",
+      "cluster_count": "95",
+      "reference_count": "16",
+      "excess_clusters": "79",
+      "cluster_inflation_ratio": "5.9375",
+      "cluster_count_regenerated": 95
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.87878219",
+      "cluster_count": "90",
+      "reference_count": "16",
+      "excess_clusters": "74",
+      "cluster_inflation_ratio": "5.625",
+      "cluster_count_regenerated": 90
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-4o_t0",
+      "threshold": "0.88",
+      "cluster_count": "133",
+      "reference_count": "16",
+      "excess_clusters": "117",
+      "cluster_inflation_ratio": "8.3125",
+      "cluster_count_regenerated": 133
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.88",
+      "cluster_count": "96",
+      "reference_count": "16",
+      "excess_clusters": "80",
+      "cluster_inflation_ratio": "6.0",
+      "cluster_count_regenerated": 96
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.88",
+      "cluster_count": "95",
+      "reference_count": "16",
+      "excess_clusters": "79",
+      "cluster_inflation_ratio": "5.9375",
+      "cluster_count_regenerated": 95
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-4o_t0",
+      "threshold": "0.89",
+      "cluster_count": "148",
+      "reference_count": "16",
+      "excess_clusters": "132",
+      "cluster_inflation_ratio": "9.25",
+      "cluster_count_regenerated": 148
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.89",
+      "cluster_count": "124",
+      "reference_count": "16",
+      "excess_clusters": "108",
+      "cluster_inflation_ratio": "7.75",
+      "cluster_count_regenerated": 124
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-end-to-end",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.89",
+      "cluster_count": "130",
+      "reference_count": "16",
+      "excess_clusters": "114",
+      "cluster_inflation_ratio": "8.125",
+      "cluster_count_regenerated": 130
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-isolated",
+      "model": "gpt-4o_t0",
+      "threshold": "0.85",
+      "cluster_count": "25",
+      "reference_count": "16",
+      "excess_clusters": "9",
+      "cluster_inflation_ratio": "1.5625",
+      "cluster_count_regenerated": 25
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.85",
+      "cluster_count": "18",
+      "reference_count": "16",
+      "excess_clusters": "2",
+      "cluster_inflation_ratio": "1.125",
+      "cluster_count_regenerated": 18
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.85",
+      "cluster_count": "20",
+      "reference_count": "16",
+      "excess_clusters": "4",
+      "cluster_inflation_ratio": "1.25",
+      "cluster_count_regenerated": 20
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-isolated",
+      "model": "gpt-4o_t0",
+      "threshold": "0.86",
+      "cluster_count": "28",
+      "reference_count": "16",
+      "excess_clusters": "12",
+      "cluster_inflation_ratio": "1.75",
+      "cluster_count_regenerated": 28
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.86",
+      "cluster_count": "21",
+      "reference_count": "16",
+      "excess_clusters": "5",
+      "cluster_inflation_ratio": "1.3125",
+      "cluster_count_regenerated": 21
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.86",
+      "cluster_count": "24",
+      "reference_count": "16",
+      "excess_clusters": "8",
+      "cluster_inflation_ratio": "1.5",
+      "cluster_count_regenerated": 24
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-isolated",
+      "model": "gpt-4o_t0",
+      "threshold": "0.87",
+      "cluster_count": "31",
+      "reference_count": "16",
+      "excess_clusters": "15",
+      "cluster_inflation_ratio": "1.9375",
+      "cluster_count_regenerated": 31
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.87",
+      "cluster_count": "22",
+      "reference_count": "16",
+      "excess_clusters": "6",
+      "cluster_inflation_ratio": "1.375",
+      "cluster_count_regenerated": 22
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.87",
+      "cluster_count": "26",
+      "reference_count": "16",
+      "excess_clusters": "10",
+      "cluster_inflation_ratio": "1.625",
+      "cluster_count_regenerated": 26
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-isolated",
+      "model": "gpt-4o_t0",
+      "threshold": "0.874759345",
+      "cluster_count": "32",
+      "reference_count": "16",
+      "excess_clusters": "16",
+      "cluster_inflation_ratio": "2.0",
+      "cluster_count_regenerated": 32
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.874759345",
+      "cluster_count": "26",
+      "reference_count": "16",
+      "excess_clusters": "10",
+      "cluster_inflation_ratio": "1.625",
+      "cluster_count_regenerated": 26
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.874759345",
+      "cluster_count": "30",
+      "reference_count": "16",
+      "excess_clusters": "14",
+      "cluster_inflation_ratio": "1.875",
+      "cluster_count_regenerated": 30
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-isolated",
+      "model": "gpt-4o_t0",
+      "threshold": "0.87878219",
+      "cluster_count": "32",
+      "reference_count": "16",
+      "excess_clusters": "16",
+      "cluster_inflation_ratio": "2.0",
+      "cluster_count_regenerated": 32
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.87878219",
+      "cluster_count": "27",
+      "reference_count": "16",
+      "excess_clusters": "11",
+      "cluster_inflation_ratio": "1.6875",
+      "cluster_count_regenerated": 27
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.87878219",
+      "cluster_count": "31",
+      "reference_count": "16",
+      "excess_clusters": "15",
+      "cluster_inflation_ratio": "1.9375",
+      "cluster_count_regenerated": 31
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-isolated",
+      "model": "gpt-4o_t0",
+      "threshold": "0.88",
+      "cluster_count": "34",
+      "reference_count": "16",
+      "excess_clusters": "18",
+      "cluster_inflation_ratio": "2.125",
+      "cluster_count_regenerated": 34
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.88",
+      "cluster_count": "29",
+      "reference_count": "16",
+      "excess_clusters": "13",
+      "cluster_inflation_ratio": "1.8125",
+      "cluster_count_regenerated": 29
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.88",
+      "cluster_count": "31",
+      "reference_count": "16",
+      "excess_clusters": "15",
+      "cluster_inflation_ratio": "1.9375",
+      "cluster_count_regenerated": 31
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-isolated",
+      "model": "gpt-4o_t0",
+      "threshold": "0.89",
+      "cluster_count": "38",
+      "reference_count": "16",
+      "excess_clusters": "22",
+      "cluster_inflation_ratio": "2.375",
+      "cluster_count_regenerated": 38
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.5_xhigh",
+      "threshold": "0.89",
+      "cluster_count": "34",
+      "reference_count": "16",
+      "excess_clusters": "18",
+      "cluster_inflation_ratio": "2.125",
+      "cluster_count_regenerated": 34
+    },
+    {
+      "product": "gripper",
+      "stage": "requirements-isolated",
+      "model": "gpt-5.6-sol_xhigh",
+      "threshold": "0.89",
+      "cluster_count": "37",
+      "reference_count": "16",
+      "excess_clusters": "21",
+      "cluster_inflation_ratio": "2.3125",
+      "cluster_count_regenerated": 37
+    }
+  ],
+  "juicer_requirement_sensitivity": {
+    "locked_threshold": 0.874759345,
+    "average": {
+      "gpt-4o_t0": 84,
+      "gpt-5.5_xhigh": 73,
+      "gpt-5.6-sol_xhigh": 80,
+      "singlecall": 168
+    },
+    "complete": {
+      "gpt-4o_t0": 120,
+      "gpt-5.5_xhigh": 145,
+      "gpt-5.6-sol_xhigh": 160,
+      "singlecall": 267
+    },
+    "components": {
+      "gpt-4o_t0": 22,
+      "gpt-5.5_xhigh": 18,
+      "gpt-5.6-sol_xhigh": 15,
+      "singlecall": 30
+    },
+    "sweep": {
+      "0.854759345": {
+        "gpt-4o_t0": 61,
+        "gpt-5.5_xhigh": 54,
+        "gpt-5.6-sol_xhigh": 48,
+        "singlecall": 109
+      },
+      "0.864759345": {
+        "gpt-4o_t0": 73,
+        "gpt-5.5_xhigh": 61,
+        "gpt-5.6-sol_xhigh": 67,
+        "singlecall": 133
+      },
+      "0.874759345": {
+        "gpt-4o_t0": 84,
+        "gpt-5.5_xhigh": 73,
+        "gpt-5.6-sol_xhigh": 80,
+        "singlecall": 168
+      },
+      "0.884759345": {
+        "gpt-4o_t0": 94,
+        "gpt-5.5_xhigh": 94,
+        "gpt-5.6-sol_xhigh": 108,
+        "singlecall": 223
+      },
+      "0.894759345": {
+        "gpt-4o_t0": 106,
+        "gpt-5.5_xhigh": 131,
+        "gpt-5.6-sol_xhigh": 149,
+        "singlecall": 293
+      }
+    }
+  },
+  "rank_agreement": [
+    {
+      "metric": "scenario_cluster_count",
+      "values": {
+        "juicer": [
+          5,
+          5,
+          6
+        ],
+        "gripper": [
+          6,
+          8,
+          8
+        ]
+      },
+      "spearman_rho": 0.5000000000000001,
+      "stored_spearman_rho": 0.5000000000000001
+    },
+    {
+      "metric": "requirement_e2e_cluster_count",
+      "values": {
+        "juicer": [
+          84,
+          73,
+          80
+        ],
+        "gripper": [
+          129,
+          95,
+          90
+        ]
+      },
+      "spearman_rho": 0.5,
+      "stored_spearman_rho": 0.5
+    },
+    {
+      "metric": "requirement_isolated_cluster_count",
+      "values": {
+        "juicer": [
+          30,
+          27,
+          23
+        ],
+        "gripper": [
+          32,
+          27,
+          31
+        ]
+      },
+      "spearman_rho": 0.5,
+      "stored_spearman_rho": 0.5
+    },
+    {
+      "metric": "requirements-end-to-end_entity_match_fraction",
+      "values": {
+        "juicer": [
+          0.42625,
+          0.57,
+          0.445
+        ],
+        "gripper": [
+          0.08875,
+          0.495,
+          0.48375
+        ]
+      },
+      "spearman_rho": 1.0,
+      "stored_spearman_rho": 1.0
+    },
+    {
+      "metric": "requirements-isolated_entity_match_fraction",
+      "values": {
+        "juicer": [
+          0.6725,
+          0.695,
+          0.74125
+        ],
+        "gripper": [
+          0.5825,
+          0.72125,
+          0.695
+        ]
+      },
+      "spearman_rho": 0.5,
+      "stored_spearman_rho": 0.5
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "candidate_figures": [
+    {
+      "design": "Faceted point/range plot by product and stage using excess_clusters/reference; never pool raw counts.",
+      "id": "cross_product_cluster_inflation",
+      "source": "Output Files/Repeatability/cross_product_analysis/juicer_gripper_primary_metrics.csv"
+    },
+    {
+      "design": "Product-faceted historical comparison of entity match, distinct occupancy, and maximum-similarity Hungarian coverage.",
+      "id": "cross_product_reference_coverage",
+      "source": "Output Files/Repeatability/cross_product_analysis/juicer_gripper_primary_metrics.csv"
+    },
+    {
+      "design": "Within-product slopes from end-to-end to isolated entity novelty for each model.",
+      "id": "isolation_collapse",
+      "source": "Output Files/Repeatability/cross_product_analysis/juicer_gripper_primary_metrics.csv"
+    },
+    {
+      "design": "Faceted threshold curves by product/stage/model with both product-specific primary thresholds marked.",
+      "id": "threshold_sensitivity",
+      "source": "Output Files/Repeatability/cross_product_analysis/juicer_gripper_threshold_sensitivity.csv"
+    },
+    {
+      "design": "Rarefaction/cluster accumulation by gripper stage/model.",
+      "id": "gripper_accumulation",
+      "source": "Output Files/Repeatability/gripper_repeatability_v3/reports/*_confirmatory_statistics.json"
+    },
+    {
+      "design": "Corrected fixed JUICER fig04 uses entity support, graph reach, nearest occupancy, and threshold maximum-cardinality; cross-product product/stage facets remain supplementary and must not merge product thresholds.",
+      "id": "coverage_envelope",
+      "source": "Output Files/Repeatability/cross_product_analysis/bipartite_coverage_primary_summary.csv"
+    }
+  ],
+  "coverage_envelope_status": "JUICER end-to-end envelope rendered in fixed fig04; cross-product facets remain source-only",
+  "created_at": "2026-09-22T19:39:36.392646+00:00",
+  "non_conflict_note": "Fixed JUICER fig04 now shows the corrected four-metric coverage set. Historical maximum-similarity Hungarian coverage is omitted from the primary panel and retained only as correction provenance.",
+  "status": "cross-product figures remain source-only; fixed JUICER fig04 rendered"
+}

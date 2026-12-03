@@ -1,0 +1,2780 @@
+{
+  "created_at": "2026-09-22T14:29:45.716018+00:00",
+  "paired_tests": {
+    "cochran_q_novelty": {
+      "config_ids": [
+        "gpt-4o_t0",
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh"
+      ],
+      "degrees_of_freedom": 2,
+      "p_value": 1.0,
+      "paired_trials": 50,
+      "statistic": 0.0
+    },
+    "mcnemar_novelty_holm": [
+      {
+        "left": "gpt-4o_t0",
+        "left_only": 0,
+        "p_value_holm": 1.0,
+        "p_value_raw": 1.0,
+        "paired_trials": 50,
+        "reject_at_0_05": false,
+        "right": "gpt-5.5_xhigh",
+        "right_only": 0
+      },
+      {
+        "left": "gpt-4o_t0",
+        "left_only": 0,
+        "p_value_holm": 1.0,
+        "p_value_raw": 1.0,
+        "paired_trials": 50,
+        "reject_at_0_05": false,
+        "right": "gpt-5.6-sol_xhigh",
+        "right_only": 0
+      },
+      {
+        "left": "gpt-5.5_xhigh",
+        "left_only": 0,
+        "p_value_holm": 1.0,
+        "p_value_raw": 1.0,
+        "paired_trials": 50,
+        "reject_at_0_05": false,
+        "right": "gpt-5.6-sol_xhigh",
+        "right_only": 0
+      }
+    ]
+  },
+  "per_configuration": [
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": {
+        "alternative": "greater",
+        "ci95_high": 0.46699384011473033,
+        "ci95_low": 0.1952041946628393,
+        "estimate": 0.32,
+        "events": 16,
+        "null_probability": 0.05,
+        "p_value_one_sided_greater": 1.466334637968503e-09,
+        "trials": 50
+      },
+      "exact_coverage_rate": 0.0,
+      "novelty": {
+        "alternative": "greater",
+        "ci95_high": 1.0,
+        "ci95_low": 0.9288782635358024,
+        "estimate": 1.0,
+        "events": 50,
+        "null_probability": 0.05,
+        "p_value_one_sided_greater": 8.881784197001277e-66,
+        "trials": 50
+      },
+      "omission": {
+        "alternative": "greater",
+        "ci95_high": 1.0,
+        "ci95_low": 0.9288782635358024,
+        "estimate": 1.0,
+        "events": 50,
+        "null_probability": 0.05,
+        "p_value_one_sided_greater": 8.881784197001277e-66,
+        "trials": 50
+      },
+      "trial_count": 50
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": {
+        "alternative": "greater",
+        "ci95_high": 0.5282508369471447,
+        "ci95_low": 0.24650107779986224,
+        "estimate": 0.38,
+        "events": 19,
+        "null_probability": 0.05,
+        "p_value_one_sided_greater": 1.2868145699489396e-12,
+        "trials": 50
+      },
+      "exact_coverage_rate": 0.0,
+      "novelty": {
+        "alternative": "greater",
+        "ci95_high": 1.0,
+        "ci95_low": 0.9288782635358024,
+        "estimate": 1.0,
+        "events": 50,
+        "null_probability": 0.05,
+        "p_value_one_sided_greater": 8.881784197001277e-66,
+        "trials": 50
+      },
+      "omission": {
+        "alternative": "greater",
+        "ci95_high": 1.0,
+        "ci95_low": 0.9288782635358024,
+        "estimate": 1.0,
+        "events": 50,
+        "null_probability": 0.05,
+        "p_value_one_sided_greater": 8.881784197001277e-66,
+        "trials": 50
+      },
+      "trial_count": 50
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": {
+        "alternative": "greater",
+        "ci95_high": 0.21813536643420228,
+        "ci95_low": 0.03327509358902249,
+        "estimate": 0.1,
+        "events": 5,
+        "null_probability": 0.05,
+        "p_value_one_sided_greater": 0.10361681014414346,
+        "trials": 50
+      },
+      "exact_coverage_rate": 0.0,
+      "novelty": {
+        "alternative": "greater",
+        "ci95_high": 1.0,
+        "ci95_low": 0.9288782635358024,
+        "estimate": 1.0,
+        "events": 50,
+        "null_probability": 0.05,
+        "p_value_one_sided_greater": 8.881784197001277e-66,
+        "trials": 50
+      },
+      "omission": {
+        "alternative": "greater",
+        "ci95_high": 1.0,
+        "ci95_low": 0.9288782635358024,
+        "estimate": 1.0,
+        "events": 50,
+        "null_probability": 0.05,
+        "p_value_one_sided_greater": 8.881784197001277e-66,
+        "trials": 50
+      },
+      "trial_count": 50
+    }
+  ],
+  "phase": "confirmatory",
+  "rarefaction": [
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 0.9999999999788207,
+      "sample_size": 1
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 8.037710356852317,
+      "sample_size": 10
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 12.95972757710506,
+      "sample_size": 20
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 16.08888986377155,
+      "sample_size": 30
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 18.171350696249334,
+      "sample_size": 40
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 19.629891467825114,
+      "sample_size": 50
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 20.70607413982099,
+      "sample_size": 60
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 21.539747417568687,
+      "sample_size": 70
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 22.21341811744725,
+      "sample_size": 80
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 22.77700048319988,
+      "sample_size": 90
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 23.2616434664735,
+      "sample_size": 100
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 23.68749129247427,
+      "sample_size": 110
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 24.068075556788827,
+      "sample_size": 120
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 24.41283347130424,
+      "sample_size": 130
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 24.728578571149672,
+      "sample_size": 140
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 25.020380666313777,
+      "sample_size": 150
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 25.292108131581216,
+      "sample_size": 160
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 25.54677353562068,
+      "sample_size": 170
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 25.78676190498724,
+      "sample_size": 180
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 26.013986852204084,
+      "sample_size": 190
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 26.230000872343552,
+      "sample_size": 200
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 26.436075490274686,
+      "sample_size": 210
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 26.633260888173076,
+      "sample_size": 220
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 26.82243112303821,
+      "sample_size": 230
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 27.004318944750864,
+      "sample_size": 240
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 27.179542935283074,
+      "sample_size": 250
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 27.34862887114585,
+      "sample_size": 260
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 27.512026674038303,
+      "sample_size": 270
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 27.670123951353972,
+      "sample_size": 280
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 27.823256874678766,
+      "sample_size": 290
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 27.97171896346958,
+      "sample_size": 300
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 28.115768209050856,
+      "sample_size": 310
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 28.255632875979227,
+      "sample_size": 320
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 28.391516244006993,
+      "sample_size": 330
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 28.523600497650342,
+      "sample_size": 340
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 28.652049927094282,
+      "sample_size": 350
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 28.77701357057872,
+      "sample_size": 360
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 28.89862740237211,
+      "sample_size": 370
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 29.017016149718764,
+      "sample_size": 380
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 29.132294806016027,
+      "sample_size": 390
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 29.244569894605934,
+      "sample_size": 400
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 29.353940527243182,
+      "sample_size": 410
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 29.46049929317506,
+      "sample_size": 420
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 29.564333008097126,
+      "sample_size": 430
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 29.66552334701777,
+      "sample_size": 440
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 29.764147380662664,
+      "sample_size": 450
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 29.86027803164967,
+      "sample_size": 460
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 29.95398446373493,
+      "sample_size": 470
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 30.045332415163987,
+      "sample_size": 480
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 30.134384485202812,
+      "sample_size": 490
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 30.221200381377965,
+      "sample_size": 500
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 30.305837133658702,
+      "sample_size": 510
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 30.388349280725855,
+      "sample_size": 520
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 30.468789032614257,
+      "sample_size": 530
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 30.547206413250706,
+      "sample_size": 540
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 30.62364938583171,
+      "sample_size": 550
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 30.698163963467696,
+      "sample_size": 560
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 30.770794307101742,
+      "sample_size": 570
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 30.841582812371332,
+      "sample_size": 580
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 30.91057018680588,
+      "sample_size": 590
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 30.977795518503545,
+      "sample_size": 600
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 31.043296337251103,
+      "sample_size": 610
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 31.107108668896096,
+      "sample_size": 620
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 31.16926708364469,
+      "sample_size": 630
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 31.2298047388723,
+      "sample_size": 640
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 31.288753416936665,
+      "sample_size": 650
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 31.3461435584345,
+      "sample_size": 660
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 31.402004291281408,
+      "sample_size": 670
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 31.456363455965406,
+      "sample_size": 680
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 31.509247627286342,
+      "sample_size": 690
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 31.560682132881322,
+      "sample_size": 700
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 31.610691068810834,
+      "sample_size": 710
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 31.65929731247668,
+      "sample_size": 720
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 31.706522533129412,
+      "sample_size": 730
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 31.75238720022135,
+      "sample_size": 740
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 31.796910589855216,
+      "sample_size": 750
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 31.840110789577917,
+      "sample_size": 760
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 31.882004701767332,
+      "sample_size": 770
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 31.922608045859274,
+      "sample_size": 780
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 31.961935359661197,
+      "sample_size": 790
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "expected_clusters": 32.0,
+      "sample_size": 800
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 0.9999999999785872,
+      "sample_size": 1
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 7.94917476438327,
+      "sample_size": 10
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 12.65592701856874,
+      "sample_size": 20
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 15.516293563424833,
+      "sample_size": 30
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 17.31631258551944,
+      "sample_size": 40
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 18.499880332273165,
+      "sample_size": 50
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 19.31897727071692,
+      "sample_size": 60
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 19.917758774116848,
+      "sample_size": 70
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 20.379588782559637,
+      "sample_size": 80
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 20.753363156938168,
+      "sample_size": 90
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 21.068276260198097,
+      "sample_size": 100
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 21.342140135868217,
+      "sample_size": 110
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 21.58610192347721,
+      "sample_size": 120
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 21.80734275078263,
+      "sample_size": 130
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 22.010639370844594,
+      "sample_size": 140
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 22.19928016319263,
+      "sample_size": 150
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 22.37561091930634,
+      "sample_size": 160
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 22.54136571973426,
+      "sample_size": 170
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 22.697871262828095,
+      "sample_size": 180
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 22.84617548534576,
+      "sample_size": 190
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 22.987130121548073,
+      "sample_size": 200
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 23.121444751430197,
+      "sample_size": 210
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 23.249722897671678,
+      "sample_size": 220
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 23.372486631087504,
+      "sample_size": 230
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 23.49019370192946,
+      "sample_size": 240
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 23.603249735004276,
+      "sample_size": 250
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 23.712017115814294,
+      "sample_size": 260
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 23.816821625122913,
+      "sample_size": 270
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 23.917957517975516,
+      "sample_size": 280
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 24.015691510498858,
+      "sample_size": 290
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 24.110265986454607,
+      "sample_size": 300
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 24.201901635887307,
+      "sample_size": 310
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 24.29079967195722,
+      "sample_size": 320
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 24.377143727637375,
+      "sample_size": 330
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 24.461101503904903,
+      "sample_size": 340
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 24.542826220564685,
+      "sample_size": 350
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 24.622457906677987,
+      "sample_size": 360
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 24.70012455793119,
+      "sample_size": 370
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 24.77594318129434,
+      "sample_size": 380
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 24.850020742594918,
+      "sample_size": 390
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 24.922455029189535,
+      "sample_size": 400
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 24.99333543740484,
+      "sample_size": 410
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 25.06274369267921,
+      "sample_size": 420
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 25.13075450895078,
+      "sample_size": 430
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 25.19743619291169,
+      "sample_size": 440
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 25.26285119790939,
+      "sample_size": 450
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 25.327056631760104,
+      "sample_size": 460
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 25.39010472220722,
+      "sample_size": 470
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 25.452043243420345,
+      "sample_size": 480
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 25.512915906573205,
+      "sample_size": 490
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 25.572762717289084,
+      "sample_size": 500
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 25.631620302499684,
+      "sample_size": 510
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 25.689522209045965,
+      "sample_size": 520
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 25.74649917617802,
+      "sample_size": 530
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 25.802579383920317,
+      "sample_size": 540
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 25.857788679136714,
+      "sample_size": 550
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 25.912150780976916,
+      "sample_size": 560
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 25.965687467255105,
+      "sample_size": 570
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 26.018418743195852,
+      "sample_size": 580
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 26.070362993880284,
+      "sample_size": 590
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 26.12153712161195,
+      "sample_size": 600
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 26.171956669339902,
+      "sample_size": 610
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 26.2216359311928,
+      "sample_size": 620
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 26.270588051095448,
+      "sample_size": 630
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 26.318825110381525,
+      "sample_size": 640
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 26.366358205241557,
+      "sample_size": 650
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 26.413197514802555,
+      "sample_size": 660
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 26.459352360576325,
+      "sample_size": 670
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 26.50483125797892,
+      "sample_size": 680
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 26.549641960576622,
+      "sample_size": 690
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 26.593791497690876,
+      "sample_size": 700
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 26.637286205956443,
+      "sample_size": 710
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 26.680131755411413,
+      "sample_size": 720
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 26.7223331706717,
+      "sample_size": 730
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 26.763894847730004,
+      "sample_size": 740
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 26.804820566903967,
+      "sample_size": 750
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 26.845113502448598,
+      "sample_size": 760
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 26.884776229340662,
+      "sample_size": 770
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 26.923810727736324,
+      "sample_size": 780
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 26.96221838560001,
+      "sample_size": 790
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "expected_clusters": 27.0,
+      "sample_size": 800
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 0.9999999999746363,
+      "sample_size": 1
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 8.016167853409858,
+      "sample_size": 10
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 12.88779388652657,
+      "sample_size": 20
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 15.95907924393618,
+      "sample_size": 30
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 17.988327702773283,
+      "sample_size": 40
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 19.404262793898138,
+      "sample_size": 50
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 20.450461177135395,
+      "sample_size": 60
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 21.26647674179588,
+      "sample_size": 70
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 21.93329926037418,
+      "sample_size": 80
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 22.49879813752899,
+      "sample_size": 90
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 22.991968890444426,
+      "sample_size": 100
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 23.430928571416672,
+      "sample_size": 110
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 23.827424323816388,
+      "sample_size": 120
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 24.189395371233772,
+      "sample_size": 130
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 24.522445207632984,
+      "sample_size": 140
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 24.830700371642905,
+      "sample_size": 150
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 25.11732105889254,
+      "sample_size": 160
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 25.384811802714722,
+      "sample_size": 170
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 25.63521557846508,
+      "sample_size": 180
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 25.870238643403816,
+      "sample_size": 190
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 26.091333308371144,
+      "sample_size": 200
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 26.29975452762394,
+      "sample_size": 210
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 26.496599767147288,
+      "sample_size": 220
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 26.68283790929159,
+      "sample_size": 230
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 26.859330781531717,
+      "sample_size": 240
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 27.02684959932338,
+      "sample_size": 250
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 27.186087819593176,
+      "sample_size": 260
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 27.33767140475244,
+      "sample_size": 270
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 27.4821671793744,
+      "sample_size": 280
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 27.620089753489655,
+      "sample_size": 290
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 27.751907347609986,
+      "sample_size": 300
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 27.878046760214055,
+      "sample_size": 310
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 27.99889765332319,
+      "sample_size": 320
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 28.11481628624965,
+      "sample_size": 330
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 28.22612879541479,
+      "sample_size": 340
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 28.333134095071557,
+      "sample_size": 350
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 28.43610645703426,
+      "sample_size": 360
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 28.535297815474628,
+      "sample_size": 370
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 28.630939833663906,
+      "sample_size": 380
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 28.723245762877458,
+      "sample_size": 390
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 28.812412118528936,
+      "sample_size": 400
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 28.898620194592823,
+      "sample_size": 410
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 28.982037434303862,
+      "sample_size": 420
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 29.062818672584783,
+      "sample_size": 430
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 29.141107263689456,
+      "sample_size": 440
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 29.217036105800297,
+      "sample_size": 450
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 29.29072857299402,
+      "sample_size": 460
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 29.36229936372932,
+      "sample_size": 470
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 29.43185527404084,
+      "sample_size": 480
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 29.49949590268776,
+      "sample_size": 490
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 29.565314294756334,
+      "sample_size": 500
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 29.629397529520627,
+      "sample_size": 510
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 29.691827257755932,
+      "sample_size": 520
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 29.752680193175426,
+      "sample_size": 530
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 29.81202856216494,
+      "sample_size": 540
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 29.869940515586475,
+      "sample_size": 550
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 29.926480506031893,
+      "sample_size": 560
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 29.981709633570144,
+      "sample_size": 570
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 30.03568596273127,
+      "sample_size": 580
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 30.08846481321031,
+      "sample_size": 590
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 30.1400990265193,
+      "sample_size": 600
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 30.19063921061181,
+      "sample_size": 610
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 30.24013396431047,
+      "sample_size": 620
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 30.288630083192043,
+      "sample_size": 630
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 30.336172748441005,
+      "sample_size": 640
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 30.382805700033504,
+      "sample_size": 650
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 30.428571395504353,
+      "sample_size": 660
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 30.473511155430117,
+      "sample_size": 670
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 30.517665296674018,
+      "sample_size": 680
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 30.561073254343043,
+      "sample_size": 690
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 30.60377369334149,
+      "sample_size": 700
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 30.64580461032865,
+      "sample_size": 710
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 30.68720342683696,
+      "sample_size": 720
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 30.728007074250563,
+      "sample_size": 730
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 30.76825207130297,
+      "sample_size": 740
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 30.807974594712572,
+      "sample_size": 750
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 30.847210543543497,
+      "sample_size": 760
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 30.885995597853004,
+      "sample_size": 770
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 30.924365272164472,
+      "sample_size": 780
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 30.962354964288107,
+      "sample_size": 790
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "expected_clusters": 31.0,
+      "sample_size": 800
+    }
+  ],
+  "registered_novelty_null": 0.05,
+  "response_contract_compliance": [
+    {
+      "call_count": 200,
+      "config_id": "gpt-4o_t0",
+      "contract_valid_count": 200,
+      "contract_valid_rate": 1.0,
+      "invalid_or_failed_count": 0
+    },
+    {
+      "call_count": 200,
+      "config_id": "gpt-5.5_xhigh",
+      "contract_valid_count": 200,
+      "contract_valid_rate": 1.0,
+      "invalid_or_failed_count": 0
+    },
+    {
+      "call_count": 200,
+      "config_id": "gpt-5.6-sol_xhigh",
+      "contract_valid_count": 200,
+      "contract_valid_rate": 1.0,
+      "invalid_or_failed_count": 0
+    }
+  ],
+  "richness": [
+    {
+      "chao1_bias_corrected": 32.6,
+      "config_id": "gpt-4o_t0",
+      "doubletons": 4,
+      "good_turing_unseen_probability": 0.00375,
+      "observed_clusters": 32,
+      "sample_size": 800,
+      "singletons": 3
+    },
+    {
+      "chao1_bias_corrected": 28.0,
+      "config_id": "gpt-5.5_xhigh",
+      "doubletons": 2,
+      "good_turing_unseen_probability": 0.00375,
+      "observed_clusters": 27,
+      "sample_size": 800,
+      "singletons": 3
+    },
+    {
+      "chao1_bias_corrected": 32.5,
+      "config_id": "gpt-5.6-sol_xhigh",
+      "doubletons": 1,
+      "good_turing_unseen_probability": 0.00375,
+      "observed_clusters": 31,
+      "sample_size": 800,
+      "singletons": 3
+    }
+  ],
+  "stage": "requirements-isolated",
+  "threshold": 0.87878219,
+  "trial_outcomes": [
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V005"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V006"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V007"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V008"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V009"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V010"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V011"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V012"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V013"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V014"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V015"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V016"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V017"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V018"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V019"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V020"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V021"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V022"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V023"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V024"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V025"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V026"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V027"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V028"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V029"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V030"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V031"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V032"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V033"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V034"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V035"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V036"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V037"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V038"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V039"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V040"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V041"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V042"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V043"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V044"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V045"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V046"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V047"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V048"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V049"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V050"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V051"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V052"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V053"
+    },
+    {
+      "config_id": "gpt-4o_t0",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V054"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V005"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V006"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V007"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V008"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V009"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V010"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V011"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V012"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V013"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V014"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V015"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V016"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V017"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V018"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V019"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V020"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V021"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V022"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V023"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V024"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V025"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V026"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V027"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V028"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V029"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V030"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V031"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V032"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V033"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V034"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V035"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V036"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V037"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V038"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V039"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V040"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V041"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V042"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V043"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V044"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V045"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V046"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V047"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V048"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V049"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V050"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V051"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V052"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V053"
+    },
+    {
+      "config_id": "gpt-5.5_xhigh",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V054"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V005"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V006"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V007"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V008"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V009"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V010"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V011"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V012"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V013"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V014"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V015"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V016"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V017"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V018"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V019"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V020"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V021"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V022"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V023"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V024"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V025"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V026"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V027"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V028"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V029"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V030"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V031"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V032"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V033"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V034"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V035"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V036"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V037"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V038"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V039"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V040"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V041"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V042"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V043"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V044"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V045"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V046"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V047"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V048"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V049"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V050"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V051"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V052"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": true,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V053"
+    },
+    {
+      "config_id": "gpt-5.6-sol_xhigh",
+      "duplicate": false,
+      "entity_count": 16,
+      "exact_coverage": false,
+      "novel": true,
+      "omission": true,
+      "perturbation_id": "V054"
+    }
+  ]
+}

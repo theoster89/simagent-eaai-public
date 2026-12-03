@@ -1,0 +1,451 @@
+{
+  "arm_summary": [
+    {
+      "arm": "gpt-4o_t0",
+      "blockwise_hungarian_one_to_one": {
+        "coverage_fraction_per_trial": {
+          "max": 0.5625,
+          "mean": 0.4125,
+          "median": 0.4375,
+          "min": 0.25
+        },
+        "covered_of_16_per_trial": {
+          "max": 9,
+          "mean": 6.6,
+          "median": 7.0,
+          "min": 4
+        },
+        "full_coverage_trials": 0,
+        "metric_label": "maximum-similarity Hungarian coverage",
+        "omissions_per_trial": {
+          "max": 12,
+          "mean": 9.4,
+          "median": 9.0,
+          "min": 7
+        }
+      },
+      "distinct_reference_occupancy_many_to_one": {
+        "coverage_fraction_per_trial": {
+          "max": 0.5625,
+          "mean": 0.425,
+          "median": 0.4375,
+          "min": 0.25
+        },
+        "covered_of_16_per_trial": {
+          "max": 9,
+          "mean": 6.8,
+          "median": 7.0,
+          "min": 4
+        },
+        "duplicate_surplus_per_trial": {
+          "max": 1,
+          "mean": 0.02,
+          "median": 0.0,
+          "min": 0
+        },
+        "exact_one_to_one_trials": 0,
+        "omissions_per_trial": {
+          "max": 12,
+          "mean": 9.2,
+          "median": 9.0,
+          "min": 7
+        }
+      },
+      "entity_threshold_matching": {
+        "matched_count": 341,
+        "matched_fraction": 0.42625,
+        "novel_count": 459,
+        "novel_fraction": 0.57375
+      },
+      "generated_requirements": 800,
+      "label": "GPT-4o (workflow)",
+      "threshold_bipartite_graph": {
+        "ambiguity_rate_per_trial": {
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "generated_support_fraction_per_trial": {
+          "max": 0.5625,
+          "mean": 0.42625,
+          "median": 0.4375,
+          "min": 0.25
+        },
+        "redundancy_rate_per_trial": {
+          "max": 0.0625,
+          "mean": 0.00125,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "reference_reach_of_16_per_trial": {
+          "max": 9.0,
+          "mean": 6.8,
+          "median": 7.0,
+          "min": 4.0
+        }
+      },
+      "threshold_maximum_cardinality_one_to_one": {
+        "covered_of_16_per_trial": {
+          "max": 9.0,
+          "mean": 6.8,
+          "median": 7.0,
+          "min": 4.0
+        },
+        "historical_hungarian_total_undercount": 10,
+        "historical_hungarian_undercount_trials": 9
+      },
+      "trial_count": 50
+    },
+    {
+      "arm": "gpt-5.5_xhigh",
+      "blockwise_hungarian_one_to_one": {
+        "coverage_fraction_per_trial": {
+          "max": 0.8125,
+          "mean": 0.55125,
+          "median": 0.5625,
+          "min": 0.3125
+        },
+        "covered_of_16_per_trial": {
+          "max": 13,
+          "mean": 8.82,
+          "median": 9.0,
+          "min": 5
+        },
+        "full_coverage_trials": 0,
+        "metric_label": "maximum-similarity Hungarian coverage",
+        "omissions_per_trial": {
+          "max": 11,
+          "mean": 7.18,
+          "median": 7.0,
+          "min": 3
+        }
+      },
+      "distinct_reference_occupancy_many_to_one": {
+        "coverage_fraction_per_trial": {
+          "max": 0.8125,
+          "mean": 0.57,
+          "median": 0.5625,
+          "min": 0.3125
+        },
+        "covered_of_16_per_trial": {
+          "max": 13,
+          "mean": 9.12,
+          "median": 9.0,
+          "min": 5
+        },
+        "duplicate_surplus_per_trial": {
+          "max": 0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0
+        },
+        "exact_one_to_one_trials": 0,
+        "omissions_per_trial": {
+          "max": 11,
+          "mean": 6.88,
+          "median": 7.0,
+          "min": 3
+        }
+      },
+      "entity_threshold_matching": {
+        "matched_count": 456,
+        "matched_fraction": 0.57,
+        "novel_count": 344,
+        "novel_fraction": 0.43
+      },
+      "generated_requirements": 800,
+      "label": "GPT-5.5 (workflow)",
+      "threshold_bipartite_graph": {
+        "ambiguity_rate_per_trial": {
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "generated_support_fraction_per_trial": {
+          "max": 0.8125,
+          "mean": 0.57,
+          "median": 0.5625,
+          "min": 0.3125
+        },
+        "redundancy_rate_per_trial": {
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "reference_reach_of_16_per_trial": {
+          "max": 13.0,
+          "mean": 9.12,
+          "median": 9.0,
+          "min": 5.0
+        }
+      },
+      "threshold_maximum_cardinality_one_to_one": {
+        "covered_of_16_per_trial": {
+          "max": 13.0,
+          "mean": 9.12,
+          "median": 9.0,
+          "min": 5.0
+        },
+        "historical_hungarian_total_undercount": 15,
+        "historical_hungarian_undercount_trials": 12
+      },
+      "trial_count": 50
+    },
+    {
+      "arm": "gpt-5.6-sol_xhigh",
+      "blockwise_hungarian_one_to_one": {
+        "coverage_fraction_per_trial": {
+          "max": 0.625,
+          "mean": 0.4225,
+          "median": 0.4375,
+          "min": 0.1875
+        },
+        "covered_of_16_per_trial": {
+          "max": 10,
+          "mean": 6.76,
+          "median": 7.0,
+          "min": 3
+        },
+        "full_coverage_trials": 0,
+        "metric_label": "maximum-similarity Hungarian coverage",
+        "omissions_per_trial": {
+          "max": 13,
+          "mean": 9.24,
+          "median": 9.0,
+          "min": 6
+        }
+      },
+      "distinct_reference_occupancy_many_to_one": {
+        "coverage_fraction_per_trial": {
+          "max": 0.625,
+          "mean": 0.44125,
+          "median": 0.4375,
+          "min": 0.1875
+        },
+        "covered_of_16_per_trial": {
+          "max": 10,
+          "mean": 7.06,
+          "median": 7.0,
+          "min": 3
+        },
+        "duplicate_surplus_per_trial": {
+          "max": 1,
+          "mean": 0.06,
+          "median": 0.0,
+          "min": 0
+        },
+        "exact_one_to_one_trials": 0,
+        "omissions_per_trial": {
+          "max": 13,
+          "mean": 8.94,
+          "median": 9.0,
+          "min": 6
+        }
+      },
+      "entity_threshold_matching": {
+        "matched_count": 356,
+        "matched_fraction": 0.445,
+        "novel_count": 444,
+        "novel_fraction": 0.555
+      },
+      "generated_requirements": 800,
+      "label": "GPT-5.6 Sol (workflow)",
+      "threshold_bipartite_graph": {
+        "ambiguity_rate_per_trial": {
+          "max": 0.0625,
+          "mean": 0.0025,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "generated_support_fraction_per_trial": {
+          "max": 0.625,
+          "mean": 0.445,
+          "median": 0.4375,
+          "min": 0.1875
+        },
+        "redundancy_rate_per_trial": {
+          "max": 0.0625,
+          "mean": 0.00375,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "reference_reach_of_16_per_trial": {
+          "max": 10.0,
+          "mean": 7.1,
+          "median": 7.0,
+          "min": 3.0
+        }
+      },
+      "threshold_maximum_cardinality_one_to_one": {
+        "covered_of_16_per_trial": {
+          "max": 10.0,
+          "mean": 7.06,
+          "median": 7.0,
+          "min": 3.0
+        },
+        "historical_hungarian_total_undercount": 15,
+        "historical_hungarian_undercount_trials": 14
+      },
+      "trial_count": 50
+    },
+    {
+      "arm": "singlecall",
+      "blockwise_hungarian_one_to_one": {
+        "coverage_fraction_per_trial": {
+          "max": 0.5,
+          "mean": 0.1925,
+          "median": 0.1875,
+          "min": 0.0
+        },
+        "covered_of_16_per_trial": {
+          "max": 8,
+          "mean": 3.08,
+          "median": 3.0,
+          "min": 0
+        },
+        "full_coverage_trials": 0,
+        "metric_label": "maximum-similarity Hungarian coverage",
+        "omissions_per_trial": {
+          "max": 16,
+          "mean": 12.92,
+          "median": 13.0,
+          "min": 8
+        }
+      },
+      "distinct_reference_occupancy_many_to_one": {
+        "coverage_fraction_per_trial": {
+          "max": 0.5625,
+          "mean": 0.20625,
+          "median": 0.1875,
+          "min": 0.0
+        },
+        "covered_of_16_per_trial": {
+          "max": 9,
+          "mean": 3.3,
+          "median": 3.0,
+          "min": 0
+        },
+        "duplicate_surplus_per_trial": {
+          "max": 0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0
+        },
+        "exact_one_to_one_trials": 0,
+        "omissions_per_trial": {
+          "max": 16,
+          "mean": 12.7,
+          "median": 13.0,
+          "min": 7
+        }
+      },
+      "entity_threshold_matching": {
+        "matched_count": 165,
+        "matched_fraction": 0.20625,
+        "novel_count": 635,
+        "novel_fraction": 0.79375
+      },
+      "generated_requirements": 800,
+      "label": "Single call",
+      "threshold_bipartite_graph": {
+        "ambiguity_rate_per_trial": {
+          "max": 0.0625,
+          "mean": 0.00625,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "generated_support_fraction_per_trial": {
+          "max": 0.5625,
+          "mean": 0.20625,
+          "median": 0.1875,
+          "min": 0.0
+        },
+        "redundancy_rate_per_trial": {
+          "max": 0.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "reference_reach_of_16_per_trial": {
+          "max": 9.0,
+          "mean": 3.4,
+          "median": 3.0,
+          "min": 0.0
+        }
+      },
+      "threshold_maximum_cardinality_one_to_one": {
+        "covered_of_16_per_trial": {
+          "max": 9.0,
+          "mean": 3.3,
+          "median": 3.0,
+          "min": 0.0
+        },
+        "historical_hungarian_total_undercount": 11,
+        "historical_hungarian_undercount_trials": 10
+      },
+      "trial_count": 50
+    }
+  ],
+  "caveats": [
+    "The references are pilot-generated medoids, not SME-authored ground truth; these are reference-relative coverage metrics.",
+    "Off-reference (below threshold) means semantically dissimilar to the frozen medoids under this embedding/threshold, not inaccurate, unsafe, irrelevant, or low quality.",
+    "The locked threshold was calibrated for text-embedding-3-large; it must not be transferred to another embedding model.",
+    "All arms contribute 50 trials and 800 generated requirements. Scenario-family assignment is held fixed for requirement analyses.",
+    "Nearest occupancy, graph reach, threshold maximum-cardinality, and maximum-similarity Hungarian coverage answer different questions and should not be substituted."
+  ],
+  "created_at": "2026-09-24T10:46:42.654872+00:00",
+  "definitions": {
+    "blockwise_hungarian_one_to_one": {
+      "interpretation": "Historical maximum-total-similarity assignment; it is not guaranteed to maximize the number of above-threshold pairs.",
+      "logic": "Within each trial and scenario family, maximize total cosine similarity with a Hungarian bipartite assignment. A medoid and generated entity may each be used at most once; assigned pairs count only when similarity>=t. Coverage is summed over the four families; omissions=16-coverage."
+    },
+    "distinct_reference_occupancy_many_to_one": {
+      "interpretation": "Breadth relative to the frozen reference set while retaining many-to-one duplicate information.",
+      "logic": "Within each trial, each generated requirement takes its nearest medoid in its scenario family. Covered references are distinct nearest medoids whose score is >=t. Duplicate surplus=matched entities-distinct covered references; omissions=16-distinct covered references."
+    },
+    "entity_threshold_matching": {
+      "interpretation": "Entity-level proximity to at least one frozen pilot medoid.",
+      "logic": "For generated entity i in scenario family s, let m_i=max_r cos(e_i, medoid_sr). Matched_i=1[m_i>=t]; Novel_i=1-Matched_i. Fractions divide counts by 800 per arm."
+    },
+    "threshold_bipartite_graph": {
+      "interpretation": "Optimistic potential reach, with ambiguity and redundancy visible in node degrees.",
+      "logic": "Connect every generated requirement to every same-family reference whose cosine similarity is >=t; reference reach is the number of reference nodes with degree at least one."
+    },
+    "threshold_maximum_cardinality_one_to_one": {
+      "interpretation": "Primary strict unique coverage metric.",
+      "logic": "Within each scenario family, maximize the number of above-threshold one-to-one pairs, using total similarity only as a secondary tie-break."
+    }
+  },
+  "locked_requirement_threshold": 0.874759345,
+  "nearest_assignment_recomputation_audit": {
+    "singlecall": {
+      "entity_count": 800,
+      "max_nearest_score_absolute_delta": 0.0023551507012344874,
+      "nearest_label_mismatches": 1,
+      "nearest_novelty_mismatches": 0
+    },
+    "workflow": {
+      "entity_count": 2400,
+      "max_nearest_score_absolute_delta": 4.440892098500626e-16,
+      "nearest_label_mismatches": 0,
+      "nearest_novelty_mismatches": 0
+    }
+  },
+  "primary_embedding_model": "text-embedding-3-large",
+  "reference_provenance": "The 16 references are frozen medoids selected from pilot-generated requirements (four within each of four scenario-medoid families). They are not SME-authored ground truth.",
+  "reference_requirement_count": 16,
+  "source_paths": {
+    "bipartite_summary_matrices_and_trials": "Output Files/Repeatability/singlecall_assessment/reports/bipartite_coverage.json",
+    "frozen_pilot_requirement_medoids": "Output Files/Repeatability/juicer_repeatability_v2/clusters/pilot_requirement_medoids.json",
+    "hungarian_summary_and_trials": "Output Files/Repeatability/singlecall_assessment/reports/one_to_one_coverage.json",
+    "many_to_one_summary_and_trials": "Output Files/Repeatability/singlecall_assessment/reports/reference_coverage.json",
+    "many_to_one_trials_csv": "Output Files/Repeatability/singlecall_assessment/reports/reference_coverage_trials.csv",
+    "singlecall_per_trial_assignments": "Output Files/Repeatability/singlecall_assessment/clusters/singlecall_requirement_assignments.json",
+    "workflow_per_trial_assignments": "Output Files/Repeatability/juicer_repeatability_v2/clusters/requirement_assignments_requirements-end-to-end_confirmatory.jsonl"
+  },
+  "status": "complete",
+  "study": "JUICER repeatability"
+}

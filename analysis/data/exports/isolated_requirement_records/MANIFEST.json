@@ -1,0 +1,140 @@
+{
+  "description": "Flattened ISOLATED (requirements-isolated, confirmatory) requirement records for juicer (juicer_repeatability_v2) and gripper (gripper_repeatability_v3).",
+  "scope_definition": "requirements-isolated = requirement generation against FROZEN parent scenarios (medoids M01-M04), not end-to-end; default scope = current confirmatory runs only.",
+  "read_only_access": true,
+  "sqlite_open_mode": "file:...?mode=ro&immutable=1 (SELECT-only)",
+  "zero_api_model_embedding_calls": true,
+  "no_dynamic_code_or_deserialization": true,
+  "output_files_under_Output_Files_modified": false,
+  "columns": [
+    "product",
+    "model_config_id",
+    "model",
+    "reasoning_effort",
+    "scope",
+    "variant_id",
+    "frozen_scenario_family",
+    "frozen_scenario_id",
+    "frozen_scenario_name",
+    "frozen_scenario_description",
+    "requirement_id",
+    "requirement_entity_id",
+    "requirement_category",
+    "requirement_text",
+    "failure_modes"
+  ],
+  "column_definitions": {
+    "product": "juicer or gripper",
+    "model_config_id": "experiment config id (model + effort/temp arm): gpt-4o_t0, gpt-5.5_xhigh, gpt-5.6-sol_xhigh",
+    "model": "API model string (calls.model_requested)",
+    "reasoning_effort": "calls.reasoning_effort; blank for gpt-4o_t0 (non-reasoning temperature arm)",
+    "scope": "constant isolated (requirements-isolated condition)",
+    "variant_id": "trial/variant id = isolated variant V### (assignments.perturbation_id)",
+    "frozen_scenario_family": "frozen medoid family M01-M04 (assignments.scenario_medoid_id == calls.parent_id)",
+    "frozen_scenario_id": "frozen scenario sc_id",
+    "frozen_scenario_name": "frozen scenario short name (serialized_scenario.scenario)",
+    "frozen_scenario_description": "frozen scenario full description",
+    "requirement_id": "native model req_id",
+    "requirement_entity_id": "join id call_key:R<index> (index into parsed requirements array)",
+    "requirement_category": "requirement category from model output",
+    "requirement_text": "FULL requirement text (serialized_scenario.requirement)",
+    "failure_modes": "FULL failure-mode text; list items newline-joined"
+  },
+  "trial_mapping": "trial/variant = variant_id (V###). Each (variant_id, frozen medoid) is one frozen scenario fed to isolated requirement generation; model emits requirements R0..R3 per call.",
+  "frozen_mcontext_fields": "frozen_scenario_family = medoid id (M01-M04). Specific frozen scenario id/name/description read from matching (variant_id, medoid_id) row of perturbations/isolated_scenarios.jsonl.",
+  "row_counts": {
+    "juicer": {
+      "total": 2400,
+      "by_model_config_id": {
+        "gpt-5.5_xhigh": 800,
+        "gpt-4o_t0": 800,
+        "gpt-5.6-sol_xhigh": 800
+      }
+    },
+    "gripper": {
+      "total": 2400,
+      "by_model_config_id": {
+        "gpt-5.5_xhigh": 800,
+        "gpt-4o_t0": 800,
+        "gpt-5.6-sol_xhigh": 800
+      }
+    },
+    "combined_total": 4800
+  },
+  "blank_field_counts": {
+    "juicer": {
+      "reasoning_effort": 800
+    },
+    "gripper": {
+      "reasoning_effort": 800
+    }
+  },
+  "source_files": {
+    "juicer": {
+      "assignments": {
+        "path": "Output Files\\Repeatability\\juicer_repeatability_v2\\clusters\\requirement_assignments_requirements-isolated_confirmatory.jsonl",
+        "sha256": "5bf2b4b9d8dd29260b189e0397d19010070adb522c873c22c7ca21b62287d3c0"
+      },
+      "isolated_scenarios": {
+        "path": "Output Files\\Repeatability\\juicer_repeatability_v2\\perturbations\\isolated_scenarios.jsonl",
+        "sha256": "23c14633687028edaa4cc8bfcc4989c78168376958a41290c22e863a1ee1dfe4"
+      },
+      "experiment_sqlite3": {
+        "path": "Output Files\\Repeatability\\juicer_repeatability_v2\\experiment.sqlite3",
+        "sha256": "970288c9a45aa57de150e92660d342b15175000fc055f8de5fcf28d423b13f4b"
+      }
+    },
+    "gripper": {
+      "assignments": {
+        "path": "Output Files\\Repeatability\\gripper_repeatability_v3\\clusters\\requirement_assignments_requirements-isolated_confirmatory.jsonl",
+        "sha256": "8a5ec45bea76274713945f9b36fab2e6be3078f6d5b56ebe4b88bf5b78ec2b0d"
+      },
+      "isolated_scenarios": {
+        "path": "Output Files\\Repeatability\\gripper_repeatability_v3\\perturbations\\isolated_scenarios.jsonl",
+        "sha256": "71f05efd757174714ce4073d8196bd3b56150c4ba2c6d0937fc509f0c672c48d"
+      },
+      "experiment_sqlite3": {
+        "path": "Output Files\\Repeatability\\gripper_repeatability_v3\\experiment.sqlite3",
+        "sha256": "bd589db7883742844c161d29da078639f6763a74691bec85c2c4b7f03ce563a9"
+      }
+    }
+  },
+  "output_files": {
+    "juicer_csv": "paper\\exports\\isolated_requirement_records\\isolated_requirement_records_juicer.csv",
+    "gripper_csv": "paper\\exports\\isolated_requirement_records\\isolated_requirement_records_gripper.csv",
+    "combined_csv": "paper\\exports\\isolated_requirement_records\\isolated_requirement_records_combined.csv",
+    "combined_json": "paper\\exports\\isolated_requirement_records\\isolated_requirement_records_combined.json",
+    "manifest": "paper\\exports\\isolated_requirement_records\\MANIFEST.json",
+    "script": "paper\\exports\\isolated_requirement_records\\extract_isolated_requirement_records.py"
+  },
+  "pilot_isolated_records": {
+    "juicer_v1_dir": "Output Files\\Repeatability\\juicer_repeatability_v1",
+    "exists": true,
+    "v1_isolated_confirmatory_assignments": {
+      "path": "Output Files\\Repeatability\\juicer_repeatability_v1\\clusters\\requirement_assignments_requirements-isolated_confirmatory.jsonl",
+      "exists": true
+    },
+    "v1_isolated_pilot_assignments": {
+      "path": "Output Files\\Repeatability\\juicer_repeatability_v1\\clusters\\requirement_assignments_requirements-isolated_pilot.jsonl",
+      "exists": true
+    },
+    "v1_isolated_scenarios": {
+      "path": "Output Files\\Repeatability\\juicer_repeatability_v1\\perturbations\\isolated_scenarios.jsonl",
+      "exists": true
+    },
+    "v2_isolated_pilot_assignments": {
+      "path": "Output Files\\Repeatability\\juicer_repeatability_v2\\clusters\\requirement_assignments_requirements-isolated_pilot.jsonl",
+      "exists": false
+    },
+    "v3_isolated_pilot_assignments": {
+      "path": "Output Files\\Repeatability\\gripper_repeatability_v3\\clusters\\requirement_assignments_requirements-isolated_pilot.jsonl",
+      "exists": false
+    }
+  },
+  "anomalies": [
+    "reasoning_effort blank only for gpt-4o_t0 (non-reasoning temperature arm), 800 rows/product - expected",
+    "confirmatory isolated collection = 600 calls/product (200 per model: V-variants x frozen medoids M01-M04); 4 requirements/call => 2400 rows/product",
+    "confirmatory serialized_scenario is prefixed Fixed scenario input: then JSON; parsed by raw_decode from first brace",
+    "juicer v1 pilot isolated records exist (see pilot_isolated_records) and were NOT included by default"
+  ]
+}

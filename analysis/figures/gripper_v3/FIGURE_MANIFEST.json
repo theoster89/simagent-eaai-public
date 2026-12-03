@@ -1,0 +1,203 @@
+{
+  "excluded": [
+    "incomplete 2x2 architecture results",
+    "human-SME accuracy results",
+    "dry-run and stale reports"
+  ],
+  "family_caveats": [
+    "All results use the gripper-specific calibrated thresholds.",
+    "Pilot medoids are reference controls, not SME-authored ground truth.",
+    "No standalone complete-linkage/ARI/NMI gripper report exists; those figures are intentionally omitted."
+  ],
+  "figures": [
+    {
+      "caveats": [
+        "Off-reference does not mean inaccurate or low quality.",
+        "The four references are frozen pilot medoids."
+      ],
+      "files": [
+        {
+          "bytes": 21592,
+          "format": "svg",
+          "path": "figures/gripper_v3/gripper_fig01_scenario_variability.svg",
+          "sha256": "2e686472a4629a5667743b37efaf226b849b6a3af091ca34534f007525fa9507"
+        },
+        {
+          "bytes": 25415,
+          "format": "pdf",
+          "path": "figures/gripper_v3/gripper_fig01_scenario_variability.pdf",
+          "sha256": "725705105b94fab5c4c6e08ac205219575f607b03ea78ad2c5c35b9588da58dd"
+        },
+        {
+          "bytes": 181481,
+          "dpi": 300,
+          "format": "png",
+          "path": "figures/gripper_v3/gripper_fig01_scenario_variability.png",
+          "sha256": "6f4b64595fcc92190afb0c69978add205bdaae8c14efb210450b39934fca4e65"
+        }
+      ],
+      "id": "gripper_fig01",
+      "metric_definition": "Observed average-linkage clusters at the calibrated gripper scenario threshold; trial novelty indicates at least one off-reference scenario, and exact coverage indicates all four frozen scenario references are represented.",
+      "source_keys": [
+        "gripper_scenario"
+      ],
+      "stem": "gripper_fig01_scenario_variability",
+      "suggested_caption": "Gripper-v3 scenario cluster richness and reference-relative novelty/exact coverage by model at the product-specific calibrated threshold (t=0.85015178).",
+      "title": "Gripper scenario clusters and reference alignment"
+    },
+    {
+      "caveats": [
+        "Cluster count depends on threshold and sample size.",
+        "The 16 pilot medoids are not a normative target."
+      ],
+      "files": [
+        {
+          "bytes": 12270,
+          "format": "svg",
+          "path": "figures/gripper_v3/gripper_fig02_requirement_clusters.svg",
+          "sha256": "7f06e4835e9a47098e67b97eb57c5b940535f26cab70d809b0e41c9ed49d2a26"
+        },
+        {
+          "bytes": 14994,
+          "format": "pdf",
+          "path": "figures/gripper_v3/gripper_fig02_requirement_clusters.pdf",
+          "sha256": "572a58401fa530e3d37f5ebaedc9cff0eb34d38702d6aca641e00c98e10cbc94"
+        },
+        {
+          "bytes": 101138,
+          "dpi": 300,
+          "format": "png",
+          "path": "figures/gripper_v3/gripper_fig02_requirement_clusters.png",
+          "sha256": "e65ecb44f2907c7cab4aff1535ba6769701c4d11a51cc6d40f9741648faeb16f"
+        }
+      ],
+      "id": "gripper_fig02",
+      "metric_definition": "Observed average-linkage requirement clusters among 800 requirements/model/scope at the calibrated gripper requirement threshold, with 16 frozen medoids shown as context.",
+      "source_keys": [
+        "gripper_e2e",
+        "gripper_isolated"
+      ],
+      "stem": "gripper_fig02_requirement_clusters",
+      "suggested_caption": "Gripper-v3 requirement cluster counts under end-to-end and isolated generation at the product-specific calibrated threshold (t=0.87878219; reference=16).",
+      "title": "Gripper end-to-end versus isolated requirement clusters"
+    },
+    {
+      "caveats": [
+        "Entities are nested within trials; fractions are descriptive.",
+        "Novelty is reference-relative, not accuracy."
+      ],
+      "files": [
+        {
+          "bytes": 11326,
+          "format": "svg",
+          "path": "figures/gripper_v3/gripper_fig03_isolation_collapse.svg",
+          "sha256": "3e3fc04eb128941ef7b1384b8c26c02c57ee612ec67f35d43be83f81782c89ed"
+        },
+        {
+          "bytes": 18717,
+          "format": "pdf",
+          "path": "figures/gripper_v3/gripper_fig03_isolation_collapse.pdf",
+          "sha256": "9d25bc42c2d60087a5208c851c6d94ab40893a0b6083bf5f12700c7a911e80a6"
+        },
+        {
+          "bytes": 140178,
+          "dpi": 300,
+          "format": "png",
+          "path": "figures/gripper_v3/gripper_fig03_isolation_collapse.png",
+          "sha256": "f4cbefc5920db66b7a78fd39faaede8acff3495d200b718141c2a7fcf9bd7a62"
+        }
+      ],
+      "id": "gripper_fig03",
+      "metric_definition": "Entity novelty is the fraction of 800 generated requirements whose nearest compatible frozen medoid is below the calibrated requirement threshold.",
+      "source_keys": [
+        "gripper_coverage"
+      ],
+      "stem": "gripper_fig03_isolation_collapse",
+      "suggested_caption": "Gripper-v3 entity novelty decreases from end-to-end to isolated generation for every model at the product-specific calibrated threshold, demonstrating isolation collapse.",
+      "title": "Gripper entity novelty and isolation collapse"
+    },
+    {
+      "caveats": [
+        "Coverage references are pilot-generated medoids.",
+        "Entity support uses the 800-requirement denominator while nearest occupancy and exact one-to-one use the 16-medoid denominator, so bars are not comparable across metric families.",
+        "Historical maximum-similarity-then-threshold Hungarian values are excluded because they can undercount feasible pairs."
+      ],
+      "files": [
+        {
+          "bytes": 23238,
+          "format": "svg",
+          "path": "figures/gripper_v3/gripper_fig04_complementary_coverage.svg",
+          "sha256": "82fe5360bb48e1c70d4168563f62607964dc4d8ecf21a096dac21387e1c8baf8"
+        },
+        {
+          "bytes": 22425,
+          "format": "pdf",
+          "path": "figures/gripper_v3/gripper_fig04_complementary_coverage.pdf",
+          "sha256": "7f9b08e16a531cf331987f903721ac1c19fdf84ea4c1f1842133ce13b573b662"
+        },
+        {
+          "bytes": 232905,
+          "dpi": 300,
+          "format": "png",
+          "path": "figures/gripper_v3/gripper_fig04_complementary_coverage.png",
+          "sha256": "cef85c6908c0ceb1556ed9fe75ad33a127117e8d0065451d16ffc5713f2ac0b3"
+        }
+      ],
+      "id": "gripper_fig04",
+      "metric_definition": "Entity support is the matched generated-entity fraction out of 800 total requirements; nearest occupancy is mean distinct covered medoids/16; exact one-to-one is mean threshold maximum-cardinality coverage/16. Entity support and the two reference metrics use different denominators and are read separately.",
+      "source_keys": [
+        "gripper_coverage",
+        "cross_bipartite_primary"
+      ],
+      "stem": "gripper_fig04_complementary_coverage",
+      "suggested_caption": "Three complementary gripper-v3 requirement metrics by model and scope at the product-specific calibrated threshold, each read against its own denominator: entity support is matched generated entities/800 total requirements, while nearest occupancy and exact one-to-one are mean references covered per trial/16 reference medoids. These are complementary operational measures, not interchangeable estimates of one quantity; exact one-to-one uses threshold maximum-cardinality.",
+      "title": "Complementary gripper requirement support and coverage"
+    }
+  ],
+  "generated_at": "2026-10-08T14:15:12.430017+00:00",
+  "generator": "paper/generate_gripper_cross_product_figures.py",
+  "sources": {
+    "cross_bipartite_primary": {
+      "bytes": 2802,
+      "path": "data/repeatability/cross_product_analysis/bipartite_coverage_primary_summary.csv",
+      "sha256": "ad30b7699209925bca3204af2d7a1fd8987cff9b4490e01f08738cad8538d5d9"
+    },
+    "gripper_coverage": {
+      "bytes": 781130,
+      "path": "data/repeatability/gripper_repeatability_v3/reports/gripper_requirement_coverage.json",
+      "sha256": "e20a878a1d27339842176b3465b03f921e8f49d8ff2c5fe40a17dfc871a6ff83"
+    },
+    "gripper_e2e": {
+      "bytes": 68847,
+      "path": "data/repeatability/gripper_repeatability_v3/reports/requirements-end-to-end_confirmatory_statistics.json",
+      "sha256": "b8215d80a890225bbcdddbc6d2ba5ba771005b25e82dedd0546212a53e738752"
+    },
+    "gripper_isolated": {
+      "bytes": 68930,
+      "path": "data/repeatability/gripper_repeatability_v3/reports/requirements-isolated_confirmatory_statistics.json",
+      "sha256": "2dc501d72930b26401c281a80ff60f79e2f455d454b7ae5259aeaeef7495986b"
+    },
+    "gripper_scenario": {
+      "bytes": 46272,
+      "path": "data/repeatability/gripper_repeatability_v3/reports/scenario_confirmatory_statistics.json",
+      "sha256": "f2778ee1491a5f3eb6f21459d838019f17fdee88cde865bb64c2e87e8d2a18c2"
+    },
+    "gripper_summary": {
+      "bytes": 798132,
+      "path": "data/repeatability/gripper_repeatability_v3/reports/gripper_quantitative_summary.json",
+      "sha256": "c826caf8733d10bcae7a0aeddf64d3d2aceed308ac0326657d26b8689ef1d4e4"
+    }
+  },
+  "title": "Gripper-v3 publication figure manifest",
+  "validation": {
+    "formats": [
+      "svg",
+      "pdf",
+      "png"
+    ],
+    "paid_calls": false,
+    "png_dpi": 300,
+    "status": "passed",
+    "svg_contains_raster_images": false
+  }
+}

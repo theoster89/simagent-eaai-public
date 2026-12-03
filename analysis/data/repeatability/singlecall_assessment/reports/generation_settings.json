@@ -1,0 +1,19 @@
+{
+  "description": "Settings and counts of the single-call baseline generation run, extracted from the study record reports/generation.json. Only the fields below were extracted: the prompt previews and the local output path are omitted, and the source record is not distributed.",
+  "source_file": "Output Files/Repeatability/singlecall_assessment/reports/generation.json",
+  "source_sha256": "a8251b6fd194db85b07a36cd68d1f19e5d97a306db2da58c50d0c8f77bfa8786",
+  "source_size_bytes": 1526,
+  "generation_model_config": {
+    "id": "gen_gpt-5.6-sol_max",
+    "label": "Single-call generator \u00b7 GPT-5.6 Sol \u00b7 effort=max",
+    "max_output_tokens": 128000,
+    "model": "gpt-5.6-sol",
+    "reasoning_effort": "max",
+    "store": false,
+    "temperature": null
+  },
+  "num_trials": 50,
+  "records_total": 50,
+  "real_calls_made": 49,
+  "dry_run": false
+}

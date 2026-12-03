@@ -1,0 +1,108 @@
+{
+  "artifact": "GRIPPER cluster revision - Stage G (adjudicate + regenerate)",
+  "generated_at": "2026-10-02T16:27:27.949524+00:00",
+  "protocol_stage": "G",
+  "label": "HUMAN-ADJUDICATED partition (Stage G of the A-H protocol); NOT emergent HAC.",
+  "not_independent_validation_caveat": "calibration and adjudication do not constitute independent validation.",
+  "zero_model_calls": true,
+  "input_workbooks": {
+    "requirements_revised": {
+      "path": "paper/cluster_tables/GPT-ASTRA/gripper_requirements_cluster_revised.xlsx",
+      "status": "ok",
+      "sha256": "1a65b5cd379d82f364d77f8142a1a9e8576614f7ecfb7f143509f2b09cd5b35d"
+    },
+    "scenarios_revised": {
+      "path": null,
+      "status": "locked",
+      "sha256": null,
+      "note": "BLOCKED: the task-specified scenario workbook at paper/figures/cluster_appendix/GPT-Astra/ was not present; a same-named file under paper/cluster_tables/GPT-ASTRA/ was open in another process (locked) and differed in size from the snapshot inspected earlier (337051 -> 248320 bytes). Not used."
+    }
+  },
+  "source_automated_partition_sha256": {
+    "gripper_cluster_manifest.json": "397b98a86c6cb43092e7a6e4c45c7d8b4b50908daa416ffcae833f377f072e69",
+    "gripper_entity_point_map.csv": "f00ad47c48cbf9f5cc6aeef3266878c3a45fd9c481d9ad3ac1376861ba8f7b8f",
+    "gripper_pca_basis.json": "ff3b0e8e07c3106081d73a9a230badf94a62ffa6e2ee7c72157db91c41255463",
+    "note": "SHA-256 of the untouched source automated-partition artifacts."
+  },
+  "archived_initial_partition": {
+    "dir": "paper/figures/cluster_appendix/GPT-Astra/gripper_revised_stageG/initial_partition_archive",
+    "scenario_csv": "paper/figures/cluster_appendix/GPT-Astra/gripper_revised_stageG/initial_partition_archive/gripper_scenario_initial_partition.csv",
+    "requirement_csv": "paper/figures/cluster_appendix/GPT-Astra/gripper_revised_stageG/initial_partition_archive/gripper_requirement_initial_partition.csv",
+    "counts_json": "paper/figures/cluster_appendix/GPT-Astra/gripper_revised_stageG/initial_partition_archive/initial_partition_counts.json"
+  },
+  "adjudicated_partition": {
+    "scenario_csv": "paper/figures/cluster_appendix/GPT-Astra/gripper_revised_stageG/adjudicated_partition/gripper_scenario_adjudicated_partition.csv",
+    "requirement_csv": "paper/figures/cluster_appendix/GPT-Astra/gripper_revised_stageG/adjudicated_partition/gripper_requirement_adjudicated_partition.csv"
+  },
+  "change_logs": {
+    "scenario_json": "paper/figures/cluster_appendix/GPT-Astra/gripper_revised_stageG/change_log/gripper_scenario_change_log.json",
+    "scenario_csv": "paper/figures/cluster_appendix/GPT-Astra/gripper_revised_stageG/change_log/gripper_scenario_change_log.csv",
+    "requirement_json": "paper/figures/cluster_appendix/GPT-Astra/gripper_revised_stageG/change_log/gripper_requirement_change_log.json",
+    "requirement_csv": "paper/figures/cluster_appendix/GPT-Astra/gripper_revised_stageG/change_log/gripper_requirement_change_log.csv"
+  },
+  "statistics": {
+    "json": "paper/figures/cluster_appendix/GPT-Astra/gripper_revised_stageG/stats/gripper_cluster_count_stats_before_after.json",
+    "csv": "paper/figures/cluster_appendix/GPT-Astra/gripper_revised_stageG/stats/gripper_cluster_count_stats_before_after.csv"
+  },
+  "figures": [
+    "paper/figures/cluster_appendix/GPT-Astra/gripper_revised_stageG/figures/gripper_requirement_clusters_M01_revised_beforeafter.svg",
+    "paper/figures/cluster_appendix/GPT-Astra/gripper_revised_stageG/figures/gripper_requirement_clusters_M01_revised_beforeafter.pdf",
+    "paper/figures/cluster_appendix/GPT-Astra/gripper_revised_stageG/figures/gripper_requirement_clusters_M01_revised_beforeafter.png",
+    "paper/figures/cluster_appendix/GPT-Astra/gripper_revised_stageG/figures/gripper_requirement_clusters_M02_revised_beforeafter.svg",
+    "paper/figures/cluster_appendix/GPT-Astra/gripper_revised_stageG/figures/gripper_requirement_clusters_M02_revised_beforeafter.pdf",
+    "paper/figures/cluster_appendix/GPT-Astra/gripper_revised_stageG/figures/gripper_requirement_clusters_M02_revised_beforeafter.png",
+    "paper/figures/cluster_appendix/GPT-Astra/gripper_revised_stageG/figures/gripper_requirement_clusters_M03_revised_beforeafter.svg",
+    "paper/figures/cluster_appendix/GPT-Astra/gripper_revised_stageG/figures/gripper_requirement_clusters_M03_revised_beforeafter.pdf",
+    "paper/figures/cluster_appendix/GPT-Astra/gripper_revised_stageG/figures/gripper_requirement_clusters_M03_revised_beforeafter.png",
+    "paper/figures/cluster_appendix/GPT-Astra/gripper_revised_stageG/figures/gripper_requirement_clusters_M04_revised_beforeafter.svg",
+    "paper/figures/cluster_appendix/GPT-Astra/gripper_revised_stageG/figures/gripper_requirement_clusters_M04_revised_beforeafter.pdf",
+    "paper/figures/cluster_appendix/GPT-Astra/gripper_revised_stageG/figures/gripper_requirement_clusters_M04_revised_beforeafter.png"
+  ],
+  "figure_projection_note": "ONE fixed 2-D PCA projection; coordinates REUSED from the frozen gripper_entity_point_map.csv (reference-free, unchanged by adjudication, no re-embedding). Identical x/y axis limits across before/after panels.",
+  "scenario_status": "BLOCKED_locked",
+  "cluster_counts": {
+    "scenario": {
+      "before_automated_emergent_HAC": 19,
+      "after_human_adjudicated": null
+    },
+    "requirement": {
+      "before_automated_emergent_HAC": {
+        "M01": 36,
+        "M02": 105,
+        "M03": 71,
+        "M04": 68
+      },
+      "before_total": 280,
+      "after_human_adjudicated": {
+        "M01": 13,
+        "M02": 20,
+        "M03": 14,
+        "M04": 14
+      },
+      "after_total": 61
+    }
+  },
+  "adjudication_summary": {
+    "scenario": {
+      "n_baseline_clusters": 19,
+      "n_adjudicated_families": null,
+      "n_merges": null,
+      "n_splits": null,
+      "n_entity_reassignments": null,
+      "n_one_to_one": null
+    },
+    "requirement": {
+      "n_baseline_clusters": 280,
+      "n_adjudicated_families": 61,
+      "n_merges": 47,
+      "n_splits": 50,
+      "n_entity_reassignments": 108
+    }
+  },
+  "workbook_internal_review_status_note": "The supplied workbooks label rows 'proposed_..._not_adjudicated' / 'Not adjudicated or SME approved'. The user instructed these ARE the approved F-audit outcome to be treated as the adjudicated partition; this verbatim internal status is recorded here for transparency.",
+  "independent_evaluation": "No held-out / untouched independent cluster-validation labels were found on disk. Independent evaluation (Stage H) is NOT available and must not be synthesized. calibration and adjudication do not constitute independent validation.",
+  "scripts": {
+    "inspector": "paper/figures/cluster_appendix/GPT-Astra/inspect_revised_workbooks.py",
+    "builder": "paper/figures/cluster_appendix/GPT-Astra/build_stageG_artifacts.py"
+  }
+}

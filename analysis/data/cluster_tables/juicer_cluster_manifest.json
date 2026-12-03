@@ -1,0 +1,2846 @@
+{
+  "database": "Output Files/Repeatability/juicer_repeatability_v2/experiment.sqlite3",
+  "experiment_id": "juicer_repeatability_v2",
+  "figure_stems": [
+    "juicer_scenario_clusters",
+    "juicer_requirement_clusters_M01",
+    "juicer_requirement_clusters_M02",
+    "juicer_requirement_clusters_M03",
+    "juicer_requirement_clusters_M04"
+  ],
+  "generated_at": "2026-09-25T14:05:03.432812+00:00",
+  "product": "juicer",
+  "requirement_cluster_counts": {
+    "M01": 37,
+    "M02": 58,
+    "M03": 48,
+    "M04": 63
+  },
+  "requirement_clusters": {
+    "M01": [
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 47,
+          "gpt-5.5_xhigh": 45,
+          "gpt-5.6-sol_xhigh": 10
+        },
+        "label": "A",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "89bc9dc4a9c8458ac9975985b63902c1cee1286c6b24e5f3a7bf3b47f726c6da:R3",
+        "medoid_text": "scenario_cluster: M01 | category: environmental | requirement: resist corrosion, surface degradation, material leaching, and hygienic contamination from repeated contact with wet acidic citrus juice, pulp, cleaning water, and kitchen humidity on food-contact and adjacent metal surfaces. | failure_modes: corrosion pitting; loss of food-contact surface integrity; metallic contamination of juice; staining or roughening that traps pulp; accelerated wear due to corrosive residues",
+        "medoid_trial": "P022",
+        "size": 102
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 37,
+          "gpt-5.6-sol_xhigh": 50
+        },
+        "label": "B",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "0f6391672847ac7ba89fec8bd7615c3d8827c2b05051cecb2d887b71b20cde63:R2",
+        "medoid_text": "scenario_cluster: M01 | category: safety | requirement: prevent user access to hazardous pinch, crush, shear, and sharp-edge zones around the lever, pivots, connector rods, vertical rod travel, extractor, funnel, and holder during normal hand-operated pressing. | failure_modes: finger pinching; crushing injury; shearing injury; skin laceration; hand entrapment in moving linkage; contact with hazardous moving parts",
+        "medoid_trial": "P028",
+        "size": 88
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 44,
+          "gpt-5.6-sol_xhigh": 31
+        },
+        "label": "C",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "8bfd397f85b1445696c5cd0461667abce2921f2ace9e42a3bca2667a2f75f420:R0",
+        "medoid_text": "scenario_cluster: M01 | category: structural | requirement: withstand repeated manual pressing loads, including eccentric fruit-compression loads, throughout the load path from the lever and connectors to the extractor, vertical rod, top holder, columns, holder, and base without fracture, buckling, joint separation, or function-impairing deformation. | failure_modes: lever or connector fracture; fatigue cracking at load-transfer features; column or vertical-rod buckling; permanent deformation or separation of structural joints; loss of extraction function due to excessive deflection",
+        "medoid_trial": "P024",
+        "size": 75
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 33,
+          "gpt-5.6-sol_xhigh": 19
+        },
+        "label": "D",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "6d62a5bd5485bb127838afb69021387889a8d680c6985dd2c27f0a88e3be3184:R1",
+        "medoid_text": "scenario_cluster: M01 | category: contact/interface | requirement: maintain pivot, pin, connector-link, and vertical-rod guide alignment under repeated cyclic actuation while controlling bearing contact, friction, wear, fretting, backlash, and binding across the lever-to-extractor motion path. | failure_modes: pin bearing ovalization; pivot galling or seizure; connector-link fretting; rod guide binding; excessive backlash; loss of kinematic repeatability",
+        "medoid_trial": "P037",
+        "size": 52
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 47,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "E",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "bd8b0e0382386aa261a57b54ad6d78f73a5d11071c900a69d8bb4fabff87168b:R0",
+        "medoid_text": "scenario_cluster: M01 | category: structural | requirement: withstand repetitive compressive and rotational forces applied to the lever and extractor during normal operation. | failure_modes: lever deformation or fracture; extractor misalignment; structural fatigue in load-bearing components",
+        "medoid_trial": "P036",
+        "size": 47
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 47,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "F",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "e52116193e0f8d52506750d8b552ac06c457b5701c7e1bfb1facd79fed06771f:R2",
+        "medoid_text": "scenario_cluster: M01 | category: safety | requirement: prevent sharp edges or pinch points in the lever mechanism to avoid user injury during operation. | failure_modes: user cuts or pinches fingers during operation; injury from exposed sharp edges",
+        "medoid_trial": "P048",
+        "size": 47
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 15,
+          "gpt-5.6-sol_xhigh": 30
+        },
+        "label": "G",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "cf805272bd7f79bad8804b4906dc47e131278f0f00a12b924d7260fe5e380e79:R1",
+        "medoid_text": "scenario_cluster: M01 | category: contact/interface | requirement: maintain pivot, connector, and vertical guide alignment with controlled clearances and compatible bearing contact so the lever motion is converted into smooth extractor translation without binding, excessive backlash, fretting, or progressive joint looseness. | failure_modes: pivot bearing wear; pin or hole ovalization; fretting at linkage interfaces; vertical rod binding; extractor misalignment; uneven fruit compression; loss of kinematic repeatability",
+        "medoid_trial": "P010",
+        "size": 45
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 7,
+          "gpt-5.6-sol_xhigh": 35
+        },
+        "label": "H",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "4a31e5e19851130ceca1368e1e4d37ddac4fd203422cad3f9e3804dc79fc020a:R3",
+        "medoid_text": "scenario_cluster: M01 | category: safety | requirement: remain stable and maintain secure countertop contact throughout lever actuation and fruit compression without sliding, rocking, base lift, or tip-over under foreseeable operating load directions. | failure_modes: juicer sliding across the countertop; base rocking or lifting; product tip-over; sudden loss of operator control; impact injury or juice spillage",
+        "medoid_trial": "P018",
+        "size": 42
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 6,
+          "gpt-5.6-sol_xhigh": 15
+        },
+        "label": "I",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "92b5d788c8cb37d476ec32f87aabba613da3ba6272b3914702458fc114af9c5e:R0",
+        "medoid_text": "scenario_cluster: M01 | category: structural | requirement: the lever, topholder, connectors, vertrod, column shells, holder, and base shall withstand the amplified and repeated pressing load path, including pivot and extractor reactions, without yielding, fracture, buckling, fatigue damage, or deformation that impairs extraction. | failure_modes: lever or topholder fracture; connector yielding or fatigue cracking; column-shell buckling; excessive structural deflection; loss of pressing-force transfer",
+        "medoid_trial": "P051",
+        "size": 21
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 19,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "J",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "e9f3b97c7440504975629d340121e5855324ec6fe2b8a25bbd52b5c7c3f4158b:R1",
+        "medoid_text": "scenario_cluster: M01 | category: contact/interface | requirement: maintain alignment and smooth motion of the lever mechanism under repeated use. | failure_modes: increased friction or wear at pivot points; misalignment of the lever mechanism",
+        "medoid_trial": "P034",
+        "size": 19
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 10,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "K",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "170709d63c21b8e81aeb7839d22568d49563e59620b215688b67ccc290d44225:R1",
+        "medoid_text": "scenario_cluster: M01 | category: contact/interface | requirement: ensure adequate friction and alignment between the fruit and the extractor to prevent slippage during operation. | failure_modes: slippage of the fruit leading to incomplete juice extraction; misalignment causing uneven pressure distribution",
+        "medoid_trial": "P031",
+        "size": 10
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 10,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "L",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "d5c3b88309f34ac21c88f713c44054c2966ac86c7509fe60678ea964f49460ec:R3",
+        "medoid_text": "scenario_cluster: M01 | category: contact/interface | requirement: ensure secure and stable placement of the juicer on the countertop to prevent tipping or sliding during operation. | failure_modes: tipping of the juicer during use; sliding on smooth surfaces; loss of user control",
+        "medoid_trial": "P028",
+        "size": 10
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 7,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "M",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "30ab928ab6ae83a6f7b1d3ae3dd80239e501e50177e5d303a53032399f83e374:R3",
+        "medoid_text": "scenario_cluster: M01 | category: safety | requirement: provide safe user interaction during lever motion by preventing accessible pinch, crush, shear, and laceration hazards at the linkage, pivot, handle, and pressing region, while maintaining countertop stability against sliding or tipping during ordinary hand actuation. | failure_modes: finger pinch injury; crush injury at moving linkage; hand laceration from sharp edges; unexpected contact with moving parts; countertop sliding; tip-over during pressing",
+        "medoid_trial": "P051",
+        "size": 7
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 5,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "N",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "ede4c1932f8dc5e36bf0a35f66d83920e9eec519e83b5ceeb5fa56443dae7eda:R1",
+        "medoid_text": "scenario_cluster: M01 | category: contact/interface | requirement: ensure effective sealing and alignment between the funnel and extractor to prevent juice leakage during operation. | failure_modes: juice leakage due to misalignment or poor sealing; user dissatisfaction due to spillage",
+        "medoid_trial": "P027",
+        "size": 5
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 4
+        },
+        "label": "O",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "f8453c6c9db2fb92a38f445314381512dd2407e69b576b16727cb78e9a6da93f:R2",
+        "medoid_text": "scenario_cluster: M01 | category: dynamic | requirement: resist fatigue, bearing wear, fretting, and progressive clearance growth under repeated press-and-return cycles so that the lever, pivots, connectors, rod guide, and supporting structure retain their strength and functional alignment throughout service use. | failure_modes: fatigue cracking at stress concentrations; pivot bearing wear; fretting damage at joint interfaces; progressive loosening or loss of pin retention; accumulated backlash and reduced pressing effectiveness",
+        "medoid_trial": "P033",
+        "size": 4
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 3,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "P",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "7658cda2ceacd366ae11241504f749325d32c0ed137d53ccc1dbad92b7f1ca69:R3",
+        "medoid_text": "scenario_cluster: M01 | category: contact/interface | requirement: ensure proper alignment and mechanical clearance between the lever, funnel, and extractor to maintain smooth operation and avoid jamming. | failure_modes: misalignment causing jamming or uneven pressure; excessive wear at contact points",
+        "medoid_trial": "P020",
+        "size": 3
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 2,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "Q",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "9e1b430aace83603ba51cb3e7551134247578f26b16e01f617fb0b9d2c6d6d38:R3",
+        "medoid_text": "scenario_cluster: M01 | category: contact/interface | requirement: ensure proper alignment and smooth motion of the lever and extractor components to maintain consistent juice extraction performance. | failure_modes: misalignment of lever causing uneven force distribution; inconsistent juice extraction due to mechanical binding",
+        "medoid_trial": "P024",
+        "size": 3
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "R",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "04b8c8a1266c05ba79825a6e53a4a789f1b72cbf1e9f08243bcd3458b90f8f77:R2",
+        "medoid_text": "scenario_cluster: M01 | category: contact/interface | requirement: maintain extractor alignment and guided vertical travel through the vertrod guide when compressing centered or slightly offset fruit, avoiding binding, excessive side loading, uneven fruit contact, and loss of extraction motion. | failure_modes: vertrod guide binding; extractor tilt; uneven extractor-to-fruit contact; side-load induced wear; loss of smooth lever travel; reduced juice extraction effectiveness",
+        "medoid_trial": "P043",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 2,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "S",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "30db5b4465473c8d26f499f03add137f9407173f106cc029464ba474c09226d9:R2",
+        "medoid_text": "scenario_cluster: M01 | category: material | requirement: resist wear and abrasion of the extractor and funnel surfaces caused by repeated contact with citrus fruit and juice. | failure_modes: surface degradation leading to reduced performance; corrosion from acidic citrus juice",
+        "medoid_trial": "P038",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 2,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "T",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "48ce14e256a9d2c4809b0b7564afbe893c6cea42796e84f19297bf82ab270b97:R3",
+        "medoid_text": "scenario_cluster: M01 | category: contact/interface | requirement: ensure ergonomic usability of the lever to minimize user fatigue during repetitive operation. | failure_modes: user discomfort or fatigue during prolonged use; reduced efficiency due to poor ergonomics",
+        "medoid_trial": "P006",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 2,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "U",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "58a62bd891d4a051350e75200e97c5f990e3fc691a26685a0078be70d0e438ac:R2",
+        "medoid_text": "scenario_cluster: M01 | category: safety | requirement: provide a safe operator interface by keeping the lever grip and accessible surfaces free of hazardous sharp or ragged edges, maintaining hand clearance from moving and pinching linkage zones, and ensuring lever motion and resistance are compatible with intended adult user posture during repeated pressing. | failure_modes: finger pinch injury at linkage joints; crush or shear injury near moving parts; laceration from sharp or ragged edges; repetitive strain from poor lever ergonomics; unsafe contact with the moving extractor or vertrod",
+        "medoid_trial": "P021",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "V",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "02639553f9a08e9e93c992d8c92c2587f1b59f462c194d3a93f7b39124751884:R0",
+        "medoid_text": "scenario_cluster: M01 | category: structural | requirement: carry and distribute the changing manual input and nonlinear fruit-compression reactions through the complete press load path without fracture, buckling, permanent deformation, or deflection that impairs operation. | failure_modes: lever or connector fracture; buckling or permanent deformation of the column shells; excessive assembly deflection; loss of load-path integrity",
+        "medoid_trial": "P050",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "W",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "2348a54b56d41376520a2322f511e92b88b8eb01326644180bd8132ab81455f7:R1",
+        "medoid_text": "scenario_cluster: M01 | category: contact/interface | requirement: the revolute joints, connector interfaces, and vertrod guide shall maintain aligned, repeatable guided motion while preserving adequate operating clearances that prevent binding, excessive wear, backlash growth, fretting, or hazardous pinch and crush access during normal strokes. | failure_modes: joint binding; guide scoring; extractor tilting; loss of kinematic repeatability; accelerated pivot wear; finger pinch or crush injury",
+        "medoid_trial": "P016",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "X",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "30db5b4465473c8d26f499f03add137f9407173f106cc029464ba474c09226d9:R0",
+        "medoid_text": "scenario_cluster: M01 | category: structural | requirement: withstand compressive and rotational forces during normal operation without permanent deformation or structural failure. | failure_modes: lever bending or breaking under applied force; extractor deformation leading to improper juice extraction",
+        "medoid_trial": "P038",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "Y",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "3c9c0a2d10090e310bd4975470ea88daba96a6828b8542d27db857a21ee428c7:R0",
+        "medoid_text": "scenario_cluster: M01 | category: structural | requirement: withstand and safely transfer the changing, localized compression loads produced as the orange collapses, together with operator-induced lever bending and base reactions, through the lever, topholder, connectors, vertrod, extractor, support columns, and base without fracture, buckling, permanent deformation, excessive deflection, loss of alignment, sliding, or overturning. | failure_modes: lever or topholder fracture; connector yielding or fracture; support-column buckling; excessive extractor misalignment; base sliding or overturning",
+        "medoid_trial": "P019",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "Z",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "4bde31a58590bf9567c54c07ab5f8771fcab47178bd2404b8f4e619bc40eee2d:R0",
+        "medoid_text": "scenario_cluster: M01 | category: structural | requirement: resist deformation and maintain structural integrity under repetitive compressive and bending stresses during normal operation. | failure_modes: material fatigue leading to cracks or deformation; loss of functionality due to structural failure",
+        "medoid_trial": "P017",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "AA",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "5d4da25487be1d4d8d0fad6d0ae9c955c4187fe53782669945b3ac7b5dd1f23f:R1",
+        "medoid_text": "scenario_cluster: M01 | category: contact/interface | requirement: convert operator lever rotation into guided extractor translation with the intended force multiplication and ergonomically compatible travel and resistance, while preserving extractor-to-funnel alignment under nonlinear fruit reactions, assembly clearances, and normal pulp or juice ingress. | failure_modes: pivot or guide binding during the press; excessive backlash or lost motion; extractor misalignment and eccentric fruit loading; incomplete extraction or excessive operator effort; jamming caused by pulp or juice entering moving interfaces",
+        "medoid_trial": "P030",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "AB",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "5d4da25487be1d4d8d0fad6d0ae9c955c4187fe53782669945b3ac7b5dd1f23f:R2",
+        "medoid_text": "scenario_cluster: M01 | category: material | requirement: maintain the mechanical integrity and surface condition of the cast-iron, aluminum, and joint components under repeated full-stroke actuation, recurring pivot contact, citrus-juice wetting, and routine cleaning moisture without fatigue cracking, fretting, wear, corrosion, or progressive looseness that degrades load capacity or kinematic repeatability. | failure_modes: fatigue crack initiation and growth at stress concentrations; pivot-pin or bore wear and ovalization; progressive joint looseness and loss of motion repeatability; corrosion pitting or corrosion-assisted cracking; seizure of wetted or contaminated interfaces",
+        "medoid_trial": "P030",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "AC",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "7e590d1ac0f18376952276674a1c0768873320b9647706a8e0afefe54b57cd28:R0",
+        "medoid_text": "scenario_cluster: M01 | category: structural | requirement: transmit pressing loads through the lever, pivots, paired connectors, vertical rod, extractor, column, and base while maintaining structural integrity, functional alignment, and stable countertop contact without yielding, fracture, buckling, unsafe deflection, sliding, or overturning. | failure_modes: lever or connector fracture; column buckling or excessive bending; permanent assembly misalignment; base sliding, lifting, or overturning; loss of the intended load path",
+        "medoid_trial": "P048",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "AD",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "88321b97b55008d8c793b6675ecdad4f2c2512bb0e7feb949a366c19fa5093c9:R0",
+        "medoid_text": "scenario_cluster: M01 | category: structural | requirement: maintain the complete hand-to-countertop load path under centered and off-center squeezing, including repeated lever inputs and amplified fruit reactions, without fracture, permanent deformation, local buckling of the column shells, or fatigue damage that compromises function. | failure_modes: lever or connector yielding or fracture; local buckling of the aluminum column shells; topholder or base cracking; progressive fatigue damage; loss of the squeezing load path",
+        "medoid_trial": "P037",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AE",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "b8db9854cd7eee4d685dd4aaa1c71c89236a2514b6fcaeeafd5820573e420ffe:R0",
+        "medoid_text": "scenario_cluster: M01 | category: structural | requirement: withstand repeated mechanical stresses on the lever, pivot joints, and funnel during normal operation. | failure_modes: lever deformation or breakage; pivot joint loosening or failure; funnel cracking under pressure",
+        "medoid_trial": "P043",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AF",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "bd8b0e0382386aa261a57b54ad6d78f73a5d11071c900a69d8bb4fabff87168b:R3",
+        "medoid_text": "scenario_cluster: M01 | category: contact/interface | requirement: ensure a secure and ergonomic grip on the lever to prevent slippage during operation, even when hands are wet. | failure_modes: loss of grip leading to operational inefficiency; user fatigue or discomfort during prolonged use",
+        "medoid_trial": "P036",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "AG",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "c77172beeafd3da74632f6868cf761eb6206c09aea7f292fb46ac6c2df61fc65:R1",
+        "medoid_text": "scenario_cluster: M01 | category: dynamic | requirement: prevent a released raised lever and its coupled extractor from developing uncontrolled gravity-driven closing motion or hazardous rebound when the user's hand no longer provides restraint. | failure_modes: rapid lever strike against the user; hazardous extractor acceleration toward the user's hand; secondary impact or repeated compression caused by rebound",
+        "medoid_trial": "P042",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "AH",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "c77172beeafd3da74632f6868cf761eb6206c09aea7f292fb46ac6c2df61fc65:R2",
+        "medoid_text": "scenario_cluster: M01 | category: structural | requirement: withstand and safely transfer the transient inertial, impact, bearing, and reaction loads generated by accidental lever descent, stop engagement, and extractor contact while maintaining the strength, retention, and alignment of the cast lever, pivots, connectors, vertrod, extractor, topholder, and travel stops. | failure_modes: brittle fracture of the cast lever or support structure; pivot or connector shear failure; pin withdrawal or joint separation; travel-stop fracture or permanent deformation; linkage misalignment producing unintended motion or detached fragments",
+        "medoid_trial": "P042",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "AI",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "c77172beeafd3da74632f6868cf761eb6206c09aea7f292fb46ac6c2df61fc65:R3",
+        "medoid_text": "scenario_cluster: M01 | category: environmental | requirement: maintain safe hand-handle grip characteristics and safety-relevant motion-control behavior when the handle and nearby interfaces are wet or contaminated with citrus juice, without relying solely on dry-surface friction to prevent uncontrolled closure. | failure_modes: loss of grip caused by contaminant-reduced friction; failure of a retention or motion-control function after juice contamination; unexpected lever motion caused by contamination-dependent friction changes",
+        "medoid_trial": "P042",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AJ",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "dadf429fbc74d912ec707abf74e241750357793adb5284fb033cc064e74b1e07:R2",
+        "medoid_text": "scenario_cluster: M01 | category: contact/interface | requirement: resist wear and maintain surface integrity at the contact points between the fruit and the extractor components. | failure_modes: surface degradation leading to reduced juice extraction efficiency; corrosion or pitting affecting hygiene and performance",
+        "medoid_trial": "P022",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AK",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "f038cdc27546f1a8724f986fb009cf43e22ba86b43a979c0314fe76d03a88119:R2",
+        "medoid_text": "scenario_cluster: M01 | category: material | requirement: ensure the extractor and funnel food-contact surfaces withstand localized compressive and sliding contact with citrus fruit, seeds, and pulp under eccentric loading while resisting citrus-juice moisture and acid degradation and remaining cleanable and food-contact compatible. | failure_modes: local indentation or cracking of food-contact surfaces; pitting or corrosion from acidic juice; surface roughening that traps residue; food contamination from material degradation; loss of juicing efficiency due to damaged pressing surfaces",
+        "medoid_trial": "P050",
+        "size": 1
+      }
+    ],
+    "M02": [
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 23,
+          "gpt-5.6-sol_xhigh": 32
+        },
+        "label": "A",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "f8710d812c285c224716a4230006b277fb84eb9e68db93e2a8674d755398356f:R1",
+        "medoid_text": "scenario_cluster: M02 | category: contact/interface | requirement: maintain pivot-pin, connector, and rigid-attachment integrity under concentrated and unequal reaction loads, preserving load sharing, alignment, and guided motion without joint slip, loosening, or seizure. | failure_modes: pivot-pin shear or bearing damage; hole ovalization or localized contact crushing; connector load imbalance and overload; attachment loosening; vertrod misalignment or jamming",
+        "medoid_trial": "P022",
+        "size": 55
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 20,
+          "gpt-5.6-sol_xhigh": 23
+        },
+        "label": "B",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "f5b24428d836735bad0bf917be183d6bec0f493400a28390a60ca9934d52452f:R0",
+        "medoid_text": "scenario_cluster: M02 | category: structural | requirement: withstand excessive off-center manual or body-weight loading through the lever without structural collapse, cracking, permanent deformation, or loss of the primary load path through the lever, holder, columns, vertical rod, and extractor. | failure_modes: lever fracture; top holder cracking; column buckling or bending; vertical rod deformation; extractor misalignment; loss of safe load transfer",
+        "medoid_trial": "P038",
+        "size": 43
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 21,
+          "gpt-5.6-sol_xhigh": 21
+        },
+        "label": "C",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "a401a13e82cd025e59036c238705e47d00ffe9b49b2cb63e8737ab6e1fc12f41:R0",
+        "medoid_text": "scenario_cluster: M02 | category: structural | requirement: withstand foreseeable lever overload from a user applying body-weight effort against a jammed or oversized fruit without fracture, permanent deformation, or loss of load path through the lever, topholder, connectors, vertical rod, column joints, and base. | failure_modes: lever fracture; topholder cracking; connector yielding or buckling; vertical rod deformation; column joint separation; loss of pressing load path",
+        "medoid_trial": "P035",
+        "size": 42
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 40,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "D",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "fe24a7a591ed2fe35f8ab2c557af165b31c94fc9879ae469b22818e33981df39:R0",
+        "medoid_text": "scenario_cluster: M02 | category: structural | requirement: withstand excessive force applied to the lever without permanent deformation or failure of structural components. | failure_modes: lever deformation; fracture at pivot points; joint failure",
+        "medoid_trial": "P042",
+        "size": 42
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 18,
+          "gpt-5.6-sol_xhigh": 21
+        },
+        "label": "E",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "48e983af157562691c1f82285b293986142dcc0f9dca6902768b85723dbce404:R3",
+        "medoid_text": "scenario_cluster: M02 | category: safety | requirement: maintain base stability and surface grip under eccentric downward operation and leaning user posture so that the juicer does not unexpectedly slide, lift, or overturn during overload attempts. | failure_modes: tip-over; countertop sliding; base lifting; user loss of balance; hand or finger injury; falling appliance impact",
+        "medoid_trial": "P037",
+        "size": 39
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 38,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "F",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "78af17b902e29c24c607879a6d07d5da0a83787afe66664fc4ffe69d7553f71f:R3",
+        "medoid_text": "scenario_cluster: M02 | category: material | requirement: use materials with sufficient toughness and fatigue resistance to withstand repeated misuse without permanent deformation or fracture. | failure_modes: material fatigue leading to cracks; brittle fracture under high stress",
+        "medoid_trial": "P035",
+        "size": 38
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 24,
+          "gpt-5.6-sol_xhigh": 13
+        },
+        "label": "G",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "d741a813c0ed1bc23867b9351af07b1bac7e7c6f5bfb3272ef9439a5d4be4d29:R1",
+        "medoid_text": "scenario_cluster: M02 | category: contact/interface | requirement: maintain pivot, connector rod, vertical rod, extractor, and holder interface integrity and alignment under amplified and eccentric fruit resistance, preventing joint loosening, bearing damage, binding, or separation. | failure_modes: pivot pin shear; bearing hole elongation; connector rod buckling; vertical rod and extractor joint separation; loss of extractor alignment",
+        "medoid_trial": "P044",
+        "size": 37
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 6,
+          "gpt-5.6-sol_xhigh": 23
+        },
+        "label": "H",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "2729510ac3900c9bc93c76193b13f7a318e4a7a211dd73acc1644ce6bbac4848:R3",
+        "medoid_text": "scenario_cluster: M02 | category: dynamic | requirement: safely accommodate sudden fruit rupture, jam release, or component release so that stored elastic energy does not cause uncontrolled lever or extractor motion, detached-part ejection, or hazardous hand entry into the closing region. | failure_modes: rapid lever acceleration toward the user; hand or finger pinch and crush injury; ejection of fruit or fractured components; impact injury from released mechanism parts; secondary instability caused by abrupt unloading",
+        "medoid_trial": "P005",
+        "size": 29
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 19,
+          "gpt-5.6-sol_xhigh": 9
+        },
+        "label": "I",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "5d04eaa2275fed87421436c55233d083eb82ab408f96b6b1d54b322d0474facd:R2",
+        "medoid_text": "scenario_cluster: M02 | category: safety | requirement: maintain stable support and controlled base contact on dry or wet countertop surfaces when overloaded through the lever, preventing tip-over, edge lift, or sliding during misuse. | failure_modes: base edge lift; product tip-over; sliding across countertop; loss of user control; impact or crush injury; countertop damage",
+        "medoid_trial": "P028",
+        "size": 28
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 25,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "J",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "2c708fcd8dc74976c966e380e1d7a6bba9f79faac5f29ecd153c82c38c64148d:R1",
+        "medoid_text": "scenario_cluster: M02 | category: safety | requirement: prevent sudden detachment or breakage of the lever under excessive force to avoid user injury. | failure_modes: lever snapping and causing injury; sharp edges forming due to breakage",
+        "medoid_trial": "P014",
+        "size": 25
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 11,
+          "gpt-5.6-sol_xhigh": 11
+        },
+        "label": "K",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "7457f824c1482537f2dafcee5993b75ba924e5d23d516c8d449121155d214995:R3",
+        "medoid_text": "scenario_cluster: M02 | category: safety | requirement: constrain sudden lever and linkage motion when jammed fruit collapses or shifts, and prevent the resulting motion from exposing the user to accessible impact, pinch, crush, or component-ejection hazards. | failure_modes: uncontrolled lever acceleration; hand or finger pinching in linkage gaps; crushing injury near the extractor; user impact from handle kick-through; ejection of fruit or failed components",
+        "medoid_trial": "P045",
+        "size": 22
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 21,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "L",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "78af17b902e29c24c607879a6d07d5da0a83787afe66664fc4ffe69d7553f71f:R2",
+        "medoid_text": "scenario_cluster: M02 | category: contact/interface | requirement: ensure the pivot joints maintain alignment and functionality under high loads to prevent operational failure. | failure_modes: misalignment of pivot joints; increased wear leading to joint failure",
+        "medoid_trial": "P035",
+        "size": 21
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 2,
+          "gpt-5.6-sol_xhigh": 13
+        },
+        "label": "M",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "a359a083ca0fda4114fb9a8f8971d7f4bf19841fa564e36204c0d5b0addb3bb8:R2",
+        "medoid_text": "scenario_cluster: M02 | category: safety | requirement: maintain stable contact with the supporting surface and resist base lift, sliding, or overturning during eccentric body-assisted lever actuation and the associated jam reaction loads. | failure_modes: base sliding; partial base lift; product overturning; sudden translation toward the operator; impact or crushing injury from loss of stability",
+        "medoid_trial": "P014",
+        "size": 15
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 13,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "N",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "c4404a4ab5e0127e029ccea2fe8eede1596111abce9eb8525adfafd731f81ed0:R1",
+        "medoid_text": "scenario_cluster: M02 | category: safety | requirement: prevent sharp edges or fragments from being exposed to the user in the event of a component failure under excessive force. | failure_modes: user injury from sharp edges or broken fragments; exposure to hazardous parts",
+        "medoid_trial": "P038",
+        "size": 13
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 11,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "O",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "2ed47622f3e546caf60b55b0445a4b6973ae48243760d839b54a0ecef9128f6b:R1",
+        "medoid_text": "scenario_cluster: M02 | category: safety | requirement: prevent tipping of the base during excessive force application to ensure user safety. | failure_modes: base tipping over; user injury due to instability",
+        "medoid_trial": "P009",
+        "size": 11
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 9,
+          "gpt-5.6-sol_xhigh": 2
+        },
+        "label": "P",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "bc05fe83db43d0a10521d2efbf06e8b007dc85ecd849b662f3e47804f1d9d867:R3",
+        "medoid_text": "scenario_cluster: M02 | category: safety | requirement: prevent child finger access to hazardous pinch, shear, or crush zones throughout lever and linkage travel, including spaces between the lever, connectors, vertrod, extractor, and funnel during pulling, closing, or rebound motion. | failure_modes: finger pinching; crushing injury; shear injury; finger entrapment; unexpected moving-link contact",
+        "medoid_trial": "P039",
+        "size": 11
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 11,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "Q",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "d258443a4fca454abc11578f1bda6637d4fb7773ce2b0da93fc1cfbcfa5b0fa5:R2",
+        "medoid_text": "scenario_cluster: M02 | category: contact/interface | requirement: ensure secure and durable connections between the lever and pivot joints to resist loosening or separation under high loads. | failure_modes: joint loosening; loss of alignment; lever separation",
+        "medoid_trial": "P016",
+        "size": 11
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 9,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "R",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "a8bb46933a971ecb195092300fc6f17162361448264b357ca7f917ab1714c082:R2",
+        "medoid_text": "scenario_cluster: M02 | category: material | requirement: resist material fatigue and deformation in aluminum and cast iron components under repeated misuse conditions. | failure_modes: material fatigue leading to cracks; permanent deformation of components",
+        "medoid_trial": "P031",
+        "size": 9
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 7,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "S",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "00f8edf368b4a29395c4ae6ef7e9f4f818894c8c2f87203e33a802963cab65c8:R2",
+        "medoid_text": "scenario_cluster: M02 | category: contact/interface | requirement: ensure the lever mechanism maintains alignment and functionality under off-axis or uneven force application. | failure_modes: misalignment of lever; increased wear on pivot points",
+        "medoid_trial": "P010",
+        "size": 7
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 6,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "T",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "10b9f55730e67088bdb008f867278e77093b56a8c101533bfdfc64e81ac40ee9:R3",
+        "medoid_text": "scenario_cluster: M02 | category: safety | requirement: maintain stable support on the work surface during off-axis lever forcing and sudden release events, resisting sliding, tipping, uplift, and exposure of hands to hazardous pinch zones. | failure_modes: appliance sliding; base uplift; tip-over; loss of user balance; hand entrapment; pinch injury",
+        "medoid_trial": "P053",
+        "size": 7
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 6,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "U",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "af9fc91e304722e177fb7a7a615919fa5a9c78be5cff4891b5a43b59d643b7f9:R3",
+        "medoid_text": "scenario_cluster: M02 | category: safety | requirement: prevent hazardous exposure to crushing, pinching, sharp edges, or ejected/fractured parts if the lever mechanism deflects, jams, or partially fails during overload misuse. | failure_modes: finger pinch injury; hand crushing hazard; sharp fractured casting edges; projectile release of pins or fragments; unexpected lever snap-through; unsafe access to moving linkage zones",
+        "medoid_trial": "P043",
+        "size": 6
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 4,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "V",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "41ec7821b2721b74f59ccee5bf24ef13d27054589d5c8346fd3d2b186bdeee8a:R1",
+        "medoid_text": "scenario_cluster: M02 | category: contact/interface | requirement: maintain controlled alignment and contact between the extractor, vertical rod, oversized fruit, and funnel under off-center compression, avoiding binding, damaging edge contact, excessive local bearing damage, and unintended metal-to-metal interference. | failure_modes: extractor-to-funnel jamming; localized funnel cracking or denting; vertical rod side-load deformation; pin bore ovalization; accelerated wear at bearing interfaces; powder-coating abrasion at contact regions",
+        "medoid_trial": "P027",
+        "size": 5
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 5,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "W",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "63d2ca50d91c20b5c22532ed42330f4b34e9c9e3fbfa5cf0a53e9d4c8d09c2d3:R0",
+        "medoid_text": "scenario_cluster: M02 | category: structural | requirement: withstand excessive mechanical loads applied to the lever and joints during misuse scenarios. | failure_modes: lever deformation or breakage; joint misalignment; structural failure of the extractor",
+        "medoid_trial": "P027",
+        "size": 5
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 3,
+          "gpt-5.6-sol_xhigh": 2
+        },
+        "label": "X",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "66f00127d497d5c40b663c14f9d87019e3931f68900e00cec35a44ba7d405d59:R3",
+        "medoid_text": "scenario_cluster: M02 | category: safety | requirement: remain stable and safe during body-assisted lever misuse by resisting tipping, sliding, sudden lever collapse or rebound, pinch/crush exposure, and formation of hazardous sharp edges if components deform or fail. | failure_modes: juicer overturning; countertop sliding; sudden handle drop; lever rebound into user; finger pinch or crush injury; laceration from broken or sharp components",
+        "medoid_trial": "P051",
+        "size": 5
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 3,
+          "gpt-5.6-sol_xhigh": 2
+        },
+        "label": "Y",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "7b201e87c47285d23364bfee0dbb0255696fd5881dc9c2aeac166491051f5126:R1",
+        "medoid_text": "scenario_cluster: M02 | category: structural | requirement: resist combined compression, bending, and buckling in the vertrod and extractor load path caused by oversized or off-center fruit during body-assisted pressing. | failure_modes: vertrod buckling; permanent rod bending; extractor misalignment; column joint overload; loss of pressing axis control",
+        "medoid_trial": "P008",
+        "size": 5
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 4
+        },
+        "label": "Z",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "e05845198e3b1c4a0899f503f48071bbdc421856ad2a6de099ff6c230cd85fc2:R0",
+        "medoid_text": "scenario_cluster: M02 | category: structural | requirement: withstand the combined bending, torsion, compression, and eccentric reaction loads generated when an operator forces the lever against a jam, without unsafe yielding, brittle fracture, column-shell buckling, or loss of the primary load path. | failure_modes: permanent bending or fracture of the lever; crack initiation or unstable fracture in cast-iron components; buckling of the supporting column shell; structural separation of the press assembly",
+        "medoid_trial": "P035",
+        "size": 5
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 5,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AA",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "fcb5e5e6b7c9a27f7170f30a8c5d5631ecc9e2fe20302b9c910e7b0491f2496d:R0",
+        "medoid_text": "scenario_cluster: M02 | category: structural | requirement: withstand excessive mechanical loads applied to the lever and pivot joint during improper use with oversized fruits. | failure_modes: deformation of the lever; fracture of the pivot joint; loss of functionality of the juicer",
+        "medoid_trial": "P030",
+        "size": 5
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 4,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AB",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "66d78c919f3c930324d99cb6d63542ac5749ae2fc3c81d9897260c431a4564a6:R0",
+        "medoid_text": "scenario_cluster: M02 | category: structural | requirement: withstand foreseeable excessive handle loading and the resulting amplified press loads through the lever, top holder, connector links, extractor rod, holder, and base without gross deformation, cracking, fracture, buckling, or collapse that impairs safety. | failure_modes: lever fracture; pivot lug cracking; connector link yielding; extractor rod buckling; base collapse; sudden load release toward the user",
+        "medoid_trial": "P009",
+        "size": 4
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 3
+        },
+        "label": "AC",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "cf4e8ad3bb1d05650756cbe611c34876f8e4b471f6b54c5f75255d4235fdc566:R2",
+        "medoid_text": "scenario_cluster: M02 | category: dynamic | requirement: withstand transient and repeated dynamic loading caused by rapid leaning, rocking, or bouncing on the lever while preventing impact damage, progressive joint loosening, fatigue cracking, and uncontrolled release of stored elastic energy. | failure_modes: fatigue cracking at pivots or geometric stress concentrations; progressive loosening of pins or fasteners; dynamic fracture of brittle components; uncontrolled lever rebound causing hand or body impact",
+        "medoid_trial": "P040",
+        "size": 4
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 2,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "AD",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "2dc36db4e6defb206d9b34f6f744f07e8e8fc52c00d9fcaae603d2cb2444e8d3:R3",
+        "medoid_text": "scenario_cluster: M02 | category: dynamic | requirement: control end-of-travel and jam-release behavior so the lever, extractor, and linkages cannot rebound, snap back, overtravel, or create hazardous pinch and crush zones near the user's hands. | failure_modes: lever rebound injury; finger pinching; end-stop fracture; linkage overtravel; unexpected release of stored mechanical energy; loss of controlled motion",
+        "medoid_trial": "P019",
+        "size": 3
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 3,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AE",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "5215d760eb7797b2bf1a0f89fbf3229c3fda85a1ad09aa0893e9ad1bfa0ae8e1:R3",
+        "medoid_text": "scenario_cluster: M02 | category: material | requirement: resist material fatigue and cracking in the lever and extractor under repeated misuse scenarios. | failure_modes: fatigue cracks in the lever; material failure in the extractor",
+        "medoid_trial": "P028",
+        "size": 3
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 2
+        },
+        "label": "AF",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "be83e7b8262c8604613461710a19486339083232c53f11b7e021eea885266c09:R3",
+        "medoid_text": "scenario_cluster: M02 | category: dynamic | requirement: maintain controlled guided motion of the lever, connector links, pivots, and vertical rod during a rapid undamped stroke so that lateral pulling does not cause binding, overtravel, rebound, or unsafe impact at motion stops. | failure_modes: linkage binding; vertical rod misalignment; impact damage at end stops; uncontrolled lever rebound; increased pinch hazard from erratic motion",
+        "medoid_trial": "P006",
+        "size": 3
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 3
+        },
+        "label": "AG",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "cbeb7c4a3e71f8e3ba7434f591bc03ed7f13fb982d9a6d2fdbde09876bfd10ae:R3",
+        "medoid_text": "scenario_cluster: M02 | category: safety | requirement: provide a fail-safe overload response in which yielding, joint movement, or release of the jam develops progressively and remains contained rather than producing sudden lever acceleration, abrupt extractor movement, component ejection, or newly exposed pinch, crush, and sharp-edge hazards. | failure_modes: sudden lever snap-through or rebound; abrupt release of stored elastic energy; ejection of broken or detached components; creation of accessible pinch or crush zones; exposure of hazardous fractured edges",
+        "medoid_trial": "P050",
+        "size": 3
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 3,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AH",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "fffecb8610ceef67b3b90d535bb7f569937251b74155ae9f317c02c98e627847:R0",
+        "medoid_text": "scenario_cluster: M02 | category: structural | requirement: withstand foreseeable child-hanging misuse loads applied to the raised lever, including eccentric and downward loading, while maintaining structural integrity of the lever, pivot, top holder, columns, connector links, extractor, and base. | failure_modes: lever fracture; pivot pin failure; column deformation or buckling; base cracking; connector link separation; load-path collapse causing sudden product movement",
+        "medoid_trial": "P031",
+        "size": 3
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 2
+        },
+        "label": "AI",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "0570b9e0202c0918142ecb672f02fe0047c4cb972c143b2f3cc51576edc15396:R2",
+        "medoid_text": "scenario_cluster: M02 | category: dynamic | requirement: resist fatigue cracking, fretting, wear, and loosening caused by repeated alternating rocking attempts while the extractor is jammed, while retaining kinematic alignment and load-carrying capability. | failure_modes: fatigue cracking at pivots, connectors, weld toes, or fastener holes; fastener loosening; progressive pivot or guide wear; increasing backlash or misalignment; delayed fracture after repeated misuse",
+        "medoid_trial": "P047",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 2,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AJ",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "128b843ecf7fd17a17605f193608b7700c296cf1bf1b14566db4b786d524bda9:R2",
+        "medoid_text": "scenario_cluster: M02 | category: contact/interface | requirement: ensure that the rigid joints between the lever, topholder, and press disc maintain alignment and resist loosening under excessive force. | failure_modes: joint misalignment; loosening of fasteners",
+        "medoid_trial": "P033",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 2
+        },
+        "label": "AK",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "1ef32a2cc5ef59389a8cb7a11352312eced4e1f29979909d511b9cf56ebdb95e:R2",
+        "medoid_text": "scenario_cluster: M02 | category: safety | requirement: the assembled press shall remain stable on its support surface under user body loading and eccentric extractor reaction, resisting base lift, sliding, and overturning. | failure_modes: base edge lifting; sliding across the support surface; appliance overturning; loss of user balance and control",
+        "medoid_trial": "P018",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 2,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AL",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "468a8dfe14e8b9a2a040726aa266061178630c607ecacc5a11ed6f9ded922da5:R3",
+        "medoid_text": "scenario_cluster: M02 | category: contact/interface | requirement: ensure secure mechanical interfaces between the lever, funnel, and base to prevent loosening or detachment under high loads. | failure_modes: lever detachment from the base; funnel dislodging during operation",
+        "medoid_trial": "P032",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 2,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AM",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "4cdd336daea858c8ddc10681e22046897a73ca4d2e6f527700b681f0b9428d2e:R3",
+        "medoid_text": "scenario_cluster: M02 | category: contact/interface | requirement: maintain secure connections and prevent loosening of fasteners under excessive force. | failure_modes: loosening of bolts or screws; loss of alignment at critical joints",
+        "medoid_trial": "P029",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 2,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AN",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "5215d760eb7797b2bf1a0f89fbf3229c3fda85a1ad09aa0893e9ad1bfa0ae8e1:R2",
+        "medoid_text": "scenario_cluster: M02 | category: contact/interface | requirement: ensure the funnel and extractor maintain alignment and proper contact under uneven loading conditions. | failure_modes: misalignment leading to jamming; increased wear at contact points",
+        "medoid_trial": "P028",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 2,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AO",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "58ff30328b2006e505a2cc2bae02219370bcd0cb2798c463615fe8e61557eb70:R3",
+        "medoid_text": "scenario_cluster: M02 | category: material | requirement: resist localized surface indentation, coating chipping, corrosion initiation, and food-contact degradation caused by high extractor-to-fruit contact pressure, citrus juice exposure, cold fruit contact, and user bracing during overload. | failure_modes: powder-coat chipping; exposed ferrous substrate corrosion; extractor surface denting; loss of cleanability; food contamination from coating debris or corrosion products",
+        "medoid_trial": "P054",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 2,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AP",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "66f00127d497d5c40b663c14f9d87019e3931f68900e00cec35a44ba7d405d59:R2",
+        "medoid_text": "scenario_cluster: M02 | category: material | requirement: resist localized indentation, cracking, and attachment damage where hard fruit rind is compressed against the aluminum extractor and funnel while preserving functional shape and food-contact surface integrity. | failure_modes: extractor deformation; funnel cracking; localized surface gouging; extractor attachment pull-out; loss of compression efficiency; creation of sharp food-contact damage",
+        "medoid_trial": "P051",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 2
+        },
+        "label": "AQ",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "67a3bdcdb8b2f85685f9e0bf0e03d22ea445318d2a696ac90bb2b93a20bbe82e:R2",
+        "medoid_text": "scenario_cluster: M02 | category: dynamic | requirement: withstand transient shock loads caused by downward jerking and abrupt collapse or release of the fruit while preventing uncontrolled lever motion or the ejection of failed components toward the user. | failure_modes: impact-induced fracture; sudden lever rebound; user hand or facial impact; ejection of a pin, fastener, or fragment; dynamic disengagement of the linkage",
+        "medoid_trial": "P032",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 2,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AR",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "98cedf5d1ff569711e22950cfefcc72aa7a98aabe4ae8338d074f85685aaa2b2:R2",
+        "medoid_text": "scenario_cluster: M02 | category: contact/interface | requirement: preserve alignment and guided sliding of the extractor and vertical rod through the cylindrical joint under side loading so that the mechanism does not bind, seize, or release suddenly. | failure_modes: vertical rod jamming; cylindrical joint galling; extractor misalignment; sudden lever release; incomplete stroke recovery",
+        "medoid_trial": "P025",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 2
+        },
+        "label": "AS",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "acc787c43070bc6819d745a2702b73ab7fdf2daa3eae6d6bbfd552250cf2f3ff:R1",
+        "medoid_text": "scenario_cluster: M02 | category: contact/interface | requirement: maintain the integrity and load-transfer capability of the extractor-to-funnel contact, pivots, linkage connections, fasteners, welds, and travel stops under eccentric jam reactions and connector load imbalance. | failure_modes: pivot pin bending or shear failure; bearing or contact-surface crushing; fastener loosening, pullout, or fracture; weld cracking or separation; travel-stop indentation or failure; linkage disengagement",
+        "medoid_trial": "P017",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 2,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AT",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "b27ee5df4a9a906b74ae7f5d8e3113666253a7b48ef229ca88852ecfb5d2b77f:R3",
+        "medoid_text": "scenario_cluster: M02 | category: contact/interface | requirement: withstand concentrated contact between an oversized hard fruit, the extractor, and the funnel rim without local crushing, cracking, chipping, sharp-edge formation, fruit ejection, or sudden release of the lever mechanism. | failure_modes: funnel rim fracture; extractor chipping; sharp edge exposure; fruit or fragment ejection; unexpected lever rebound",
+        "medoid_trial": "P021",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AU",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "401f764bebeb0ff4c6ffc0832efac6c3c3d402b0e5f6f1ee86cf881f94df36ae:R3",
+        "medoid_text": "scenario_cluster: M02 | category: material | requirement: prevent overload-induced cracking, coating detachment, or metal breakage from creating accessible sharp edges, ragged surfaces, or loose fragments that could injure the user. | failure_modes: sharp accessible cracked coating; ragged fractured metal edge; loose metal fragment; user laceration; progressive material damage after misuse",
+        "medoid_trial": "P011",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AV",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "7743aca3f1db4051ee1574a1186b44ff1aac65b9ea45151e84ac9932af2b2e0a:R3",
+        "medoid_text": "scenario_cluster: M02 | category: contact/interface | requirement: ensure secure mechanical interfaces between the base and the surface to prevent sliding or movement during excessive force application. | failure_modes: base sliding on surface; loss of stability during operation",
+        "medoid_trial": "P036",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AW",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "86b7ad821ede7eaead991c38e6c29228127856a762d14025d5ea1569b6827604:R2",
+        "medoid_text": "scenario_cluster: M02 | category: structural | requirement: resist local shell deformation, buckling, and permanent set in the topcolumn and bottomcolumn while preserving extractor-to-funnel alignment and lever motion clearance during near-end-of-travel overload. | failure_modes: column shell buckling; local denting or ovalization; permanent misalignment of pressing axis; mechanism binding; loss of usable travel; rubbing between moving and stationary components",
+        "medoid_trial": "P045",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AX",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "8a4b636ab5d9cf0e0f5b9e140b55cd7b7616d86f9184aeb09a0e59e74b3d42e3:R2",
+        "medoid_text": "scenario_cluster: M02 | category: structural | requirement: the lever-linkage and vertical pressing mechanism shall maintain guided press-path alignment and controlled motion under combined bending, compression, and off-axis resistance from hard or cold fruit without buckling, binding, jamming, or harmful deflection. | failure_modes: vertrod buckling; extractor tilt or misalignment; connectorl or connectorr bending; linkage binding; loss of repeatable press motion",
+        "medoid_trial": "P029",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AY",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "aa6fa0a4bdb1a71eb9e5d5a23072ec4a41e6e48f4ae2c3a3bb3ad3b67d603ee0:R2",
+        "medoid_text": "scenario_cluster: M02 | category: contact/interface | requirement: ensure the press mechanism resists jamming or misalignment when oversized objects are inserted. | failure_modes: jamming of the press mechanism; misalignment of moving parts",
+        "medoid_trial": "P015",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "AZ",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "c67dad1661d0ca4015590529da4573809c63bc1ed696f072cce66bbde7cb19b2:R1",
+        "medoid_text": "scenario_cluster: M02 | category: dynamic | requirement: withstand transient and repeated pulse loading caused by a user bouncing on the stalled handle without unstable dynamic amplification, impact-induced fracture, progressive damage, or hazardous sudden lever motion. | failure_modes: impact-induced cracking; fatigue crack initiation; dynamic buckling; sudden handle rebound or release; loss of control of the moving press mechanism",
+        "medoid_trial": "P036",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "BA",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "c8951412d39cec6d20118f2593695470cb7a45eb4c2be3a90338522b16c9b3d8:R3",
+        "medoid_text": "scenario_cluster: M02 | category: safety | requirement: respond to foreseeable overload in a controlled manner that prevents sudden handle release or recoil, fruit or component ejection, hazardous fragment release, and collapse of the mechanism toward the user. | failure_modes: uncontrolled handle recoil; fruit ejection; projectile fragments; sudden mechanism collapse; user impact, laceration, or crushing injury",
+        "medoid_trial": "P009",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "BB",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "d1922a65816dc2a2c35b8412a1fee0a648c816b08b858ac8931c84367fd61efd:R2",
+        "medoid_text": "scenario_cluster: M02 | category: safety | requirement: maintain column-to-base joint integrity and overall product stability under eccentric lever reactions so that the press does not slide, lift, or overturn during foreseeable forced operation. | failure_modes: fastener pull-out or joint separation; weld fracture; base sliding; base uplift; product overturning and operator injury",
+        "medoid_trial": "P038",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "BC",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "d20187245a5727da0441e697eb3f73b1a62ad69eeedc3569314c69f41bbdef6a:R3",
+        "medoid_text": "scenario_cluster: M02 | category: dynamic | requirement: tolerate repeated force surges during the jam without fatigue cracking, progressive joint loosening, or sudden release of stored elastic energy that could produce uncontrolled lever motion or eject components. | failure_modes: fatigue crack initiation or propagation; progressive fastener or pivot loosening; sudden lever rebound when the jam releases; ejection of fractured or detached components; pinch, crush, or impact injury",
+        "medoid_trial": "P016",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "BD",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "d2a2d1750b342687e49dbdbcd19e6ec6bc10e82aa04883b7e26c8b039610b090:R1",
+        "medoid_text": "scenario_cluster: M02 | category: safety | requirement: prevent juice spillage from creating slipping hazards during misuse scenarios. | failure_modes: slipping accidents due to spilled juice; injury from loss of balance",
+        "medoid_trial": "P018",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "BE",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "f40dc05bfe82137b48a4dbd3f02e6c8916b8b0ab8f791b8bdd7f86cf9f8468f1:R2",
+        "medoid_text": "scenario_cluster: M02 | category: structural | requirement: preserve extractor, funnel, vertical rod, and linkage alignment when extractor travel is obstructed so that overload does not create permanent misalignment, binding, or unsafe subsequent operation. | failure_modes: bent vertical rod; extractor offset; funnel-to-extractor interference; linkage binding; permanent handle misalignment; unsafe operation after misuse",
+        "medoid_trial": "P012",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "BF",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "f8710d812c285c224716a4230006b277fb84eb9e68db93e2a8674d755398356f:R0",
+        "medoid_text": "scenario_cluster: M02 | category: structural | requirement: withstand the combined near-stall bending, compression, and torsion transmitted from the eccentrically loaded lever through the topholder, connectors, vertrod, and column shells without fracture, gross yielding, or shell buckling that compromises safety. | failure_modes: lever or topholder cracking; permanent bending of the vertrod; column-shell local or global buckling; collapse of the primary load path",
+        "medoid_trial": "P022",
+        "size": 1
+      }
+    ],
+    "M03": [
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 25,
+          "gpt-5.5_xhigh": 43,
+          "gpt-5.6-sol_xhigh": 47
+        },
+        "label": "A",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "f9a71f049728aa0fb8e0a5bfd20c4320d69c15a029212d0c415dbd055d9598f1:R2",
+        "medoid_text": "scenario_cluster: M03 | category: material | requirement: resist impact-induced cracking, chipping, peeling, and loss of adhesion of powder-coated surfaces, particularly where coating damage could expose the substrate or release fragments into food or splash zones. | failure_modes: coating cracking or chipping; coating delamination; substrate exposure; release of coating fragments; loss of cleanable surface integrity",
+        "medoid_trial": "P041",
+        "size": 115
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 48,
+          "gpt-5.5_xhigh": 7,
+          "gpt-5.6-sol_xhigh": 38
+        },
+        "label": "B",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "68b239f3d7d0eb49eb953505242c46fe605d0b284c0b918dc4e0d643fc679a35:R0",
+        "medoid_text": "scenario_cluster: M03 | category: structural | requirement: withstand sudden impact loads from a fall onto a hard surface without structural failure or deformation. | failure_modes: cracking or deformation of the cast iron base; detachment of aluminum components; loss of functionality due to structural damage",
+        "medoid_trial": "P032",
+        "size": 93
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 48,
+          "gpt-5.5_xhigh": 9,
+          "gpt-5.6-sol_xhigh": 4
+        },
+        "label": "C",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "ca120bdcfea190254c5a53fbd8cd2d4e2e57f000ef52987cbacdb62ecff3905c:R1",
+        "medoid_text": "scenario_cluster: M03 | category: safety | requirement: prevent sharp edges or hazardous fragments from forming upon impact to ensure user safety. | failure_modes: formation of sharp edges on broken components; hazardous fragments causing injury",
+        "medoid_trial": "P006",
+        "size": 61
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 24,
+          "gpt-5.6-sol_xhigh": 26
+        },
+        "label": "D",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "5732099879c0aecff16441d61c05c0fa7f63ad9e285481f5bdbf01ea65e65457:R2",
+        "medoid_text": "scenario_cluster: M03 | category: contact/interface | requirement: maintain lever, pivot, fastener, topholder, funnel, and extractor alignment and joint retention under off-axis impact so the pressing mechanism remains guided, properly seated, and free from binding or excessive looseness after the event. | failure_modes: pivot misalignment; bearing or support ovalization; fastener loosening; connector damage; lever binding or uncontrolled play; misaligned extractor causing uneven load transfer",
+        "medoid_trial": "P041",
+        "size": 51
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 25,
+          "gpt-5.5_xhigh": 6,
+          "gpt-5.6-sol_xhigh": 14
+        },
+        "label": "E",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "43648dd518ade2ccbe4bbe43bbb0c8a01cfadf138503be727b8d5104bc3c7968:R2",
+        "medoid_text": "scenario_cluster: M03 | category: contact/interface | requirement: maintain the integrity of fasteners and joints under impact to prevent component detachment. | failure_modes: loosening or failure of fasteners; separation of joined components",
+        "medoid_trial": "P045",
+        "size": 45
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 38,
+          "gpt-5.6-sol_xhigh": 6
+        },
+        "label": "F",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "bf04302ab19544bed8485b295b875e67c7615bb8aa8bd945d8c19d2e8db62072:R0",
+        "medoid_text": "scenario_cluster: M03 | category: dynamic | requirement: withstand accidental drop-induced impact and rebound shock onto hard kitchen floor surfaces across likely impact orientations without loss of structural integrity in the base, lever, funnel, topholder, or load-bearing support features. | failure_modes: cast-iron base cracking; aluminum shell denting or collapse; lever fracture; topholder deformation; loss of structural load path; unsafe fractured fragments",
+        "medoid_trial": "P021",
+        "size": 44
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 7,
+          "gpt-5.6-sol_xhigh": 15
+        },
+        "label": "G",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "92db37ac211e2b6e694de71e1f296ef7684834a0374b54b5bdfe6d2b99475456:R3",
+        "medoid_text": "scenario_cluster: M03 | category: safety | requirement: ensure that impact damage does not create accessible sharp or ragged edges, hazardous fragments, loose heavy components, or new pinch and shear zones during handling or subsequent lever actuation. | failure_modes: user laceration from fractured or deformed edges; pinching or crushing during subsequent operation; injury from detached components or fragments; unsafe latent failure during the next actuation",
+        "medoid_trial": "P012",
+        "size": 22
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 15
+        },
+        "label": "H",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "40287aefede554dffcb6848e28a8ec15bf17cf5f0067bad06119c6ba7d17f9ba:R2",
+        "medoid_text": "scenario_cluster: M03 | category: safety | requirement: maintain post-impact alignment, clearances, and guided motion of the lever, vertrod, extractor, and funnel, or prevent continued operation when impact damage could cause binding, off-axis loading, sudden release, or pinch hazards. | failure_modes: residual misalignment of the vertrod and extractor; binding or jamming of the pressing mechanism; unexpected lever release or unsafe off-axis force transfer",
+        "medoid_trial": "P038",
+        "size": 15
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 14,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "I",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "bf04302ab19544bed8485b295b875e67c7615bb8aa8bd945d8c19d2e8db62072:R1",
+        "medoid_text": "scenario_cluster: M03 | category: contact/interface | requirement: maintain lever-pivot, connector, topholder, funnel, and extractor alignment after impact so the pressing motion remains guided, mechanically constrained, and free from binding or excessive looseness. | failure_modes: pivot misalignment; connector bending; loss of mechanical clearance; lever binding; increased backlash; uneven pressing motion; loss of juicing function",
+        "medoid_trial": "P021",
+        "size": 14
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 12,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "J",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "16c739d4a2878471cf38217246f1e5ac73febd2cc3588c07fec5930e3e6e5ddd:R2",
+        "medoid_text": "scenario_cluster: M03 | category: dynamic | requirement: maintain alignment and functionality of internal components after impact. | failure_modes: misalignment of internal mechanisms; loss of operational functionality",
+        "medoid_trial": "P011",
+        "size": 12
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 11,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "K",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "2b3c0d3bd92df06c13abba03217f0ab3af6d0af06896175613143940775cb86c:R3",
+        "medoid_text": "scenario_cluster: M03 | category: material | requirement: resist material fatigue and microfractures from repeated accidental impacts over the product's lifecycle. | failure_modes: material fatigue leading to cracks; progressive weakening of structural components",
+        "medoid_trial": "P014",
+        "size": 11
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 8,
+          "gpt-5.5_xhigh": 2,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "L",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "afd2ef8dbb04a0a3bc3bde3f17a0c8a215d839941f568dd579d38e300c3a6998:R3",
+        "medoid_text": "scenario_cluster: M03 | category: material | requirement: resist material deformation or cracking in the cast iron base and aluminum components under impact forces. | failure_modes: fracture of cast iron base; cracking or denting of aluminum components",
+        "medoid_trial": "P009",
+        "size": 11
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 6,
+          "gpt-5.6-sol_xhigh": 4
+        },
+        "label": "M",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "eed6c61e2edb5d7192c8966dbbd3baad1f4d442a18655bef564869af20ef9147:R2",
+        "medoid_text": "scenario_cluster: M03 | category: contact/interface | requirement: maintain welded, bolted, pivot, and guided-rod interface integrity under impact shock, including retention of joint alignment and prevention of loosening between the base, column, lever, vertrod, funnel, and extractor assemblies. | failure_modes: bolt loosening; weld cracking; pivot pin displacement; joint slip; vertrod guide misalignment; lever binding during later use",
+        "medoid_trial": "P040",
+        "size": 10
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 5,
+          "gpt-5.6-sol_xhigh": 4
+        },
+        "label": "N",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "2b6ac7719f3433edd70a3019944d0d2363c34f4731db1aaeff16599a3b3902db:R0",
+        "medoid_text": "scenario_cluster: M03 | category: dynamic | requirement: the complete juicer assembly shall withstand transient deceleration, inertial loading, and localized contact loading from an accidental fall onto hard kitchen flooring in all credible first-contact orientations without fracture or permanent deformation that compromises structural integrity. | failure_modes: brittle cracking of the cast-iron base or topholder; excessive bending or denting of aluminum components; collapse or loss of the pressing load path",
+        "medoid_trial": "P008",
+        "size": 9
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 5,
+          "gpt-5.6-sol_xhigh": 4
+        },
+        "label": "O",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "48e5842888dc7cb2cdd5da1967bd27f8a8e3ae7c2a6c8c05a23ebcbe516d27ac:R3",
+        "medoid_text": "scenario_cluster: M03 | category: safety | requirement: prevent impact-induced fracture, deformation, or detachment from creating accessible sharp edges, ragged surfaces, pinch points, or loose fragments during subsequent juicing, handling, or cleaning. | failure_modes: user laceration during handling or cleaning; reachable sharp cast or torn metal edges; pinch hazard from distorted lever geometry; loose broken parts becoming accessible; injury from fragments remaining after the fall",
+        "medoid_trial": "P012",
+        "size": 9
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 7,
+          "gpt-5.6-sol_xhigh": 2
+        },
+        "label": "P",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "e2b17ff77c7bd7d2621a59627bb162c97d13c4dc96825d3f121fc9e91b80e4f9:R3",
+        "medoid_text": "scenario_cluster: M03 | category: safety | requirement: prevent impact damage from creating accessible sharp or ragged edges, loose fragments, or coating chips, and preserve coating adhesion on food-contact and splash-zone surfaces after impact. | failure_modes: user laceration hazard; loose coating flakes entering food-contact areas; coating cracking or peeling; exposed substrate corrosion risk; detached fragments creating ingestion or handling hazards",
+        "medoid_trial": "P016",
+        "size": 9
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 4,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "Q",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "f9509c92dfcd6bb7014cb61cb34f86163ab47c60d7606844d870b03eb7d41475:R3",
+        "medoid_text": "scenario_cluster: M03 | category: safety | requirement: prevent drop-induced damage from creating accessible ragged or sharp edges, pointed fasteners, detached fragments, or separated heavy components that could cause laceration, puncture, or impact hazards during cleanup or subsequent use. | failure_modes: user laceration; puncture injury; detached fragment release; loose heavy component hazard; unsafe handling after accidental drop",
+        "medoid_trial": "P042",
+        "size": 5
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 4
+        },
+        "label": "R",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "230515984365e68a1f4d70e2e8310ee1f19f446fcd54a22e8418c8a428ad9adc:R1",
+        "medoid_text": "scenario_cluster: M03 | category: structural | requirement: resist brittle crack initiation and propagation in cast components and excessive plastic bending, denting, or local buckling in thin aluminum components during impact, preserving load-carrying geometry and stable support after the event. | failure_modes: cast-iron cracking or fragmentation; undetected internal or surface cracks; permanent bending or buckling of the columns; funnel denting that interferes with assembly geometry; loss of base planarity and post-impact stability",
+        "medoid_trial": "P026",
+        "size": 4
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 4,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "S",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "b131a5356030959dab1002bbe14e9f61174afca2720662634867466d27de0dac:R2",
+        "medoid_text": "scenario_cluster: M03 | category: safety | requirement: prevent impact-deformed or fractured accessible surfaces from creating ragged edges, sharp burrs, loose fragments, or pinch hazards during post-drop handling, cleaning, or resumed use. | failure_modes: user laceration; sharp burr formation on aluminum rim; loose metal fragment generation; fractured food-contact surface; new pinch hazard in lever linkage",
+        "medoid_trial": "P023",
+        "size": 4
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 3,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "T",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "bad2e24c1ffae919d8f73bea33ecf79a19b70b438b47fe4a9eb9f6fea806c45e:R0",
+        "medoid_text": "scenario_cluster: M03 | category: safety | requirement: maintain countertop stability and resistance to sliding or overturning when subjected to foreseeable incidental bumps on the protruding lever or base. | failure_modes: juicer slides or tips from counter; falling product strikes user or bystander; secondary impact damage leading to unsafe condition",
+        "medoid_trial": "P009",
+        "size": 4
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 3,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "U",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "ef24f428820dc6f72d365c952c221b2c779e6d1ca0b76ea793ae481e064d4929:R1",
+        "medoid_text": "scenario_cluster: M03 | category: structural | requirement: cast-iron, aluminum, and lever components shall resist brittle fracture, local crushing, yielding, denting, and permanent bending under concentrated impacts at the base corner, lever end, funnel rim, and topholder. | failure_modes: cast-iron crack initiation or propagation; aluminum yielding or local collapse; permanent lever bending; formation of detached fragments or hazardous sharp edges",
+        "medoid_trial": "P028",
+        "size": 4
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 3,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "V",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "578c6512d0c07eecb393c5f2f20b11a51a24eb011790d07270e590b5b79fcfcc:R3",
+        "medoid_text": "scenario_cluster: M03 | category: dynamic | requirement: maintain joint integrity and alignment of components under sudden impact forces to ensure continued functionality. | failure_modes: misalignment of internal mechanisms; loosening of fasteners leading to operational failure",
+        "medoid_trial": "P054",
+        "size": 3
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 2,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "W",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "939e6feb76acb2728a8a2e116fe97da4819ab0d62b3adee5b7af402dd207326f:R2",
+        "medoid_text": "scenario_cluster: M03 | category: contact/interface | requirement: maintain attachment, retention, and functional alignment of welded or bolted joints, the lever pivot and pin, and press-fit or threaded food-processing components under impact load transfer so that heavy or projecting parts do not detach or jam. | failure_modes: weld rupture or bolt loosening; pivot-pin bending or pull-out; funnel, extractor, or topholder detachment; lever misalignment or jamming during subsequent use",
+        "medoid_trial": "P021",
+        "size": 3
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 3,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "X",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "99ea4114357f07a562b7bd28a09c83b23c6607a251344f46afa7e1dc262da892:R1",
+        "medoid_text": "scenario_cluster: M03 | category: structural | requirement: maintain acceptable alignment and stiffness of the lever, pivot bracket, vertical rod, funnel, and extractor after impact so that the pressing motion remains guided and unobstructed | failure_modes: bent vertical rod; distorted pivot bracket; misaligned extractor and funnel contact; lever binding or loss of pressing function; new pinch or interference points",
+        "medoid_trial": "P044",
+        "size": 3
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 3,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "Y",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "eed6c61e2edb5d7192c8966dbbd3baad1f4d442a18655bef564869af20ef9147:R1",
+        "medoid_text": "scenario_cluster: M03 | category: structural | requirement: resist permanent bending, denting, local buckling, or ovalization of the aluminum funnel, extractor, rim features, and shell columns from drop-induced inertial and contact loads so that the juicing geometry remains usable. | failure_modes: funnel rim deformation; extractor distortion; column shell buckling; loss of support stiffness; reduced ability to seat fruit or collect juice",
+        "medoid_trial": "P040",
+        "size": 3
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 2
+        },
+        "label": "Z",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "1c447c39ef98914d15c33c7cb1d2dc4eb6de64283987b4d922fbb6755a0bbd92:R1",
+        "medoid_text": "scenario_cluster: M03 | category: structural | requirement: resist permanent deformation and local instability of the aluminum columns and supporting members during impact so that the pivot, vertrod, and press axis remain aligned and the mechanism does not bind or move unpredictably afterward. | failure_modes: denting, yielding, buckling, or local collapse of the aluminum columns; pivot or vertrod misalignment; binding, excessive play, or loss of pressing alignment; unsafe or unpredictable lever motion during subsequent use",
+        "medoid_trial": "P054",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 2,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AA",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "2d2ef50172393b800701279d5d155506db61602621f4226c2824d8a9e074c348:R3",
+        "medoid_text": "scenario_cluster: M03 | category: safety | requirement: prevent formation of ragged edges, sharp fractured casting features, burrs, or unstable fragments after impact so post-drop handling, cleaning, and subsequent use do not present cut, puncture, or pinch hazards. | failure_modes: sharp fractured casting edge; burrs on funnel or extractor rim; loose fragments; laceration hazard during cleaning; pinch hazard from distorted lever clearance",
+        "medoid_trial": "P051",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "AB",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "3e28df20173d330a04c4f66387d422398b29e4216009c77c0541a63606a3e81f:R3",
+        "medoid_text": "scenario_cluster: M03 | category: contact/interface | requirement: maintain the integrity of joints and fasteners between the base and column under sudden impact loads. | failure_modes: loosening of fasteners; separation of base-column joint",
+        "medoid_trial": "P053",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 2,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AC",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "43648dd518ade2ccbe4bbe43bbb0c8a01cfadf138503be727b8d5104bc3c7968:R0",
+        "medoid_text": "scenario_cluster: M03 | category: structural | requirement: withstand impact forces from accidental drops onto hard surfaces without structural failure or deformation. | failure_modes: fracture of housing or base; deformation of structural components; detachment of joints or fasteners",
+        "medoid_trial": "P045",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 2,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AD",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "43648dd518ade2ccbe4bbe43bbb0c8a01cfadf138503be727b8d5104bc3c7968:R3",
+        "medoid_text": "scenario_cluster: M03 | category: material | requirement: use materials with sufficient toughness and impact resistance to avoid cracking or chipping upon impact. | failure_modes: cracking of plastic housing; chipping of external surfaces",
+        "medoid_trial": "P045",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 2,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AE",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "86a3bbba58d51f43af49c97489ffdc7c9043d218f8c3ee6c82145ccd211ec011:R3",
+        "medoid_text": "scenario_cluster: M03 | category: dynamic | requirement: dampen vibrations and shocks during impact to minimize internal damage to components such as the motor or electrical connections. | failure_modes: damage to internal motor components; disconnection of electrical wiring",
+        "medoid_trial": "P038",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 2,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AF",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "8c74f5128828ad185d4cd65e931186c6ebf1b43ff3b8453a51e9910a2ddf93ae:R2",
+        "medoid_text": "scenario_cluster: M03 | category: material | requirement: resist cracking or chipping of aluminum components under sudden impact forces. | failure_modes: cracking of aluminum funnel; chipping of external surfaces",
+        "medoid_trial": "P034",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 2,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AG",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "9471336f94e5d593b2d4db2837e61a7b0483b56f8f61b309c12d97f26109639d:R3",
+        "medoid_text": "scenario_cluster: M03 | category: dynamic | requirement: withstand repeated accidental drops without compromising functional integrity or alignment of internal mechanisms. | failure_modes: misalignment of internal components; loss of functionality due to repeated impacts",
+        "medoid_trial": "P018",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 2
+        },
+        "label": "AH",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "985e108a91f7e675fedc301707e6badf37b6f620dab318941debb2efab2db418:R1",
+        "medoid_text": "scenario_cluster: M03 | category: contact/interface | requirement: maintain impact load transfer and retention across welded, bolted, rigid, and pivot interfaces, preventing joint loosening, separation, or displacement of the funnel and other attached components. | failure_modes: weld fracture; bolt loosening or pullout; pivot separation; funnel dislodgement; detachment of heavy or sharp components",
+        "medoid_trial": "P025",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "AI",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "01099107ff58759890d474a9440c6c9dc4ba78961f71e01e1060a6e51131190b:R1",
+        "medoid_text": "scenario_cluster: M03 | category: structural | requirement: resist impact-induced permanent denting, local buckling, and plastic bending of the aluminum shells, funnel, vertical rod, and connectors so that the product does not develop hazardous sharp edges or lose protective clearances. | failure_modes: local buckling or collapse of thin shells; permanent bending of the vertical rod or connectors; formation of ragged or sharp edges; loss of protective mechanical clearances",
+        "medoid_trial": "P022",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AJ",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "0fa3042ba3346bd0ba3ff7bcb57fd6c1a23a9bc0928f78f20661e98d25d692ee:R3",
+        "medoid_text": "scenario_cluster: M03 | category: dynamic | requirement: maintain structural integrity under sudden impact loads from a fall onto a hard surface. | failure_modes: fracture of structural components; loss of functional alignment",
+        "medoid_trial": "P021",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AK",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "2b750d4b733cd23fd47080db9457149ea66ba9212ab8e343f5589553b5580076:R1",
+        "medoid_text": "scenario_cluster: M03 | category: structural | requirement: resist cracking, permanent set, and loss of load path in the cast iron base, lever, topholder, pivot bosses, and other load-bearing regions after accidental floor impact. | failure_modes: topholder cracking; pivot boss yielding; lever bending; base corner cracking; loss of actuation load transfer",
+        "medoid_trial": "P026",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AL",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "3fbb6333ddec377627eb5ef110f72c053b58f7c08b4a065955d5f45f86196eab:R3",
+        "medoid_text": "scenario_cluster: M03 | category: material | requirement: resist surface deformation, such as dents or scratches, to maintain aesthetic and functional integrity after impact. | failure_modes: visible dents or scratches on the aluminum components; compromised surface coatings leading to corrosion",
+        "medoid_trial": "P046",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AM",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "559d1ce138e99ade663097fbadbac01e37b75d5a28657124f71065c46201d766:R1",
+        "medoid_text": "scenario_cluster: M03 | category: environmental | requirement: resist corrosion from exposure of chipped powder-coated surfaces to moisture and air. | failure_modes: corrosion of exposed cast iron; degradation of structural integrity over time",
+        "medoid_trial": "P048",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AN",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "559d1ce138e99ade663097fbadbac01e37b75d5a28657124f71065c46201d766:R2",
+        "medoid_text": "scenario_cluster: M03 | category: dynamic | requirement: maintain alignment and functionality of the lever mechanism after exposure to impact forces. | failure_modes: misalignment of lever mechanism; loss of functionality in juice extraction",
+        "medoid_trial": "P048",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AO",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "578c6512d0c07eecb393c5f2f20b11a51a24eb011790d07270e590b5b79fcfcc:R2",
+        "medoid_text": "scenario_cluster: M03 | category: safety | requirement: prevent detachment of internal components or electrical parts during impact to avoid electrical hazards. | failure_modes: exposure of live electrical parts; short circuits due to component displacement",
+        "medoid_trial": "P054",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AP",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "5cb670e96290aa7d2db91f5dd32d7c6dd8aca9661fb2da14b76a0ad90877e42f:R3",
+        "medoid_text": "scenario_cluster: M03 | category: lifecycle | requirement: ensure repairability or replaceability of damaged components to extend product lifecycle after accidental drops. | failure_modes: inability to repair or replace damaged parts leading to product disposal; increased environmental impact due to reduced product lifespan",
+        "medoid_trial": "P033",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AQ",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "81f32aa2afce23e34bcbed0600f7ecef19f6eabbc07fc0fc36fc67738c620ae8:R1",
+        "medoid_text": "scenario_cluster: M03 | category: safety | requirement: prevent detachment of components such as blades or covers during impact to avoid user injury. | failure_modes: detached blade causing injury; loose cover exposing internal mechanisms",
+        "medoid_trial": "P017",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AR",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "920191828bbd496288c786a200c125b1558f9135050e29677784db9922fd5e3e:R3",
+        "medoid_text": "scenario_cluster: M03 | category: safety | requirement: retain bolted, threaded, pivot, and base-foot joint integrity under drop-induced shock and prevent formation of sharp or ragged accessible edges on damaged metal or coating surfaces. | failure_modes: fastener loosening or pull-out; detachment of lever, holder, feet, or funnel; post-drop instability during later use; sharp burrs or fractured edges causing laceration; new pinch points from displaced moving parts",
+        "medoid_trial": "P024",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AS",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "9fd33385d41a1094b6b3e53ca3ca8e100a5070257bfa12a271bde95c81982db2:R1",
+        "medoid_text": "scenario_cluster: M03 | category: contact/interface | requirement: maintain alignment of the extractor and funnel after impact to ensure continued functionality. | failure_modes: misalignment leading to improper juice extraction; increased wear on misaligned components",
+        "medoid_trial": "P028",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "AT",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "a0b7966b15f28a3e3af43ce1e15212c849da8335e4ef55ce8dbf18157f278ae2:R1",
+        "medoid_text": "scenario_cluster: M03 | category: safety | requirement: control the free rotational response and rebound of the lever during and after impact so that it remains retained and does not create hazardous secondary strikes, pinch or crush motion, or cascading impacts. | failure_modes: hazardous lever rebound toward the user; lever overtravel or separation from the pivot; pinch or crush hazard from uncontrolled rotation; secondary impacts that increase assembly damage",
+        "medoid_trial": "P039",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AU",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "b1d9819032b013f85383404ec47546f865b524f1e1380a26a6675f0a8d31ce63:R1",
+        "medoid_text": "scenario_cluster: M03 | category: safety | requirement: prevent detachment, hazardous loosening, or ejection of the lever, base, pivot supports, vertrod, welded joints, bolted joints, and other heavy subassemblies during and after accidental impact. | failure_modes: lever detachment; heavy base separation; weld cracking; fastener back-out; heavy part falling or projectile hazard",
+        "medoid_trial": "P019",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "AV",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "b304e18b9a62f211783934fa98779ac1bf90ef3e29ab4472e604f2ea0b0df9b3:R0",
+        "medoid_text": "scenario_cluster: M03 | category: dynamic | requirement: withstand transient inertial and contact shock loads from an accidental fall onto a rigid floor in any credible first-strike orientation without catastrophic breakup or release of hazardous heavy or sharp fragments. | failure_modes: catastrophic assembly breakup; ejection of heavy detached components; formation of hazardous sharp fragments",
+        "medoid_trial": "P047",
+        "size": 1
+      }
+    ],
+    "M04": [
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 44,
+          "gpt-5.6-sol_xhigh": 46
+        },
+        "label": "A",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "ee168dc1e1995724c50307a19bba3b67e17a9191f792d55a0b8f7c61bf862da5:R0",
+        "medoid_text": "scenario_cluster: M04 | category: environmental | requirement: resist corrosion and surface degradation from retained acidic citrus residue, tap water, dish detergent, and humid storage on food-zone and splash-zone metal surfaces. | failure_modes: aluminum pitting; cast-iron rusting; metal loss at food-contact surfaces; staining or contamination of juice; loss of cleanability",
+        "medoid_trial": "P014",
+        "size": 90
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 46,
+          "gpt-5.6-sol_xhigh": 43
+        },
+        "label": "B",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "3899677c8d134b25b777b59056300999a2f5bda1846f03ff7b150c6259375a6d:R2",
+        "medoid_text": "scenario_cluster: M04 | category: contact/interface | requirement: prevent galvanic and crevice-driven electrochemical attack at aluminum-to-cast-iron interfaces where acidic conductive liquid can be retained between dissimilar metals, fasteners, pivots, and threaded joints. | failure_modes: galvanic pitting of aluminum; accelerated corrosion of cast iron; joint loosening; surface staining at interfaces; loss of fit or alignment at contact points",
+        "medoid_trial": "P054",
+        "size": 89
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 41,
+          "gpt-5.6-sol_xhigh": 36
+        },
+        "label": "C",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "c58ae6bae8213250f31e631e1789b23493308428da68c6030e22ab8e1d3cf94a:R2",
+        "medoid_text": "scenario_cluster: M04 | category: material | requirement: maintain powder-coating adhesion and protective barrier continuity during repeated wetting, acidic contamination, and drying, including at defects, edges, openings, and joint interfaces. | failure_modes: under-film corrosion; coating blistering or delamination; exposure and rusting of the cast-iron substrate; coating flakes entering food or cleanable regions",
+        "medoid_trial": "P041",
+        "size": 77
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 50,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "D",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "fd96e84823a0ce565c4f7e8dfe1555e18607e05d466917d562e3dc9f607c6a1f:R0",
+        "medoid_text": "scenario_cluster: M04 | category: environmental | requirement: resist corrosion and material degradation due to prolonged exposure to high humidity levels. | failure_modes: corrosion of cast iron components; degradation of aluminum finish; loss of structural integrity due to rust formation",
+        "medoid_trial": "P022",
+        "size": 50
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 31,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "E",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "bf88c978e2223f34e8fca75c2b0cb1ec8cd0f0340c83666553d1a3f49e981204:R2",
+        "medoid_text": "scenario_cluster: M04 | category: material | requirement: ensure powder coating on cast iron components remains intact and adherent under prolonged exposure to moisture. | failure_modes: compromised coating leading to rust formation; peeling or flaking of protective coating",
+        "medoid_trial": "P042",
+        "size": 31
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 29,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "F",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "187990f15ce9edf6a9a5b43d4d4586b9420130d93db2a9028c993206be8bc5ff:R2",
+        "medoid_text": "scenario_cluster: M04 | category: safety | requirement: prevent water ingress into electrical components to avoid short circuits or electrical hazards. | failure_modes: short circuit due to water ingress; electrical shock hazard to users",
+        "medoid_trial": "P006",
+        "size": 29
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 24
+        },
+        "label": "G",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "12541a0a32825a855d128ff947adf2d668834e3ae9871b2d0d49a18199ff6d8b:R3",
+        "medoid_text": "scenario_cluster: M04 | category: safety | requirement: retain structural section integrity, joint security, lever alignment, and functional pivot clearance after corrosion exposure so that the mechanism remains controllable and does not seize, loosen, fracture, or release unexpectedly during subsequent operation. | failure_modes: pivot seizure or excessive operating resistance; lever or column misalignment; loss of joint preload or unintended component movement; sudden fracture or release of the loaded lever mechanism",
+        "medoid_trial": "P006",
+        "size": 25
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 15,
+          "gpt-5.6-sol_xhigh": 9
+        },
+        "label": "H",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "91e5e45f20c4ec64da9c04bb1e7ef60abeff28be1ecdd214989cbd31b82949ee:R3",
+        "medoid_text": "scenario_cluster: M04 | category: contact/interface | requirement: pivots, connector interfaces, extractor threads or welds, and the vertical rod guide shall maintain intended clearances and smooth motion after wet acidic storage, resisting corrosion-product buildup, sticky residue deposits, and abrasive wear that increase friction or cause binding. | failure_modes: pivot seizure; vertical rod guide binding; increased actuation friction; accelerated interface wear; lever mechanism misalignment",
+        "medoid_trial": "P037",
+        "size": 24
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 17,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "I",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "86de6fc64473cea6195fd3b6344e78ad33b884786f0357c1ca5f0f463903099f:R1",
+        "medoid_text": "scenario_cluster: M04 | category: contact/interface | requirement: prevent water ingress into joints and moving parts to maintain functionality. | failure_modes: reduced functionality of moving parts due to water-induced friction or corrosion; seizure of joints due to rust or debris accumulation",
+        "medoid_trial": "P023",
+        "size": 17
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 13,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "J",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "becf7bac296edca02d58a6cf7b6817eac6926dc4631491336e501f79d3d2dcf0:R2",
+        "medoid_text": "scenario_cluster: M04 | category: environmental | requirement: resist uv degradation of powder coating and aluminum surfaces to maintain aesthetic and functional integrity. | failure_modes: fading or discoloration of finishes; loss of protective coating leading to accelerated corrosion",
+        "medoid_trial": "P032",
+        "size": 13
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 6,
+          "gpt-5.6-sol_xhigh": 6
+        },
+        "label": "K",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "382519e693fbebc5763ac8faac3758b33cb07a54de42be501243ecbabaf37193:R1",
+        "medoid_text": "scenario_cluster: M04 | category: contact/interface | requirement: prevent or tolerate retained liquid in crevices, pivots, bolted or welded mounts, and hollow column features so that trapped acidic water does not initiate hidden corrosion or impair cleanability. | failure_modes: crevice corrosion at close-fitting interfaces; hidden material loss inside hollow or poorly drained features; soil and residue retention after cleaning; pivot seizure or rough actuation due to corrosion products",
+        "medoid_trial": "P048",
+        "size": 12
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 9,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "L",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "827945011b738885e20837513513e78cbcee915953f30f5d93f725056d1605d3:R3",
+        "medoid_text": "scenario_cluster: M04 | category: lifecycle | requirement: maintain functional performance and aesthetic appearance over the product's expected lifespan despite exposure to high humidity. | failure_modes: reduced operational efficiency due to material degradation; customer dissatisfaction due to visible wear or corrosion; premature product failure",
+        "medoid_trial": "P014",
+        "size": 9
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 4,
+          "gpt-5.6-sol_xhigh": 4
+        },
+        "label": "M",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "0eeab0e5de1f3b8e65bf781ec44cc50756bbcbb666c96cb49b3d3d61ea838a7b:R3",
+        "medoid_text": "scenario_cluster: M04 | category: safety | requirement: preserve smooth, cleanable food-contact and splash-zone surfaces and prevent corrosion products, coating debris, or trapped residues from migrating into juice-contact areas after rinsing and damp storage. | failure_modes: food-contact contamination; microbial residue retention; loss of sanitary cleanability; visible corrosion near food-contact surfaces; regulatory non-compliance",
+        "medoid_trial": "P050",
+        "size": 8
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 8,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "N",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "2dff01b8e07035b7ac57fcb95474298a18149150a50cba1e3f59bbcb738f8f58:R2",
+        "medoid_text": "scenario_cluster: M04 | category: thermal | requirement: withstand thermal expansion and contraction due to temperature fluctuations without compromising structural integrity or protective coatings. | failure_modes: cracking of protective coatings; loosening of fasteners due to thermal cycling",
+        "medoid_trial": "P020",
+        "size": 8
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 8,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "O",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "672cffbe7ed58b96dc0be012455765b0f4ec78579146d7b4ecf658450b5130e1:R3",
+        "medoid_text": "scenario_cluster: M04 | category: contact/interface | requirement: prevent persistent retention of rinse water, citrus residue, detergent, and mineral deposits in hollow sections, crevices, fastener recesses, pivot regions, guide clearances, and internal column voids while preserving cleanability and drainage of assembled interfaces. | failure_modes: crevice corrosion in hidden wet zones; microbial or residue accumulation; odor or staining from trapped organic residue; guide binding from deposits or corrosion products; hidden undercutting of coatings and joint interfaces",
+        "medoid_trial": "P035",
+        "size": 8
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 6
+        },
+        "label": "P",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "3d8aa2b54b1fb31b6e260b4bfea9e14a7eb31c948bc8248bab2d321e04f57e77:R2",
+        "medoid_text": "scenario_cluster: M04 | category: structural | requirement: following localized or concealed corrosion-induced section loss, the hollow columns, funnel support, pivot mount, base, and associated attachments shall retain structural load-transfer capability, stiffness, and alignment during subsequent pressing. | failure_modes: buckling or collapse of a hollow column; pullout or fracture of a corroded attachment; failure of the funnel support or pivot mount; loss of assembly alignment; sudden structural failure during pressing",
+        "medoid_trial": "P021",
+        "size": 7
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 7,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "Q",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "c5440f722b6c966808333ff47400a8f2079d8b225f4827f4c24ffa3e51ce07e5:R2",
+        "medoid_text": "scenario_cluster: M04 | category: structural | requirement: maintain mechanical integrity of joints and fasteners under conditions of prolonged humidity and potential thermal cycling. | failure_modes: loosening of fasteners due to material expansion and contraction; cracking or deformation of joints; loss of structural stability",
+        "medoid_trial": "P045",
+        "size": 7
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 6,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "R",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "42f20896bfdb1277d60f0f1e4fd968a09040a72a6b6d9305d25ca44840157dd2:R3",
+        "medoid_text": "scenario_cluster: M04 | category: safety | requirement: ensure no sharp edges or structural failures occur due to material degradation from environmental exposure. | failure_modes: sharp edges forming due to rust or corrosion; structural failure of critical components leading to user injury",
+        "medoid_trial": "P028",
+        "size": 6
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 6,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "S",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "50b8fe437aa2b9b4b4d21fb6a49adb3764cff22deb554be44bdba6ea269a2055:R3",
+        "medoid_text": "scenario_cluster: M04 | category: lifecycle | requirement: enable easy cleaning and maintenance of components to prevent accumulation of moisture and contaminants that could accelerate corrosion. | failure_modes: buildup of dirt and moisture leading to localized corrosion; difficulty in maintaining hygiene standards",
+        "medoid_trial": "P008",
+        "size": 6
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 5
+        },
+        "label": "T",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "40c7de0f05eef13878c512abae0e89125fad123a75c56bf7f14e1f2b1219fda0:R3",
+        "medoid_text": "scenario_cluster: M04 | category: safety | requirement: the juicer shall maintain its press load path, joint integrity, vertrod guidance, and lever-linkage alignment and mobility after corrosion exposure, without corrosion-product growth causing unsafe binding, seizure, or unintended motion. | failure_modes: structural failure of a column, joint, weld, or fastener; misalignment or seizure of the vertrod; excessive pivot friction or lever jamming; sudden release of stored operator force; loss of controlled press motion",
+        "medoid_trial": "P054",
+        "size": 5
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 4
+        },
+        "label": "U",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "cd8f44dfb8945519542e17058c2828c700014ff41166ae2322ded3e08ed4f2e3:R3",
+        "medoid_text": "scenario_cluster: M04 | category: thermal | requirement: accommodate differential thermal expansion and contraction between aluminum, cast-iron, coatings, and fasteners during warm rinsing followed by cooler storage without compromising joint integrity, alignment, preload, or resistance to liquid ingress. | failure_modes: loss of fastener preload; threaded-joint loosening; press-fit slip or separation; cracking at welded or constrained interfaces; gap formation that increases moisture retention; thermally induced mechanism misalignment",
+        "medoid_trial": "P030",
+        "size": 5
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 3,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "V",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "7c1873a05c401710c71a7586c07dae97b267c937f76198ea770874dd208a893d:R3",
+        "medoid_text": "scenario_cluster: M04 | category: safety | requirement: the assembly shall maintain cleanable, drainable crevices, hollow column interiors, and pivot interfaces after wet storage, while preserving pivot motion despite residue deposits and corrosion products. | failure_modes: residue harborage; biofilm or microbial growth; difficult cleaning; pivot binding; increased actuation friction; unsanitary food-contact surfaces",
+        "medoid_trial": "P030",
+        "size": 4
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 2,
+          "gpt-5.6-sol_xhigh": 2
+        },
+        "label": "W",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "d5a123fb7e3749bae14b7a6b68e4715eeadb4317896085c65723442da88ec904:R2",
+        "medoid_text": "scenario_cluster: M04 | category: safety | requirement: satisfy cleanability and sanitation by preventing inaccessible crevices, guideways, joints, and hollow sections from harboring rinse water, citrus residue, detergent, or corrosion products after normal cleaning. | failure_modes: stagnant liquid retention; microbial growth or odor; hidden crevice corrosion; residue buildup in food-contact paths; contamination from trapped corrosion products",
+        "medoid_trial": "P016",
+        "size": 4
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 4,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "X",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "fe10f29b456fa046b968fe4e88104af1e39ad2256250ed01197872a8346cf613:R1",
+        "medoid_text": "scenario_cluster: M04 | category: material | requirement: ensure compatibility of materials with humid environments to prevent galvanic corrosion between cast iron and polished aluminum components. | failure_modes: galvanic corrosion at material interfaces; accelerated degradation of aluminum finish",
+        "medoid_trial": "P025",
+        "size": 4
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 3,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "Y",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "098d420bcf7b50b395fa0cbfb9b0ec6324519264b849644b834c1b94794f6f6d:R2",
+        "medoid_text": "scenario_cluster: M04 | category: safety | requirement: prevent leaching of harmful substances from corroded surfaces into food contact areas. | failure_modes: contamination of food with harmful substances due to material degradation.",
+        "medoid_trial": "P044",
+        "size": 3
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 3
+        },
+        "label": "Z",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "13682fb5581885954f0bb2d6fc855d61d25b39d0a856e1c351ba525c28702571:R2",
+        "medoid_text": "scenario_cluster: M04 | category: safety | requirement: maintain adequate pivot and vertrod guide clearances and predictable motion despite corrosion-product deposition so that the mechanism does not bind, seize, release suddenly, or require unsafe operating effort during subsequent use. | failure_modes: vertrod seizure or misalignment; excessive pivot friction; sudden mechanism release after binding; operator overexertion, product instability, or component overload",
+        "medoid_trial": "P015",
+        "size": 3
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 2,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "AA",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "3899677c8d134b25b777b59056300999a2f5bda1846f03ff7b150c6259375a6d:R3",
+        "medoid_text": "scenario_cluster: M04 | category: safety | requirement: maintain safe, smooth lever, pivot, thread, and vertrod guide motion after wet acidic residue exposure so corrosion products, swollen residues, or trapped moisture do not cause binding, seizure, sudden release, or unsafe user force escalation. | failure_modes: increased operating friction; lever or vertrod sticking; mechanism seizure; sudden release after binding; user-applied overload of handles, pivots, or joints",
+        "medoid_trial": "P054",
+        "size": 3
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 3,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AB",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "3d66306126876c4303b2bb0a8255c568b2fadce8b702a5d18e74bfbfd2770bd9:R3",
+        "medoid_text": "scenario_cluster: M04 | category: safety | requirement: ensure trapped liquids, pulp, and corrosion products do not create unhygienic crevices, obstruct cleaning access, or impair pivot motion, alignment, and reassembly of the juicer after wet storage. | failure_modes: residue accumulation in inaccessible crevices; microbial growth or odor from retained pulp and moisture; binding or stiffness of connector pivots; misalignment of pressing components; reduced cleanability of food-contact and splash-zone surfaces",
+        "medoid_trial": "P053",
+        "size": 3
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 3,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AC",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "9a20b4d989372fa9c7151091ef3de98916f5dd12e59bfdebd4fce39afd6f1038:R3",
+        "medoid_text": "scenario_cluster: M04 | category: contact/interface | requirement: pivot pins, connector joints, threaded or pressed-fit funnel interfaces, and the vertical rod guide shall maintain cleanable clearances and reliable guided motion despite wet pulp residue, dried juice deposits, corrosion products, and detergent films. | failure_modes: vertical rod binding; pivot seizure; increased actuation effort; abrasive wear from deposits; misalignment or incomplete return motion; residue retention reducing cleanability",
+        "medoid_trial": "P047",
+        "size": 3
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 3,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AD",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "af90491bb1bcc604e29232dfe3ed529e1f3d7cb0fd6f0886d99c7c2e2977cf0b:R3",
+        "medoid_text": "scenario_cluster: M04 | category: thermal | requirement: maintain coating adhesion, protective barrier continuity, joint fit, and moving-part alignment through repeated wet acidic exposure and hot-water rinse thermal cycling across dissimilar materials. | failure_modes: powder-coat blistering or delamination; underfilm corrosion at coating defects; loss of protective barrier at edges or fastener holes; thermal-stress cracking; joint distortion or pivot misalignment",
+        "medoid_trial": "P011",
+        "size": 3
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 3,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AE",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "bbd5de3d4a79b4cae5b6614ac7010e98f14a6fbfa1ae08f8f33250c45d331124:R3",
+        "medoid_text": "scenario_cluster: M04 | category: lifecycle | requirement: enable easy inspection and maintenance of components to identify and address early signs of corrosion or degradation. | failure_modes: undetected corrosion leading to functional failure; increased maintenance costs due to delayed intervention",
+        "medoid_trial": "P038",
+        "size": 3
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 2,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AF",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "0828dba6c2e6dcba12a5c92b11fbb207c6794940225f426f1252b18515f48a79:R0",
+        "medoid_text": "scenario_cluster: M04 | category: environmental | requirement: provide drainable and cleanable geometry so rinse water and acidic pulp residues do not remain trapped in holder crevices, joint gaps, the vertical rod interface, or the underside of the funnel during wet storage. | failure_modes: long-duration moisture retention; crevice corrosion initiation; soil and pulp accumulation; microbial harborage; accelerated coating degradation",
+        "medoid_trial": "P012",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "AG",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "0c292078e6185091bfc0dab3bc3b3d8d337be33f2006f704c511590d54900189:R1",
+        "medoid_text": "scenario_cluster: M04 | category: structural | requirement: maintain the integrity of hollow aluminum columns, crevices, and enclosed joints under repeated warm wet-dry exposure, including conditions where acidic liquid enters and remains in regions that dry slowly. | failure_modes: hidden crevice corrosion; localized wall thinning of hollow columns; perforation or cracking of thin structural sections; loss of structural stiffness or load capacity",
+        "medoid_trial": "P051",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 2,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AH",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "1a1308b20915ce1f607ef50521d8840d5d3f276ea95d85ae2a2560539a43487c:R1",
+        "medoid_text": "scenario_cluster: M04 | category: material | requirement: the juicer shall resist galvanic and localized corrosion at aluminum-to-cast-iron joints, bolts, and contact interfaces when dissimilar metals are bridged by acidic conductive moisture. | failure_modes: galvanic attack at aluminum and cast-iron interfaces; localized pitting near fasteners and contact edges; joint loosening from corrosion-driven material loss; loss of alignment or seizure at functional interfaces",
+        "medoid_trial": "P036",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 2,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AI",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "1a1308b20915ce1f607ef50521d8840d5d3f276ea95d85ae2a2560539a43487c:R2",
+        "medoid_text": "scenario_cluster: M04 | category: contact/interface | requirement: the juicer shall prevent persistent moisture retention and water ingress in crevices, hollow columns, guide passages, pivots, bolt holes, and weld interfaces so trapped rinse water and pulp do not create hidden wet microenvironments. | failure_modes: crevice corrosion; hidden water accumulation; retention of acidic pulp and detergent residue; microbial or biofilm growth in inaccessible areas; internal corrosion inside hollow or enclosed features",
+        "medoid_trial": "P036",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "AJ",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "20e4f37c9db4b0be9d02a0fa5b00ef6b74f8e75e4fe47e0a0151f7e48ec9d2b7:R0",
+        "medoid_text": "scenario_cluster: M04 | category: contact/interface | requirement: limit the retention and ingress of acidic juice, pulp, rinse water, and humid condensate in crevices, joints, fastener penetrations, pivots, and internal column voids so that corrosive liquid cannot remain trapped against vulnerable surfaces. | failure_modes: persistent liquid pooling in crevices; corrosion initiated within inaccessible voids; blocked drainage caused by retained pulp; hidden deterioration of joints and thin shell columns",
+        "medoid_trial": "P045",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 2
+        },
+        "label": "AK",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "306489842ceaf2babdbcba899ba17ebb2726f6632e1783f9714832e865c364fe:R3",
+        "medoid_text": "scenario_cluster: M04 | category: thermal | requirement: the assembly shall maintain intended pivot mobility, vertrod sliding clearance, alignment, and joint preload under the combined effects of corrosion-product buildup, material loss, and differential thermal expansion during repeated warm-rinse-to-ambient transitions. | failure_modes: pivot or sliding-rod binding and seizure; excessive operating friction or erratic lever motion; loss of alignment or kinematic repeatability; joint-preload relaxation or connection loosening; opening of additional liquid-ingress paths",
+        "medoid_trial": "P043",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 2,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AL",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "387f048e8b6098cb974eedda3430592bea1858279a87950921d82e361174338f:R3",
+        "medoid_text": "scenario_cluster: M04 | category: safety | requirement: maintain coating adhesion and corrosion protection on powder-coated cast-iron supports, seams, pivots, and fasteners after repeated wet acidic exposure so exposed ferrous surfaces do not rust, shed debris, weaken support interfaces, or impair smooth lever motion. | failure_modes: coating blistering or delamination; ferrous rusting; rust debris contamination; pivot binding; increased lever friction; support-interface weakening",
+        "medoid_trial": "P018",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 2
+        },
+        "label": "AM",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "54b4bf1b8fd7a36f22404924298bc2db7607e99f632d2a0df2ef6ca241f7fef8:R3",
+        "medoid_text": "scenario_cluster: M04 | category: safety | requirement: the funnel-to-holder attachment, connector pivots, fasteners, and vertrod guide shall maintain safe load transfer, alignment, mechanical clearance, and free motion during later pressing after accumulated corrosion, residue buildup, coating degradation, and increased interface friction. | failure_modes: pivot or guide seizure; unexpected increase in required lever effort; sudden release of stored mechanical energy; attachment fracture or detachment; misalignment and binding of the pressing mechanism",
+        "medoid_trial": "P049",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 2,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AN",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "69a8ec9c78b34c53c208ccd2ab2a7c159c2160fa065dd0efc10e2b73fbfc41a6:R2",
+        "medoid_text": "scenario_cluster: M04 | category: structural | requirement: maintain structural integrity of the cast iron base and aluminum components despite exposure to moisture and potential thermal cycling. | failure_modes: cracking or warping of cast iron base; weakening of aluminum components due to moisture ingress",
+        "medoid_trial": "P047",
+        "size": 2
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AO",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "098d420bcf7b50b395fa0cbfb9b0ec6324519264b849644b834c1b94794f6f6d:R1",
+        "medoid_text": "scenario_cluster: M04 | category: material | requirement: ensure material compatibility with acidic substances to prevent surface degradation. | failure_modes: surface pitting, discoloration, or weakening of protective coatings.",
+        "medoid_trial": "P044",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AP",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "124351691e3351804dd7c6f28c473a7edc4eaa774b2ddbf9f7a3dfb9c20cc539:R3",
+        "medoid_text": "scenario_cluster: M04 | category: lifecycle | requirement: maintain durability and functionality of the juicer under repeated cleaning cycles involving water and mild detergents. | failure_modes: coating degradation due to cleaning agents; loss of functionality from water ingress during cleaning",
+        "medoid_trial": "P052",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AQ",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "215588c4392703ec51ac74a0b35adeb003a42e1adca57f79d5bd54362f9b5dd5:R1",
+        "medoid_text": "scenario_cluster: M04 | category: contact/interface | requirement: prevent trapped acidic liquid and pulp from being retained in crevices, threads, pivots, and base-column joints in a way that drives crevice corrosion, residue swelling or buildup, increased friction, or impaired cleanability after wet storage. | failure_modes: crevice corrosion at funnel-holder and base attachments; thread or pivot seizure; residue harborage and odor formation; impaired lever or extractor movement",
+        "medoid_trial": "P041",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AR",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "2d717ab80e53bb46bd3610a85e60952ea066f0af55001687f2153ba308041e09:R0",
+        "medoid_text": "scenario_cluster: M04 | category: material | requirement: the powder-coated cast-iron food-zone and splash-zone parts shall retain coating adhesion and corrosion-barrier protection during repeated exposure to citrus juice, dish detergent, rinse water, and humid sink-side air, including at coating chips, edges, and crevices. | failure_modes: coating delamination or blistering; underfilm rusting of cast iron; rust staining or flakes in food-contact areas; loss of cleanability; accelerated substrate corrosion at damaged coating sites",
+        "medoid_trial": "P019",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "AS",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "3d8aa2b54b1fb31b6e260b4bfea9e14a7eb31c948bc8248bab2d321e04f57e77:R3",
+        "medoid_text": "scenario_cluster: M04 | category: safety | requirement: the vertrod and pivots shall remain safely guided and operable after wet corrosion exposure, and food-zone surfaces and coatings shall not release corrosion products or coating fragments into the juice path. | failure_modes: seizure or binding of the vertrod; pivot jamming followed by sudden release; excessive actuation effort and unintended overload; contamination of juice by corrosion debris; contamination of juice by detached coating fragments",
+        "medoid_trial": "P021",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AT",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "53ab0a6471e50b05db9372315e66b518fd243393d585b5377dbed7272b153da3:R2",
+        "medoid_text": "scenario_cluster: M04 | category: material | requirement: ensure that all fasteners and joints maintain mechanical integrity under exposure to moisture and uv radiation. | failure_modes: loosening or failure of fasteners due to corrosion; degradation of joint seals leading to water ingress",
+        "medoid_trial": "P018",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AU",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "5b07eeb45ad1f30f0d6ac8062644236adfc0f087cd8ebff7c2029790bc35519b:R1",
+        "medoid_text": "scenario_cluster: M04 | category: material | requirement: prevent surface oxidation of aluminum components under prolonged exposure to humid conditions. | failure_modes: surface oxidation of aluminum parts, leading to discoloration and compromised functionality",
+        "medoid_trial": "P007",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AV",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "5b07eeb45ad1f30f0d6ac8062644236adfc0f087cd8ebff7c2029790bc35519b:R2",
+        "medoid_text": "scenario_cluster: M04 | category: safety | requirement: ensure protective coatings on cast iron components remain intact to prevent exposure to corrosive environments. | failure_modes: compromised protective coating leading to accelerated corrosion and potential safety hazards",
+        "medoid_trial": "P007",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AW",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "67a08072383697de1ef6fdc305d40539a77e64471a4f734a5a3ccceef73219e8:R1",
+        "medoid_text": "scenario_cluster: M04 | category: material | requirement: ensure that all materials used in the juicer, including cast iron and aluminum, are resistant to moisture-induced degradation and maintain their structural integrity over time. | failure_modes: material weakening due to moisture absorption; loss of structural integrity in aluminum parts",
+        "medoid_trial": "P035",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AX",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "722fb9c8413415cc79b54e9e78677e0ee9b5fc783a80b85ce17dbe022f2ab89d:R3",
+        "medoid_text": "scenario_cluster: M04 | category: contact/interface | requirement: the juicer shall maintain smooth pivoting, sliding, and joint function at mixed-metal interfaces by resisting galvanic attack, corrosion product buildup, and corrosion-driven roughening under retained wet electrolyte exposure. | failure_modes: galvanic pitting; pivot seizure; increased actuation friction; joint loosening; loss of linkage alignment",
+        "medoid_trial": "P009",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AY",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "7dc28e1c63ce2b17d4bb26e8cd2319bca84548a330a4496c86247b3d6d79448e:R1",
+        "medoid_text": "scenario_cluster: M04 | category: material | requirement: ensure uv resistance of rubber and plastic components to prevent degradation and loss of functionality. | failure_modes: cracking or brittleness of rubber components; loss of elasticity in seals or gaskets",
+        "medoid_trial": "P036",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "AZ",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "8d4c6df0bd694319a11ac2c8b6e4f05fbe99507cd5f81ee888ae2d5757e0d4e6:R2",
+        "medoid_text": "scenario_cluster: M04 | category: mechanical | requirement: maintain functionality of moving parts, such as the lever pivot, under prolonged exposure to moisture. | failure_modes: seizing or increased friction in the lever pivot; reduced operational efficiency due to rust or wear",
+        "medoid_trial": "P030",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "BA",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "910e3abb815f516df26e032e9899c12d91e39d215670009343a368c7b03127ef:R3",
+        "medoid_text": "scenario_cluster: M04 | category: contact/interface | requirement: coatings, bushings, seals, and bearing or sliding contact surfaces shall resist wet chemical swelling, adhesion loss, edge breakdown, and surface roughening so the lever and extractor retain smooth guided motion after cleaning. | failure_modes: coating delamination; undercut corrosion at coating edges; increased pivot friction; stiction or binding of the lever mechanism; flaking coating debris near food-contact areas",
+        "medoid_trial": "P043",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "BB",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "952683d7c9c619ce7f443d76e0a9143f2d8dc496720bc8bb3059bc5c506a0824:R0",
+        "medoid_text": "scenario_cluster: M04 | category: environmental | requirement: resist moisture ingress, liquid retention, and residue accumulation that promote crevice corrosion in pivots, guide features, fastener pockets, and hollow column sections after routine rinsing and wet storage. | failure_modes: localized pitting corrosion; hidden wall thinning in hollow sections; corrosion staining; persistent trapped moisture; reduced service life",
+        "medoid_trial": "P022",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "BC",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "a73d3efb79ec2df6e1c555e77598cb8055dde22aabade8d82392df251e382619:R3",
+        "medoid_text": "scenario_cluster: M04 | category: thermal | requirement: the juicer assembly shall accommodate thermal expansion and contraction from hot rinsing and subsequent cooling without causing harmful thermal stresses, loss of alignment, binding, looseness, or coating damage at the funnel fit, vertrod sliding path, lever pivots, and threaded or pressed joints. | failure_modes: vertrod binding; lever pivot misalignment; funnel joint loosening; loss of mechanical clearance; coating cracking that initiates corrosion",
+        "medoid_trial": "P042",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "BD",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "ae980da95466d1d4c907bace2e56f77d8e2252b70e8ef771d5fa3502802f5203:R3",
+        "medoid_text": "scenario_cluster: M04 | category: material | requirement: ensure material compatibility to withstand fluctuating temperatures and environmental exposure without degradation. | failure_modes: material fatigue or cracking due to thermal expansion and contraction, leading to structural failure.",
+        "medoid_trial": "P039",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "BE",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "b0e4bce28b8cb620d6f228f709f11a726b2aae2871f510615c03558f2c4224c1:R0",
+        "medoid_text": "scenario_cluster: M04 | category: material | requirement: ferrous load-bearing parts and fasteners shall resist rusting during repeated wet-dry storage with retained acidic citrus residue and high humidity so that corrosion does not impair structural capacity or safety. | failure_modes: loss of load-bearing cross-section; fracture of a corroded cast-iron component; fastener weakening or separation; release of rust products into food or cleaning areas",
+        "medoid_trial": "P018",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "BF",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "bbd5de3d4a79b4cae5b6614ac7010e98f14a6fbfa1ae08f8f33250c45d331124:R2",
+        "medoid_text": "scenario_cluster: M04 | category: safety | requirement: prevent structural weakening of critical components due to corrosion, ensuring safe operation after prolonged storage. | failure_modes: lever failure during operation; base instability due to material degradation",
+        "medoid_trial": "P038",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "BG",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "c58ae6bae8213250f31e631e1789b23493308428da68c6030e22ab8e1d3cf94a:R3",
+        "medoid_text": "scenario_cluster: M04 | category: thermal | requirement: accommodate differential thermal expansion during warm-water rinsing and retain load-path integrity, component alignment, motion clearances, and free mechanism operation after cumulative corrosion during subsequent pressing. | failure_modes: permanent thermal distortion or extractor misalignment; binding or seizure of pivots and the vertrod guide; excessive lever effort followed by sudden motion; fracture or separation of corrosion-weakened connections",
+        "medoid_trial": "P041",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 1
+        },
+        "label": "BH",
+        "medoid_arm": "gpt-5.6-sol_xhigh",
+        "medoid_entity_id": "e10c2eb3d4ea685575338df831e1ab88627b08a15e511cf8d22c4e10085dc80d:R0",
+        "medoid_text": "scenario_cluster: M04 | category: environmental | requirement: resist initiation and propagation of corrosion on cast-iron and other ferrous parts during repeated acidic wetting, prolonged humid storage, and subsequent drying, including where protective coatings are scratched or locally discontinuous. | failure_modes: rust penetration beneath the protective coating; localized or general loss of load-bearing section; formation of loose corrosion products; loss of structural safety during subsequent pressing",
+        "medoid_trial": "P053",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "BI",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "eac712983630771e9f75a8bc2d7de7d49bd64ab9ce0464a12d0ecd15c10bdb95:R2",
+        "medoid_text": "scenario_cluster: M04 | category: material | requirement: ensure that all materials in contact with water are resistant to rust and do not leach harmful substances. | failure_modes: rust formation on internal components affecting functionality; contamination of food due to material degradation",
+        "medoid_trial": "P013",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 0,
+          "gpt-5.5_xhigh": 1,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "BJ",
+        "medoid_arm": "gpt-5.5_xhigh",
+        "medoid_entity_id": "f69519a55b37f510ebdde03bb94316b61e3081617ede45356879e864297af4ee:R3",
+        "medoid_text": "scenario_cluster: M04 | category: safety | requirement: maintain safe load-path integrity of the lever, pivot, vertical rod, fasteners, and column by preventing hidden moisture retention or internal corrosion in hollow, sealed, threaded, or concealed regions after rinsing and wet storage. | failure_modes: hidden internal corrosion in hollow aluminum regions; localized crevice pitting around concealed joints; unexpected weakening of load-bearing members or fasteners; loose, sharp, or contaminated corrosion debris emerging during later use",
+        "medoid_trial": "P031",
+        "size": 1
+      },
+      {
+        "arm_mix": {
+          "gpt-4o_t0": 1,
+          "gpt-5.5_xhigh": 0,
+          "gpt-5.6-sol_xhigh": 0
+        },
+        "label": "BK",
+        "medoid_arm": "gpt-4o_t0",
+        "medoid_entity_id": "fa0c0e83e0e22fec03e6ec48fb2b435f7a2ce9cbc1f0ee22f6e9b7ff8b787379:R2",
+        "medoid_text": "scenario_cluster: M04 | category: material | requirement: use materials with high resistance to humidity-induced degradation, such as corrosion-resistant coatings or alloys. | failure_modes: material fatigue due to prolonged exposure to moisture; loss of aesthetic and functional properties of finishes",
+        "medoid_trial": "P027",
+        "size": 1
+      }
+    ]
+  },
+  "requirement_entity_count": 2400,
+  "requirement_threshold": 0.874759345,
+  "scenario_cluster_count": 10,
+  "scenario_clusters": [
+    {
+      "arm_mix": {
+        "gpt-4o_t0": 50,
+        "gpt-5.5_xhigh": 50,
+        "gpt-5.6-sol_xhigh": 49
+      },
+      "label": "A",
+      "medoid_arm": "gpt-5.5_xhigh",
+      "medoid_entity_id": "714a56293ce7e60e0aef4c080474b95dbfa848e01d499b8e8551c7095c2b6072:S2",
+      "medoid_text": "category: accidental | name: owner accidentally knocks the juicer off the kitchen counter | description: while clearing dishes or moving appliances, the owner catches the protruding lever or bumps the heavy base and the juicer falls from a kitchen counter onto a hard tile or stone floor. the first contact may occur at the lever end, funnel rim, base corner, or top-holder area. resulting operating conditions include 'counter_height': '0.9 m typical', 'assumed_product_mass': '3-5 kg if made largely from cast iron and aluminum', 'drop_energy_before_losses': '26-44 j', and 'impact_contact_duration': '1-10 ms'. simulation should examine transient impact response, lever and pivot misalignment, cracking or chipping of black powder coating, denting of the aluminum funnel/extractor, damage to welded/bolted or threaded joints, secondary rebounds, and the hazard of a heavy metal product falling or leaving sharp chips.",
+      "medoid_trial": "P011",
+      "size": 149
+    },
+    {
+      "arm_mix": {
+        "gpt-4o_t0": 0,
+        "gpt-5.5_xhigh": 50,
+        "gpt-5.6-sol_xhigh": 50
+      },
+      "label": "B",
+      "medoid_arm": "gpt-5.5_xhigh",
+      "medoid_entity_id": "5ccc09cd87abb4b350317dd1312c36822e346b7ea7fdf6fb26db5e83f1932648:S0",
+      "medoid_text": "category: normal operation | name: adult presses a halved orange with the lever on a kitchen counter | description: an adult places a halved orange in the aluminum funnel, grips the cast iron lever, and pulls it downward to drive the extractor into the fruit while the cast iron base sits on a kitchen counter. resulting operating conditions include input_hand_force: 40-150 n estimated; lever_arc: 60-120\u00b0 estimated; fruit_contact_temperature: 18-25 \u00b0c; batch_size: 4-20 lever strokes per use; repeated_household_use: up to 1.0*10^4 strokes over product life estimated. simulation should examine the lever, topholder pivot, connectorl/connectorr pivots, vertrod sliding path, extractor-to-fruit contact, base reaction, and possible hand-clearance or pinch-region motion during normal citrus pressing.",
+      "medoid_trial": "P054",
+      "size": 100
+    },
+    {
+      "arm_mix": {
+        "gpt-4o_t0": 0,
+        "gpt-5.5_xhigh": 50,
+        "gpt-5.6-sol_xhigh": 50
+      },
+      "label": "C",
+      "medoid_arm": "gpt-5.6-sol_xhigh",
+      "medoid_entity_id": "794fdd9eb4e4fc34014fc89046e20cabb0031443976333cacfc44dcff313a728:S3",
+      "medoid_text": "category: environmental exposure | name: juicer remains wet with citrus residue in a humid kitchen after rinsing | description: after juicing, the owner rinses the funnel, extractor, and vertical rod under running water while leaving the juicer assembled, then leaves it beside the sink with trapped droplets and acidic pulp residue overnight. liquid can enter the funnel-to-holder attachment, vertrod guide, fastener interfaces, coating defects, and contacts between aluminum columns and cast-iron supports. representative conditions are \"rinse_water_temperature\": \"20-50\u00b0c\", \"citrus_residue_ph\": \"2-4 (dimensionless)\", \"surface_wet_time\": \"8-24 h\", \"relative_humidity\": \"60-95%\", \"ambient_temperature\": \"20-30\u00b0c\", and \"wet_dry_exposures\": \"30-300 cycles\". environmental simulation should examine capillary retention, oxygen and ion transport, galvanic current between dissimilar metals, coating undercutting, aluminum pitting, cast-iron rust growth, and water retention inside or adjacent to the 2 mm shell columns. the resulting section loss, surface expansion, and corrosion products should then be coupled to mechanical models to determine whether pivots seize, threaded or pressed joints loosen, or the extractor becomes misaligned.",
+      "medoid_trial": "P012",
+      "size": 100
+    },
+    {
+      "arm_mix": {
+        "gpt-4o_t0": 0,
+        "gpt-5.5_xhigh": 46,
+        "gpt-5.6-sol_xhigh": 49
+      },
+      "label": "D",
+      "medoid_arm": "gpt-5.5_xhigh",
+      "medoid_entity_id": "d156aa0d24adc57158a10afed3aab779828a348d61b7d818ac42420542484477:S1",
+      "medoid_text": "category: foreseeable misuse | name: user leans on the lever to crush an oversized fruit | description: a user tries to juice a very large grapefruit half, a thick-skinned citrus fruit, or a partly frozen fruit that does not fit well in the funnel. instead of stopping, the user presses with both hands or leans body weight onto the cast-iron lever. resulting operating conditions include applied_handle_force: 300-700 n, lever_use_mode: two hands or upper-body leaning, fruit_condition: oversized or stiff, peak_press_reaction: several times the handle force because of lever amplification, and off_axis_component: likely when the fruit is not centered in the funnel. simulation should examine whether the lever, topholder pivot, connectorl/connectorr, vertrod-to-extractor joint, holder, and base remain aligned without unsafe permanent set, loosened joints, or sudden release of the fruit.",
+      "medoid_trial": "P036",
+      "size": 95
+    },
+    {
+      "arm_mix": {
+        "gpt-4o_t0": 50,
+        "gpt-5.5_xhigh": 0,
+        "gpt-5.6-sol_xhigh": 0
+      },
+      "label": "E",
+      "medoid_arm": "gpt-4o_t0",
+      "medoid_entity_id": "834d8c74e456850b448c5506a0c9f008e107793e1d69cac96552483bc0c28934:S3",
+      "medoid_text": "category: environmental exposure | name: juicer left outdoors exposed to rain and humidity | description: the juicer is left outdoors for an extended period, exposed to rain and high humidity. the cast iron components with black powder coating and the polished aluminum parts are subjected to potential corrosion and surface degradation. prolonged exposure to moisture could lead to rust formation on the cast iron base and holder, as well as tarnishing or pitting on the aluminum surfaces.",
+      "medoid_trial": "P046",
+      "size": 50
+    },
+    {
+      "arm_mix": {
+        "gpt-4o_t0": 50,
+        "gpt-5.5_xhigh": 0,
+        "gpt-5.6-sol_xhigh": 0
+      },
+      "label": "F",
+      "medoid_arm": "gpt-4o_t0",
+      "medoid_entity_id": "d4007432437a769b36ff80dea9298791198091d088dedf1b4ee2458b1016bf5d:S0",
+      "medoid_text": "category: normal operation | name: user pressing the lever to extract juice from a citrus fruit | description: a user places a halved citrus fruit (e.g., orange) onto the funnel and applies downward force on the lever to press the fruit against the extractor. the manual operation generates significant force through the lever mechanism, compressing the fruit and extracting juice into the collection container. the aluminum and cast iron components experience localized stresses, particularly at the lever pivot and the extractor connection. the user may exert varying levels of force depending on the fruit's size and hardness.",
+      "medoid_trial": "P008",
+      "size": 50
+    },
+    {
+      "arm_mix": {
+        "gpt-4o_t0": 39,
+        "gpt-5.5_xhigh": 0,
+        "gpt-5.6-sol_xhigh": 0
+      },
+      "label": "G",
+      "medoid_arm": "gpt-4o_t0",
+      "medoid_entity_id": "319ea36a54af825e96cee1f46cbb36827a57566d162307675f1cfdf747a636cc:S1",
+      "medoid_text": "category: misuse | name: user applying excessive force on the lever with both hands | description: a user attempts to extract juice from an unusually hard fruit by using both hands to apply excessive force on the lever. this action may exceed the design limits of the lever and joints, potentially causing deformation or failure of the aluminum or cast iron components. forces could exceed 200 n, leading to stress concentrations at the pivot points and connections.",
+      "medoid_trial": "P042",
+      "size": 39
+    },
+    {
+      "arm_mix": {
+        "gpt-4o_t0": 11,
+        "gpt-5.5_xhigh": 0,
+        "gpt-5.6-sol_xhigh": 0
+      },
+      "label": "H",
+      "medoid_arm": "gpt-4o_t0",
+      "medoid_entity_id": "9fff95064ffa3051ad24772bf0890214c48a7a5518fe276bb6b05456804cd9fd:S1",
+      "medoid_text": "category: misuse | name: user attempting to press a non-citrus fruit with excessive force | description: a user places a hard fruit (e.g., apple) onto the funnel and applies excessive force on the lever in an attempt to extract juice. this misuse could result in higher-than-expected stresses on the lever, extractor, and joints, potentially leading to mechanical failure or deformation. the product must be designed to handle such misuse without catastrophic failure.",
+      "medoid_trial": "P010",
+      "size": 11
+    },
+    {
+      "arm_mix": {
+        "gpt-4o_t0": 0,
+        "gpt-5.5_xhigh": 4,
+        "gpt-5.6-sol_xhigh": 1
+      },
+      "label": "I",
+      "medoid_arm": "gpt-5.5_xhigh",
+      "medoid_entity_id": "558461b77e3623ed55fec6158f97357a2d33163b68e470a855bffda8cb2bc7e4:S1",
+      "medoid_text": "category: foreseeable misuse | name: child pulls down on the juicer lever while it is on a kitchen counter | description: a small child sees the protruding lever on the countertop and pulls it downward while the juicer is unattended, possibly with no fruit or cup in place. the child may pull from below the counter edge or at an off-axis angle rather than from the intended adult operating position. resulting operating conditions include downward_force_at_handle: 50 n to 300 n, estimated child-to-small-adult range; lateral_force_due_to_off_axis_pull: 20 n to 100 n; lever_rotation: 0\u00b0 to 70\u00b0; countertop_height: 0.85 m to 0.95 m; pinch_zone_motion: connectorl, connectorr, lever, vertrod, and extractor gaps close during rotation. the simulation demand is created by a destabilizing moment about the cast-iron base edge, off-axis forces at the lever-to-topholder pivot, connector-pin contact, column/base fastener loads, and potential finger-trap motion around the linkage.",
+      "medoid_trial": "P023",
+      "size": 5
+    },
+    {
+      "arm_mix": {
+        "gpt-4o_t0": 0,
+        "gpt-5.5_xhigh": 0,
+        "gpt-5.6-sol_xhigh": 1
+      },
+      "label": "J",
+      "medoid_arm": "gpt-5.6-sol_xhigh",
+      "medoid_entity_id": "ed4ed72c32cf5dab93182bc77fd8006b0d80a150e7f8a3a79b2696c94e657286:S2",
+      "medoid_text": "category: accidental | name: a user loses grip and the raised lever swings down toward the other hand | description: while placing or removing an orange half, a user holds the lever in its raised position with one hand and reaches toward the funnel with the other. wet juice on the handle causes the gripping hand to slip, allowing gravity and linkage geometry to accelerate the cast-iron lever, connectors, vertrod, and extractor downward. representative conditions are \"initial_lever_angle\": \"60-110 (degrees above the closed position)\", \"gravitational_acceleration\": \"9.81 (m/s\u00b2)\", \"hand_clearance_from_moving_parts\": \"0-25 (mm)\", \"surface_condition\": \"wet with citrus juice\", and \"ambient_temperature\": \"23 \u00b0c\". a transient multibody and contact simulation should calculate lever angular velocity from the cad mass properties, impacts at travel stops, connector and pivot reactions, extractor contact with the funnel or fruit, rebound, and potential finger compression at gaps around the extractor, connectors, and topholder.",
+      "medoid_trial": "P042",
+      "size": 1
+    }
+  ],
+  "scenario_entity_count": 600,
+  "scenario_threshold": 0.877206135,
+  "title": "JUICER",
+  "trials_per_arm": 50
+}

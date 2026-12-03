@@ -1,0 +1,4810 @@
+{
+  "generated_at": "2026-10-02T16:27:27.927978+00:00",
+  "label": "HUMAN-ADJUDICATED partition (Stage G of the A-H protocol); NOT emergent HAC.",
+  "caveat": "calibration and adjudication do not constitute independent validation.",
+  "join_diagnostics": {
+    "scenario": {
+      "status": "locked",
+      "resolved_path": null
+    },
+    "requirement": {
+      "adjudicated_rows": 2400,
+      "point_map_rows": 2400,
+      "joined": 2400,
+      "unmatched": 0,
+      "workbook_vs_pointmap_coord_max_abs_dev": 0.0,
+      "unmatched_examples": []
+    }
+  },
+  "scenario_family_labels": {},
+  "requirement_family_labels": {
+    "G-M01-F01": "Structural integrity and fatigue",
+    "G-M01-F02": "Thermal performance and stability",
+    "G-M01-F03": "Hazardous motion and protective response",
+    "G-M01-F04": "Secure and non-damaging gripping",
+    "G-M01-F05": "Joint wear and motion repeatability",
+    "G-M01-F06": "Harness integrity and signal continuity",
+    "G-M01-F07": "Contamination control and cleanliness",
+    "G-M01-F08": "Gripping-surface wear durability",
+    "G-M01-F09": "Humidity and corrosion durability",
+    "G-M01-F10": "Electrostatic discharge protection",
+    "G-M01-F11": "Vibration and mounting stability",
+    "G-M01-F12": "Maintenance and inspectability",
+    "G-M01-F13": "Dry-environment material stability",
+    "G-M02-F01": "Structural integrity under abnormal loading",
+    "G-M02-F02": "Stall thermal integrity and safe temperatures",
+    "G-M02-F03": "Safe access and prevention of unexpected motion",
+    "G-M02-F04": "Joint and interface integrity and alignment",
+    "G-M02-F05": "Prevention of sharp-edge and breakage injuries",
+    "G-M02-F06": "Controlled release, rebound and transient motion",
+    "G-M02-F07": "Inspection, repair and adjustment after misuse",
+    "G-M02-F08": "Overload or obstruction detection and protective response",
+    "G-M02-F09": "Travel limits and kinematic constraint",
+    "G-M02-F10": "Overload indication and misuse event information",
+    "G-M02-F11": "Harness and connector electrical integrity",
+    "G-M02-F12": "Force-sensing and feedback integrity",
+    "G-M02-F13": "Safe human contact and accessible pinch geometry",
+    "G-M02-F14": "Secure workpiece grip against slip or drop",
+    "G-M02-F15": "Containment of released parts and fragments",
+    "G-M02-F16": "Protection against improper manual adjustment",
+    "G-M02-F17": "Maintenance and misuse-prevention instructions",
+    "G-M02-F18": "Actuator and transmission tolerance of back-driving",
+    "G-M02-F19": "Containment of cascading subsystem failure",
+    "G-M02-F20": "Resistance to local finger/contact surface damage",
+    "G-M03-F01": "Structural impact resistance",
+    "G-M03-F02": "Post-impact motion and alignment",
+    "G-M03-F03": "Joint and mounting retention",
+    "G-M03-F04": "Collision stopping and overload control",
+    "G-M03-F05": "Payload and fragment containment",
+    "G-M03-F06": "Impact electrical and sensing integrity",
+    "G-M03-F07": "Impact-damage detection and safe reuse",
+    "G-M03-F08": "Post-impact exposed-hazard prevention",
+    "G-M03-F09": "Power-loss grip retention",
+    "G-M03-F10": "Dropped-workpiece damage limits",
+    "G-M03-F11": "Surface wear and coating protection",
+    "G-M03-F12": "Inspection and repair access",
+    "G-M03-F13": "Outdoor degradation resistance",
+    "G-M03-F14": "Power-loss status monitoring",
+    "G-M04-F01": "Environmental electrical integrity",
+    "G-M04-F02": "Corrosion and coating durability",
+    "G-M04-F03": "Contaminated-joint motion",
+    "G-M04-F04": "Thermomechanical fit and integrity",
+    "G-M04-F05": "Servo heat management",
+    "G-M04-F06": "Environmental serviceability",
+    "G-M04-F07": "Environmental faults and safe control",
+    "G-M04-F08": "Degradation-product and handling hazards",
+    "G-M04-F09": "Condensate and ingress control",
+    "G-M04-F10": "Environmental inspection and maintenance",
+    "G-M04-F11": "Moisture and chemical material stability",
+    "G-M04-F12": "Hot-workpiece and contact safety",
+    "G-M04-F13": "Post-exposure mechanical integrity",
+    "G-M04-F14": "Surface appearance and restoration"
+  },
+  "scenario_change_log": {
+    "status": "BLOCKED",
+    "reason": "scenario workbook unavailable (status=locked); adjudicated scenario partition not built",
+    "n_baseline_clusters": 19,
+    "n_adjudicated_families": null,
+    "n_merges": null,
+    "n_splits": null,
+    "n_entity_reassignments": null,
+    "n_one_to_one": null
+  },
+  "requirement_change_log": {
+    "per_scenario_family": {
+      "M01": {
+        "definitions": {
+          "merge": "an adjudicated family whose PLURALITY-mapped baseline clusters number >= 2",
+          "split": "a baseline (emergent) cluster whose members land in >= 2 adjudicated families",
+          "reassignment": "a member whose adjudicated family is NOT its baseline cluster's plurality family",
+          "one_to_one": "a baseline cluster whose members all land in a single adjudicated family"
+        },
+        "n_baseline_clusters": 36,
+        "n_adjudicated_families": 13,
+        "n_merges": 6,
+        "n_splits": 9,
+        "n_entity_reassignments": 37,
+        "n_one_to_one": 27,
+        "merges": [
+          {
+            "adjudicated_family": "G-M01-F01",
+            "family_label": "Structural integrity and fatigue",
+            "merged_baseline_clusters": [
+              "A",
+              "AC",
+              "AD",
+              "H"
+            ],
+            "n_merged_baseline_clusters": 4,
+            "members_from_each": {
+              "A": 84,
+              "AC": 1,
+              "AD": 1,
+              "H": 20
+            },
+            "family_total_members": 122
+          },
+          {
+            "adjudicated_family": "G-M01-F02",
+            "family_label": "Thermal performance and stability",
+            "merged_baseline_clusters": [
+              "B",
+              "L",
+              "Q"
+            ],
+            "n_merged_baseline_clusters": 3,
+            "members_from_each": {
+              "B": 80,
+              "L": 13,
+              "Q": 7
+            },
+            "family_total_members": 100
+          },
+          {
+            "adjudicated_family": "G-M01-F03",
+            "family_label": "Hazardous motion and protective response",
+            "merged_baseline_clusters": [
+              "AE",
+              "C",
+              "F",
+              "R",
+              "U"
+            ],
+            "n_merged_baseline_clusters": 5,
+            "members_from_each": {
+              "AE": 1,
+              "C": 67,
+              "F": 40,
+              "R": 3,
+              "U": 5
+            },
+            "family_total_members": 120
+          },
+          {
+            "adjudicated_family": "G-M01-F04",
+            "family_label": "Secure and non-damaging gripping",
+            "merged_baseline_clusters": [
+              "AA",
+              "AJ",
+              "D",
+              "E",
+              "M",
+              "O",
+              "X"
+            ],
+            "n_merged_baseline_clusters": 7,
+            "members_from_each": {
+              "AA": 1,
+              "AJ": 1,
+              "D": 59,
+              "E": 48,
+              "M": 10,
+              "O": 5,
+              "X": 3
+            },
+            "family_total_members": 131
+          },
+          {
+            "adjudicated_family": "G-M01-F05",
+            "family_label": "Joint wear and motion repeatability",
+            "merged_baseline_clusters": [
+              "AG",
+              "AH",
+              "G",
+              "I",
+              "N",
+              "P",
+              "W",
+              "Y"
+            ],
+            "n_merged_baseline_clusters": 8,
+            "members_from_each": {
+              "AG": 1,
+              "AH": 1,
+              "G": 22,
+              "I": 21,
+              "N": 6,
+              "P": 7,
+              "W": 4,
+              "Y": 3
+            },
+            "family_total_members": 72
+          },
+          {
+            "adjudicated_family": "G-M01-F09",
+            "family_label": "Humidity and corrosion durability",
+            "merged_baseline_clusters": [
+              "AI",
+              "S",
+              "T"
+            ],
+            "n_merged_baseline_clusters": 3,
+            "members_from_each": {
+              "AI": 1,
+              "S": 2,
+              "T": 5
+            },
+            "family_total_members": 8
+          }
+        ],
+        "splits": [
+          {
+            "baseline_cluster": "AA",
+            "baseline_total_members": 2,
+            "destination_families": {
+              "G-M01-F04": 1,
+              "G-M01-F05": 1
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M01-F04"
+          },
+          {
+            "baseline_cluster": "D",
+            "baseline_total_members": 60,
+            "destination_families": {
+              "G-M01-F04": 59,
+              "G-M01-F05": 1
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M01-F04"
+          },
+          {
+            "baseline_cluster": "G",
+            "baseline_total_members": 38,
+            "destination_families": {
+              "G-M01-F01": 16,
+              "G-M01-F05": 22
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M01-F05"
+          },
+          {
+            "baseline_cluster": "H",
+            "baseline_total_members": 25,
+            "destination_families": {
+              "G-M01-F01": 20,
+              "G-M01-F05": 5
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M01-F01"
+          },
+          {
+            "baseline_cluster": "M",
+            "baseline_total_members": 12,
+            "destination_families": {
+              "G-M01-F03": 1,
+              "G-M01-F04": 10,
+              "G-M01-F06": 1
+            },
+            "n_destination_families": 3,
+            "primary_family": "G-M01-F04"
+          },
+          {
+            "baseline_cluster": "N",
+            "baseline_total_members": 10,
+            "destination_families": {
+              "G-M01-F04": 4,
+              "G-M01-F05": 6
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M01-F05"
+          },
+          {
+            "baseline_cluster": "O",
+            "baseline_total_members": 8,
+            "destination_families": {
+              "G-M01-F03": 3,
+              "G-M01-F04": 5
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M01-F04"
+          },
+          {
+            "baseline_cluster": "R",
+            "baseline_total_members": 5,
+            "destination_families": {
+              "G-M01-F03": 3,
+              "G-M01-F06": 2
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M01-F03"
+          },
+          {
+            "baseline_cluster": "S",
+            "baseline_total_members": 5,
+            "destination_families": {
+              "G-M01-F09": 2,
+              "G-M01-F10": 1,
+              "G-M01-F13": 2
+            },
+            "n_destination_families": 3,
+            "primary_family": "G-M01-F09"
+          }
+        ],
+        "one_to_one_mappings": [
+          {
+            "baseline_cluster": "A",
+            "adjudicated_family": "G-M01-F01",
+            "family_label": "Structural integrity and fatigue",
+            "members": 84
+          },
+          {
+            "baseline_cluster": "AB",
+            "adjudicated_family": "G-M01-F12",
+            "family_label": "Maintenance and inspectability",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "AC",
+            "adjudicated_family": "G-M01-F01",
+            "family_label": "Structural integrity and fatigue",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "AD",
+            "adjudicated_family": "G-M01-F01",
+            "family_label": "Structural integrity and fatigue",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "AE",
+            "adjudicated_family": "G-M01-F03",
+            "family_label": "Hazardous motion and protective response",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "AF",
+            "adjudicated_family": "G-M01-F10",
+            "family_label": "Electrostatic discharge protection",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "AG",
+            "adjudicated_family": "G-M01-F05",
+            "family_label": "Joint wear and motion repeatability",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "AH",
+            "adjudicated_family": "G-M01-F05",
+            "family_label": "Joint wear and motion repeatability",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "AI",
+            "adjudicated_family": "G-M01-F09",
+            "family_label": "Humidity and corrosion durability",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "AJ",
+            "adjudicated_family": "G-M01-F04",
+            "family_label": "Secure and non-damaging gripping",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "B",
+            "adjudicated_family": "G-M01-F02",
+            "family_label": "Thermal performance and stability",
+            "members": 80
+          },
+          {
+            "baseline_cluster": "C",
+            "adjudicated_family": "G-M01-F03",
+            "family_label": "Hazardous motion and protective response",
+            "members": 67
+          },
+          {
+            "baseline_cluster": "E",
+            "adjudicated_family": "G-M01-F04",
+            "family_label": "Secure and non-damaging gripping",
+            "members": 48
+          },
+          {
+            "baseline_cluster": "F",
+            "adjudicated_family": "G-M01-F03",
+            "family_label": "Hazardous motion and protective response",
+            "members": 40
+          },
+          {
+            "baseline_cluster": "I",
+            "adjudicated_family": "G-M01-F05",
+            "family_label": "Joint wear and motion repeatability",
+            "members": 21
+          },
+          {
+            "baseline_cluster": "J",
+            "adjudicated_family": "G-M01-F07",
+            "family_label": "Contamination control and cleanliness",
+            "members": 18
+          },
+          {
+            "baseline_cluster": "K",
+            "adjudicated_family": "G-M01-F06",
+            "family_label": "Harness integrity and signal continuity",
+            "members": 15
+          },
+          {
+            "baseline_cluster": "L",
+            "adjudicated_family": "G-M01-F02",
+            "family_label": "Thermal performance and stability",
+            "members": 13
+          },
+          {
+            "baseline_cluster": "P",
+            "adjudicated_family": "G-M01-F05",
+            "family_label": "Joint wear and motion repeatability",
+            "members": 7
+          },
+          {
+            "baseline_cluster": "Q",
+            "adjudicated_family": "G-M01-F02",
+            "family_label": "Thermal performance and stability",
+            "members": 7
+          },
+          {
+            "baseline_cluster": "T",
+            "adjudicated_family": "G-M01-F09",
+            "family_label": "Humidity and corrosion durability",
+            "members": 5
+          },
+          {
+            "baseline_cluster": "U",
+            "adjudicated_family": "G-M01-F03",
+            "family_label": "Hazardous motion and protective response",
+            "members": 5
+          },
+          {
+            "baseline_cluster": "V",
+            "adjudicated_family": "G-M01-F08",
+            "family_label": "Gripping-surface wear durability",
+            "members": 4
+          },
+          {
+            "baseline_cluster": "W",
+            "adjudicated_family": "G-M01-F05",
+            "family_label": "Joint wear and motion repeatability",
+            "members": 4
+          },
+          {
+            "baseline_cluster": "X",
+            "adjudicated_family": "G-M01-F04",
+            "family_label": "Secure and non-damaging gripping",
+            "members": 3
+          },
+          {
+            "baseline_cluster": "Y",
+            "adjudicated_family": "G-M01-F05",
+            "family_label": "Joint wear and motion repeatability",
+            "members": 3
+          },
+          {
+            "baseline_cluster": "Z",
+            "adjudicated_family": "G-M01-F11",
+            "family_label": "Vibration and mounting stability",
+            "members": 2
+          }
+        ],
+        "crosstab_baseline_to_family": {
+          "A": {
+            "G-M01-F01": 84
+          },
+          "AA": {
+            "G-M01-F04": 1,
+            "G-M01-F05": 1
+          },
+          "AB": {
+            "G-M01-F12": 1
+          },
+          "AC": {
+            "G-M01-F01": 1
+          },
+          "AD": {
+            "G-M01-F01": 1
+          },
+          "AE": {
+            "G-M01-F03": 1
+          },
+          "AF": {
+            "G-M01-F10": 1
+          },
+          "AG": {
+            "G-M01-F05": 1
+          },
+          "AH": {
+            "G-M01-F05": 1
+          },
+          "AI": {
+            "G-M01-F09": 1
+          },
+          "AJ": {
+            "G-M01-F04": 1
+          },
+          "B": {
+            "G-M01-F02": 80
+          },
+          "C": {
+            "G-M01-F03": 67
+          },
+          "D": {
+            "G-M01-F04": 59,
+            "G-M01-F05": 1
+          },
+          "E": {
+            "G-M01-F04": 48
+          },
+          "F": {
+            "G-M01-F03": 40
+          },
+          "G": {
+            "G-M01-F01": 16,
+            "G-M01-F05": 22
+          },
+          "H": {
+            "G-M01-F01": 20,
+            "G-M01-F05": 5
+          },
+          "I": {
+            "G-M01-F05": 21
+          },
+          "J": {
+            "G-M01-F07": 18
+          },
+          "K": {
+            "G-M01-F06": 15
+          },
+          "L": {
+            "G-M01-F02": 13
+          },
+          "M": {
+            "G-M01-F03": 1,
+            "G-M01-F04": 10,
+            "G-M01-F06": 1
+          },
+          "N": {
+            "G-M01-F04": 4,
+            "G-M01-F05": 6
+          },
+          "O": {
+            "G-M01-F03": 3,
+            "G-M01-F04": 5
+          },
+          "P": {
+            "G-M01-F05": 7
+          },
+          "Q": {
+            "G-M01-F02": 7
+          },
+          "R": {
+            "G-M01-F03": 3,
+            "G-M01-F06": 2
+          },
+          "S": {
+            "G-M01-F09": 2,
+            "G-M01-F10": 1,
+            "G-M01-F13": 2
+          },
+          "T": {
+            "G-M01-F09": 5
+          },
+          "U": {
+            "G-M01-F03": 5
+          },
+          "V": {
+            "G-M01-F08": 4
+          },
+          "W": {
+            "G-M01-F05": 4
+          },
+          "X": {
+            "G-M01-F04": 3
+          },
+          "Y": {
+            "G-M01-F05": 3
+          },
+          "Z": {
+            "G-M01-F11": 2
+          }
+        },
+        "baseline_cluster_totals": {
+          "A": 84,
+          "AA": 2,
+          "AB": 1,
+          "AC": 1,
+          "AD": 1,
+          "AE": 1,
+          "AF": 1,
+          "AG": 1,
+          "AH": 1,
+          "AI": 1,
+          "AJ": 1,
+          "B": 80,
+          "C": 67,
+          "D": 60,
+          "E": 48,
+          "F": 40,
+          "G": 38,
+          "H": 25,
+          "I": 21,
+          "J": 18,
+          "K": 15,
+          "L": 13,
+          "M": 12,
+          "N": 10,
+          "O": 8,
+          "P": 7,
+          "Q": 7,
+          "R": 5,
+          "S": 5,
+          "T": 5,
+          "U": 5,
+          "V": 4,
+          "W": 4,
+          "X": 3,
+          "Y": 3,
+          "Z": 2
+        },
+        "adjudicated_family_totals": {
+          "G-M01-F01": 122,
+          "G-M01-F04": 131,
+          "G-M01-F05": 72,
+          "G-M01-F12": 1,
+          "G-M01-F03": 120,
+          "G-M01-F10": 2,
+          "G-M01-F09": 8,
+          "G-M01-F02": 100,
+          "G-M01-F07": 18,
+          "G-M01-F06": 18,
+          "G-M01-F13": 2,
+          "G-M01-F08": 4,
+          "G-M01-F11": 2
+        },
+        "primary_family_per_baseline": {
+          "A": "G-M01-F01",
+          "AA": "G-M01-F04",
+          "AB": "G-M01-F12",
+          "AC": "G-M01-F01",
+          "AD": "G-M01-F01",
+          "AE": "G-M01-F03",
+          "AF": "G-M01-F10",
+          "AG": "G-M01-F05",
+          "AH": "G-M01-F05",
+          "AI": "G-M01-F09",
+          "AJ": "G-M01-F04",
+          "B": "G-M01-F02",
+          "C": "G-M01-F03",
+          "D": "G-M01-F04",
+          "E": "G-M01-F04",
+          "F": "G-M01-F03",
+          "G": "G-M01-F05",
+          "H": "G-M01-F01",
+          "I": "G-M01-F05",
+          "J": "G-M01-F07",
+          "K": "G-M01-F06",
+          "L": "G-M01-F02",
+          "M": "G-M01-F04",
+          "N": "G-M01-F05",
+          "O": "G-M01-F04",
+          "P": "G-M01-F05",
+          "Q": "G-M01-F02",
+          "R": "G-M01-F03",
+          "S": "G-M01-F09",
+          "T": "G-M01-F09",
+          "U": "G-M01-F03",
+          "V": "G-M01-F08",
+          "W": "G-M01-F05",
+          "X": "G-M01-F04",
+          "Y": "G-M01-F05",
+          "Z": "G-M01-F11"
+        }
+      },
+      "M02": {
+        "definitions": {
+          "merge": "an adjudicated family whose PLURALITY-mapped baseline clusters number >= 2",
+          "split": "a baseline (emergent) cluster whose members land in >= 2 adjudicated families",
+          "reassignment": "a member whose adjudicated family is NOT its baseline cluster's plurality family",
+          "one_to_one": "a baseline cluster whose members all land in a single adjudicated family"
+        },
+        "n_baseline_clusters": 105,
+        "n_adjudicated_families": 20,
+        "n_merges": 17,
+        "n_splits": 18,
+        "n_entity_reassignments": 21,
+        "n_one_to_one": 87,
+        "merges": [
+          {
+            "adjudicated_family": "G-M02-F01",
+            "family_label": "Structural integrity under abnormal loading",
+            "merged_baseline_clusters": [
+              "A",
+              "AI",
+              "AM",
+              "BH",
+              "CE",
+              "CT",
+              "CV",
+              "E",
+              "G",
+              "Z"
+            ],
+            "n_merged_baseline_clusters": 10,
+            "members_from_each": {
+              "A": 97,
+              "AI": 3,
+              "AM": 3,
+              "BH": 1,
+              "CE": 1,
+              "CT": 1,
+              "CV": 1,
+              "E": 27,
+              "G": 15,
+              "Z": 4
+            },
+            "family_total_members": 155
+          },
+          {
+            "adjudicated_family": "G-M02-F02",
+            "family_label": "Stall thermal integrity and safe temperatures",
+            "merged_baseline_clusters": [
+              "AD",
+              "B",
+              "CG",
+              "CK"
+            ],
+            "n_merged_baseline_clusters": 4,
+            "members_from_each": {
+              "AD": 3,
+              "B": 76,
+              "CG": 1,
+              "CK": 1
+            },
+            "family_total_members": 81
+          },
+          {
+            "adjudicated_family": "G-M02-F03",
+            "family_label": "Safe access and prevention of unexpected motion",
+            "merged_baseline_clusters": [
+              "AP",
+              "AW",
+              "BD",
+              "BK",
+              "BY",
+              "C",
+              "CM",
+              "CP"
+            ],
+            "n_merged_baseline_clusters": 8,
+            "members_from_each": {
+              "AP": 1,
+              "AW": 2,
+              "BD": 2,
+              "BK": 1,
+              "BY": 1,
+              "C": 61,
+              "CM": 1,
+              "CP": 1
+            },
+            "family_total_members": 71
+          },
+          {
+            "adjudicated_family": "G-M02-F04",
+            "family_label": "Joint and interface integrity and alignment",
+            "merged_baseline_clusters": [
+              "AO",
+              "AY",
+              "BA",
+              "BB",
+              "BC",
+              "BG",
+              "BJ",
+              "BM",
+              "BT",
+              "BX",
+              "BZ",
+              "CQ",
+              "CR",
+              "CY",
+              "CZ",
+              "D",
+              "I",
+              "K",
+              "M",
+              "P",
+              "Q",
+              "X"
+            ],
+            "n_merged_baseline_clusters": 22,
+            "members_from_each": {
+              "AO": 2,
+              "AY": 2,
+              "BA": 1,
+              "BB": 2,
+              "BC": 2,
+              "BG": 1,
+              "BJ": 1,
+              "BM": 1,
+              "BT": 1,
+              "BX": 1,
+              "BZ": 1,
+              "CQ": 1,
+              "CR": 1,
+              "CY": 1,
+              "CZ": 1,
+              "D": 42,
+              "I": 16,
+              "K": 11,
+              "M": 9,
+              "P": 6,
+              "Q": 4,
+              "X": 4
+            },
+            "family_total_members": 112
+          },
+          {
+            "adjudicated_family": "G-M02-F06",
+            "family_label": "Controlled release, rebound and transient motion",
+            "merged_baseline_clusters": [
+              "AF",
+              "AH",
+              "AX",
+              "AZ",
+              "BS",
+              "BU",
+              "CH",
+              "CS"
+            ],
+            "n_merged_baseline_clusters": 8,
+            "members_from_each": {
+              "AF": 3,
+              "AH": 3,
+              "AX": 1,
+              "AZ": 1,
+              "BS": 1,
+              "BU": 1,
+              "CH": 1,
+              "CS": 1
+            },
+            "family_total_members": 14
+          },
+          {
+            "adjudicated_family": "G-M02-F07",
+            "family_label": "Inspection, repair and adjustment after misuse",
+            "merged_baseline_clusters": [
+              "AA",
+              "BN",
+              "BP",
+              "CX",
+              "DA",
+              "H"
+            ],
+            "n_merged_baseline_clusters": 6,
+            "members_from_each": {
+              "AA": 4,
+              "BN": 1,
+              "BP": 1,
+              "CX": 1,
+              "DA": 1,
+              "H": 16
+            },
+            "family_total_members": 24
+          },
+          {
+            "adjudicated_family": "G-M02-F08",
+            "family_label": "Overload or obstruction detection and protective response",
+            "merged_baseline_clusters": [
+              "AG",
+              "AJ",
+              "AS",
+              "BE",
+              "BI",
+              "BL",
+              "BQ",
+              "BV",
+              "CD",
+              "CI",
+              "CO",
+              "J",
+              "N",
+              "R",
+              "S",
+              "T",
+              "U"
+            ],
+            "n_merged_baseline_clusters": 17,
+            "members_from_each": {
+              "AG": 2,
+              "AJ": 1,
+              "AS": 2,
+              "BE": 2,
+              "BI": 2,
+              "BL": 1,
+              "BQ": 1,
+              "BV": 1,
+              "CD": 1,
+              "CI": 1,
+              "CO": 1,
+              "J": 13,
+              "N": 9,
+              "R": 5,
+              "S": 4,
+              "T": 4,
+              "U": 4
+            },
+            "family_total_members": 56
+          },
+          {
+            "adjudicated_family": "G-M02-F10",
+            "family_label": "Overload indication and misuse event information",
+            "merged_baseline_clusters": [
+              "BO",
+              "L"
+            ],
+            "n_merged_baseline_clusters": 2,
+            "members_from_each": {
+              "BO": 1,
+              "L": 8
+            },
+            "family_total_members": 9
+          },
+          {
+            "adjudicated_family": "G-M02-F11",
+            "family_label": "Harness and connector electrical integrity",
+            "merged_baseline_clusters": [
+              "CF",
+              "O"
+            ],
+            "n_merged_baseline_clusters": 2,
+            "members_from_each": {
+              "CF": 1,
+              "O": 8
+            },
+            "family_total_members": 10
+          },
+          {
+            "adjudicated_family": "G-M02-F12",
+            "family_label": "Force-sensing and feedback integrity",
+            "merged_baseline_clusters": [
+              "AK",
+              "AR",
+              "AU",
+              "CB"
+            ],
+            "n_merged_baseline_clusters": 4,
+            "members_from_each": {
+              "AK": 2,
+              "AR": 2,
+              "AU": 2,
+              "CB": 1
+            },
+            "family_total_members": 9
+          },
+          {
+            "adjudicated_family": "G-M02-F13",
+            "family_label": "Safe human contact and accessible pinch geometry",
+            "merged_baseline_clusters": [
+              "CA",
+              "V",
+              "W"
+            ],
+            "n_merged_baseline_clusters": 3,
+            "members_from_each": {
+              "CA": 1,
+              "V": 5,
+              "W": 4
+            },
+            "family_total_members": 10
+          },
+          {
+            "adjudicated_family": "G-M02-F14",
+            "family_label": "Secure workpiece grip against slip or drop",
+            "merged_baseline_clusters": [
+              "AV",
+              "Y"
+            ],
+            "n_merged_baseline_clusters": 2,
+            "members_from_each": {
+              "AV": 2,
+              "Y": 4
+            },
+            "family_total_members": 6
+          },
+          {
+            "adjudicated_family": "G-M02-F15",
+            "family_label": "Containment of released parts and fragments",
+            "merged_baseline_clusters": [
+              "AE",
+              "BF",
+              "CW"
+            ],
+            "n_merged_baseline_clusters": 3,
+            "members_from_each": {
+              "AE": 3,
+              "BF": 2,
+              "CW": 1
+            },
+            "family_total_members": 6
+          },
+          {
+            "adjudicated_family": "G-M02-F16",
+            "family_label": "Protection against improper manual adjustment",
+            "merged_baseline_clusters": [
+              "AC",
+              "AL"
+            ],
+            "n_merged_baseline_clusters": 2,
+            "members_from_each": {
+              "AC": 3,
+              "AL": 3
+            },
+            "family_total_members": 7
+          },
+          {
+            "adjudicated_family": "G-M02-F17",
+            "family_label": "Maintenance and misuse-prevention instructions",
+            "merged_baseline_clusters": [
+              "AB",
+              "AN",
+              "BW"
+            ],
+            "n_merged_baseline_clusters": 3,
+            "members_from_each": {
+              "AB": 4,
+              "AN": 2,
+              "BW": 1
+            },
+            "family_total_members": 7
+          },
+          {
+            "adjudicated_family": "G-M02-F18",
+            "family_label": "Actuator and transmission tolerance of back-driving",
+            "merged_baseline_clusters": [
+              "CJ",
+              "CN"
+            ],
+            "n_merged_baseline_clusters": 2,
+            "members_from_each": {
+              "CJ": 1,
+              "CN": 1
+            },
+            "family_total_members": 7
+          },
+          {
+            "adjudicated_family": "G-M02-F20",
+            "family_label": "Resistance to local finger/contact surface damage",
+            "merged_baseline_clusters": [
+              "AT",
+              "BR",
+              "CC",
+              "CL"
+            ],
+            "n_merged_baseline_clusters": 4,
+            "members_from_each": {
+              "AT": 2,
+              "BR": 1,
+              "CC": 1,
+              "CL": 1
+            },
+            "family_total_members": 5
+          }
+        ],
+        "splits": [
+          {
+            "baseline_cluster": "AC",
+            "baseline_total_members": 4,
+            "destination_families": {
+              "G-M02-F01": 1,
+              "G-M02-F16": 3
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M02-F16"
+          },
+          {
+            "baseline_cluster": "AG",
+            "baseline_total_members": 3,
+            "destination_families": {
+              "G-M02-F06": 1,
+              "G-M02-F08": 2
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M02-F08"
+          },
+          {
+            "baseline_cluster": "AJ",
+            "baseline_total_members": 3,
+            "destination_families": {
+              "G-M02-F08": 1,
+              "G-M02-F16": 1,
+              "G-M02-F18": 1
+            },
+            "n_destination_families": 3,
+            "primary_family": "G-M02-F08"
+          },
+          {
+            "baseline_cluster": "AK",
+            "baseline_total_members": 3,
+            "destination_families": {
+              "G-M02-F12": 2,
+              "G-M02-F18": 1
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M02-F12"
+          },
+          {
+            "baseline_cluster": "AP",
+            "baseline_total_members": 2,
+            "destination_families": {
+              "G-M02-F03": 1,
+              "G-M02-F06": 1
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M02-F03"
+          },
+          {
+            "baseline_cluster": "AX",
+            "baseline_total_members": 2,
+            "destination_families": {
+              "G-M02-F06": 1,
+              "G-M02-F18": 1
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M02-F06"
+          },
+          {
+            "baseline_cluster": "AZ",
+            "baseline_total_members": 2,
+            "destination_families": {
+              "G-M02-F06": 1,
+              "G-M02-F11": 1
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M02-F06"
+          },
+          {
+            "baseline_cluster": "BA",
+            "baseline_total_members": 2,
+            "destination_families": {
+              "G-M02-F04": 1,
+              "G-M02-F18": 1
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M02-F04"
+          },
+          {
+            "baseline_cluster": "BG",
+            "baseline_total_members": 2,
+            "destination_families": {
+              "G-M02-F04": 1,
+              "G-M02-F12": 1
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M02-F04"
+          },
+          {
+            "baseline_cluster": "BH",
+            "baseline_total_members": 2,
+            "destination_families": {
+              "G-M02-F01": 1,
+              "G-M02-F18": 1
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M02-F01"
+          },
+          {
+            "baseline_cluster": "C",
+            "baseline_total_members": 63,
+            "destination_families": {
+              "G-M02-F03": 61,
+              "G-M02-F08": 2
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M02-F03"
+          },
+          {
+            "baseline_cluster": "G",
+            "baseline_total_members": 16,
+            "destination_families": {
+              "G-M02-F01": 15,
+              "G-M02-F04": 1
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M02-F01"
+          },
+          {
+            "baseline_cluster": "L",
+            "baseline_total_members": 10,
+            "destination_families": {
+              "G-M02-F09": 2,
+              "G-M02-F10": 8
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M02-F10"
+          },
+          {
+            "baseline_cluster": "M",
+            "baseline_total_members": 10,
+            "destination_families": {
+              "G-M02-F01": 1,
+              "G-M02-F04": 9
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M02-F04"
+          },
+          {
+            "baseline_cluster": "Q",
+            "baseline_total_members": 5,
+            "destination_families": {
+              "G-M02-F04": 4,
+              "G-M02-F12": 1
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M02-F04"
+          },
+          {
+            "baseline_cluster": "S",
+            "baseline_total_members": 5,
+            "destination_families": {
+              "G-M02-F08": 4,
+              "G-M02-F09": 1
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M02-F08"
+          },
+          {
+            "baseline_cluster": "T",
+            "baseline_total_members": 5,
+            "destination_families": {
+              "G-M02-F03": 1,
+              "G-M02-F08": 4
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M02-F08"
+          },
+          {
+            "baseline_cluster": "U",
+            "baseline_total_members": 5,
+            "destination_families": {
+              "G-M02-F08": 4,
+              "G-M02-F09": 1
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M02-F08"
+          }
+        ],
+        "one_to_one_mappings": [
+          {
+            "baseline_cluster": "A",
+            "adjudicated_family": "G-M02-F01",
+            "family_label": "Structural integrity under abnormal loading",
+            "members": 97
+          },
+          {
+            "baseline_cluster": "AA",
+            "adjudicated_family": "G-M02-F07",
+            "family_label": "Inspection, repair and adjustment after misuse",
+            "members": 4
+          },
+          {
+            "baseline_cluster": "AB",
+            "adjudicated_family": "G-M02-F17",
+            "family_label": "Maintenance and misuse-prevention instructions",
+            "members": 4
+          },
+          {
+            "baseline_cluster": "AD",
+            "adjudicated_family": "G-M02-F02",
+            "family_label": "Stall thermal integrity and safe temperatures",
+            "members": 3
+          },
+          {
+            "baseline_cluster": "AE",
+            "adjudicated_family": "G-M02-F15",
+            "family_label": "Containment of released parts and fragments",
+            "members": 3
+          },
+          {
+            "baseline_cluster": "AF",
+            "adjudicated_family": "G-M02-F06",
+            "family_label": "Controlled release, rebound and transient motion",
+            "members": 3
+          },
+          {
+            "baseline_cluster": "AH",
+            "adjudicated_family": "G-M02-F06",
+            "family_label": "Controlled release, rebound and transient motion",
+            "members": 3
+          },
+          {
+            "baseline_cluster": "AI",
+            "adjudicated_family": "G-M02-F01",
+            "family_label": "Structural integrity under abnormal loading",
+            "members": 3
+          },
+          {
+            "baseline_cluster": "AL",
+            "adjudicated_family": "G-M02-F16",
+            "family_label": "Protection against improper manual adjustment",
+            "members": 3
+          },
+          {
+            "baseline_cluster": "AM",
+            "adjudicated_family": "G-M02-F01",
+            "family_label": "Structural integrity under abnormal loading",
+            "members": 3
+          },
+          {
+            "baseline_cluster": "AN",
+            "adjudicated_family": "G-M02-F17",
+            "family_label": "Maintenance and misuse-prevention instructions",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AO",
+            "adjudicated_family": "G-M02-F04",
+            "family_label": "Joint and interface integrity and alignment",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AQ",
+            "adjudicated_family": "G-M02-F19",
+            "family_label": "Containment of cascading subsystem failure",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AR",
+            "adjudicated_family": "G-M02-F12",
+            "family_label": "Force-sensing and feedback integrity",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AS",
+            "adjudicated_family": "G-M02-F08",
+            "family_label": "Overload or obstruction detection and protective response",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AT",
+            "adjudicated_family": "G-M02-F20",
+            "family_label": "Resistance to local finger/contact surface damage",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AU",
+            "adjudicated_family": "G-M02-F12",
+            "family_label": "Force-sensing and feedback integrity",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AV",
+            "adjudicated_family": "G-M02-F14",
+            "family_label": "Secure workpiece grip against slip or drop",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AW",
+            "adjudicated_family": "G-M02-F03",
+            "family_label": "Safe access and prevention of unexpected motion",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AY",
+            "adjudicated_family": "G-M02-F04",
+            "family_label": "Joint and interface integrity and alignment",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "B",
+            "adjudicated_family": "G-M02-F02",
+            "family_label": "Stall thermal integrity and safe temperatures",
+            "members": 76
+          },
+          {
+            "baseline_cluster": "BB",
+            "adjudicated_family": "G-M02-F04",
+            "family_label": "Joint and interface integrity and alignment",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "BC",
+            "adjudicated_family": "G-M02-F04",
+            "family_label": "Joint and interface integrity and alignment",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "BD",
+            "adjudicated_family": "G-M02-F03",
+            "family_label": "Safe access and prevention of unexpected motion",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "BE",
+            "adjudicated_family": "G-M02-F08",
+            "family_label": "Overload or obstruction detection and protective response",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "BF",
+            "adjudicated_family": "G-M02-F15",
+            "family_label": "Containment of released parts and fragments",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "BI",
+            "adjudicated_family": "G-M02-F08",
+            "family_label": "Overload or obstruction detection and protective response",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "BJ",
+            "adjudicated_family": "G-M02-F04",
+            "family_label": "Joint and interface integrity and alignment",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BK",
+            "adjudicated_family": "G-M02-F03",
+            "family_label": "Safe access and prevention of unexpected motion",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BL",
+            "adjudicated_family": "G-M02-F08",
+            "family_label": "Overload or obstruction detection and protective response",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BM",
+            "adjudicated_family": "G-M02-F04",
+            "family_label": "Joint and interface integrity and alignment",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BN",
+            "adjudicated_family": "G-M02-F07",
+            "family_label": "Inspection, repair and adjustment after misuse",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BO",
+            "adjudicated_family": "G-M02-F10",
+            "family_label": "Overload indication and misuse event information",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BP",
+            "adjudicated_family": "G-M02-F07",
+            "family_label": "Inspection, repair and adjustment after misuse",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BQ",
+            "adjudicated_family": "G-M02-F08",
+            "family_label": "Overload or obstruction detection and protective response",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BR",
+            "adjudicated_family": "G-M02-F20",
+            "family_label": "Resistance to local finger/contact surface damage",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BS",
+            "adjudicated_family": "G-M02-F06",
+            "family_label": "Controlled release, rebound and transient motion",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BT",
+            "adjudicated_family": "G-M02-F04",
+            "family_label": "Joint and interface integrity and alignment",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BU",
+            "adjudicated_family": "G-M02-F06",
+            "family_label": "Controlled release, rebound and transient motion",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BV",
+            "adjudicated_family": "G-M02-F08",
+            "family_label": "Overload or obstruction detection and protective response",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BW",
+            "adjudicated_family": "G-M02-F17",
+            "family_label": "Maintenance and misuse-prevention instructions",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BX",
+            "adjudicated_family": "G-M02-F04",
+            "family_label": "Joint and interface integrity and alignment",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BY",
+            "adjudicated_family": "G-M02-F03",
+            "family_label": "Safe access and prevention of unexpected motion",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BZ",
+            "adjudicated_family": "G-M02-F04",
+            "family_label": "Joint and interface integrity and alignment",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CA",
+            "adjudicated_family": "G-M02-F13",
+            "family_label": "Safe human contact and accessible pinch geometry",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CB",
+            "adjudicated_family": "G-M02-F12",
+            "family_label": "Force-sensing and feedback integrity",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CC",
+            "adjudicated_family": "G-M02-F20",
+            "family_label": "Resistance to local finger/contact surface damage",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CD",
+            "adjudicated_family": "G-M02-F08",
+            "family_label": "Overload or obstruction detection and protective response",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CE",
+            "adjudicated_family": "G-M02-F01",
+            "family_label": "Structural integrity under abnormal loading",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CF",
+            "adjudicated_family": "G-M02-F11",
+            "family_label": "Harness and connector electrical integrity",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CG",
+            "adjudicated_family": "G-M02-F02",
+            "family_label": "Stall thermal integrity and safe temperatures",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CH",
+            "adjudicated_family": "G-M02-F06",
+            "family_label": "Controlled release, rebound and transient motion",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CI",
+            "adjudicated_family": "G-M02-F08",
+            "family_label": "Overload or obstruction detection and protective response",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CJ",
+            "adjudicated_family": "G-M02-F18",
+            "family_label": "Actuator and transmission tolerance of back-driving",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CK",
+            "adjudicated_family": "G-M02-F02",
+            "family_label": "Stall thermal integrity and safe temperatures",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CL",
+            "adjudicated_family": "G-M02-F20",
+            "family_label": "Resistance to local finger/contact surface damage",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CM",
+            "adjudicated_family": "G-M02-F03",
+            "family_label": "Safe access and prevention of unexpected motion",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CN",
+            "adjudicated_family": "G-M02-F18",
+            "family_label": "Actuator and transmission tolerance of back-driving",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CO",
+            "adjudicated_family": "G-M02-F08",
+            "family_label": "Overload or obstruction detection and protective response",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CP",
+            "adjudicated_family": "G-M02-F03",
+            "family_label": "Safe access and prevention of unexpected motion",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CQ",
+            "adjudicated_family": "G-M02-F04",
+            "family_label": "Joint and interface integrity and alignment",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CR",
+            "adjudicated_family": "G-M02-F04",
+            "family_label": "Joint and interface integrity and alignment",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CS",
+            "adjudicated_family": "G-M02-F06",
+            "family_label": "Controlled release, rebound and transient motion",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CT",
+            "adjudicated_family": "G-M02-F01",
+            "family_label": "Structural integrity under abnormal loading",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CU",
+            "adjudicated_family": "G-M02-F09",
+            "family_label": "Travel limits and kinematic constraint",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CV",
+            "adjudicated_family": "G-M02-F01",
+            "family_label": "Structural integrity under abnormal loading",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CW",
+            "adjudicated_family": "G-M02-F15",
+            "family_label": "Containment of released parts and fragments",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CX",
+            "adjudicated_family": "G-M02-F07",
+            "family_label": "Inspection, repair and adjustment after misuse",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CY",
+            "adjudicated_family": "G-M02-F04",
+            "family_label": "Joint and interface integrity and alignment",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "CZ",
+            "adjudicated_family": "G-M02-F04",
+            "family_label": "Joint and interface integrity and alignment",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "D",
+            "adjudicated_family": "G-M02-F04",
+            "family_label": "Joint and interface integrity and alignment",
+            "members": 42
+          },
+          {
+            "baseline_cluster": "DA",
+            "adjudicated_family": "G-M02-F07",
+            "family_label": "Inspection, repair and adjustment after misuse",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "E",
+            "adjudicated_family": "G-M02-F01",
+            "family_label": "Structural integrity under abnormal loading",
+            "members": 27
+          },
+          {
+            "baseline_cluster": "F",
+            "adjudicated_family": "G-M02-F05",
+            "family_label": "Prevention of sharp-edge and breakage injuries",
+            "members": 16
+          },
+          {
+            "baseline_cluster": "H",
+            "adjudicated_family": "G-M02-F07",
+            "family_label": "Inspection, repair and adjustment after misuse",
+            "members": 16
+          },
+          {
+            "baseline_cluster": "I",
+            "adjudicated_family": "G-M02-F04",
+            "family_label": "Joint and interface integrity and alignment",
+            "members": 16
+          },
+          {
+            "baseline_cluster": "J",
+            "adjudicated_family": "G-M02-F08",
+            "family_label": "Overload or obstruction detection and protective response",
+            "members": 13
+          },
+          {
+            "baseline_cluster": "K",
+            "adjudicated_family": "G-M02-F04",
+            "family_label": "Joint and interface integrity and alignment",
+            "members": 11
+          },
+          {
+            "baseline_cluster": "N",
+            "adjudicated_family": "G-M02-F08",
+            "family_label": "Overload or obstruction detection and protective response",
+            "members": 9
+          },
+          {
+            "baseline_cluster": "O",
+            "adjudicated_family": "G-M02-F11",
+            "family_label": "Harness and connector electrical integrity",
+            "members": 8
+          },
+          {
+            "baseline_cluster": "P",
+            "adjudicated_family": "G-M02-F04",
+            "family_label": "Joint and interface integrity and alignment",
+            "members": 6
+          },
+          {
+            "baseline_cluster": "R",
+            "adjudicated_family": "G-M02-F08",
+            "family_label": "Overload or obstruction detection and protective response",
+            "members": 5
+          },
+          {
+            "baseline_cluster": "V",
+            "adjudicated_family": "G-M02-F13",
+            "family_label": "Safe human contact and accessible pinch geometry",
+            "members": 5
+          },
+          {
+            "baseline_cluster": "W",
+            "adjudicated_family": "G-M02-F13",
+            "family_label": "Safe human contact and accessible pinch geometry",
+            "members": 4
+          },
+          {
+            "baseline_cluster": "X",
+            "adjudicated_family": "G-M02-F04",
+            "family_label": "Joint and interface integrity and alignment",
+            "members": 4
+          },
+          {
+            "baseline_cluster": "Y",
+            "adjudicated_family": "G-M02-F14",
+            "family_label": "Secure workpiece grip against slip or drop",
+            "members": 4
+          },
+          {
+            "baseline_cluster": "Z",
+            "adjudicated_family": "G-M02-F01",
+            "family_label": "Structural integrity under abnormal loading",
+            "members": 4
+          }
+        ],
+        "crosstab_baseline_to_family": {
+          "A": {
+            "G-M02-F01": 97
+          },
+          "AA": {
+            "G-M02-F07": 4
+          },
+          "AB": {
+            "G-M02-F17": 4
+          },
+          "AC": {
+            "G-M02-F01": 1,
+            "G-M02-F16": 3
+          },
+          "AD": {
+            "G-M02-F02": 3
+          },
+          "AE": {
+            "G-M02-F15": 3
+          },
+          "AF": {
+            "G-M02-F06": 3
+          },
+          "AG": {
+            "G-M02-F06": 1,
+            "G-M02-F08": 2
+          },
+          "AH": {
+            "G-M02-F06": 3
+          },
+          "AI": {
+            "G-M02-F01": 3
+          },
+          "AJ": {
+            "G-M02-F08": 1,
+            "G-M02-F16": 1,
+            "G-M02-F18": 1
+          },
+          "AK": {
+            "G-M02-F12": 2,
+            "G-M02-F18": 1
+          },
+          "AL": {
+            "G-M02-F16": 3
+          },
+          "AM": {
+            "G-M02-F01": 3
+          },
+          "AN": {
+            "G-M02-F17": 2
+          },
+          "AO": {
+            "G-M02-F04": 2
+          },
+          "AP": {
+            "G-M02-F03": 1,
+            "G-M02-F06": 1
+          },
+          "AQ": {
+            "G-M02-F19": 2
+          },
+          "AR": {
+            "G-M02-F12": 2
+          },
+          "AS": {
+            "G-M02-F08": 2
+          },
+          "AT": {
+            "G-M02-F20": 2
+          },
+          "AU": {
+            "G-M02-F12": 2
+          },
+          "AV": {
+            "G-M02-F14": 2
+          },
+          "AW": {
+            "G-M02-F03": 2
+          },
+          "AX": {
+            "G-M02-F06": 1,
+            "G-M02-F18": 1
+          },
+          "AY": {
+            "G-M02-F04": 2
+          },
+          "AZ": {
+            "G-M02-F06": 1,
+            "G-M02-F11": 1
+          },
+          "B": {
+            "G-M02-F02": 76
+          },
+          "BA": {
+            "G-M02-F04": 1,
+            "G-M02-F18": 1
+          },
+          "BB": {
+            "G-M02-F04": 2
+          },
+          "BC": {
+            "G-M02-F04": 2
+          },
+          "BD": {
+            "G-M02-F03": 2
+          },
+          "BE": {
+            "G-M02-F08": 2
+          },
+          "BF": {
+            "G-M02-F15": 2
+          },
+          "BG": {
+            "G-M02-F04": 1,
+            "G-M02-F12": 1
+          },
+          "BH": {
+            "G-M02-F01": 1,
+            "G-M02-F18": 1
+          },
+          "BI": {
+            "G-M02-F08": 2
+          },
+          "BJ": {
+            "G-M02-F04": 1
+          },
+          "BK": {
+            "G-M02-F03": 1
+          },
+          "BL": {
+            "G-M02-F08": 1
+          },
+          "BM": {
+            "G-M02-F04": 1
+          },
+          "BN": {
+            "G-M02-F07": 1
+          },
+          "BO": {
+            "G-M02-F10": 1
+          },
+          "BP": {
+            "G-M02-F07": 1
+          },
+          "BQ": {
+            "G-M02-F08": 1
+          },
+          "BR": {
+            "G-M02-F20": 1
+          },
+          "BS": {
+            "G-M02-F06": 1
+          },
+          "BT": {
+            "G-M02-F04": 1
+          },
+          "BU": {
+            "G-M02-F06": 1
+          },
+          "BV": {
+            "G-M02-F08": 1
+          },
+          "BW": {
+            "G-M02-F17": 1
+          },
+          "BX": {
+            "G-M02-F04": 1
+          },
+          "BY": {
+            "G-M02-F03": 1
+          },
+          "BZ": {
+            "G-M02-F04": 1
+          },
+          "C": {
+            "G-M02-F03": 61,
+            "G-M02-F08": 2
+          },
+          "CA": {
+            "G-M02-F13": 1
+          },
+          "CB": {
+            "G-M02-F12": 1
+          },
+          "CC": {
+            "G-M02-F20": 1
+          },
+          "CD": {
+            "G-M02-F08": 1
+          },
+          "CE": {
+            "G-M02-F01": 1
+          },
+          "CF": {
+            "G-M02-F11": 1
+          },
+          "CG": {
+            "G-M02-F02": 1
+          },
+          "CH": {
+            "G-M02-F06": 1
+          },
+          "CI": {
+            "G-M02-F08": 1
+          },
+          "CJ": {
+            "G-M02-F18": 1
+          },
+          "CK": {
+            "G-M02-F02": 1
+          },
+          "CL": {
+            "G-M02-F20": 1
+          },
+          "CM": {
+            "G-M02-F03": 1
+          },
+          "CN": {
+            "G-M02-F18": 1
+          },
+          "CO": {
+            "G-M02-F08": 1
+          },
+          "CP": {
+            "G-M02-F03": 1
+          },
+          "CQ": {
+            "G-M02-F04": 1
+          },
+          "CR": {
+            "G-M02-F04": 1
+          },
+          "CS": {
+            "G-M02-F06": 1
+          },
+          "CT": {
+            "G-M02-F01": 1
+          },
+          "CU": {
+            "G-M02-F09": 1
+          },
+          "CV": {
+            "G-M02-F01": 1
+          },
+          "CW": {
+            "G-M02-F15": 1
+          },
+          "CX": {
+            "G-M02-F07": 1
+          },
+          "CY": {
+            "G-M02-F04": 1
+          },
+          "CZ": {
+            "G-M02-F04": 1
+          },
+          "D": {
+            "G-M02-F04": 42
+          },
+          "DA": {
+            "G-M02-F07": 1
+          },
+          "E": {
+            "G-M02-F01": 27
+          },
+          "F": {
+            "G-M02-F05": 16
+          },
+          "G": {
+            "G-M02-F01": 15,
+            "G-M02-F04": 1
+          },
+          "H": {
+            "G-M02-F07": 16
+          },
+          "I": {
+            "G-M02-F04": 16
+          },
+          "J": {
+            "G-M02-F08": 13
+          },
+          "K": {
+            "G-M02-F04": 11
+          },
+          "L": {
+            "G-M02-F09": 2,
+            "G-M02-F10": 8
+          },
+          "M": {
+            "G-M02-F01": 1,
+            "G-M02-F04": 9
+          },
+          "N": {
+            "G-M02-F08": 9
+          },
+          "O": {
+            "G-M02-F11": 8
+          },
+          "P": {
+            "G-M02-F04": 6
+          },
+          "Q": {
+            "G-M02-F04": 4,
+            "G-M02-F12": 1
+          },
+          "R": {
+            "G-M02-F08": 5
+          },
+          "S": {
+            "G-M02-F08": 4,
+            "G-M02-F09": 1
+          },
+          "T": {
+            "G-M02-F03": 1,
+            "G-M02-F08": 4
+          },
+          "U": {
+            "G-M02-F08": 4,
+            "G-M02-F09": 1
+          },
+          "V": {
+            "G-M02-F13": 5
+          },
+          "W": {
+            "G-M02-F13": 4
+          },
+          "X": {
+            "G-M02-F04": 4
+          },
+          "Y": {
+            "G-M02-F14": 4
+          },
+          "Z": {
+            "G-M02-F01": 4
+          }
+        },
+        "baseline_cluster_totals": {
+          "A": 97,
+          "AA": 4,
+          "AB": 4,
+          "AC": 4,
+          "AD": 3,
+          "AE": 3,
+          "AF": 3,
+          "AG": 3,
+          "AH": 3,
+          "AI": 3,
+          "AJ": 3,
+          "AK": 3,
+          "AL": 3,
+          "AM": 3,
+          "AN": 2,
+          "AO": 2,
+          "AP": 2,
+          "AQ": 2,
+          "AR": 2,
+          "AS": 2,
+          "AT": 2,
+          "AU": 2,
+          "AV": 2,
+          "AW": 2,
+          "AX": 2,
+          "AY": 2,
+          "AZ": 2,
+          "B": 76,
+          "BA": 2,
+          "BB": 2,
+          "BC": 2,
+          "BD": 2,
+          "BE": 2,
+          "BF": 2,
+          "BG": 2,
+          "BH": 2,
+          "BI": 2,
+          "BJ": 1,
+          "BK": 1,
+          "BL": 1,
+          "BM": 1,
+          "BN": 1,
+          "BO": 1,
+          "BP": 1,
+          "BQ": 1,
+          "BR": 1,
+          "BS": 1,
+          "BT": 1,
+          "BU": 1,
+          "BV": 1,
+          "BW": 1,
+          "BX": 1,
+          "BY": 1,
+          "BZ": 1,
+          "C": 63,
+          "CA": 1,
+          "CB": 1,
+          "CC": 1,
+          "CD": 1,
+          "CE": 1,
+          "CF": 1,
+          "CG": 1,
+          "CH": 1,
+          "CI": 1,
+          "CJ": 1,
+          "CK": 1,
+          "CL": 1,
+          "CM": 1,
+          "CN": 1,
+          "CO": 1,
+          "CP": 1,
+          "CQ": 1,
+          "CR": 1,
+          "CS": 1,
+          "CT": 1,
+          "CU": 1,
+          "CV": 1,
+          "CW": 1,
+          "CX": 1,
+          "CY": 1,
+          "CZ": 1,
+          "D": 42,
+          "DA": 1,
+          "E": 27,
+          "F": 16,
+          "G": 16,
+          "H": 16,
+          "I": 16,
+          "J": 13,
+          "K": 11,
+          "L": 10,
+          "M": 10,
+          "N": 9,
+          "O": 8,
+          "P": 6,
+          "Q": 5,
+          "R": 5,
+          "S": 5,
+          "T": 5,
+          "U": 5,
+          "V": 5,
+          "W": 4,
+          "X": 4,
+          "Y": 4,
+          "Z": 4
+        },
+        "adjudicated_family_totals": {
+          "G-M02-F01": 155,
+          "G-M02-F07": 24,
+          "G-M02-F17": 7,
+          "G-M02-F16": 7,
+          "G-M02-F02": 81,
+          "G-M02-F15": 6,
+          "G-M02-F06": 14,
+          "G-M02-F08": 56,
+          "G-M02-F18": 7,
+          "G-M02-F12": 9,
+          "G-M02-F04": 112,
+          "G-M02-F03": 71,
+          "G-M02-F19": 2,
+          "G-M02-F20": 5,
+          "G-M02-F14": 6,
+          "G-M02-F11": 10,
+          "G-M02-F10": 9,
+          "G-M02-F13": 10,
+          "G-M02-F09": 5,
+          "G-M02-F05": 16
+        },
+        "primary_family_per_baseline": {
+          "A": "G-M02-F01",
+          "AA": "G-M02-F07",
+          "AB": "G-M02-F17",
+          "AC": "G-M02-F16",
+          "AD": "G-M02-F02",
+          "AE": "G-M02-F15",
+          "AF": "G-M02-F06",
+          "AG": "G-M02-F08",
+          "AH": "G-M02-F06",
+          "AI": "G-M02-F01",
+          "AJ": "G-M02-F08",
+          "AK": "G-M02-F12",
+          "AL": "G-M02-F16",
+          "AM": "G-M02-F01",
+          "AN": "G-M02-F17",
+          "AO": "G-M02-F04",
+          "AP": "G-M02-F03",
+          "AQ": "G-M02-F19",
+          "AR": "G-M02-F12",
+          "AS": "G-M02-F08",
+          "AT": "G-M02-F20",
+          "AU": "G-M02-F12",
+          "AV": "G-M02-F14",
+          "AW": "G-M02-F03",
+          "AX": "G-M02-F06",
+          "AY": "G-M02-F04",
+          "AZ": "G-M02-F06",
+          "B": "G-M02-F02",
+          "BA": "G-M02-F04",
+          "BB": "G-M02-F04",
+          "BC": "G-M02-F04",
+          "BD": "G-M02-F03",
+          "BE": "G-M02-F08",
+          "BF": "G-M02-F15",
+          "BG": "G-M02-F04",
+          "BH": "G-M02-F01",
+          "BI": "G-M02-F08",
+          "BJ": "G-M02-F04",
+          "BK": "G-M02-F03",
+          "BL": "G-M02-F08",
+          "BM": "G-M02-F04",
+          "BN": "G-M02-F07",
+          "BO": "G-M02-F10",
+          "BP": "G-M02-F07",
+          "BQ": "G-M02-F08",
+          "BR": "G-M02-F20",
+          "BS": "G-M02-F06",
+          "BT": "G-M02-F04",
+          "BU": "G-M02-F06",
+          "BV": "G-M02-F08",
+          "BW": "G-M02-F17",
+          "BX": "G-M02-F04",
+          "BY": "G-M02-F03",
+          "BZ": "G-M02-F04",
+          "C": "G-M02-F03",
+          "CA": "G-M02-F13",
+          "CB": "G-M02-F12",
+          "CC": "G-M02-F20",
+          "CD": "G-M02-F08",
+          "CE": "G-M02-F01",
+          "CF": "G-M02-F11",
+          "CG": "G-M02-F02",
+          "CH": "G-M02-F06",
+          "CI": "G-M02-F08",
+          "CJ": "G-M02-F18",
+          "CK": "G-M02-F02",
+          "CL": "G-M02-F20",
+          "CM": "G-M02-F03",
+          "CN": "G-M02-F18",
+          "CO": "G-M02-F08",
+          "CP": "G-M02-F03",
+          "CQ": "G-M02-F04",
+          "CR": "G-M02-F04",
+          "CS": "G-M02-F06",
+          "CT": "G-M02-F01",
+          "CU": "G-M02-F09",
+          "CV": "G-M02-F01",
+          "CW": "G-M02-F15",
+          "CX": "G-M02-F07",
+          "CY": "G-M02-F04",
+          "CZ": "G-M02-F04",
+          "D": "G-M02-F04",
+          "DA": "G-M02-F07",
+          "E": "G-M02-F01",
+          "F": "G-M02-F05",
+          "G": "G-M02-F01",
+          "H": "G-M02-F07",
+          "I": "G-M02-F04",
+          "J": "G-M02-F08",
+          "K": "G-M02-F04",
+          "L": "G-M02-F10",
+          "M": "G-M02-F04",
+          "N": "G-M02-F08",
+          "O": "G-M02-F11",
+          "P": "G-M02-F04",
+          "Q": "G-M02-F04",
+          "R": "G-M02-F08",
+          "S": "G-M02-F08",
+          "T": "G-M02-F08",
+          "U": "G-M02-F08",
+          "V": "G-M02-F13",
+          "W": "G-M02-F13",
+          "X": "G-M02-F04",
+          "Y": "G-M02-F14",
+          "Z": "G-M02-F01"
+        }
+      },
+      "M03": {
+        "definitions": {
+          "merge": "an adjudicated family whose PLURALITY-mapped baseline clusters number >= 2",
+          "split": "a baseline (emergent) cluster whose members land in >= 2 adjudicated families",
+          "reassignment": "a member whose adjudicated family is NOT its baseline cluster's plurality family",
+          "one_to_one": "a baseline cluster whose members all land in a single adjudicated family"
+        },
+        "n_baseline_clusters": 71,
+        "n_adjudicated_families": 14,
+        "n_merges": 12,
+        "n_splits": 13,
+        "n_entity_reassignments": 33,
+        "n_one_to_one": 58,
+        "merges": [
+          {
+            "adjudicated_family": "G-M03-F01",
+            "family_label": "Structural impact resistance",
+            "merged_baseline_clusters": [
+              "AI",
+              "AL",
+              "AN",
+              "AP",
+              "AT",
+              "B",
+              "BJ",
+              "BM",
+              "C",
+              "F",
+              "H",
+              "P",
+              "R",
+              "X"
+            ],
+            "n_merged_baseline_clusters": 14,
+            "members_from_each": {
+              "AI": 2,
+              "AL": 2,
+              "AN": 2,
+              "AP": 2,
+              "AT": 1,
+              "B": 52,
+              "BJ": 1,
+              "BM": 1,
+              "C": 44,
+              "F": 37,
+              "H": 22,
+              "P": 10,
+              "R": 10,
+              "X": 4
+            },
+            "family_total_members": 197
+          },
+          {
+            "adjudicated_family": "G-M03-F02",
+            "family_label": "Post-impact motion and alignment",
+            "merged_baseline_clusters": [
+              "A",
+              "AR",
+              "AY",
+              "AZ",
+              "BL",
+              "BN",
+              "J",
+              "M"
+            ],
+            "n_merged_baseline_clusters": 8,
+            "members_from_each": {
+              "A": 60,
+              "AR": 2,
+              "AY": 1,
+              "AZ": 1,
+              "BL": 1,
+              "BN": 1,
+              "J": 15,
+              "M": 14
+            },
+            "family_total_members": 106
+          },
+          {
+            "adjudicated_family": "G-M03-F03",
+            "family_label": "Joint and mounting retention",
+            "merged_baseline_clusters": [
+              "AO",
+              "AQ",
+              "BE",
+              "BS",
+              "E",
+              "G"
+            ],
+            "n_merged_baseline_clusters": 6,
+            "members_from_each": {
+              "AO": 2,
+              "AQ": 2,
+              "BE": 1,
+              "BS": 1,
+              "E": 29,
+              "G": 22
+            },
+            "family_total_members": 65
+          },
+          {
+            "adjudicated_family": "G-M03-F04",
+            "family_label": "Collision stopping and overload control",
+            "merged_baseline_clusters": [
+              "AA",
+              "AE",
+              "AU",
+              "BG",
+              "BH",
+              "BK",
+              "I",
+              "U",
+              "Y"
+            ],
+            "n_merged_baseline_clusters": 9,
+            "members_from_each": {
+              "AA": 3,
+              "AE": 3,
+              "AU": 1,
+              "BG": 1,
+              "BH": 1,
+              "BK": 1,
+              "I": 22,
+              "U": 5,
+              "Y": 4
+            },
+            "family_total_members": 42
+          },
+          {
+            "adjudicated_family": "G-M03-F05",
+            "family_label": "Payload and fragment containment",
+            "merged_baseline_clusters": [
+              "AG",
+              "BB",
+              "K",
+              "Q"
+            ],
+            "n_merged_baseline_clusters": 4,
+            "members_from_each": {
+              "AG": 3,
+              "BB": 1,
+              "K": 16,
+              "Q": 10
+            },
+            "family_total_members": 33
+          },
+          {
+            "adjudicated_family": "G-M03-F06",
+            "family_label": "Impact electrical and sensing integrity",
+            "merged_baseline_clusters": [
+              "AB",
+              "AH",
+              "AM",
+              "AS",
+              "AV",
+              "BC",
+              "BF",
+              "BR",
+              "L",
+              "O"
+            ],
+            "n_merged_baseline_clusters": 10,
+            "members_from_each": {
+              "AB": 3,
+              "AH": 2,
+              "AM": 2,
+              "AS": 1,
+              "AV": 1,
+              "BC": 1,
+              "BF": 1,
+              "BR": 1,
+              "L": 15,
+              "O": 12
+            },
+            "family_total_members": 40
+          },
+          {
+            "adjudicated_family": "G-M03-F07",
+            "family_label": "Impact-damage detection and safe reuse",
+            "merged_baseline_clusters": [
+              "AD",
+              "BA",
+              "N"
+            ],
+            "n_merged_baseline_clusters": 3,
+            "members_from_each": {
+              "AD": 3,
+              "BA": 1,
+              "N": 14
+            },
+            "family_total_members": 20
+          },
+          {
+            "adjudicated_family": "G-M03-F08",
+            "family_label": "Post-impact exposed-hazard prevention",
+            "merged_baseline_clusters": [
+              "AJ",
+              "AK",
+              "D",
+              "T"
+            ],
+            "n_merged_baseline_clusters": 4,
+            "members_from_each": {
+              "AJ": 2,
+              "AK": 2,
+              "D": 41,
+              "T": 8
+            },
+            "family_total_members": 53
+          },
+          {
+            "adjudicated_family": "G-M03-F09",
+            "family_label": "Power-loss grip retention",
+            "merged_baseline_clusters": [
+              "AC",
+              "BQ",
+              "S"
+            ],
+            "n_merged_baseline_clusters": 3,
+            "members_from_each": {
+              "AC": 2,
+              "BQ": 1,
+              "S": 10
+            },
+            "family_total_members": 13
+          },
+          {
+            "adjudicated_family": "G-M03-F10",
+            "family_label": "Dropped-workpiece damage limits",
+            "merged_baseline_clusters": [
+              "AF",
+              "V",
+              "Z"
+            ],
+            "n_merged_baseline_clusters": 3,
+            "members_from_each": {
+              "AF": 2,
+              "V": 3,
+              "Z": 3
+            },
+            "family_total_members": 8
+          },
+          {
+            "adjudicated_family": "G-M03-F11",
+            "family_label": "Surface wear and coating protection",
+            "merged_baseline_clusters": [
+              "BI",
+              "W"
+            ],
+            "n_merged_baseline_clusters": 2,
+            "members_from_each": {
+              "BI": 1,
+              "W": 5
+            },
+            "family_total_members": 6
+          },
+          {
+            "adjudicated_family": "G-M03-F12",
+            "family_label": "Inspection and repair access",
+            "merged_baseline_clusters": [
+              "AX",
+              "BD",
+              "BO"
+            ],
+            "n_merged_baseline_clusters": 3,
+            "members_from_each": {
+              "AX": 1,
+              "BD": 1,
+              "BO": 1
+            },
+            "family_total_members": 3
+          }
+        ],
+        "splits": [
+          {
+            "baseline_cluster": "A",
+            "baseline_total_members": 66,
+            "destination_families": {
+              "G-M03-F02": 60,
+              "G-M03-F03": 6
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M03-F02"
+          },
+          {
+            "baseline_cluster": "AA",
+            "baseline_total_members": 4,
+            "destination_families": {
+              "G-M03-F04": 3,
+              "G-M03-F05": 1
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M03-F04"
+          },
+          {
+            "baseline_cluster": "AC",
+            "baseline_total_members": 3,
+            "destination_families": {
+              "G-M03-F05": 1,
+              "G-M03-F09": 2
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M03-F09"
+          },
+          {
+            "baseline_cluster": "AF",
+            "baseline_total_members": 3,
+            "destination_families": {
+              "G-M03-F01": 1,
+              "G-M03-F10": 2
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M03-F10"
+          },
+          {
+            "baseline_cluster": "E",
+            "baseline_total_members": 38,
+            "destination_families": {
+              "G-M03-F02": 9,
+              "G-M03-F03": 29
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M03-F03"
+          },
+          {
+            "baseline_cluster": "G",
+            "baseline_total_members": 24,
+            "destination_families": {
+              "G-M03-F02": 1,
+              "G-M03-F03": 22,
+              "G-M03-F06": 1
+            },
+            "n_destination_families": 3,
+            "primary_family": "G-M03-F03"
+          },
+          {
+            "baseline_cluster": "J",
+            "baseline_total_members": 20,
+            "destination_families": {
+              "G-M03-F01": 3,
+              "G-M03-F02": 15,
+              "G-M03-F03": 2
+            },
+            "n_destination_families": 3,
+            "primary_family": "G-M03-F02"
+          },
+          {
+            "baseline_cluster": "O",
+            "baseline_total_members": 13,
+            "destination_families": {
+              "G-M03-F06": 12,
+              "G-M03-F07": 1
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M03-F06"
+          },
+          {
+            "baseline_cluster": "P",
+            "baseline_total_members": 11,
+            "destination_families": {
+              "G-M03-F01": 10,
+              "G-M03-F02": 1
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M03-F01"
+          },
+          {
+            "baseline_cluster": "Q",
+            "baseline_total_members": 11,
+            "destination_families": {
+              "G-M03-F04": 1,
+              "G-M03-F05": 10
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M03-F05"
+          },
+          {
+            "baseline_cluster": "U",
+            "baseline_total_members": 7,
+            "destination_families": {
+              "G-M03-F04": 5,
+              "G-M03-F05": 1,
+              "G-M03-F07": 1
+            },
+            "n_destination_families": 3,
+            "primary_family": "G-M03-F04"
+          },
+          {
+            "baseline_cluster": "V",
+            "baseline_total_members": 5,
+            "destination_families": {
+              "G-M03-F01": 2,
+              "G-M03-F10": 3
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M03-F10"
+          },
+          {
+            "baseline_cluster": "Z",
+            "baseline_total_members": 4,
+            "destination_families": {
+              "G-M03-F01": 1,
+              "G-M03-F10": 3
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M03-F10"
+          }
+        ],
+        "one_to_one_mappings": [
+          {
+            "baseline_cluster": "AB",
+            "adjudicated_family": "G-M03-F06",
+            "family_label": "Impact electrical and sensing integrity",
+            "members": 3
+          },
+          {
+            "baseline_cluster": "AD",
+            "adjudicated_family": "G-M03-F07",
+            "family_label": "Impact-damage detection and safe reuse",
+            "members": 3
+          },
+          {
+            "baseline_cluster": "AE",
+            "adjudicated_family": "G-M03-F04",
+            "family_label": "Collision stopping and overload control",
+            "members": 3
+          },
+          {
+            "baseline_cluster": "AG",
+            "adjudicated_family": "G-M03-F05",
+            "family_label": "Payload and fragment containment",
+            "members": 3
+          },
+          {
+            "baseline_cluster": "AH",
+            "adjudicated_family": "G-M03-F06",
+            "family_label": "Impact electrical and sensing integrity",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AI",
+            "adjudicated_family": "G-M03-F01",
+            "family_label": "Structural impact resistance",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AJ",
+            "adjudicated_family": "G-M03-F08",
+            "family_label": "Post-impact exposed-hazard prevention",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AK",
+            "adjudicated_family": "G-M03-F08",
+            "family_label": "Post-impact exposed-hazard prevention",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AL",
+            "adjudicated_family": "G-M03-F01",
+            "family_label": "Structural impact resistance",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AM",
+            "adjudicated_family": "G-M03-F06",
+            "family_label": "Impact electrical and sensing integrity",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AN",
+            "adjudicated_family": "G-M03-F01",
+            "family_label": "Structural impact resistance",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AO",
+            "adjudicated_family": "G-M03-F03",
+            "family_label": "Joint and mounting retention",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AP",
+            "adjudicated_family": "G-M03-F01",
+            "family_label": "Structural impact resistance",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AQ",
+            "adjudicated_family": "G-M03-F03",
+            "family_label": "Joint and mounting retention",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AR",
+            "adjudicated_family": "G-M03-F02",
+            "family_label": "Post-impact motion and alignment",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AS",
+            "adjudicated_family": "G-M03-F06",
+            "family_label": "Impact electrical and sensing integrity",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "AT",
+            "adjudicated_family": "G-M03-F01",
+            "family_label": "Structural impact resistance",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "AU",
+            "adjudicated_family": "G-M03-F04",
+            "family_label": "Collision stopping and overload control",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "AV",
+            "adjudicated_family": "G-M03-F06",
+            "family_label": "Impact electrical and sensing integrity",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "AW",
+            "adjudicated_family": "G-M03-F13",
+            "family_label": "Outdoor degradation resistance",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "AX",
+            "adjudicated_family": "G-M03-F12",
+            "family_label": "Inspection and repair access",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "AY",
+            "adjudicated_family": "G-M03-F02",
+            "family_label": "Post-impact motion and alignment",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "AZ",
+            "adjudicated_family": "G-M03-F02",
+            "family_label": "Post-impact motion and alignment",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "B",
+            "adjudicated_family": "G-M03-F01",
+            "family_label": "Structural impact resistance",
+            "members": 52
+          },
+          {
+            "baseline_cluster": "BA",
+            "adjudicated_family": "G-M03-F07",
+            "family_label": "Impact-damage detection and safe reuse",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BB",
+            "adjudicated_family": "G-M03-F05",
+            "family_label": "Payload and fragment containment",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BC",
+            "adjudicated_family": "G-M03-F06",
+            "family_label": "Impact electrical and sensing integrity",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BD",
+            "adjudicated_family": "G-M03-F12",
+            "family_label": "Inspection and repair access",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BE",
+            "adjudicated_family": "G-M03-F03",
+            "family_label": "Joint and mounting retention",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BF",
+            "adjudicated_family": "G-M03-F06",
+            "family_label": "Impact electrical and sensing integrity",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BG",
+            "adjudicated_family": "G-M03-F04",
+            "family_label": "Collision stopping and overload control",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BH",
+            "adjudicated_family": "G-M03-F04",
+            "family_label": "Collision stopping and overload control",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BI",
+            "adjudicated_family": "G-M03-F11",
+            "family_label": "Surface wear and coating protection",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BJ",
+            "adjudicated_family": "G-M03-F01",
+            "family_label": "Structural impact resistance",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BK",
+            "adjudicated_family": "G-M03-F04",
+            "family_label": "Collision stopping and overload control",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BL",
+            "adjudicated_family": "G-M03-F02",
+            "family_label": "Post-impact motion and alignment",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BM",
+            "adjudicated_family": "G-M03-F01",
+            "family_label": "Structural impact resistance",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BN",
+            "adjudicated_family": "G-M03-F02",
+            "family_label": "Post-impact motion and alignment",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BO",
+            "adjudicated_family": "G-M03-F12",
+            "family_label": "Inspection and repair access",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BP",
+            "adjudicated_family": "G-M03-F14",
+            "family_label": "Power-loss status monitoring",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BQ",
+            "adjudicated_family": "G-M03-F09",
+            "family_label": "Power-loss grip retention",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BR",
+            "adjudicated_family": "G-M03-F06",
+            "family_label": "Impact electrical and sensing integrity",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BS",
+            "adjudicated_family": "G-M03-F03",
+            "family_label": "Joint and mounting retention",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "C",
+            "adjudicated_family": "G-M03-F01",
+            "family_label": "Structural impact resistance",
+            "members": 44
+          },
+          {
+            "baseline_cluster": "D",
+            "adjudicated_family": "G-M03-F08",
+            "family_label": "Post-impact exposed-hazard prevention",
+            "members": 41
+          },
+          {
+            "baseline_cluster": "F",
+            "adjudicated_family": "G-M03-F01",
+            "family_label": "Structural impact resistance",
+            "members": 37
+          },
+          {
+            "baseline_cluster": "H",
+            "adjudicated_family": "G-M03-F01",
+            "family_label": "Structural impact resistance",
+            "members": 22
+          },
+          {
+            "baseline_cluster": "I",
+            "adjudicated_family": "G-M03-F04",
+            "family_label": "Collision stopping and overload control",
+            "members": 22
+          },
+          {
+            "baseline_cluster": "K",
+            "adjudicated_family": "G-M03-F05",
+            "family_label": "Payload and fragment containment",
+            "members": 16
+          },
+          {
+            "baseline_cluster": "L",
+            "adjudicated_family": "G-M03-F06",
+            "family_label": "Impact electrical and sensing integrity",
+            "members": 15
+          },
+          {
+            "baseline_cluster": "M",
+            "adjudicated_family": "G-M03-F02",
+            "family_label": "Post-impact motion and alignment",
+            "members": 14
+          },
+          {
+            "baseline_cluster": "N",
+            "adjudicated_family": "G-M03-F07",
+            "family_label": "Impact-damage detection and safe reuse",
+            "members": 14
+          },
+          {
+            "baseline_cluster": "R",
+            "adjudicated_family": "G-M03-F01",
+            "family_label": "Structural impact resistance",
+            "members": 10
+          },
+          {
+            "baseline_cluster": "S",
+            "adjudicated_family": "G-M03-F09",
+            "family_label": "Power-loss grip retention",
+            "members": 10
+          },
+          {
+            "baseline_cluster": "T",
+            "adjudicated_family": "G-M03-F08",
+            "family_label": "Post-impact exposed-hazard prevention",
+            "members": 8
+          },
+          {
+            "baseline_cluster": "W",
+            "adjudicated_family": "G-M03-F11",
+            "family_label": "Surface wear and coating protection",
+            "members": 5
+          },
+          {
+            "baseline_cluster": "X",
+            "adjudicated_family": "G-M03-F01",
+            "family_label": "Structural impact resistance",
+            "members": 4
+          },
+          {
+            "baseline_cluster": "Y",
+            "adjudicated_family": "G-M03-F04",
+            "family_label": "Collision stopping and overload control",
+            "members": 4
+          }
+        ],
+        "crosstab_baseline_to_family": {
+          "A": {
+            "G-M03-F02": 60,
+            "G-M03-F03": 6
+          },
+          "AA": {
+            "G-M03-F04": 3,
+            "G-M03-F05": 1
+          },
+          "AB": {
+            "G-M03-F06": 3
+          },
+          "AC": {
+            "G-M03-F05": 1,
+            "G-M03-F09": 2
+          },
+          "AD": {
+            "G-M03-F07": 3
+          },
+          "AE": {
+            "G-M03-F04": 3
+          },
+          "AF": {
+            "G-M03-F01": 1,
+            "G-M03-F10": 2
+          },
+          "AG": {
+            "G-M03-F05": 3
+          },
+          "AH": {
+            "G-M03-F06": 2
+          },
+          "AI": {
+            "G-M03-F01": 2
+          },
+          "AJ": {
+            "G-M03-F08": 2
+          },
+          "AK": {
+            "G-M03-F08": 2
+          },
+          "AL": {
+            "G-M03-F01": 2
+          },
+          "AM": {
+            "G-M03-F06": 2
+          },
+          "AN": {
+            "G-M03-F01": 2
+          },
+          "AO": {
+            "G-M03-F03": 2
+          },
+          "AP": {
+            "G-M03-F01": 2
+          },
+          "AQ": {
+            "G-M03-F03": 2
+          },
+          "AR": {
+            "G-M03-F02": 2
+          },
+          "AS": {
+            "G-M03-F06": 1
+          },
+          "AT": {
+            "G-M03-F01": 1
+          },
+          "AU": {
+            "G-M03-F04": 1
+          },
+          "AV": {
+            "G-M03-F06": 1
+          },
+          "AW": {
+            "G-M03-F13": 1
+          },
+          "AX": {
+            "G-M03-F12": 1
+          },
+          "AY": {
+            "G-M03-F02": 1
+          },
+          "AZ": {
+            "G-M03-F02": 1
+          },
+          "B": {
+            "G-M03-F01": 52
+          },
+          "BA": {
+            "G-M03-F07": 1
+          },
+          "BB": {
+            "G-M03-F05": 1
+          },
+          "BC": {
+            "G-M03-F06": 1
+          },
+          "BD": {
+            "G-M03-F12": 1
+          },
+          "BE": {
+            "G-M03-F03": 1
+          },
+          "BF": {
+            "G-M03-F06": 1
+          },
+          "BG": {
+            "G-M03-F04": 1
+          },
+          "BH": {
+            "G-M03-F04": 1
+          },
+          "BI": {
+            "G-M03-F11": 1
+          },
+          "BJ": {
+            "G-M03-F01": 1
+          },
+          "BK": {
+            "G-M03-F04": 1
+          },
+          "BL": {
+            "G-M03-F02": 1
+          },
+          "BM": {
+            "G-M03-F01": 1
+          },
+          "BN": {
+            "G-M03-F02": 1
+          },
+          "BO": {
+            "G-M03-F12": 1
+          },
+          "BP": {
+            "G-M03-F14": 1
+          },
+          "BQ": {
+            "G-M03-F09": 1
+          },
+          "BR": {
+            "G-M03-F06": 1
+          },
+          "BS": {
+            "G-M03-F03": 1
+          },
+          "C": {
+            "G-M03-F01": 44
+          },
+          "D": {
+            "G-M03-F08": 41
+          },
+          "E": {
+            "G-M03-F02": 9,
+            "G-M03-F03": 29
+          },
+          "F": {
+            "G-M03-F01": 37
+          },
+          "G": {
+            "G-M03-F02": 1,
+            "G-M03-F03": 22,
+            "G-M03-F06": 1
+          },
+          "H": {
+            "G-M03-F01": 22
+          },
+          "I": {
+            "G-M03-F04": 22
+          },
+          "J": {
+            "G-M03-F01": 3,
+            "G-M03-F02": 15,
+            "G-M03-F03": 2
+          },
+          "K": {
+            "G-M03-F05": 16
+          },
+          "L": {
+            "G-M03-F06": 15
+          },
+          "M": {
+            "G-M03-F02": 14
+          },
+          "N": {
+            "G-M03-F07": 14
+          },
+          "O": {
+            "G-M03-F06": 12,
+            "G-M03-F07": 1
+          },
+          "P": {
+            "G-M03-F01": 10,
+            "G-M03-F02": 1
+          },
+          "Q": {
+            "G-M03-F04": 1,
+            "G-M03-F05": 10
+          },
+          "R": {
+            "G-M03-F01": 10
+          },
+          "S": {
+            "G-M03-F09": 10
+          },
+          "T": {
+            "G-M03-F08": 8
+          },
+          "U": {
+            "G-M03-F04": 5,
+            "G-M03-F05": 1,
+            "G-M03-F07": 1
+          },
+          "V": {
+            "G-M03-F01": 2,
+            "G-M03-F10": 3
+          },
+          "W": {
+            "G-M03-F11": 5
+          },
+          "X": {
+            "G-M03-F01": 4
+          },
+          "Y": {
+            "G-M03-F04": 4
+          },
+          "Z": {
+            "G-M03-F01": 1,
+            "G-M03-F10": 3
+          }
+        },
+        "baseline_cluster_totals": {
+          "A": 66,
+          "AA": 4,
+          "AB": 3,
+          "AC": 3,
+          "AD": 3,
+          "AE": 3,
+          "AF": 3,
+          "AG": 3,
+          "AH": 2,
+          "AI": 2,
+          "AJ": 2,
+          "AK": 2,
+          "AL": 2,
+          "AM": 2,
+          "AN": 2,
+          "AO": 2,
+          "AP": 2,
+          "AQ": 2,
+          "AR": 2,
+          "AS": 1,
+          "AT": 1,
+          "AU": 1,
+          "AV": 1,
+          "AW": 1,
+          "AX": 1,
+          "AY": 1,
+          "AZ": 1,
+          "B": 52,
+          "BA": 1,
+          "BB": 1,
+          "BC": 1,
+          "BD": 1,
+          "BE": 1,
+          "BF": 1,
+          "BG": 1,
+          "BH": 1,
+          "BI": 1,
+          "BJ": 1,
+          "BK": 1,
+          "BL": 1,
+          "BM": 1,
+          "BN": 1,
+          "BO": 1,
+          "BP": 1,
+          "BQ": 1,
+          "BR": 1,
+          "BS": 1,
+          "C": 44,
+          "D": 41,
+          "E": 38,
+          "F": 37,
+          "G": 24,
+          "H": 22,
+          "I": 22,
+          "J": 20,
+          "K": 16,
+          "L": 15,
+          "M": 14,
+          "N": 14,
+          "O": 13,
+          "P": 11,
+          "Q": 11,
+          "R": 10,
+          "S": 10,
+          "T": 8,
+          "U": 7,
+          "V": 5,
+          "W": 5,
+          "X": 4,
+          "Y": 4,
+          "Z": 4
+        },
+        "adjudicated_family_totals": {
+          "G-M03-F02": 106,
+          "G-M03-F03": 65,
+          "G-M03-F04": 42,
+          "G-M03-F05": 33,
+          "G-M03-F06": 40,
+          "G-M03-F09": 13,
+          "G-M03-F07": 20,
+          "G-M03-F01": 197,
+          "G-M03-F10": 8,
+          "G-M03-F08": 53,
+          "G-M03-F13": 1,
+          "G-M03-F12": 3,
+          "G-M03-F11": 6,
+          "G-M03-F14": 1
+        },
+        "primary_family_per_baseline": {
+          "A": "G-M03-F02",
+          "AA": "G-M03-F04",
+          "AB": "G-M03-F06",
+          "AC": "G-M03-F09",
+          "AD": "G-M03-F07",
+          "AE": "G-M03-F04",
+          "AF": "G-M03-F10",
+          "AG": "G-M03-F05",
+          "AH": "G-M03-F06",
+          "AI": "G-M03-F01",
+          "AJ": "G-M03-F08",
+          "AK": "G-M03-F08",
+          "AL": "G-M03-F01",
+          "AM": "G-M03-F06",
+          "AN": "G-M03-F01",
+          "AO": "G-M03-F03",
+          "AP": "G-M03-F01",
+          "AQ": "G-M03-F03",
+          "AR": "G-M03-F02",
+          "AS": "G-M03-F06",
+          "AT": "G-M03-F01",
+          "AU": "G-M03-F04",
+          "AV": "G-M03-F06",
+          "AW": "G-M03-F13",
+          "AX": "G-M03-F12",
+          "AY": "G-M03-F02",
+          "AZ": "G-M03-F02",
+          "B": "G-M03-F01",
+          "BA": "G-M03-F07",
+          "BB": "G-M03-F05",
+          "BC": "G-M03-F06",
+          "BD": "G-M03-F12",
+          "BE": "G-M03-F03",
+          "BF": "G-M03-F06",
+          "BG": "G-M03-F04",
+          "BH": "G-M03-F04",
+          "BI": "G-M03-F11",
+          "BJ": "G-M03-F01",
+          "BK": "G-M03-F04",
+          "BL": "G-M03-F02",
+          "BM": "G-M03-F01",
+          "BN": "G-M03-F02",
+          "BO": "G-M03-F12",
+          "BP": "G-M03-F14",
+          "BQ": "G-M03-F09",
+          "BR": "G-M03-F06",
+          "BS": "G-M03-F03",
+          "C": "G-M03-F01",
+          "D": "G-M03-F08",
+          "E": "G-M03-F03",
+          "F": "G-M03-F01",
+          "G": "G-M03-F03",
+          "H": "G-M03-F01",
+          "I": "G-M03-F04",
+          "J": "G-M03-F02",
+          "K": "G-M03-F05",
+          "L": "G-M03-F06",
+          "M": "G-M03-F02",
+          "N": "G-M03-F07",
+          "O": "G-M03-F06",
+          "P": "G-M03-F01",
+          "Q": "G-M03-F05",
+          "R": "G-M03-F01",
+          "S": "G-M03-F09",
+          "T": "G-M03-F08",
+          "U": "G-M03-F04",
+          "V": "G-M03-F10",
+          "W": "G-M03-F11",
+          "X": "G-M03-F01",
+          "Y": "G-M03-F04",
+          "Z": "G-M03-F10"
+        }
+      },
+      "M04": {
+        "definitions": {
+          "merge": "an adjudicated family whose PLURALITY-mapped baseline clusters number >= 2",
+          "split": "a baseline (emergent) cluster whose members land in >= 2 adjudicated families",
+          "reassignment": "a member whose adjudicated family is NOT its baseline cluster's plurality family",
+          "one_to_one": "a baseline cluster whose members all land in a single adjudicated family"
+        },
+        "n_baseline_clusters": 68,
+        "n_adjudicated_families": 14,
+        "n_merges": 12,
+        "n_splits": 10,
+        "n_entity_reassignments": 17,
+        "n_one_to_one": 58,
+        "merges": [
+          {
+            "adjudicated_family": "G-M04-F01",
+            "family_label": "Environmental electrical integrity",
+            "merged_baseline_clusters": [
+              "A",
+              "BD",
+              "BK",
+              "E",
+              "L",
+              "Y"
+            ],
+            "n_merged_baseline_clusters": 6,
+            "members_from_each": {
+              "A": 98,
+              "BD": 1,
+              "BK": 1,
+              "E": 37,
+              "L": 9,
+              "Y": 3
+            },
+            "family_total_members": 151
+          },
+          {
+            "adjudicated_family": "G-M04-F02",
+            "family_label": "Corrosion and coating durability",
+            "merged_baseline_clusters": [
+              "AC",
+              "AL",
+              "AO",
+              "B",
+              "D",
+              "N",
+              "Q",
+              "W"
+            ],
+            "n_merged_baseline_clusters": 8,
+            "members_from_each": {
+              "AC": 3,
+              "AL": 2,
+              "AO": 2,
+              "B": 97,
+              "D": 48,
+              "N": 8,
+              "Q": 6,
+              "W": 4
+            },
+            "family_total_members": 170
+          },
+          {
+            "adjudicated_family": "G-M04-F03",
+            "family_label": "Contaminated-joint motion",
+            "merged_baseline_clusters": [
+              "AS",
+              "BP",
+              "C"
+            ],
+            "n_merged_baseline_clusters": 3,
+            "members_from_each": {
+              "AS": 1,
+              "BP": 1,
+              "C": 76
+            },
+            "family_total_members": 79
+          },
+          {
+            "adjudicated_family": "G-M04-F04",
+            "family_label": "Thermomechanical fit and integrity",
+            "merged_baseline_clusters": [
+              "AE",
+              "AF",
+              "AI",
+              "AM",
+              "AP",
+              "AR",
+              "AT",
+              "BF",
+              "BH",
+              "BI",
+              "BL",
+              "BM",
+              "BN",
+              "F",
+              "O",
+              "R",
+              "U",
+              "X"
+            ],
+            "n_merged_baseline_clusters": 18,
+            "members_from_each": {
+              "AE": 3,
+              "AF": 3,
+              "AI": 2,
+              "AM": 2,
+              "AP": 1,
+              "AR": 2,
+              "AT": 1,
+              "BF": 1,
+              "BH": 1,
+              "BI": 1,
+              "BL": 1,
+              "BM": 1,
+              "BN": 1,
+              "F": 21,
+              "O": 7,
+              "R": 6,
+              "U": 5,
+              "X": 5
+            },
+            "family_total_members": 74
+          },
+          {
+            "adjudicated_family": "G-M04-F05",
+            "family_label": "Servo heat management",
+            "merged_baseline_clusters": [
+              "G",
+              "K",
+              "P"
+            ],
+            "n_merged_baseline_clusters": 3,
+            "members_from_each": {
+              "G": 14,
+              "K": 8,
+              "P": 6
+            },
+            "family_total_members": 29
+          },
+          {
+            "adjudicated_family": "G-M04-F06",
+            "family_label": "Environmental serviceability",
+            "merged_baseline_clusters": [
+              "AU",
+              "AW",
+              "BA",
+              "H",
+              "I"
+            ],
+            "n_merged_baseline_clusters": 5,
+            "members_from_each": {
+              "AU": 1,
+              "AW": 1,
+              "BA": 1,
+              "H": 15,
+              "I": 12
+            },
+            "family_total_members": 30
+          },
+          {
+            "adjudicated_family": "G-M04-F07",
+            "family_label": "Environmental faults and safe control",
+            "merged_baseline_clusters": [
+              "AD",
+              "AX",
+              "BC",
+              "BE",
+              "J",
+              "V"
+            ],
+            "n_merged_baseline_clusters": 6,
+            "members_from_each": {
+              "AD": 2,
+              "AX": 1,
+              "BC": 1,
+              "BE": 1,
+              "J": 10,
+              "V": 5
+            },
+            "family_total_members": 20
+          },
+          {
+            "adjudicated_family": "G-M04-F08",
+            "family_label": "Degradation-product and handling hazards",
+            "merged_baseline_clusters": [
+              "AK",
+              "BB",
+              "BG",
+              "M"
+            ],
+            "n_merged_baseline_clusters": 4,
+            "members_from_each": {
+              "AK": 2,
+              "BB": 1,
+              "BG": 1,
+              "M": 8
+            },
+            "family_total_members": 12
+          },
+          {
+            "adjudicated_family": "G-M04-F09",
+            "family_label": "Condensate and ingress control",
+            "merged_baseline_clusters": [
+              "AH",
+              "AN",
+              "T"
+            ],
+            "n_merged_baseline_clusters": 3,
+            "members_from_each": {
+              "AH": 2,
+              "AN": 2,
+              "T": 3
+            },
+            "family_total_members": 8
+          },
+          {
+            "adjudicated_family": "G-M04-F10",
+            "family_label": "Environmental inspection and maintenance",
+            "merged_baseline_clusters": [
+              "AA",
+              "AJ"
+            ],
+            "n_merged_baseline_clusters": 2,
+            "members_from_each": {
+              "AA": 3,
+              "AJ": 2
+            },
+            "family_total_members": 5
+          },
+          {
+            "adjudicated_family": "G-M04-F11",
+            "family_label": "Moisture and chemical material stability",
+            "merged_baseline_clusters": [
+              "AQ",
+              "AY",
+              "BO"
+            ],
+            "n_merged_baseline_clusters": 3,
+            "members_from_each": {
+              "AQ": 2,
+              "AY": 1,
+              "BO": 1
+            },
+            "family_total_members": 4
+          },
+          {
+            "adjudicated_family": "G-M04-F13",
+            "family_label": "Post-exposure mechanical integrity",
+            "merged_baseline_clusters": [
+              "AB",
+              "AG",
+              "BJ",
+              "S",
+              "Z"
+            ],
+            "n_merged_baseline_clusters": 5,
+            "members_from_each": {
+              "AB": 3,
+              "AG": 2,
+              "BJ": 1,
+              "S": 4,
+              "Z": 4
+            },
+            "family_total_members": 15
+          }
+        ],
+        "splits": [
+          {
+            "baseline_cluster": "AD",
+            "baseline_total_members": 3,
+            "destination_families": {
+              "G-M04-F03": 1,
+              "G-M04-F07": 2
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M04-F07"
+          },
+          {
+            "baseline_cluster": "AP",
+            "baseline_total_members": 2,
+            "destination_families": {
+              "G-M04-F04": 1,
+              "G-M04-F09": 1
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M04-F04"
+          },
+          {
+            "baseline_cluster": "C",
+            "baseline_total_members": 77,
+            "destination_families": {
+              "G-M04-F03": 76,
+              "G-M04-F04": 1
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M04-F03"
+          },
+          {
+            "baseline_cluster": "G",
+            "baseline_total_members": 20,
+            "destination_families": {
+              "G-M04-F04": 6,
+              "G-M04-F05": 14
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M04-F05"
+          },
+          {
+            "baseline_cluster": "K",
+            "baseline_total_members": 9,
+            "destination_families": {
+              "G-M04-F04": 1,
+              "G-M04-F05": 8
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M04-F05"
+          },
+          {
+            "baseline_cluster": "M",
+            "baseline_total_members": 9,
+            "destination_families": {
+              "G-M04-F08": 8,
+              "G-M04-F13": 1
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M04-F08"
+          },
+          {
+            "baseline_cluster": "S",
+            "baseline_total_members": 6,
+            "destination_families": {
+              "G-M04-F01": 2,
+              "G-M04-F13": 4
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M04-F13"
+          },
+          {
+            "baseline_cluster": "T",
+            "baseline_total_members": 5,
+            "destination_families": {
+              "G-M04-F04": 2,
+              "G-M04-F09": 3
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M04-F09"
+          },
+          {
+            "baseline_cluster": "W",
+            "baseline_total_members": 5,
+            "destination_families": {
+              "G-M04-F02": 4,
+              "G-M04-F14": 1
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M04-F02"
+          },
+          {
+            "baseline_cluster": "Y",
+            "baseline_total_members": 4,
+            "destination_families": {
+              "G-M04-F01": 3,
+              "G-M04-F05": 1
+            },
+            "n_destination_families": 2,
+            "primary_family": "G-M04-F01"
+          }
+        ],
+        "one_to_one_mappings": [
+          {
+            "baseline_cluster": "A",
+            "adjudicated_family": "G-M04-F01",
+            "family_label": "Environmental electrical integrity",
+            "members": 98
+          },
+          {
+            "baseline_cluster": "AA",
+            "adjudicated_family": "G-M04-F10",
+            "family_label": "Environmental inspection and maintenance",
+            "members": 3
+          },
+          {
+            "baseline_cluster": "AB",
+            "adjudicated_family": "G-M04-F13",
+            "family_label": "Post-exposure mechanical integrity",
+            "members": 3
+          },
+          {
+            "baseline_cluster": "AC",
+            "adjudicated_family": "G-M04-F02",
+            "family_label": "Corrosion and coating durability",
+            "members": 3
+          },
+          {
+            "baseline_cluster": "AE",
+            "adjudicated_family": "G-M04-F04",
+            "family_label": "Thermomechanical fit and integrity",
+            "members": 3
+          },
+          {
+            "baseline_cluster": "AF",
+            "adjudicated_family": "G-M04-F04",
+            "family_label": "Thermomechanical fit and integrity",
+            "members": 3
+          },
+          {
+            "baseline_cluster": "AG",
+            "adjudicated_family": "G-M04-F13",
+            "family_label": "Post-exposure mechanical integrity",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AH",
+            "adjudicated_family": "G-M04-F09",
+            "family_label": "Condensate and ingress control",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AI",
+            "adjudicated_family": "G-M04-F04",
+            "family_label": "Thermomechanical fit and integrity",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AJ",
+            "adjudicated_family": "G-M04-F10",
+            "family_label": "Environmental inspection and maintenance",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AK",
+            "adjudicated_family": "G-M04-F08",
+            "family_label": "Degradation-product and handling hazards",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AL",
+            "adjudicated_family": "G-M04-F02",
+            "family_label": "Corrosion and coating durability",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AM",
+            "adjudicated_family": "G-M04-F04",
+            "family_label": "Thermomechanical fit and integrity",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AN",
+            "adjudicated_family": "G-M04-F09",
+            "family_label": "Condensate and ingress control",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AO",
+            "adjudicated_family": "G-M04-F02",
+            "family_label": "Corrosion and coating durability",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AQ",
+            "adjudicated_family": "G-M04-F11",
+            "family_label": "Moisture and chemical material stability",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AR",
+            "adjudicated_family": "G-M04-F04",
+            "family_label": "Thermomechanical fit and integrity",
+            "members": 2
+          },
+          {
+            "baseline_cluster": "AS",
+            "adjudicated_family": "G-M04-F03",
+            "family_label": "Contaminated-joint motion",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "AT",
+            "adjudicated_family": "G-M04-F04",
+            "family_label": "Thermomechanical fit and integrity",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "AU",
+            "adjudicated_family": "G-M04-F06",
+            "family_label": "Environmental serviceability",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "AV",
+            "adjudicated_family": "G-M04-F12",
+            "family_label": "Hot-workpiece and contact safety",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "AW",
+            "adjudicated_family": "G-M04-F06",
+            "family_label": "Environmental serviceability",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "AX",
+            "adjudicated_family": "G-M04-F07",
+            "family_label": "Environmental faults and safe control",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "AY",
+            "adjudicated_family": "G-M04-F11",
+            "family_label": "Moisture and chemical material stability",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "AZ",
+            "adjudicated_family": "G-M04-F14",
+            "family_label": "Surface appearance and restoration",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "B",
+            "adjudicated_family": "G-M04-F02",
+            "family_label": "Corrosion and coating durability",
+            "members": 97
+          },
+          {
+            "baseline_cluster": "BA",
+            "adjudicated_family": "G-M04-F06",
+            "family_label": "Environmental serviceability",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BB",
+            "adjudicated_family": "G-M04-F08",
+            "family_label": "Degradation-product and handling hazards",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BC",
+            "adjudicated_family": "G-M04-F07",
+            "family_label": "Environmental faults and safe control",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BD",
+            "adjudicated_family": "G-M04-F01",
+            "family_label": "Environmental electrical integrity",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BE",
+            "adjudicated_family": "G-M04-F07",
+            "family_label": "Environmental faults and safe control",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BF",
+            "adjudicated_family": "G-M04-F04",
+            "family_label": "Thermomechanical fit and integrity",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BG",
+            "adjudicated_family": "G-M04-F08",
+            "family_label": "Degradation-product and handling hazards",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BH",
+            "adjudicated_family": "G-M04-F04",
+            "family_label": "Thermomechanical fit and integrity",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BI",
+            "adjudicated_family": "G-M04-F04",
+            "family_label": "Thermomechanical fit and integrity",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BJ",
+            "adjudicated_family": "G-M04-F13",
+            "family_label": "Post-exposure mechanical integrity",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BK",
+            "adjudicated_family": "G-M04-F01",
+            "family_label": "Environmental electrical integrity",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BL",
+            "adjudicated_family": "G-M04-F04",
+            "family_label": "Thermomechanical fit and integrity",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BM",
+            "adjudicated_family": "G-M04-F04",
+            "family_label": "Thermomechanical fit and integrity",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BN",
+            "adjudicated_family": "G-M04-F04",
+            "family_label": "Thermomechanical fit and integrity",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BO",
+            "adjudicated_family": "G-M04-F11",
+            "family_label": "Moisture and chemical material stability",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "BP",
+            "adjudicated_family": "G-M04-F03",
+            "family_label": "Contaminated-joint motion",
+            "members": 1
+          },
+          {
+            "baseline_cluster": "D",
+            "adjudicated_family": "G-M04-F02",
+            "family_label": "Corrosion and coating durability",
+            "members": 48
+          },
+          {
+            "baseline_cluster": "E",
+            "adjudicated_family": "G-M04-F01",
+            "family_label": "Environmental electrical integrity",
+            "members": 37
+          },
+          {
+            "baseline_cluster": "F",
+            "adjudicated_family": "G-M04-F04",
+            "family_label": "Thermomechanical fit and integrity",
+            "members": 21
+          },
+          {
+            "baseline_cluster": "H",
+            "adjudicated_family": "G-M04-F06",
+            "family_label": "Environmental serviceability",
+            "members": 15
+          },
+          {
+            "baseline_cluster": "I",
+            "adjudicated_family": "G-M04-F06",
+            "family_label": "Environmental serviceability",
+            "members": 12
+          },
+          {
+            "baseline_cluster": "J",
+            "adjudicated_family": "G-M04-F07",
+            "family_label": "Environmental faults and safe control",
+            "members": 10
+          },
+          {
+            "baseline_cluster": "L",
+            "adjudicated_family": "G-M04-F01",
+            "family_label": "Environmental electrical integrity",
+            "members": 9
+          },
+          {
+            "baseline_cluster": "N",
+            "adjudicated_family": "G-M04-F02",
+            "family_label": "Corrosion and coating durability",
+            "members": 8
+          },
+          {
+            "baseline_cluster": "O",
+            "adjudicated_family": "G-M04-F04",
+            "family_label": "Thermomechanical fit and integrity",
+            "members": 7
+          },
+          {
+            "baseline_cluster": "P",
+            "adjudicated_family": "G-M04-F05",
+            "family_label": "Servo heat management",
+            "members": 6
+          },
+          {
+            "baseline_cluster": "Q",
+            "adjudicated_family": "G-M04-F02",
+            "family_label": "Corrosion and coating durability",
+            "members": 6
+          },
+          {
+            "baseline_cluster": "R",
+            "adjudicated_family": "G-M04-F04",
+            "family_label": "Thermomechanical fit and integrity",
+            "members": 6
+          },
+          {
+            "baseline_cluster": "U",
+            "adjudicated_family": "G-M04-F04",
+            "family_label": "Thermomechanical fit and integrity",
+            "members": 5
+          },
+          {
+            "baseline_cluster": "V",
+            "adjudicated_family": "G-M04-F07",
+            "family_label": "Environmental faults and safe control",
+            "members": 5
+          },
+          {
+            "baseline_cluster": "X",
+            "adjudicated_family": "G-M04-F04",
+            "family_label": "Thermomechanical fit and integrity",
+            "members": 5
+          },
+          {
+            "baseline_cluster": "Z",
+            "adjudicated_family": "G-M04-F13",
+            "family_label": "Post-exposure mechanical integrity",
+            "members": 4
+          }
+        ],
+        "crosstab_baseline_to_family": {
+          "A": {
+            "G-M04-F01": 98
+          },
+          "AA": {
+            "G-M04-F10": 3
+          },
+          "AB": {
+            "G-M04-F13": 3
+          },
+          "AC": {
+            "G-M04-F02": 3
+          },
+          "AD": {
+            "G-M04-F03": 1,
+            "G-M04-F07": 2
+          },
+          "AE": {
+            "G-M04-F04": 3
+          },
+          "AF": {
+            "G-M04-F04": 3
+          },
+          "AG": {
+            "G-M04-F13": 2
+          },
+          "AH": {
+            "G-M04-F09": 2
+          },
+          "AI": {
+            "G-M04-F04": 2
+          },
+          "AJ": {
+            "G-M04-F10": 2
+          },
+          "AK": {
+            "G-M04-F08": 2
+          },
+          "AL": {
+            "G-M04-F02": 2
+          },
+          "AM": {
+            "G-M04-F04": 2
+          },
+          "AN": {
+            "G-M04-F09": 2
+          },
+          "AO": {
+            "G-M04-F02": 2
+          },
+          "AP": {
+            "G-M04-F04": 1,
+            "G-M04-F09": 1
+          },
+          "AQ": {
+            "G-M04-F11": 2
+          },
+          "AR": {
+            "G-M04-F04": 2
+          },
+          "AS": {
+            "G-M04-F03": 1
+          },
+          "AT": {
+            "G-M04-F04": 1
+          },
+          "AU": {
+            "G-M04-F06": 1
+          },
+          "AV": {
+            "G-M04-F12": 1
+          },
+          "AW": {
+            "G-M04-F06": 1
+          },
+          "AX": {
+            "G-M04-F07": 1
+          },
+          "AY": {
+            "G-M04-F11": 1
+          },
+          "AZ": {
+            "G-M04-F14": 1
+          },
+          "B": {
+            "G-M04-F02": 97
+          },
+          "BA": {
+            "G-M04-F06": 1
+          },
+          "BB": {
+            "G-M04-F08": 1
+          },
+          "BC": {
+            "G-M04-F07": 1
+          },
+          "BD": {
+            "G-M04-F01": 1
+          },
+          "BE": {
+            "G-M04-F07": 1
+          },
+          "BF": {
+            "G-M04-F04": 1
+          },
+          "BG": {
+            "G-M04-F08": 1
+          },
+          "BH": {
+            "G-M04-F04": 1
+          },
+          "BI": {
+            "G-M04-F04": 1
+          },
+          "BJ": {
+            "G-M04-F13": 1
+          },
+          "BK": {
+            "G-M04-F01": 1
+          },
+          "BL": {
+            "G-M04-F04": 1
+          },
+          "BM": {
+            "G-M04-F04": 1
+          },
+          "BN": {
+            "G-M04-F04": 1
+          },
+          "BO": {
+            "G-M04-F11": 1
+          },
+          "BP": {
+            "G-M04-F03": 1
+          },
+          "C": {
+            "G-M04-F03": 76,
+            "G-M04-F04": 1
+          },
+          "D": {
+            "G-M04-F02": 48
+          },
+          "E": {
+            "G-M04-F01": 37
+          },
+          "F": {
+            "G-M04-F04": 21
+          },
+          "G": {
+            "G-M04-F04": 6,
+            "G-M04-F05": 14
+          },
+          "H": {
+            "G-M04-F06": 15
+          },
+          "I": {
+            "G-M04-F06": 12
+          },
+          "J": {
+            "G-M04-F07": 10
+          },
+          "K": {
+            "G-M04-F04": 1,
+            "G-M04-F05": 8
+          },
+          "L": {
+            "G-M04-F01": 9
+          },
+          "M": {
+            "G-M04-F08": 8,
+            "G-M04-F13": 1
+          },
+          "N": {
+            "G-M04-F02": 8
+          },
+          "O": {
+            "G-M04-F04": 7
+          },
+          "P": {
+            "G-M04-F05": 6
+          },
+          "Q": {
+            "G-M04-F02": 6
+          },
+          "R": {
+            "G-M04-F04": 6
+          },
+          "S": {
+            "G-M04-F01": 2,
+            "G-M04-F13": 4
+          },
+          "T": {
+            "G-M04-F04": 2,
+            "G-M04-F09": 3
+          },
+          "U": {
+            "G-M04-F04": 5
+          },
+          "V": {
+            "G-M04-F07": 5
+          },
+          "W": {
+            "G-M04-F02": 4,
+            "G-M04-F14": 1
+          },
+          "X": {
+            "G-M04-F04": 5
+          },
+          "Y": {
+            "G-M04-F01": 3,
+            "G-M04-F05": 1
+          },
+          "Z": {
+            "G-M04-F13": 4
+          }
+        },
+        "baseline_cluster_totals": {
+          "A": 98,
+          "AA": 3,
+          "AB": 3,
+          "AC": 3,
+          "AD": 3,
+          "AE": 3,
+          "AF": 3,
+          "AG": 2,
+          "AH": 2,
+          "AI": 2,
+          "AJ": 2,
+          "AK": 2,
+          "AL": 2,
+          "AM": 2,
+          "AN": 2,
+          "AO": 2,
+          "AP": 2,
+          "AQ": 2,
+          "AR": 2,
+          "AS": 1,
+          "AT": 1,
+          "AU": 1,
+          "AV": 1,
+          "AW": 1,
+          "AX": 1,
+          "AY": 1,
+          "AZ": 1,
+          "B": 97,
+          "BA": 1,
+          "BB": 1,
+          "BC": 1,
+          "BD": 1,
+          "BE": 1,
+          "BF": 1,
+          "BG": 1,
+          "BH": 1,
+          "BI": 1,
+          "BJ": 1,
+          "BK": 1,
+          "BL": 1,
+          "BM": 1,
+          "BN": 1,
+          "BO": 1,
+          "BP": 1,
+          "C": 77,
+          "D": 48,
+          "E": 37,
+          "F": 21,
+          "G": 20,
+          "H": 15,
+          "I": 12,
+          "J": 10,
+          "K": 9,
+          "L": 9,
+          "M": 9,
+          "N": 8,
+          "O": 7,
+          "P": 6,
+          "Q": 6,
+          "R": 6,
+          "S": 6,
+          "T": 5,
+          "U": 5,
+          "V": 5,
+          "W": 5,
+          "X": 5,
+          "Y": 4,
+          "Z": 4
+        },
+        "adjudicated_family_totals": {
+          "G-M04-F01": 151,
+          "G-M04-F10": 5,
+          "G-M04-F13": 15,
+          "G-M04-F02": 170,
+          "G-M04-F03": 79,
+          "G-M04-F07": 20,
+          "G-M04-F04": 74,
+          "G-M04-F09": 8,
+          "G-M04-F08": 12,
+          "G-M04-F11": 4,
+          "G-M04-F06": 30,
+          "G-M04-F12": 1,
+          "G-M04-F14": 2,
+          "G-M04-F05": 29
+        },
+        "primary_family_per_baseline": {
+          "A": "G-M04-F01",
+          "AA": "G-M04-F10",
+          "AB": "G-M04-F13",
+          "AC": "G-M04-F02",
+          "AD": "G-M04-F07",
+          "AE": "G-M04-F04",
+          "AF": "G-M04-F04",
+          "AG": "G-M04-F13",
+          "AH": "G-M04-F09",
+          "AI": "G-M04-F04",
+          "AJ": "G-M04-F10",
+          "AK": "G-M04-F08",
+          "AL": "G-M04-F02",
+          "AM": "G-M04-F04",
+          "AN": "G-M04-F09",
+          "AO": "G-M04-F02",
+          "AP": "G-M04-F04",
+          "AQ": "G-M04-F11",
+          "AR": "G-M04-F04",
+          "AS": "G-M04-F03",
+          "AT": "G-M04-F04",
+          "AU": "G-M04-F06",
+          "AV": "G-M04-F12",
+          "AW": "G-M04-F06",
+          "AX": "G-M04-F07",
+          "AY": "G-M04-F11",
+          "AZ": "G-M04-F14",
+          "B": "G-M04-F02",
+          "BA": "G-M04-F06",
+          "BB": "G-M04-F08",
+          "BC": "G-M04-F07",
+          "BD": "G-M04-F01",
+          "BE": "G-M04-F07",
+          "BF": "G-M04-F04",
+          "BG": "G-M04-F08",
+          "BH": "G-M04-F04",
+          "BI": "G-M04-F04",
+          "BJ": "G-M04-F13",
+          "BK": "G-M04-F01",
+          "BL": "G-M04-F04",
+          "BM": "G-M04-F04",
+          "BN": "G-M04-F04",
+          "BO": "G-M04-F11",
+          "BP": "G-M04-F03",
+          "C": "G-M04-F03",
+          "D": "G-M04-F02",
+          "E": "G-M04-F01",
+          "F": "G-M04-F04",
+          "G": "G-M04-F05",
+          "H": "G-M04-F06",
+          "I": "G-M04-F06",
+          "J": "G-M04-F07",
+          "K": "G-M04-F05",
+          "L": "G-M04-F01",
+          "M": "G-M04-F08",
+          "N": "G-M04-F02",
+          "O": "G-M04-F04",
+          "P": "G-M04-F05",
+          "Q": "G-M04-F02",
+          "R": "G-M04-F04",
+          "S": "G-M04-F13",
+          "T": "G-M04-F09",
+          "U": "G-M04-F04",
+          "V": "G-M04-F07",
+          "W": "G-M04-F02",
+          "X": "G-M04-F04",
+          "Y": "G-M04-F01",
+          "Z": "G-M04-F13"
+        }
+      }
+    },
+    "totals": {
+      "n_baseline_clusters": 280,
+      "n_adjudicated_families": 61,
+      "n_merges": 47,
+      "n_splits": 50,
+      "n_entity_reassignments": 108
+    },
+    "family_labels": {
+      "G-M01-F01": "Structural integrity and fatigue",
+      "G-M01-F02": "Thermal performance and stability",
+      "G-M01-F03": "Hazardous motion and protective response",
+      "G-M01-F04": "Secure and non-damaging gripping",
+      "G-M01-F05": "Joint wear and motion repeatability",
+      "G-M01-F06": "Harness integrity and signal continuity",
+      "G-M01-F07": "Contamination control and cleanliness",
+      "G-M01-F08": "Gripping-surface wear durability",
+      "G-M01-F09": "Humidity and corrosion durability",
+      "G-M01-F10": "Electrostatic discharge protection",
+      "G-M01-F11": "Vibration and mounting stability",
+      "G-M01-F12": "Maintenance and inspectability",
+      "G-M01-F13": "Dry-environment material stability",
+      "G-M02-F01": "Structural integrity under abnormal loading",
+      "G-M02-F02": "Stall thermal integrity and safe temperatures",
+      "G-M02-F03": "Safe access and prevention of unexpected motion",
+      "G-M02-F04": "Joint and interface integrity and alignment",
+      "G-M02-F05": "Prevention of sharp-edge and breakage injuries",
+      "G-M02-F06": "Controlled release, rebound and transient motion",
+      "G-M02-F07": "Inspection, repair and adjustment after misuse",
+      "G-M02-F08": "Overload or obstruction detection and protective response",
+      "G-M02-F09": "Travel limits and kinematic constraint",
+      "G-M02-F10": "Overload indication and misuse event information",
+      "G-M02-F11": "Harness and connector electrical integrity",
+      "G-M02-F12": "Force-sensing and feedback integrity",
+      "G-M02-F13": "Safe human contact and accessible pinch geometry",
+      "G-M02-F14": "Secure workpiece grip against slip or drop",
+      "G-M02-F15": "Containment of released parts and fragments",
+      "G-M02-F16": "Protection against improper manual adjustment",
+      "G-M02-F17": "Maintenance and misuse-prevention instructions",
+      "G-M02-F18": "Actuator and transmission tolerance of back-driving",
+      "G-M02-F19": "Containment of cascading subsystem failure",
+      "G-M02-F20": "Resistance to local finger/contact surface damage",
+      "G-M03-F01": "Structural impact resistance",
+      "G-M03-F02": "Post-impact motion and alignment",
+      "G-M03-F03": "Joint and mounting retention",
+      "G-M03-F04": "Collision stopping and overload control",
+      "G-M03-F05": "Payload and fragment containment",
+      "G-M03-F06": "Impact electrical and sensing integrity",
+      "G-M03-F07": "Impact-damage detection and safe reuse",
+      "G-M03-F08": "Post-impact exposed-hazard prevention",
+      "G-M03-F09": "Power-loss grip retention",
+      "G-M03-F10": "Dropped-workpiece damage limits",
+      "G-M03-F11": "Surface wear and coating protection",
+      "G-M03-F12": "Inspection and repair access",
+      "G-M03-F13": "Outdoor degradation resistance",
+      "G-M03-F14": "Power-loss status monitoring",
+      "G-M04-F01": "Environmental electrical integrity",
+      "G-M04-F02": "Corrosion and coating durability",
+      "G-M04-F03": "Contaminated-joint motion",
+      "G-M04-F04": "Thermomechanical fit and integrity",
+      "G-M04-F05": "Servo heat management",
+      "G-M04-F06": "Environmental serviceability",
+      "G-M04-F07": "Environmental faults and safe control",
+      "G-M04-F08": "Degradation-product and handling hazards",
+      "G-M04-F09": "Condensate and ingress control",
+      "G-M04-F10": "Environmental inspection and maintenance",
+      "G-M04-F11": "Moisture and chemical material stability",
+      "G-M04-F12": "Hot-workpiece and contact safety",
+      "G-M04-F13": "Post-exposure mechanical integrity",
+      "G-M04-F14": "Surface appearance and restoration"
+    }
+  },
+  "statistics": {
+    "label": "HUMAN-ADJUDICATED partition (Stage G of the A-H protocol); NOT emergent HAC.",
+    "caveat": "calibration and adjudication do not constitute independent validation.",
+    "scenario": {
+      "before_automated": {
+        "K": 19,
+        "n_clusters": 19,
+        "n_entities": 600,
+        "min_size": 1,
+        "median_size": 23.0,
+        "mean_size": 31.57894736842105,
+        "max_size": 100,
+        "n_singletons": 5,
+        "entities_per_cluster": 31.57894736842105,
+        "clusters_per_entity": 0.03166666666666667
+      },
+      "after_adjudicated": {
+        "status": "BLOCKED",
+        "K": null
+      },
+      "delta_K": null,
+      "reduction_ratio": null
+    },
+    "requirement": {
+      "before_automated": {
+        "K_per_family": {
+          "M01": 36,
+          "M02": 105,
+          "M03": 71,
+          "M04": 68
+        },
+        "K_total": 280,
+        "entities_per_cluster_total": 8.571428571428571
+      },
+      "after_adjudicated": {
+        "K_per_family": {
+          "M01": 13,
+          "M02": 20,
+          "M03": 14,
+          "M04": 14
+        },
+        "K_total": 61
+      },
+      "per_family": {
+        "M01": {
+          "before_K": 36,
+          "after_K": 13,
+          "delta_K": -23,
+          "n_entities": 600,
+          "before_entities_per_cluster": 16.666666666666668,
+          "after_entities_per_cluster": 46.15384615384615,
+          "after_size_stats": {
+            "n_clusters": 13,
+            "n_entities": 600,
+            "min_size": 1,
+            "median_size": 18.0,
+            "mean_size": 46.15384615384615,
+            "max_size": 131,
+            "n_singletons": 1,
+            "entities_per_cluster": 46.15384615384615,
+            "clusters_per_entity": 0.021666666666666667
+          }
+        },
+        "M02": {
+          "before_K": 105,
+          "after_K": 20,
+          "delta_K": -85,
+          "n_entities": 612,
+          "before_entities_per_cluster": 5.828571428571428,
+          "after_entities_per_cluster": 30.6,
+          "after_size_stats": {
+            "n_clusters": 20,
+            "n_entities": 612,
+            "min_size": 2,
+            "median_size": 9.5,
+            "mean_size": 30.6,
+            "max_size": 155,
+            "n_singletons": 0,
+            "entities_per_cluster": 30.6,
+            "clusters_per_entity": 0.032679738562091505
+          }
+        },
+        "M03": {
+          "before_K": 71,
+          "after_K": 14,
+          "delta_K": -57,
+          "n_entities": 588,
+          "before_entities_per_cluster": 8.28169014084507,
+          "after_entities_per_cluster": 42.0,
+          "after_size_stats": {
+            "n_clusters": 14,
+            "n_entities": 588,
+            "min_size": 1,
+            "median_size": 26.5,
+            "mean_size": 42.0,
+            "max_size": 197,
+            "n_singletons": 2,
+            "entities_per_cluster": 42.0,
+            "clusters_per_entity": 0.023809523809523808
+          }
+        },
+        "M04": {
+          "before_K": 68,
+          "after_K": 14,
+          "delta_K": -54,
+          "n_entities": 600,
+          "before_entities_per_cluster": 8.823529411764707,
+          "after_entities_per_cluster": 42.857142857142854,
+          "after_size_stats": {
+            "n_clusters": 14,
+            "n_entities": 600,
+            "min_size": 1,
+            "median_size": 17.5,
+            "mean_size": 42.857142857142854,
+            "max_size": 170,
+            "n_singletons": 1,
+            "entities_per_cluster": 42.857142857142854,
+            "clusters_per_entity": 0.023333333333333334
+          }
+        }
+      },
+      "delta_K_total": -219
+    }
+  }
+}

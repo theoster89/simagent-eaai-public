@@ -1,0 +1,38 @@
+{
+  "description": "Simulation-classifier and alternative-planner outputs for the frozen-study requirement SC_001_REQ_001 (gripper, trial P005, gpt-5.6-sol_xhigh). Each file is one parsed call record, re-indented; source_line_sha256 is the hash of the original JSONL line.",
+  "input_requirement": "../03_requirements_SC_001.json (req_id SC_001_REQ_001)",
+  "arms": {
+    "shared": "classifier call used by both planner arms",
+    "A": "configuration A: per-scenario planner prompt with RAG",
+    "B_min": "configuration B_min: minimal planner prompt"
+  },
+  "files": [
+    {
+      "file": "04_simulation_classifier.json",
+      "stage": "Stage 4 simulation classifier",
+      "arm": "shared",
+      "response_model": "gpt-5.6-sol",
+      "finished_at": "2026-09-23T11:05:31.944807+00:00",
+      "source_record": "Output Files/Repeatability/srp_ablation_v1/reports/parsed/smoke_classifier_v1.jsonl",
+      "source_line_sha256": "3d07a4ccedce474224200c31f4bb7baac7fcfa33c71c800de9e6f0442c8b1a6f"
+    },
+    {
+      "file": "05_alternative_planner_config_A.json",
+      "stage": "Stage 5 alternative analysis planner",
+      "arm": "A",
+      "response_model": "gpt-5.6-sol",
+      "finished_at": "2026-09-23T14:23:43.702479+00:00",
+      "source_record": "Output Files/Repeatability/srp_ablation_v1/reports/parsed/smoke_srp_paired_v1.jsonl",
+      "source_line_sha256": "558003ad52d4b0bb0d104c6b57f01e1d196a8a41cc153cacd34febb9ab327d05"
+    },
+    {
+      "file": "05_alternative_planner_config_B_min.json",
+      "stage": "Stage 5 alternative analysis planner",
+      "arm": "B_min",
+      "response_model": "gpt-5.6-sol",
+      "finished_at": "2026-09-23T14:21:08.090398+00:00",
+      "source_record": "Output Files/Repeatability/srp_ablation_v1/reports/parsed/smoke_srp_paired_v1.jsonl",
+      "source_line_sha256": "991b93a47b102301df26db44e2f05c271b01a5b364570a3b00014e1dd4c2045c"
+    }
+  ]
+}

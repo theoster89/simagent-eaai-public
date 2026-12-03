@@ -1,0 +1,73 @@
+section,value
+title,"Astra vs SME3 - requirement-level agreement (kappa column removed)"
+assessor,"GPT-6-Astra (reasoning effort = max), stored September 2026 run"
+human_rater,"SME3 (pseudonymous human rater 3)"
+unit,"co-scored requirement entities (labelled by BOTH raters); ordinal 0/1/2 rubric"
+source_file,"Output Files/Repeatability/singlecall_assessment/reports/sme_real/analysis/judge_vs_human_agreement.csv (rows: judge_vs_sme3, entity_type=requirement)"
+generated_on,2026-10-04
+
+## DATA
+criterion,n,astra_marginals_0_1_2,sme3_marginals_0_1_2,exact_agreement,adjacent_agreement,mae,bias_astra_minus_sme3,pattern
+technical_validity,53,0/14/39,0/2/51,0.736,1.000,0.264,-0.226,"Astra stricter: downgraded 13 of SME3's 51 score-2 items to score 1 (one-sided)"
+relevance_to_parent_scenario,53,0/0/53,2/5/46,0.868,0.962,0.170,0.170,"Astra always score 2; SME3 rated 7 lower including 2 hard score-0 that Astra scored 2"
+category_correctness,53,0/2/51,2/14/37,0.717,0.981,0.302,0.302,"Astra lenient: scored 13 of SME3's 14 score-1 items as score 2"
+failure_mode_plausibility,53,0/3/50,0/2/51,0.906,1.000,0.094,-0.019,"Ceiling: both near all score 2; a few scattered one-notch misses in both directions"
+simulatability,53,0/24/29,9/13/31,0.585,0.981,0.434,0.132,"Both use the full scale; Astra never scores 0 (maps SME3's 9 zeros up to 1 or 2)"
+
+## COLUMN DEFINITIONS (every column used anywhere in this file)
+column,appears_in_section,definition
+section,metadata (top),"Label for a file-level metadata key."
+value,metadata (top),"Value for the metadata key in the same row."
+criterion,DATA and ROW DEFINITIONS,"Requirement-level rubric criterion scored on the ordinal 0/1/2 scale; one per data row."
+n,DATA,"Number of co-scored requirement entities - items labelled by BOTH GPT-6-Astra and SME3 on this criterion (no imputation)."
+astra_marginals_0_1_2,DATA,"Count of GPT-6-Astra scores at level 0 / level 1 / level 2 across the n co-scored items."
+sme3_marginals_0_1_2,DATA,"Count of SME3 scores at level 0 / level 1 / level 2 across the n co-scored items."
+exact_agreement,DATA,"Fraction of the n items where Astra and SME3 gave the identical score (confusion-matrix diagonal). Range 0 to 1."
+adjacent_agreement,DATA,"Fraction of items whose scores differ by at most one level (abs(Astra - SME3) <= 1). On a 0/1/2 scale only a 0-vs-2 contradiction fails. Range 0 to 1."
+mae,DATA,"Mean absolute difference, (1/n) * sum of abs(Astra - SME3). 0 = identical scores; larger = bigger average gap."
+bias_astra_minus_sme3,DATA,"Signed mean difference, (1/n) * sum of (Astra - SME3). Positive = Astra higher on average (more lenient); negative = Astra lower (stricter). Range -2 to +2."
+pattern,DATA,"Plain-language summary of the dominant agreement/disagreement structure for the criterion."
+column,COLUMN DEFINITIONS,"The column name being defined."
+appears_in_section,COLUMN DEFINITIONS,"Which section(s) of this file the column appears in."
+definition,COLUMN DEFINITIONS,"The definition of that column."
+meaning,ROW DEFINITIONS,"One-line description of what the criterion assesses (from the SME labelling rubric)."
+score_0,ROW DEFINITIONS,"Rubric anchor describing a score of 0 (criterion not met)."
+score_1,ROW DEFINITIONS,"Rubric anchor describing a score of 1 (partially met)."
+score_2,ROW DEFINITIONS,"Rubric anchor describing a score of 2 (fully met)."
+assessor_rubric_phrasing,ROW DEFINITIONS,"The one-line prompt phrasing GPT-6-Astra was given for this criterion."
+note,NOTES,"A free-text caveat or methodological note."
+
+## ROW DEFINITIONS (requirement criteria)
+criterion,meaning,score_0,score_1,score_2,assessor_rubric_phrasing
+technical_validity,"Physically and engineering-sound; internally meaningful.","Physically unsound, contradictory, or not engineering-meaningful.","Plausible intent but materially incomplete, ambiguous, or technically flawed.","Physically sound, internally meaningful, and technically coherent.","Is the requirement technically sound and engineering-meaningful?"
+relevance_to_parent_scenario,"Follows directly from the displayed parent scenario.","Does not address the displayed parent scenario.","Related to the scenario but indirect, incomplete, or only partly responsive.","Follows directly from and addresses the parent scenario.","Does it follow from and address its parent scenario?"
+category_correctness,"The stated category fits the requirement content.","Stated category conflicts with the requirement content.","Category is plausible but another category may fit equally or better.","Stated category clearly fits the requirement content.","Does the stated category match the requirement's content?"
+failure_mode_plausibility,"Listed failure consequences reasonably follow if the requirement is unmet.","Listed consequences do not reasonably follow if the requirement is unmet.","Some consequences are plausible, but others are weak, unclear, or incomplete.","Listed consequences reasonably follow from failure to meet the requirement.","Are the listed failure_modes plausible for this requirement?"
+simulatability,"Can be translated into a concrete analysis/simulation output or acceptance check; not about availability of a particular solver.","Cannot be converted into a concrete analysis output or acceptance check.","Could be analyzed only after substantial interpretation or missing definition.","Can be translated into a concrete analysis/simulation output or acceptance check.","Could this be turned into a concrete simulation/analysis case?"
+
+## METADATA KEY DEFINITIONS (defines each row of the metadata section at the top)
+key,definition
+title,"Human-readable title of this table/deliverable."
+assessor,"The AI assessor whose scores are compared (model and reasoning effort)."
+human_rater,"The human rater whose scores are compared (pseudonymous)."
+unit,"The unit of analysis that each DATA row aggregates over."
+source_file,"The upstream analysis file (and row filter) these numbers were taken from."
+generated_on,"Date this deliverable CSV was produced (UTC date)."
+
+## SECTION AND ROW GUIDE (what one row represents in each section)
+section_name,row_key,what_one_row_represents
+metadata (top),section,"One file-level metadata field; its key is in the section column and is defined under METADATA KEY DEFINITIONS."
+DATA,criterion,"One requirement-level rubric criterion with its Astra-vs-SME3 agreement statistics over the co-scored items."
+COLUMN DEFINITIONS,column,"One column used somewhere in this file, with the section it appears in and its definition."
+ROW DEFINITIONS,criterion,"One requirement criterion with its rubric meaning and its 0/1/2 score anchors."
+METADATA KEY DEFINITIONS,key,"One metadata key from the top of the file, with its meaning."
+SECTION AND ROW GUIDE,section_name,"One section of this file, describing what a single row in it represents."
+NOTES,note,"One free-text caveat or methodological note."
+
+## NOTES
+note
+"Score scale is ordinal: 0 = fails criterion, 1 = partial, 2 = fully meets criterion."
+"Only co-scored items are used; SME3 co-scored 53 requirement entities on each of these criteria (out of a 150-row blind sheet)."
+"Chance-corrected agreement (quadratic-weighted Cohen kappa) is intentionally omitted: on near-ceiling criteria kappa is pulled toward 0 by skewed marginals even when exact/adjacent agreement are high (the kappa paradox). Exact, adjacent, mae and bias do not have this artifact."
+"Bias sign convention is Astra minus SME3: positive = Astra scored higher (more lenient); negative = Astra scored lower (stricter)."
+"Full-study assessor-validation verdict: not validated on any criterion; these descriptive statistics are reported for transparency, not as proof of assessor accuracy."

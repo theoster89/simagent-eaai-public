@@ -1,0 +1,1707 @@
+{
+  "created_at": "2026-09-22T19:39:36.381123+00:00",
+  "design": {
+    "models": [
+      "gpt-4o_t0",
+      "gpt-5.5_xhigh",
+      "gpt-5.6-sol_xhigh"
+    ],
+    "n_trials_per_product_model": 50,
+    "paired_across_products": false,
+    "paired_within_product": true,
+    "pooling": "No raw cluster-count pooling. Cluster counts are shown by product; cross-product comparisons use excess clusters per reference and normalized reference coverage.",
+    "primary_analysis": "Product-stratified results at each product's independently calibrated threshold.",
+    "products": [
+      "juicer",
+      "gripper"
+    ]
+  },
+  "flat_rows": [
+    {
+      "e2e_distinct_coverage_mean": 6.8,
+      "e2e_entity_novel_fraction": 0.57375,
+      "e2e_excess_per_reference": 4.25,
+      "e2e_hungarian_coverage_mean": 6.6,
+      "e2e_requirement_clusters": 84,
+      "isolated_distinct_coverage_mean": 10.7,
+      "isolated_entity_novel_fraction": 0.3275,
+      "isolated_excess_per_reference": 0.875,
+      "isolated_hungarian_coverage_mean": 10.7,
+      "isolated_requirement_clusters": 30,
+      "isolation_novelty_absolute_drop": 0.24624999999999997,
+      "isolation_novelty_ratio": 0.5708061002178649,
+      "model": "gpt-4o_t0",
+      "product": "juicer",
+      "requirement_threshold": 0.874759345,
+      "scenario_clusters": 5,
+      "scenario_excess_per_reference": 0.25,
+      "scenario_threshold": 0.877206135
+    },
+    {
+      "e2e_distinct_coverage_mean": 9.12,
+      "e2e_entity_novel_fraction": 0.43,
+      "e2e_excess_per_reference": 3.5625,
+      "e2e_hungarian_coverage_mean": 8.82,
+      "e2e_requirement_clusters": 73,
+      "isolated_distinct_coverage_mean": 11.08,
+      "isolated_entity_novel_fraction": 0.305,
+      "isolated_excess_per_reference": 0.6875,
+      "isolated_hungarian_coverage_mean": 10.6,
+      "isolated_requirement_clusters": 27,
+      "isolation_novelty_absolute_drop": 0.125,
+      "isolation_novelty_ratio": 0.7093023255813954,
+      "model": "gpt-5.5_xhigh",
+      "product": "juicer",
+      "requirement_threshold": 0.874759345,
+      "scenario_clusters": 5,
+      "scenario_excess_per_reference": 0.25,
+      "scenario_threshold": 0.877206135
+    },
+    {
+      "e2e_distinct_coverage_mean": 7.06,
+      "e2e_entity_novel_fraction": 0.555,
+      "e2e_excess_per_reference": 4.0,
+      "e2e_hungarian_coverage_mean": 6.76,
+      "e2e_requirement_clusters": 80,
+      "isolated_distinct_coverage_mean": 11.4,
+      "isolated_entity_novel_fraction": 0.25875,
+      "isolated_excess_per_reference": 0.4375,
+      "isolated_hungarian_coverage_mean": 10.9,
+      "isolated_requirement_clusters": 23,
+      "isolation_novelty_absolute_drop": 0.29625000000000007,
+      "isolation_novelty_ratio": 0.4662162162162161,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "juicer",
+      "requirement_threshold": 0.874759345,
+      "scenario_clusters": 6,
+      "scenario_excess_per_reference": 0.5,
+      "scenario_threshold": 0.877206135
+    },
+    {
+      "e2e_distinct_coverage_mean": 1.42,
+      "e2e_entity_novel_fraction": 0.91125,
+      "e2e_excess_per_reference": 7.0625,
+      "e2e_hungarian_coverage_mean": 1.32,
+      "e2e_requirement_clusters": 129,
+      "isolated_distinct_coverage_mean": 8.96,
+      "isolated_entity_novel_fraction": 0.4175,
+      "isolated_excess_per_reference": 1.0,
+      "isolated_hungarian_coverage_mean": 9.04,
+      "isolated_requirement_clusters": 32,
+      "isolation_novelty_absolute_drop": 0.49375,
+      "isolation_novelty_ratio": 0.45816186556927296,
+      "model": "gpt-4o_t0",
+      "product": "gripper",
+      "requirement_threshold": 0.87878219,
+      "scenario_clusters": 6,
+      "scenario_excess_per_reference": 0.5,
+      "scenario_threshold": 0.85015178
+    },
+    {
+      "e2e_distinct_coverage_mean": 7.84,
+      "e2e_entity_novel_fraction": 0.505,
+      "e2e_excess_per_reference": 4.9375,
+      "e2e_hungarian_coverage_mean": 7.38,
+      "e2e_requirement_clusters": 95,
+      "isolated_distinct_coverage_mean": 11.16,
+      "isolated_entity_novel_fraction": 0.27875,
+      "isolated_excess_per_reference": 0.6875,
+      "isolated_hungarian_coverage_mean": 10.86,
+      "isolated_requirement_clusters": 27,
+      "isolation_novelty_absolute_drop": 0.22625,
+      "isolation_novelty_ratio": 0.551980198019802,
+      "model": "gpt-5.5_xhigh",
+      "product": "gripper",
+      "requirement_threshold": 0.87878219,
+      "scenario_clusters": 8,
+      "scenario_excess_per_reference": 1.0,
+      "scenario_threshold": 0.85015178
+    },
+    {
+      "e2e_distinct_coverage_mean": 7.62,
+      "e2e_entity_novel_fraction": 0.51625,
+      "e2e_excess_per_reference": 4.625,
+      "e2e_hungarian_coverage_mean": 7.32,
+      "e2e_requirement_clusters": 90,
+      "isolated_distinct_coverage_mean": 11.02,
+      "isolated_entity_novel_fraction": 0.305,
+      "isolated_excess_per_reference": 0.9375,
+      "isolated_hungarian_coverage_mean": 10.9,
+      "isolated_requirement_clusters": 31,
+      "isolation_novelty_absolute_drop": 0.21125,
+      "isolation_novelty_ratio": 0.5907990314769975,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "gripper",
+      "requirement_threshold": 0.87878219,
+      "scenario_clusters": 8,
+      "scenario_excess_per_reference": 1.0,
+      "scenario_threshold": 0.85015178
+    }
+  ],
+  "interaction_assessment": {
+    "finding": "Model ordering changes by product and scope, which is evidence of a descriptive product-by-model interaction. No defensible confirmatory interaction p-value is reported.",
+    "reason": "There are only two non-random product strata; perturbations are paired within, not across, products; entity observations are nested within trials; and each product uses independently calibrated medoids and thresholds.",
+    "status": "descriptive_only"
+  },
+  "product_strata": {
+    "gripper": {
+      "models": {
+        "gpt-4o_t0": {
+          "e2e_distinct_coverage_mean": 1.42,
+          "e2e_entity_novel_fraction": 0.91125,
+          "e2e_excess_per_reference": 7.0625,
+          "e2e_hungarian_coverage_mean": 1.32,
+          "e2e_requirement_clusters": 129,
+          "isolated_distinct_coverage_mean": 8.96,
+          "isolated_entity_novel_fraction": 0.4175,
+          "isolated_excess_per_reference": 1.0,
+          "isolated_hungarian_coverage_mean": 9.04,
+          "isolated_requirement_clusters": 32,
+          "isolation_novelty_absolute_drop": 0.49375,
+          "isolation_novelty_ratio": 0.45816186556927296,
+          "model": "gpt-4o_t0",
+          "product": "gripper",
+          "requirement_threshold": 0.87878219,
+          "scenario_clusters": 6,
+          "scenario_excess_per_reference": 0.5,
+          "scenario_threshold": 0.85015178
+        },
+        "gpt-5.5_xhigh": {
+          "e2e_distinct_coverage_mean": 7.84,
+          "e2e_entity_novel_fraction": 0.505,
+          "e2e_excess_per_reference": 4.9375,
+          "e2e_hungarian_coverage_mean": 7.38,
+          "e2e_requirement_clusters": 95,
+          "isolated_distinct_coverage_mean": 11.16,
+          "isolated_entity_novel_fraction": 0.27875,
+          "isolated_excess_per_reference": 0.6875,
+          "isolated_hungarian_coverage_mean": 10.86,
+          "isolated_requirement_clusters": 27,
+          "isolation_novelty_absolute_drop": 0.22625,
+          "isolation_novelty_ratio": 0.551980198019802,
+          "model": "gpt-5.5_xhigh",
+          "product": "gripper",
+          "requirement_threshold": 0.87878219,
+          "scenario_clusters": 8,
+          "scenario_excess_per_reference": 1.0,
+          "scenario_threshold": 0.85015178
+        },
+        "gpt-5.6-sol_xhigh": {
+          "e2e_distinct_coverage_mean": 7.62,
+          "e2e_entity_novel_fraction": 0.51625,
+          "e2e_excess_per_reference": 4.625,
+          "e2e_hungarian_coverage_mean": 7.32,
+          "e2e_requirement_clusters": 90,
+          "isolated_distinct_coverage_mean": 11.02,
+          "isolated_entity_novel_fraction": 0.305,
+          "isolated_excess_per_reference": 0.9375,
+          "isolated_hungarian_coverage_mean": 10.9,
+          "isolated_requirement_clusters": 31,
+          "isolation_novelty_absolute_drop": 0.21125,
+          "isolation_novelty_ratio": 0.5907990314769975,
+          "model": "gpt-5.6-sol_xhigh",
+          "product": "gripper",
+          "requirement_threshold": 0.87878219,
+          "scenario_clusters": 8,
+          "scenario_excess_per_reference": 1.0,
+          "scenario_threshold": 0.85015178
+        }
+      },
+      "n_trials_per_model": 50,
+      "requirements_per_scope_per_model": 800,
+      "scenario_entities_per_model": 200
+    },
+    "juicer": {
+      "models": {
+        "gpt-4o_t0": {
+          "e2e_distinct_coverage_mean": 6.8,
+          "e2e_entity_novel_fraction": 0.57375,
+          "e2e_excess_per_reference": 4.25,
+          "e2e_hungarian_coverage_mean": 6.6,
+          "e2e_requirement_clusters": 84,
+          "isolated_distinct_coverage_mean": 10.7,
+          "isolated_entity_novel_fraction": 0.3275,
+          "isolated_excess_per_reference": 0.875,
+          "isolated_hungarian_coverage_mean": 10.7,
+          "isolated_requirement_clusters": 30,
+          "isolation_novelty_absolute_drop": 0.24624999999999997,
+          "isolation_novelty_ratio": 0.5708061002178649,
+          "model": "gpt-4o_t0",
+          "product": "juicer",
+          "requirement_threshold": 0.874759345,
+          "scenario_clusters": 5,
+          "scenario_excess_per_reference": 0.25,
+          "scenario_threshold": 0.877206135
+        },
+        "gpt-5.5_xhigh": {
+          "e2e_distinct_coverage_mean": 9.12,
+          "e2e_entity_novel_fraction": 0.43,
+          "e2e_excess_per_reference": 3.5625,
+          "e2e_hungarian_coverage_mean": 8.82,
+          "e2e_requirement_clusters": 73,
+          "isolated_distinct_coverage_mean": 11.08,
+          "isolated_entity_novel_fraction": 0.305,
+          "isolated_excess_per_reference": 0.6875,
+          "isolated_hungarian_coverage_mean": 10.6,
+          "isolated_requirement_clusters": 27,
+          "isolation_novelty_absolute_drop": 0.125,
+          "isolation_novelty_ratio": 0.7093023255813954,
+          "model": "gpt-5.5_xhigh",
+          "product": "juicer",
+          "requirement_threshold": 0.874759345,
+          "scenario_clusters": 5,
+          "scenario_excess_per_reference": 0.25,
+          "scenario_threshold": 0.877206135
+        },
+        "gpt-5.6-sol_xhigh": {
+          "e2e_distinct_coverage_mean": 7.06,
+          "e2e_entity_novel_fraction": 0.555,
+          "e2e_excess_per_reference": 4.0,
+          "e2e_hungarian_coverage_mean": 6.76,
+          "e2e_requirement_clusters": 80,
+          "isolated_distinct_coverage_mean": 11.4,
+          "isolated_entity_novel_fraction": 0.25875,
+          "isolated_excess_per_reference": 0.4375,
+          "isolated_hungarian_coverage_mean": 10.9,
+          "isolated_requirement_clusters": 23,
+          "isolation_novelty_absolute_drop": 0.29625000000000007,
+          "isolation_novelty_ratio": 0.4662162162162161,
+          "model": "gpt-5.6-sol_xhigh",
+          "product": "juicer",
+          "requirement_threshold": 0.874759345,
+          "scenario_clusters": 6,
+          "scenario_excess_per_reference": 0.5,
+          "scenario_threshold": 0.877206135
+        }
+      },
+      "n_trials_per_model": 50,
+      "requirements_per_scope_per_model": 800,
+      "scenario_entities_per_model": 200
+    }
+  },
+  "rank_agreement": [
+    {
+      "direction": "lower",
+      "gripper_order_best_to_worst": [
+        "gpt-4o_t0",
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh"
+      ],
+      "gripper_values": [
+        6,
+        8,
+        8
+      ],
+      "interpretation_limit": "Only three models; ties are present and the asymptotic p-value is not inferentially reliable.",
+      "juicer_order_best_to_worst": [
+        "gpt-4o_t0",
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh"
+      ],
+      "juicer_values": [
+        5,
+        5,
+        6
+      ],
+      "metric": "scenario_cluster_count",
+      "models_in_fixed_order": [
+        "gpt-4o_t0",
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh"
+      ],
+      "spearman_asymptotic_p_value": 0.6666666666666666,
+      "spearman_rho": 0.5000000000000001
+    },
+    {
+      "direction": "lower",
+      "gripper_order_best_to_worst": [
+        "gpt-5.6-sol_xhigh",
+        "gpt-5.5_xhigh",
+        "gpt-4o_t0"
+      ],
+      "gripper_values": [
+        129,
+        95,
+        90
+      ],
+      "interpretation_limit": "Only three models; ties are present and the asymptotic p-value is not inferentially reliable.",
+      "juicer_order_best_to_worst": [
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh",
+        "gpt-4o_t0"
+      ],
+      "juicer_values": [
+        84,
+        73,
+        80
+      ],
+      "metric": "requirement_e2e_cluster_count",
+      "models_in_fixed_order": [
+        "gpt-4o_t0",
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh"
+      ],
+      "spearman_asymptotic_p_value": 0.6666666666666666,
+      "spearman_rho": 0.5
+    },
+    {
+      "direction": "lower",
+      "gripper_order_best_to_worst": [
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh",
+        "gpt-4o_t0"
+      ],
+      "gripper_values": [
+        32,
+        27,
+        31
+      ],
+      "interpretation_limit": "Only three models; ties are present and the asymptotic p-value is not inferentially reliable.",
+      "juicer_order_best_to_worst": [
+        "gpt-5.6-sol_xhigh",
+        "gpt-5.5_xhigh",
+        "gpt-4o_t0"
+      ],
+      "juicer_values": [
+        30,
+        27,
+        23
+      ],
+      "metric": "requirement_isolated_cluster_count",
+      "models_in_fixed_order": [
+        "gpt-4o_t0",
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh"
+      ],
+      "spearman_asymptotic_p_value": 0.6666666666666666,
+      "spearman_rho": 0.5
+    },
+    {
+      "direction": "higher",
+      "gripper_order_best_to_worst": [
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh",
+        "gpt-4o_t0"
+      ],
+      "gripper_values": [
+        0.08875,
+        0.495,
+        0.48375
+      ],
+      "interpretation_limit": "Only three models; product-specific thresholds and medoids make this rank agreement descriptive.",
+      "juicer_order_best_to_worst": [
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh",
+        "gpt-4o_t0"
+      ],
+      "juicer_values": [
+        0.42625,
+        0.57,
+        0.445
+      ],
+      "metric": "requirements-end-to-end_entity_match_fraction",
+      "models_in_fixed_order": [
+        "gpt-4o_t0",
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh"
+      ],
+      "spearman_asymptotic_p_value": 0.0,
+      "spearman_rho": 1.0
+    },
+    {
+      "direction": "higher",
+      "gripper_order_best_to_worst": [
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh",
+        "gpt-4o_t0"
+      ],
+      "gripper_values": [
+        0.5825,
+        0.72125,
+        0.695
+      ],
+      "interpretation_limit": "Only three models; product-specific thresholds and medoids make this rank agreement descriptive.",
+      "juicer_order_best_to_worst": [
+        "gpt-5.6-sol_xhigh",
+        "gpt-5.5_xhigh",
+        "gpt-4o_t0"
+      ],
+      "juicer_values": [
+        0.6725,
+        0.695,
+        0.74125
+      ],
+      "metric": "requirements-isolated_entity_match_fraction",
+      "models_in_fixed_order": [
+        "gpt-4o_t0",
+        "gpt-5.5_xhigh",
+        "gpt-5.6-sol_xhigh"
+      ],
+      "spearman_asymptotic_p_value": 0.6666666666666666,
+      "spearman_rho": 0.5
+    }
+  ],
+  "shared_threshold_caveat": "Common numeric thresholds are sensitivity checks, not direct equivalence claims. Product corpora and within-product embedding similarity distributions differ even though the embedding model is the same.",
+  "threshold_sensitivity": [
+    {
+      "cluster_count": 4,
+      "cluster_inflation_ratio": 1.0,
+      "excess_clusters": 0,
+      "model": "gpt-4o_t0",
+      "product": "juicer",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.84
+    },
+    {
+      "cluster_count": 5,
+      "cluster_inflation_ratio": 1.25,
+      "excess_clusters": 1,
+      "model": "gpt-5.5_xhigh",
+      "product": "juicer",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.84
+    },
+    {
+      "cluster_count": 6,
+      "cluster_inflation_ratio": 1.5,
+      "excess_clusters": 2,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "juicer",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.84
+    },
+    {
+      "cluster_count": 4,
+      "cluster_inflation_ratio": 1.0,
+      "excess_clusters": 0,
+      "model": "gpt-4o_t0",
+      "product": "juicer",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.85015178
+    },
+    {
+      "cluster_count": 5,
+      "cluster_inflation_ratio": 1.25,
+      "excess_clusters": 1,
+      "model": "gpt-5.5_xhigh",
+      "product": "juicer",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.85015178
+    },
+    {
+      "cluster_count": 6,
+      "cluster_inflation_ratio": 1.5,
+      "excess_clusters": 2,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "juicer",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.85015178
+    },
+    {
+      "cluster_count": 4,
+      "cluster_inflation_ratio": 1.0,
+      "excess_clusters": 0,
+      "model": "gpt-4o_t0",
+      "product": "juicer",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.86
+    },
+    {
+      "cluster_count": 5,
+      "cluster_inflation_ratio": 1.25,
+      "excess_clusters": 1,
+      "model": "gpt-5.5_xhigh",
+      "product": "juicer",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.86
+    },
+    {
+      "cluster_count": 6,
+      "cluster_inflation_ratio": 1.5,
+      "excess_clusters": 2,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "juicer",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.86
+    },
+    {
+      "cluster_count": 5,
+      "cluster_inflation_ratio": 1.25,
+      "excess_clusters": 1,
+      "model": "gpt-4o_t0",
+      "product": "juicer",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.87
+    },
+    {
+      "cluster_count": 5,
+      "cluster_inflation_ratio": 1.25,
+      "excess_clusters": 1,
+      "model": "gpt-5.5_xhigh",
+      "product": "juicer",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.87
+    },
+    {
+      "cluster_count": 6,
+      "cluster_inflation_ratio": 1.5,
+      "excess_clusters": 2,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "juicer",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.87
+    },
+    {
+      "cluster_count": 5,
+      "cluster_inflation_ratio": 1.25,
+      "excess_clusters": 1,
+      "model": "gpt-4o_t0",
+      "product": "juicer",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.877206135
+    },
+    {
+      "cluster_count": 5,
+      "cluster_inflation_ratio": 1.25,
+      "excess_clusters": 1,
+      "model": "gpt-5.5_xhigh",
+      "product": "juicer",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.877206135
+    },
+    {
+      "cluster_count": 6,
+      "cluster_inflation_ratio": 1.5,
+      "excess_clusters": 2,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "juicer",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.877206135
+    },
+    {
+      "cluster_count": 5,
+      "cluster_inflation_ratio": 1.25,
+      "excess_clusters": 1,
+      "model": "gpt-4o_t0",
+      "product": "juicer",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.88
+    },
+    {
+      "cluster_count": 5,
+      "cluster_inflation_ratio": 1.25,
+      "excess_clusters": 1,
+      "model": "gpt-5.5_xhigh",
+      "product": "juicer",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.88
+    },
+    {
+      "cluster_count": 6,
+      "cluster_inflation_ratio": 1.5,
+      "excess_clusters": 2,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "juicer",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.88
+    },
+    {
+      "cluster_count": 6,
+      "cluster_inflation_ratio": 1.5,
+      "excess_clusters": 2,
+      "model": "gpt-4o_t0",
+      "product": "juicer",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.89
+    },
+    {
+      "cluster_count": 5,
+      "cluster_inflation_ratio": 1.25,
+      "excess_clusters": 1,
+      "model": "gpt-5.5_xhigh",
+      "product": "juicer",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.89
+    },
+    {
+      "cluster_count": 6,
+      "cluster_inflation_ratio": 1.5,
+      "excess_clusters": 2,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "juicer",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.89
+    },
+    {
+      "cluster_count": 55,
+      "cluster_inflation_ratio": 3.4375,
+      "excess_clusters": 39,
+      "model": "gpt-4o_t0",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.85
+    },
+    {
+      "cluster_count": 47,
+      "cluster_inflation_ratio": 2.9375,
+      "excess_clusters": 31,
+      "model": "gpt-5.5_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.85
+    },
+    {
+      "cluster_count": 42,
+      "cluster_inflation_ratio": 2.625,
+      "excess_clusters": 26,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.85
+    },
+    {
+      "cluster_count": 66,
+      "cluster_inflation_ratio": 4.125,
+      "excess_clusters": 50,
+      "model": "gpt-4o_t0",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.86
+    },
+    {
+      "cluster_count": 58,
+      "cluster_inflation_ratio": 3.625,
+      "excess_clusters": 42,
+      "model": "gpt-5.5_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.86
+    },
+    {
+      "cluster_count": 61,
+      "cluster_inflation_ratio": 3.8125,
+      "excess_clusters": 45,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.86
+    },
+    {
+      "cluster_count": 78,
+      "cluster_inflation_ratio": 4.875,
+      "excess_clusters": 62,
+      "model": "gpt-4o_t0",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.87
+    },
+    {
+      "cluster_count": 71,
+      "cluster_inflation_ratio": 4.4375,
+      "excess_clusters": 55,
+      "model": "gpt-5.5_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.87
+    },
+    {
+      "cluster_count": 74,
+      "cluster_inflation_ratio": 4.625,
+      "excess_clusters": 58,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.87
+    },
+    {
+      "cluster_count": 84,
+      "cluster_inflation_ratio": 5.25,
+      "excess_clusters": 68,
+      "model": "gpt-4o_t0",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.874759345
+    },
+    {
+      "cluster_count": 73,
+      "cluster_inflation_ratio": 4.5625,
+      "excess_clusters": 57,
+      "model": "gpt-5.5_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.874759345
+    },
+    {
+      "cluster_count": 80,
+      "cluster_inflation_ratio": 5.0,
+      "excess_clusters": 64,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.874759345
+    },
+    {
+      "cluster_count": 87,
+      "cluster_inflation_ratio": 5.4375,
+      "excess_clusters": 71,
+      "model": "gpt-4o_t0",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.87878219
+    },
+    {
+      "cluster_count": 81,
+      "cluster_inflation_ratio": 5.0625,
+      "excess_clusters": 65,
+      "model": "gpt-5.5_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.87878219
+    },
+    {
+      "cluster_count": 91,
+      "cluster_inflation_ratio": 5.6875,
+      "excess_clusters": 75,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.87878219
+    },
+    {
+      "cluster_count": 90,
+      "cluster_inflation_ratio": 5.625,
+      "excess_clusters": 74,
+      "model": "gpt-4o_t0",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.88
+    },
+    {
+      "cluster_count": 84,
+      "cluster_inflation_ratio": 5.25,
+      "excess_clusters": 68,
+      "model": "gpt-5.5_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.88
+    },
+    {
+      "cluster_count": 94,
+      "cluster_inflation_ratio": 5.875,
+      "excess_clusters": 78,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.88
+    },
+    {
+      "cluster_count": 102,
+      "cluster_inflation_ratio": 6.375,
+      "excess_clusters": 86,
+      "model": "gpt-4o_t0",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.89
+    },
+    {
+      "cluster_count": 112,
+      "cluster_inflation_ratio": 7.0,
+      "excess_clusters": 96,
+      "model": "gpt-5.5_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.89
+    },
+    {
+      "cluster_count": 126,
+      "cluster_inflation_ratio": 7.875,
+      "excess_clusters": 110,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.89
+    },
+    {
+      "cluster_count": 27,
+      "cluster_inflation_ratio": 1.6875,
+      "excess_clusters": 11,
+      "model": "gpt-4o_t0",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.85
+    },
+    {
+      "cluster_count": 23,
+      "cluster_inflation_ratio": 1.4375,
+      "excess_clusters": 7,
+      "model": "gpt-5.5_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.85
+    },
+    {
+      "cluster_count": 20,
+      "cluster_inflation_ratio": 1.25,
+      "excess_clusters": 4,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.85
+    },
+    {
+      "cluster_count": 29,
+      "cluster_inflation_ratio": 1.8125,
+      "excess_clusters": 13,
+      "model": "gpt-4o_t0",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.86
+    },
+    {
+      "cluster_count": 24,
+      "cluster_inflation_ratio": 1.5,
+      "excess_clusters": 8,
+      "model": "gpt-5.5_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.86
+    },
+    {
+      "cluster_count": 20,
+      "cluster_inflation_ratio": 1.25,
+      "excess_clusters": 4,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.86
+    },
+    {
+      "cluster_count": 29,
+      "cluster_inflation_ratio": 1.8125,
+      "excess_clusters": 13,
+      "model": "gpt-4o_t0",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.87
+    },
+    {
+      "cluster_count": 26,
+      "cluster_inflation_ratio": 1.625,
+      "excess_clusters": 10,
+      "model": "gpt-5.5_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.87
+    },
+    {
+      "cluster_count": 23,
+      "cluster_inflation_ratio": 1.4375,
+      "excess_clusters": 7,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.87
+    },
+    {
+      "cluster_count": 30,
+      "cluster_inflation_ratio": 1.875,
+      "excess_clusters": 14,
+      "model": "gpt-4o_t0",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.874759345
+    },
+    {
+      "cluster_count": 27,
+      "cluster_inflation_ratio": 1.6875,
+      "excess_clusters": 11,
+      "model": "gpt-5.5_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.874759345
+    },
+    {
+      "cluster_count": 23,
+      "cluster_inflation_ratio": 1.4375,
+      "excess_clusters": 7,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.874759345
+    },
+    {
+      "cluster_count": 33,
+      "cluster_inflation_ratio": 2.0625,
+      "excess_clusters": 17,
+      "model": "gpt-4o_t0",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.87878219
+    },
+    {
+      "cluster_count": 30,
+      "cluster_inflation_ratio": 1.875,
+      "excess_clusters": 14,
+      "model": "gpt-5.5_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.87878219
+    },
+    {
+      "cluster_count": 25,
+      "cluster_inflation_ratio": 1.5625,
+      "excess_clusters": 9,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.87878219
+    },
+    {
+      "cluster_count": 33,
+      "cluster_inflation_ratio": 2.0625,
+      "excess_clusters": 17,
+      "model": "gpt-4o_t0",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.88
+    },
+    {
+      "cluster_count": 30,
+      "cluster_inflation_ratio": 1.875,
+      "excess_clusters": 14,
+      "model": "gpt-5.5_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.88
+    },
+    {
+      "cluster_count": 25,
+      "cluster_inflation_ratio": 1.5625,
+      "excess_clusters": 9,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.88
+    },
+    {
+      "cluster_count": 39,
+      "cluster_inflation_ratio": 2.4375,
+      "excess_clusters": 23,
+      "model": "gpt-4o_t0",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.89
+    },
+    {
+      "cluster_count": 34,
+      "cluster_inflation_ratio": 2.125,
+      "excess_clusters": 18,
+      "model": "gpt-5.5_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.89
+    },
+    {
+      "cluster_count": 29,
+      "cluster_inflation_ratio": 1.8125,
+      "excess_clusters": 13,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "juicer",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.89
+    },
+    {
+      "cluster_count": 5,
+      "cluster_inflation_ratio": 1.25,
+      "excess_clusters": 1,
+      "model": "gpt-4o_t0",
+      "product": "gripper",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.84
+    },
+    {
+      "cluster_count": 6,
+      "cluster_inflation_ratio": 1.5,
+      "excess_clusters": 2,
+      "model": "gpt-5.5_xhigh",
+      "product": "gripper",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.84
+    },
+    {
+      "cluster_count": 8,
+      "cluster_inflation_ratio": 2.0,
+      "excess_clusters": 4,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "gripper",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.84
+    },
+    {
+      "cluster_count": 6,
+      "cluster_inflation_ratio": 1.5,
+      "excess_clusters": 2,
+      "model": "gpt-4o_t0",
+      "product": "gripper",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.85015178
+    },
+    {
+      "cluster_count": 8,
+      "cluster_inflation_ratio": 2.0,
+      "excess_clusters": 4,
+      "model": "gpt-5.5_xhigh",
+      "product": "gripper",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.85015178
+    },
+    {
+      "cluster_count": 8,
+      "cluster_inflation_ratio": 2.0,
+      "excess_clusters": 4,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "gripper",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.85015178
+    },
+    {
+      "cluster_count": 6,
+      "cluster_inflation_ratio": 1.5,
+      "excess_clusters": 2,
+      "model": "gpt-4o_t0",
+      "product": "gripper",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.86
+    },
+    {
+      "cluster_count": 8,
+      "cluster_inflation_ratio": 2.0,
+      "excess_clusters": 4,
+      "model": "gpt-5.5_xhigh",
+      "product": "gripper",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.86
+    },
+    {
+      "cluster_count": 13,
+      "cluster_inflation_ratio": 3.25,
+      "excess_clusters": 9,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "gripper",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.86
+    },
+    {
+      "cluster_count": 6,
+      "cluster_inflation_ratio": 1.5,
+      "excess_clusters": 2,
+      "model": "gpt-4o_t0",
+      "product": "gripper",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.87
+    },
+    {
+      "cluster_count": 10,
+      "cluster_inflation_ratio": 2.5,
+      "excess_clusters": 6,
+      "model": "gpt-5.5_xhigh",
+      "product": "gripper",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.87
+    },
+    {
+      "cluster_count": 16,
+      "cluster_inflation_ratio": 4.0,
+      "excess_clusters": 12,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "gripper",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.87
+    },
+    {
+      "cluster_count": 6,
+      "cluster_inflation_ratio": 1.5,
+      "excess_clusters": 2,
+      "model": "gpt-4o_t0",
+      "product": "gripper",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.877206135
+    },
+    {
+      "cluster_count": 12,
+      "cluster_inflation_ratio": 3.0,
+      "excess_clusters": 8,
+      "model": "gpt-5.5_xhigh",
+      "product": "gripper",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.877206135
+    },
+    {
+      "cluster_count": 18,
+      "cluster_inflation_ratio": 4.5,
+      "excess_clusters": 14,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "gripper",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.877206135
+    },
+    {
+      "cluster_count": 6,
+      "cluster_inflation_ratio": 1.5,
+      "excess_clusters": 2,
+      "model": "gpt-4o_t0",
+      "product": "gripper",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.88
+    },
+    {
+      "cluster_count": 12,
+      "cluster_inflation_ratio": 3.0,
+      "excess_clusters": 8,
+      "model": "gpt-5.5_xhigh",
+      "product": "gripper",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.88
+    },
+    {
+      "cluster_count": 21,
+      "cluster_inflation_ratio": 5.25,
+      "excess_clusters": 17,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "gripper",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.88
+    },
+    {
+      "cluster_count": 8,
+      "cluster_inflation_ratio": 2.0,
+      "excess_clusters": 4,
+      "model": "gpt-4o_t0",
+      "product": "gripper",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.89
+    },
+    {
+      "cluster_count": 15,
+      "cluster_inflation_ratio": 3.75,
+      "excess_clusters": 11,
+      "model": "gpt-5.5_xhigh",
+      "product": "gripper",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.89
+    },
+    {
+      "cluster_count": 32,
+      "cluster_inflation_ratio": 8.0,
+      "excess_clusters": 28,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "gripper",
+      "reference_count": 4,
+      "stage": "scenario",
+      "threshold": 0.89
+    },
+    {
+      "cluster_count": 83,
+      "cluster_inflation_ratio": 5.1875,
+      "excess_clusters": 67,
+      "model": "gpt-4o_t0",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.85
+    },
+    {
+      "cluster_count": 51,
+      "cluster_inflation_ratio": 3.1875,
+      "excess_clusters": 35,
+      "model": "gpt-5.5_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.85
+    },
+    {
+      "cluster_count": 48,
+      "cluster_inflation_ratio": 3.0,
+      "excess_clusters": 32,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.85
+    },
+    {
+      "cluster_count": 91,
+      "cluster_inflation_ratio": 5.6875,
+      "excess_clusters": 75,
+      "model": "gpt-4o_t0",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.86
+    },
+    {
+      "cluster_count": 65,
+      "cluster_inflation_ratio": 4.0625,
+      "excess_clusters": 49,
+      "model": "gpt-5.5_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.86
+    },
+    {
+      "cluster_count": 62,
+      "cluster_inflation_ratio": 3.875,
+      "excess_clusters": 46,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.86
+    },
+    {
+      "cluster_count": 108,
+      "cluster_inflation_ratio": 6.75,
+      "excess_clusters": 92,
+      "model": "gpt-4o_t0",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.87
+    },
+    {
+      "cluster_count": 77,
+      "cluster_inflation_ratio": 4.8125,
+      "excess_clusters": 61,
+      "model": "gpt-5.5_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.87
+    },
+    {
+      "cluster_count": 71,
+      "cluster_inflation_ratio": 4.4375,
+      "excess_clusters": 55,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.87
+    },
+    {
+      "cluster_count": 117,
+      "cluster_inflation_ratio": 7.3125,
+      "excess_clusters": 101,
+      "model": "gpt-4o_t0",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.874759345
+    },
+    {
+      "cluster_count": 87,
+      "cluster_inflation_ratio": 5.4375,
+      "excess_clusters": 71,
+      "model": "gpt-5.5_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.874759345
+    },
+    {
+      "cluster_count": 77,
+      "cluster_inflation_ratio": 4.8125,
+      "excess_clusters": 61,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.874759345
+    },
+    {
+      "cluster_count": 129,
+      "cluster_inflation_ratio": 8.0625,
+      "excess_clusters": 113,
+      "model": "gpt-4o_t0",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.87878219
+    },
+    {
+      "cluster_count": 95,
+      "cluster_inflation_ratio": 5.9375,
+      "excess_clusters": 79,
+      "model": "gpt-5.5_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.87878219
+    },
+    {
+      "cluster_count": 90,
+      "cluster_inflation_ratio": 5.625,
+      "excess_clusters": 74,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.87878219
+    },
+    {
+      "cluster_count": 133,
+      "cluster_inflation_ratio": 8.3125,
+      "excess_clusters": 117,
+      "model": "gpt-4o_t0",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.88
+    },
+    {
+      "cluster_count": 96,
+      "cluster_inflation_ratio": 6.0,
+      "excess_clusters": 80,
+      "model": "gpt-5.5_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.88
+    },
+    {
+      "cluster_count": 95,
+      "cluster_inflation_ratio": 5.9375,
+      "excess_clusters": 79,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.88
+    },
+    {
+      "cluster_count": 148,
+      "cluster_inflation_ratio": 9.25,
+      "excess_clusters": 132,
+      "model": "gpt-4o_t0",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.89
+    },
+    {
+      "cluster_count": 124,
+      "cluster_inflation_ratio": 7.75,
+      "excess_clusters": 108,
+      "model": "gpt-5.5_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.89
+    },
+    {
+      "cluster_count": 130,
+      "cluster_inflation_ratio": 8.125,
+      "excess_clusters": 114,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-end-to-end",
+      "threshold": 0.89
+    },
+    {
+      "cluster_count": 25,
+      "cluster_inflation_ratio": 1.5625,
+      "excess_clusters": 9,
+      "model": "gpt-4o_t0",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.85
+    },
+    {
+      "cluster_count": 18,
+      "cluster_inflation_ratio": 1.125,
+      "excess_clusters": 2,
+      "model": "gpt-5.5_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.85
+    },
+    {
+      "cluster_count": 20,
+      "cluster_inflation_ratio": 1.25,
+      "excess_clusters": 4,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.85
+    },
+    {
+      "cluster_count": 28,
+      "cluster_inflation_ratio": 1.75,
+      "excess_clusters": 12,
+      "model": "gpt-4o_t0",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.86
+    },
+    {
+      "cluster_count": 21,
+      "cluster_inflation_ratio": 1.3125,
+      "excess_clusters": 5,
+      "model": "gpt-5.5_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.86
+    },
+    {
+      "cluster_count": 24,
+      "cluster_inflation_ratio": 1.5,
+      "excess_clusters": 8,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.86
+    },
+    {
+      "cluster_count": 31,
+      "cluster_inflation_ratio": 1.9375,
+      "excess_clusters": 15,
+      "model": "gpt-4o_t0",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.87
+    },
+    {
+      "cluster_count": 22,
+      "cluster_inflation_ratio": 1.375,
+      "excess_clusters": 6,
+      "model": "gpt-5.5_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.87
+    },
+    {
+      "cluster_count": 26,
+      "cluster_inflation_ratio": 1.625,
+      "excess_clusters": 10,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.87
+    },
+    {
+      "cluster_count": 32,
+      "cluster_inflation_ratio": 2.0,
+      "excess_clusters": 16,
+      "model": "gpt-4o_t0",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.874759345
+    },
+    {
+      "cluster_count": 26,
+      "cluster_inflation_ratio": 1.625,
+      "excess_clusters": 10,
+      "model": "gpt-5.5_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.874759345
+    },
+    {
+      "cluster_count": 30,
+      "cluster_inflation_ratio": 1.875,
+      "excess_clusters": 14,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.874759345
+    },
+    {
+      "cluster_count": 32,
+      "cluster_inflation_ratio": 2.0,
+      "excess_clusters": 16,
+      "model": "gpt-4o_t0",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.87878219
+    },
+    {
+      "cluster_count": 27,
+      "cluster_inflation_ratio": 1.6875,
+      "excess_clusters": 11,
+      "model": "gpt-5.5_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.87878219
+    },
+    {
+      "cluster_count": 31,
+      "cluster_inflation_ratio": 1.9375,
+      "excess_clusters": 15,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.87878219
+    },
+    {
+      "cluster_count": 34,
+      "cluster_inflation_ratio": 2.125,
+      "excess_clusters": 18,
+      "model": "gpt-4o_t0",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.88
+    },
+    {
+      "cluster_count": 29,
+      "cluster_inflation_ratio": 1.8125,
+      "excess_clusters": 13,
+      "model": "gpt-5.5_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.88
+    },
+    {
+      "cluster_count": 31,
+      "cluster_inflation_ratio": 1.9375,
+      "excess_clusters": 15,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.88
+    },
+    {
+      "cluster_count": 38,
+      "cluster_inflation_ratio": 2.375,
+      "excess_clusters": 22,
+      "model": "gpt-4o_t0",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.89
+    },
+    {
+      "cluster_count": 34,
+      "cluster_inflation_ratio": 2.125,
+      "excess_clusters": 18,
+      "model": "gpt-5.5_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.89
+    },
+    {
+      "cluster_count": 37,
+      "cluster_inflation_ratio": 2.3125,
+      "excess_clusters": 21,
+      "model": "gpt-5.6-sol_xhigh",
+      "product": "gripper",
+      "reference_count": 16,
+      "stage": "requirements-isolated",
+      "threshold": 0.89
+    }
+  ]
+}

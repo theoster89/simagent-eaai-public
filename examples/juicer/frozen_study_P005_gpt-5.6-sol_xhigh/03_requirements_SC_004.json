@@ -1,0 +1,129 @@
+{
+  "scenario_id": "SC_004",
+  "scenario_name": "Juicer remains wet with citrus juice after rinsing and is stored overnight",
+  "requirements": [
+    {
+      "scenario_id": "SC_004",
+      "scenario_name": "Juicer remains wet with citrus juice after rinsing and is stored overnight",
+      "scenario_description": "Following use, the owner rinses the funnel and extractor under running water but does not fully remove pulp, dry the pivot regions, or drain moisture trapped around the columns and holder. Acidic juice and rinse water remain in crevices at the funnel attachment, VertRod guide, lever pivots, connector pivots, fasteners, and interfaces between aluminum and cast iron while the juicer is stored overnight in a humid kitchen. Representative exposure inputs are: \"rinse_water_temperature\": \"15-50 °C\"; \"residual_juice_pH\": \"2-4\"; \"storage_temperature\": \"18-30 °C\"; \"relative_humidity\": \"70-95%\"; \"wet_duration\": \"8-24 h per occurrence\"; \"occurrence_frequency\": \"up to 365 times/year\". Environmental simulation should examine capillary water ingress, wetting and drying, galvanic coupling between aluminum and ferrous parts, coating defects, crevice corrosion, corrosion-product expansion, and progressive loss of pivot clearance. The resulting mechanical consequences include a sticking VertRod, increased lever effort, seized pivots, weakened attachments, and unexpected release when the user forces a partially corroded mechanism.",
+      "req_id": "SC_004_REQ_001",
+      "category": "Environmental",
+      "requirement": "Resist corrosion and surface degradation caused by retained acidic citrus juice, rinse water, food residue, humid storage, and repeated wetting and drying, including attack at coating defects, edges, and crevices.",
+      "priority": 2,
+      "failure_modes": [
+        "Rusting of ferrous components",
+        "Pitting or crevice corrosion",
+        "Coating blistering, undercutting, or delamination",
+        "Loss of surface cleanability",
+        "Contamination of food-contact or splash-zone surfaces"
+      ],
+      "applicable_standards": [
+        "IEC 60335-1: Household and similar electrical appliances — Safety — Part 1: General requirements, Clause 31",
+        "NSF/ANSI 51: Food equipment materials — Corrosion resistance and cleanability"
+      ],
+      "source_nature": "standard",
+      "source": [
+        "IEC-60335-1.pdf",
+        "NFS-ANSI-51.pdf"
+      ],
+      "source_location": [
+        "IEC-60335-1.pdf Chunk #126; Clause 31",
+        "NFS-ANSI-51.pdf Chunk #11; Sections 5.1-5.2"
+      ]
+    },
+    {
+      "scenario_id": "SC_004",
+      "scenario_name": "Juicer remains wet with citrus juice after rinsing and is stored overnight",
+      "scenario_description": "Following use, the owner rinses the funnel and extractor under running water but does not fully remove pulp, dry the pivot regions, or drain moisture trapped around the columns and holder. Acidic juice and rinse water remain in crevices at the funnel attachment, VertRod guide, lever pivots, connector pivots, fasteners, and interfaces between aluminum and cast iron while the juicer is stored overnight in a humid kitchen. Representative exposure inputs are: \"rinse_water_temperature\": \"15-50 °C\"; \"residual_juice_pH\": \"2-4\"; \"storage_temperature\": \"18-30 °C\"; \"relative_humidity\": \"70-95%\"; \"wet_duration\": \"8-24 h per occurrence\"; \"occurrence_frequency\": \"up to 365 times/year\". Environmental simulation should examine capillary water ingress, wetting and drying, galvanic coupling between aluminum and ferrous parts, coating defects, crevice corrosion, corrosion-product expansion, and progressive loss of pivot clearance. The resulting mechanical consequences include a sticking VertRod, increased lever effort, seized pivots, weakened attachments, and unexpected release when the user forces a partially corroded mechanism.",
+      "req_id": "SC_004_REQ_002",
+      "category": "Material",
+      "requirement": "Resist galvanic attack at wetted interfaces between aluminum and ferrous components, and limit capillary ingress or persistent electrolyte retention within hollow columns, fastener holes, attachments, and other mixed-metal joints.",
+      "priority": 2,
+      "failure_modes": [
+        "Accelerated galvanic corrosion",
+        "Hidden wall loss in hollow sections",
+        "Localized attack around fasteners",
+        "Crevice corrosion at mixed-metal joints",
+        "Failure of protective isolation or sealing features"
+      ],
+      "applicable_standards": [
+        "EN 1999-1-1: Eurocode 9 — Design of aluminium structures — General structural rules, Annex D",
+        "NSF/ANSI 51: Food equipment materials — Corrosion resistance"
+      ],
+      "source_nature": "standard",
+      "source": [
+        "EUROCODE EN 1999.pdf",
+        "NFS-ANSI-51.pdf"
+      ],
+      "source_location": [
+        "EUROCODE EN 1999.pdf Chunk #132; Annex D",
+        "EUROCODE EN 1999.pdf Chunk #135; Annex D",
+        "NFS-ANSI-51.pdf Chunk #11; Section 5.2"
+      ]
+    },
+    {
+      "scenario_id": "SC_004",
+      "scenario_name": "Juicer remains wet with citrus juice after rinsing and is stored overnight",
+      "scenario_description": "Following use, the owner rinses the funnel and extractor under running water but does not fully remove pulp, dry the pivot regions, or drain moisture trapped around the columns and holder. Acidic juice and rinse water remain in crevices at the funnel attachment, VertRod guide, lever pivots, connector pivots, fasteners, and interfaces between aluminum and cast iron while the juicer is stored overnight in a humid kitchen. Representative exposure inputs are: \"rinse_water_temperature\": \"15-50 °C\"; \"residual_juice_pH\": \"2-4\"; \"storage_temperature\": \"18-30 °C\"; \"relative_humidity\": \"70-95%\"; \"wet_duration\": \"8-24 h per occurrence\"; \"occurrence_frequency\": \"up to 365 times/year\". Environmental simulation should examine capillary water ingress, wetting and drying, galvanic coupling between aluminum and ferrous parts, coating defects, crevice corrosion, corrosion-product expansion, and progressive loss of pivot clearance. The resulting mechanical consequences include a sticking VertRod, increased lever effort, seized pivots, weakened attachments, and unexpected release when the user forces a partially corroded mechanism.",
+      "req_id": "SC_004_REQ_003",
+      "category": "Contact/Interface",
+      "requirement": "Maintain the functional clearances, alignment, and freedom of motion of the VertRod guide, lever pivots, and connector pivots despite corrosion-product expansion and residual pulp accumulation from repeated wet storage.",
+      "priority": 2,
+      "failure_modes": [
+        "Progressive loss of pivot clearance",
+        "Sticking of the VertRod",
+        "Pivot seizure",
+        "Increased lever effort",
+        "Mechanism misalignment",
+        "Accelerated contact wear"
+      ],
+      "applicable_standards": [
+        "NSF/ANSI 51: Food equipment materials — Cleanability and corrosion resistance",
+        "ISO 12100: Safety of machinery — General principles for design — Risk assessment and risk reduction"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "EUROCODE EN 1999.pdf",
+        "NFS-ANSI-51.pdf"
+      ],
+      "source_location": [
+        "EUROCODE EN 1999.pdf Chunk #130; Annex D",
+        "NFS-ANSI-51.pdf Chunk #11; Sections 5.1-5.2"
+      ]
+    },
+    {
+      "scenario_id": "SC_004",
+      "scenario_name": "Juicer remains wet with citrus juice after rinsing and is stored overnight",
+      "scenario_description": "Following use, the owner rinses the funnel and extractor under running water but does not fully remove pulp, dry the pivot regions, or drain moisture trapped around the columns and holder. Acidic juice and rinse water remain in crevices at the funnel attachment, VertRod guide, lever pivots, connector pivots, fasteners, and interfaces between aluminum and cast iron while the juicer is stored overnight in a humid kitchen. Representative exposure inputs are: \"rinse_water_temperature\": \"15-50 °C\"; \"residual_juice_pH\": \"2-4\"; \"storage_temperature\": \"18-30 °C\"; \"relative_humidity\": \"70-95%\"; \"wet_duration\": \"8-24 h per occurrence\"; \"occurrence_frequency\": \"up to 365 times/year\". Environmental simulation should examine capillary water ingress, wetting and drying, galvanic coupling between aluminum and ferrous parts, coating defects, crevice corrosion, corrosion-product expansion, and progressive loss of pivot clearance. The resulting mechanical consequences include a sticking VertRod, increased lever effort, seized pivots, weakened attachments, and unexpected release when the user forces a partially corroded mechanism.",
+      "req_id": "SC_004_REQ_004",
+      "category": "Safety",
+      "requirement": "Retain safe load transfer and attachment integrity after corrosion exposure and during foreseeable user forcing of a sticking mechanism, without sudden fracture, detachment, or uncontrolled release of the lever or press assembly.",
+      "priority": 1,
+      "failure_modes": [
+        "Fastener pull-out or fracture",
+        "Failure of the funnel or holder attachment",
+        "Collapse of a corroded load path",
+        "Sudden release of stored user-applied force",
+        "Lever kickback",
+        "Impact, pinch, or crushing injury to the user"
+      ],
+      "applicable_standards": [
+        "IEC 60335-1: Household and similar electrical appliances — Safety — Part 1: General requirements, Clause 31",
+        "EN 1999-1-1: Eurocode 9 — Design of aluminium structures — General structural rules, Annex D",
+        "ISO 12100: Safety of machinery — General principles for design — Risk assessment and risk reduction"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "IEC-60335-1.pdf",
+        "EUROCODE EN 1999.pdf"
+      ],
+      "source_location": [
+        "IEC-60335-1.pdf Chunk #126; Clause 31",
+        "EUROCODE EN 1999.pdf Chunk #130; Annex D",
+        "EUROCODE EN 1999.pdf Chunk #132; Annex D"
+      ]
+    }
+  ],
+  "summary": "The scenario requires resistance to acidic and humid corrosion, control of trapped moisture and galvanic coupling, preservation of mechanism clearances and motion, and safe retention of structural load paths if a corrosion-stiffened mechanism is forcibly operated.",
+  "confidence": 0.95
+}

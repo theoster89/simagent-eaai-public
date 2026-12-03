@@ -1,0 +1,62 @@
+{
+  "juicer scenario": {
+    "pairs": 66,
+    "same_concept_pairs": 24,
+    "selected": {
+      "threshold": 0.877206135,
+      "true_positive": 20,
+      "false_positive": 2,
+      "false_negative": 4,
+      "true_negative": 40,
+      "precision": 0.9090909090909091,
+      "recall": 0.8333333333333334,
+      "f1_same_concept": 0.8695652173913043,
+      "accuracy": 0.9090909090909091
+    }
+  },
+  "juicer requirement": {
+    "pairs": 60,
+    "same_concept_pairs": 24,
+    "selected": {
+      "threshold": 0.874759345,
+      "true_positive": 21,
+      "false_positive": 2,
+      "false_negative": 3,
+      "true_negative": 34,
+      "precision": 0.9130434782608695,
+      "recall": 0.875,
+      "f1_same_concept": 0.8936170212765957,
+      "accuracy": 0.9166666666666666
+    }
+  },
+  "gripper scenario": {
+    "pairs": 116,
+    "same_concept_pairs": 31,
+    "selected": {
+      "threshold": 0.85015178,
+      "true_positive": 25,
+      "false_positive": 1,
+      "false_negative": 6,
+      "true_negative": 84,
+      "precision": 0.9615384615384616,
+      "recall": 0.8064516129032258,
+      "f1_same_concept": 0.8771929824561403,
+      "accuracy": 0.9396551724137931
+    }
+  },
+  "gripper requirement": {
+    "pairs": 120,
+    "same_concept_pairs": 26,
+    "selected": {
+      "threshold": 0.87878219,
+      "true_positive": 23,
+      "false_positive": 0,
+      "false_negative": 3,
+      "true_negative": 94,
+      "precision": 1.0,
+      "recall": 0.8846153846153846,
+      "f1_same_concept": 0.9387755102040816,
+      "accuracy": 0.975
+    }
+  }
+}

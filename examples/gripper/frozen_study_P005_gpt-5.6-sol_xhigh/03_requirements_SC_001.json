@@ -1,0 +1,126 @@
+{
+  "scenario_id": "SC_001",
+  "scenario_name": "An operator uses the gripper to place circuit-board modules throughout a production shift",
+  "requirements": [
+    {
+      "scenario_id": "SC_001",
+      "scenario_name": "An operator uses the gripper to place circuit-board modules throughout a production shift",
+      "scenario_description": "At an electronics assembly cell, an operator loads a tray of circuit-board modules, starts the automated sequence, and supervises the gripper as its servo-driven four-bar linkage closes the aluminum fingers around each module, lifts it, and places it into a fixture. Representative simulation inputs, rather than standard-prescribed limits, are: \"ambient_temperature\": \"23 °C\"; \"payload_mass\": \"0.05-0.5 kg\"; \"total_grip_force\": \"8-20 N\"; \"finger_closing_speed\": \"100 mm/s\"; \"robot_acceleration\": \"5 m/s²\"; \"cycle_rate\": \"10 cycles/min\"; \"shift_duration\": \"8 h\"; \"cycles_per_shift\": \"4.8*10^3 cycles\". The analysis should resolve fingertip contact pressure on the module, deflection and alignment of the input, coupler, and output links, contact forces at pin joints A-D, loads transferred through the motor mount and end-effector connector, force-sensor response, control-wire flexing, and servo heat accumulation during repeated operation. A control or grip error could damage a delicate electronic module or cause it to be dropped.",
+      "req_id": "SC_001_REQ_001",
+      "category": "Structural",
+      "requirement": "The gripper assembly shall withstand and transfer combined gripping reactions, payload inertia, and robot-motion loads through the fingers, four-bar links, pin joints, motor mount, and robot connector without permanent deformation, joint instability, or deflection that disrupts alignment and placement.",
+      "priority": 2,
+      "failure_modes": [
+        "Yielding or fracture of a finger or linkage",
+        "Excessive linkage deflection causing placement error",
+        "Pin-joint, motor-mount, or robot-interface failure"
+      ],
+      "applicable_standards": [
+        "ISO 12100:2010: Safety of machinery — General principles for design — Risk assessment and risk reduction",
+        "ISO 9409-1: Manipulating industrial robots — Mechanical interfaces — Part 1: Plates"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "ISO-12100.pdf",
+        "ISO-9409-1.pdf"
+      ],
+      "source_location": [
+        "ISO-12100.pdf Chunk #71, ISO 12100:2010 Annex B.3",
+        "ISO-9409-1.pdf Chunk #4"
+      ]
+    },
+    {
+      "scenario_id": "SC_001",
+      "scenario_name": "An operator uses the gripper to place circuit-board modules throughout a production shift",
+      "scenario_description": "At an electronics assembly cell, an operator loads a tray of circuit-board modules, starts the automated sequence, and supervises the gripper as its servo-driven four-bar linkage closes the aluminum fingers around each module, lifts it, and places it into a fixture. Representative simulation inputs, rather than standard-prescribed limits, are: \"ambient_temperature\": \"23 °C\"; \"payload_mass\": \"0.05-0.5 kg\"; \"total_grip_force\": \"8-20 N\"; \"finger_closing_speed\": \"100 mm/s\"; \"robot_acceleration\": \"5 m/s²\"; \"cycle_rate\": \"10 cycles/min\"; \"shift_duration\": \"8 h\"; \"cycles_per_shift\": \"4.8*10^3 cycles\". The analysis should resolve fingertip contact pressure on the module, deflection and alignment of the input, coupler, and output links, contact forces at pin joints A-D, loads transferred through the motor mount and end-effector connector, force-sensor response, control-wire flexing, and servo heat accumulation during repeated operation. A control or grip error could damage a delicate electronic module or cause it to be dropped.",
+      "req_id": "SC_001_REQ_002",
+      "category": "Dynamic",
+      "requirement": "The linkage, pins, bearing interfaces, fasteners, force-sensor mounting, and flexing control wires shall resist cyclic fatigue, wear, fretting, loosening, and backlash growth during repetitive pick-and-place operation while preserving kinematic repeatability and signal continuity.",
+      "priority": 2,
+      "failure_modes": [
+        "Fatigue cracking of links, pins, fasteners, or mounts",
+        "Joint wear or fretting that increases backlash",
+        "Wire fatigue causing intermittent control or sensor signals",
+        "Progressive loss of gripping and placement repeatability"
+      ],
+      "applicable_standards": [
+        "ISO 1099: Metallic materials — Fatigue testing — Axial force-controlled method",
+        "IEC 60204-1: Safety of machinery — Electrical equipment of machines — Part 1: General requirements",
+        "ISO 12100:2010: Safety of machinery — General principles for design — Risk assessment and risk reduction"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "ISO-1099.pdf",
+        "SIO-13849-1.pdf",
+        "ISO-12100.pdf"
+      ],
+      "source_location": [
+        "ISO-1099.pdf Chunk #15",
+        "SIO-13849-1.pdf Chunk #111",
+        "ISO-12100.pdf Chunk #71, ISO 12100:2010 Annex B.3"
+      ]
+    },
+    {
+      "scenario_id": "SC_001",
+      "scenario_name": "An operator uses the gripper to place circuit-board modules throughout a production shift",
+      "scenario_description": "At an electronics assembly cell, an operator loads a tray of circuit-board modules, starts the automated sequence, and supervises the gripper as its servo-driven four-bar linkage closes the aluminum fingers around each module, lifts it, and places it into a fixture. Representative simulation inputs, rather than standard-prescribed limits, are: \"ambient_temperature\": \"23 °C\"; \"payload_mass\": \"0.05-0.5 kg\"; \"total_grip_force\": \"8-20 N\"; \"finger_closing_speed\": \"100 mm/s\"; \"robot_acceleration\": \"5 m/s²\"; \"cycle_rate\": \"10 cycles/min\"; \"shift_duration\": \"8 h\"; \"cycles_per_shift\": \"4.8*10^3 cycles\". The analysis should resolve fingertip contact pressure on the module, deflection and alignment of the input, coupler, and output links, contact forces at pin joints A-D, loads transferred through the motor mount and end-effector connector, force-sensor response, control-wire flexing, and servo heat accumulation during repeated operation. A control or grip error could damage a delicate electronic module or cause it to be dropped.",
+      "req_id": "SC_001_REQ_003",
+      "category": "Safety",
+      "requirement": "The finger-contact and force-control system shall maintain aligned, stable, non-damaging contact throughout closure, lift, transport, and placement, and shall limit or stop closing motion when abnormal force or feedback could over-clamp the module, create an operator pinch hazard, or release the payload.",
+      "priority": 1,
+      "failure_modes": [
+        "Localized contact pressure damaging the circuit-board module",
+        "Insufficient friction causing payload slip or drop",
+        "Excessive closing force creating a crushing or pinch hazard",
+        "Force-sensor or control error causing uncontrolled gripping or release"
+      ],
+      "applicable_standards": [
+        "ISO 12100:2010: Safety of machinery — General principles for design — Risk assessment and risk reduction",
+        "ISO 13849-1: Safety of machinery — Safety-related parts of control systems — Part 1: General principles for design",
+        "ISO 10218-2: Robots and robotic devices — Safety requirements for industrial robots — Part 2: Robot systems and integration"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "ISO-12100.pdf"
+      ],
+      "source_location": [
+        "ISO-12100.pdf Chunk #29",
+        "ISO-12100.pdf Chunk #52",
+        "ISO-12100.pdf Chunk #88, ISO 12100:2010 Annex B.4"
+      ]
+    },
+    {
+      "scenario_id": "SC_001",
+      "scenario_name": "An operator uses the gripper to place circuit-board modules throughout a production shift",
+      "scenario_description": "At an electronics assembly cell, an operator loads a tray of circuit-board modules, starts the automated sequence, and supervises the gripper as its servo-driven four-bar linkage closes the aluminum fingers around each module, lifts it, and places it into a fixture. Representative simulation inputs, rather than standard-prescribed limits, are: \"ambient_temperature\": \"23 °C\"; \"payload_mass\": \"0.05-0.5 kg\"; \"total_grip_force\": \"8-20 N\"; \"finger_closing_speed\": \"100 mm/s\"; \"robot_acceleration\": \"5 m/s²\"; \"cycle_rate\": \"10 cycles/min\"; \"shift_duration\": \"8 h\"; \"cycles_per_shift\": \"4.8*10^3 cycles\". The analysis should resolve fingertip contact pressure on the module, deflection and alignment of the input, coupler, and output links, contact forces at pin joints A-D, loads transferred through the motor mount and end-effector connector, force-sensor response, control-wire flexing, and servo heat accumulation during repeated operation. A control or grip error could damage a delicate electronic module or cause it to be dropped.",
+      "req_id": "SC_001_REQ_004",
+      "category": "Thermal",
+      "requirement": "The servo, force sensor, wiring, motor mount, and adjacent linkage shall dissipate heat generated by repeated actuation and tolerate resulting thermal gradients and expansion without insulation damage, sensor drift, thermally induced misalignment, or loss of grip control, with protection against unsafe continued operation under overtemperature conditions.",
+      "priority": 2,
+      "failure_modes": [
+        "Servo overheating or thermal shutdown",
+        "Electrical-insulation or wiring degradation",
+        "Force-sensor drift causing incorrect grip regulation",
+        "Thermal expansion causing linkage misalignment or binding",
+        "Loss of grip control leading to module damage or drop"
+      ],
+      "applicable_standards": [
+        "ISO 13849-1: Safety of machinery — Safety-related parts of control systems — Part 1: General principles for design",
+        "IEC 60204-1: Safety of machinery — Electrical equipment of machines — Part 1: General requirements",
+        "ISO 12100:2010: Safety of machinery — General principles for design — Risk assessment and risk reduction"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "SIO-13849-1.pdf",
+        "ISO-12100.pdf"
+      ],
+      "source_location": [
+        "SIO-13849-1.pdf Chunk #108",
+        "SIO-13849-1.pdf Chunk #111",
+        "ISO-12100.pdf Chunk #52"
+      ]
+    }
+  ],
+  "summary": "The scenario requires structural load transfer with controlled deflection, resistance to cyclic fatigue and interface wear, safe and non-damaging force-controlled gripping, and thermal management that preserves servo, sensor, wiring, and linkage performance during repetitive operation.",
+  "confidence": 0.95
+}

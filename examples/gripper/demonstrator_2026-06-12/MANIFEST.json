@@ -1,0 +1,79 @@
+{
+  "description": "Verbatim node outputs of one end-to-end demonstrator run of the workflow on the gripper assembly. Outputs that are not strict JSON (extra prose or markdown fences) are kept as emitted, in .txt files.",
+  "source_checkpoint": "Output Files/Checkpoints/checkpoint_Constitutive_Model_Definition_gripper.json",
+  "checkpoint_saved_at": "2026-06-12T12:51:36.767716",
+  "checkpoint_version": "1.0",
+  "not_in_this_run": "Stage 5 (alternative analysis planner) did not run in this demonstrator; see ../frozen_study_P005_gpt-5.6-sol_xhigh/downstream_SC_001_REQ_001/. Stage 9 (data aggregation) is a collection step with no model output.",
+  "files": [
+    {
+      "file": "01_product_classifier.txt",
+      "stage": "Stage 1 product classifier",
+      "node_id": "orchestrator_2",
+      "node_label": "Orchestrator",
+      "timestamp": "2026-06-12T10:45:37.707758+00:00",
+      "self_reported_confidence": 0.92,
+      "execution_time_s": 3.9,
+      "sha256": "35ed278868a10205bb1360019dac0f9fa818853edaf845cc8de3f81c11194d0d"
+    },
+    {
+      "file": "02_scenarios.txt",
+      "stage": "Stage 2 use-case scenario identifier",
+      "node_id": "simulation_expert_4",
+      "node_label": "Standard Scenario Identifier",
+      "timestamp": "2026-06-12T10:46:32.768749+00:00",
+      "self_reported_confidence": 0.9,
+      "execution_time_s": 13.8,
+      "sha256": "10fa1f2d91bb7f99300d0c2317983d422630105d25a0d43b9f992944d19e4e36"
+    },
+    {
+      "file": "03_requirements.json",
+      "stage": "Stage 3 requirement identifier",
+      "node_id": "simulation_expert_5",
+      "node_label": "Requirement Identification",
+      "timestamp": "2026-06-12T10:47:54.431542+00:00",
+      "self_reported_confidence": 0.93,
+      "execution_time_s": 8.3,
+      "sha256": "d311460b6474999071e2b4ae69158ef9ac955b4869fc4d3c65219b7318e4bf0d"
+    },
+    {
+      "file": "04_simulation_classifier.json",
+      "stage": "Stage 4 simulation classifier",
+      "node_id": "simulation_expert_6",
+      "node_label": "Simulation Classifier",
+      "timestamp": "2026-06-12T11:43:27.184329+00:00",
+      "self_reported_confidence": 0.94,
+      "execution_time_s": 4.1,
+      "sha256": "b6f8c3fc03c23e1f0194aef91fd9208157761ab3286df4729cd51a5b3c6ff1e3"
+    },
+    {
+      "file": "06_simulation_conditions.json",
+      "stage": "Stage 6 simulation condition identifier",
+      "node_id": "simulation_expert_7",
+      "node_label": "Environmental Parameters Identifier",
+      "timestamp": "2026-06-12T11:45:33.453056+00:00",
+      "self_reported_confidence": 0.9461538461538461,
+      "execution_time_s": 14.8,
+      "sha256": "7c1480bfbff26f3cec34c3035ba2632cba2bfd45530cc16e81b90cd534785de6"
+    },
+    {
+      "file": "07_condition_values.json",
+      "stage": "Stage 7 simulation condition value extractor",
+      "node_id": "simulation_expert_8",
+      "node_label": "Environmental Parameter Value Resolver",
+      "timestamp": "2026-06-12T11:50:21.118011+00:00",
+      "self_reported_confidence": 0.85,
+      "execution_time_s": 7.4,
+      "sha256": "79e6edcf13a2d54681ba41ba2d8caf5b61fe5770ef21a95d16f66e080b408eb7"
+    },
+    {
+      "file": "08_constitutive_models.txt",
+      "stage": "Stage 8 constitutive relation identifier",
+      "node_id": "simulation_expert_9",
+      "node_label": "Constitutive Model Definition",
+      "timestamp": "2026-06-12T11:51:36.691403+00:00",
+      "self_reported_confidence": 0.95,
+      "execution_time_s": 14.8,
+      "sha256": "81b1dbc5ea345503ca542903ff051b54b7742fa609d404d398d0da16185ca26a"
+    }
+  ]
+}

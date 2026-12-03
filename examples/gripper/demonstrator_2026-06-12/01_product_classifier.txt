@@ -1,0 +1,11 @@
+**Assembly Name** 4-Bar Motorized Robotic Gripper Assembly
+**Industry** Electronics
+**Analysis:** The request is to identify real-world use-case scenarios for a 4-bar motorized robotic gripper assembly. The downstream agent is equipped with instructions to focus on application-driven, human-centered scenarios, and not on engineering test conditions.
+
+**Strategy:** I will instruct the downstream agent to identify scenarios where the gripper assembly is used in electronics-related contexts. The agent should focus on real-world interactions and conditions that the product or users might experience, leveraging the detailed assembly information provided.
+
+---INSTRUCTION FOR simulation_expert_4---
+Identify real-world use-case scenarios for the 4-Bar Motorized Robotic Gripper Assembly. Focus on application contexts relevant to the electronics industry, such as automation in manufacturing, precision handling in assembly lines, or interaction with electronic components. Ensure each scenario describes an actionable event involving human interaction or the product experiencing real-life conditions. Consider the entire lifecycle of the product, including normal use, foreseeable misuse, accidental events, and environmental exposure. Leverage the assembly information to provide detailed scenarios with operating conditions and relevant quantitative values. Ensure the final output is in the specified JSON format with appropriate source attribution.
+---END INSTRUCTION---
+
+**Confidence: 0.92**

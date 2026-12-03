@@ -1,0 +1,31 @@
+{
+  "embedding_model": "text-embedding-3-large",
+  "distance": "1 - cosine similarity, clipped to [0,2], zero diagonal; stored as scipy condensed upper triangle",
+  "entity_ids": "sha256 of the source entity id (source ids embed generated text)",
+  "blocks": [
+    {
+      "stage": "requirements-singlecall",
+      "arm": "singlecall",
+      "family": "M01",
+      "n": 220
+    },
+    {
+      "stage": "requirements-singlecall",
+      "arm": "singlecall",
+      "family": "M02",
+      "n": 184
+    },
+    {
+      "stage": "requirements-singlecall",
+      "arm": "singlecall",
+      "family": "M03",
+      "n": 196
+    },
+    {
+      "stage": "requirements-singlecall",
+      "arm": "singlecall",
+      "family": "M04",
+      "n": 200
+    }
+  ]
+}

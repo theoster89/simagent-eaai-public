@@ -1,0 +1,144 @@
+{
+  "juicer_repeatability_v2": {
+    "scenario": {
+      "gpt-4o_t0": {
+        "clusters": 5,
+        "blocks": 1,
+        "identical_blocks": 1,
+        "stored_observed_clusters": 5,
+        "count_matches_stored": true
+      },
+      "gpt-5.5_xhigh": {
+        "clusters": 5,
+        "blocks": 1,
+        "identical_blocks": 1,
+        "stored_observed_clusters": 5,
+        "count_matches_stored": true
+      },
+      "gpt-5.6-sol_xhigh": {
+        "clusters": 6,
+        "blocks": 1,
+        "identical_blocks": 1,
+        "stored_observed_clusters": 6,
+        "count_matches_stored": true
+      }
+    },
+    "requirements-end-to-end": {
+      "gpt-4o_t0": {
+        "clusters": 84,
+        "blocks": 4,
+        "identical_blocks": 4,
+        "stored_observed_clusters": 84,
+        "count_matches_stored": true
+      },
+      "gpt-5.5_xhigh": {
+        "clusters": 73,
+        "blocks": 4,
+        "identical_blocks": 4,
+        "stored_observed_clusters": 73,
+        "count_matches_stored": true
+      },
+      "gpt-5.6-sol_xhigh": {
+        "clusters": 80,
+        "blocks": 4,
+        "identical_blocks": 4,
+        "stored_observed_clusters": 80,
+        "count_matches_stored": true
+      }
+    },
+    "requirements-isolated": {
+      "gpt-4o_t0": {
+        "clusters": 30,
+        "blocks": 4,
+        "identical_blocks": 4,
+        "stored_observed_clusters": 30,
+        "count_matches_stored": true
+      },
+      "gpt-5.5_xhigh": {
+        "clusters": 27,
+        "blocks": 4,
+        "identical_blocks": 4,
+        "stored_observed_clusters": 27,
+        "count_matches_stored": true
+      },
+      "gpt-5.6-sol_xhigh": {
+        "clusters": 23,
+        "blocks": 4,
+        "identical_blocks": 4,
+        "stored_observed_clusters": 23,
+        "count_matches_stored": true
+      }
+    }
+  },
+  "gripper_repeatability_v3": {
+    "scenario": {
+      "gpt-4o_t0": {
+        "clusters": 6,
+        "blocks": 1,
+        "identical_blocks": 1,
+        "stored_observed_clusters": 6,
+        "count_matches_stored": true
+      },
+      "gpt-5.5_xhigh": {
+        "clusters": 8,
+        "blocks": 1,
+        "identical_blocks": 1,
+        "stored_observed_clusters": 8,
+        "count_matches_stored": true
+      },
+      "gpt-5.6-sol_xhigh": {
+        "clusters": 8,
+        "blocks": 1,
+        "identical_blocks": 1,
+        "stored_observed_clusters": 8,
+        "count_matches_stored": true
+      }
+    },
+    "requirements-end-to-end": {
+      "gpt-4o_t0": {
+        "clusters": 129,
+        "blocks": 4,
+        "identical_blocks": 4,
+        "stored_observed_clusters": 129,
+        "count_matches_stored": true
+      },
+      "gpt-5.5_xhigh": {
+        "clusters": 95,
+        "blocks": 4,
+        "identical_blocks": 4,
+        "stored_observed_clusters": 95,
+        "count_matches_stored": true
+      },
+      "gpt-5.6-sol_xhigh": {
+        "clusters": 90,
+        "blocks": 4,
+        "identical_blocks": 4,
+        "stored_observed_clusters": 90,
+        "count_matches_stored": true
+      }
+    },
+    "requirements-isolated": {
+      "gpt-4o_t0": {
+        "clusters": 32,
+        "blocks": 4,
+        "identical_blocks": 4,
+        "stored_observed_clusters": 32,
+        "count_matches_stored": true
+      },
+      "gpt-5.5_xhigh": {
+        "clusters": 27,
+        "blocks": 4,
+        "identical_blocks": 4,
+        "stored_observed_clusters": 27,
+        "count_matches_stored": true
+      },
+      "gpt-5.6-sol_xhigh": {
+        "clusters": 31,
+        "blocks": 4,
+        "identical_blocks": 4,
+        "stored_observed_clusters": 31,
+        "count_matches_stored": true
+      }
+    }
+  }
+}

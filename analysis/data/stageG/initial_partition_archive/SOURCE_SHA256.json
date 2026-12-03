@@ -1,0 +1,6 @@
+{
+  "gripper_cluster_manifest.json": "397b98a86c6cb43092e7a6e4c45c7d8b4b50908daa416ffcae833f377f072e69",
+  "gripper_entity_point_map.csv": "f00ad47c48cbf9f5cc6aeef3266878c3a45fd9c481d9ad3ac1376861ba8f7b8f",
+  "gripper_pca_basis.json": "ff3b0e8e07c3106081d73a9a230badf94a62ffa6e2ee7c72157db91c41255463",
+  "note": "SHA-256 of the untouched source automated-partition artifacts."
+}

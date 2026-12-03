@@ -1,0 +1,141 @@
+{
+  "generated_at": "2026-10-01T09:35:21.967570+00:00",
+  "purpose": "Audit A01/A28: export per-entity PCA point identities and fit bases for the cluster-appendix panels before the workbook export discards them.",
+  "products": {
+    "juicer": {
+      "entity_point_map": "paper/cluster_tables/pca_point_map/juicer_entity_point_map.csv",
+      "pca_basis": "paper/cluster_tables/pca_point_map/juicer_pca_basis.json",
+      "rows": 3000,
+      "scenario_entities": 600,
+      "requirement_entities": 2400,
+      "independent_pca_fits": 5,
+      "scenario_clusters": 10,
+      "requirement_clusters_per_family": {
+        "M01": 37,
+        "M02": 58,
+        "M03": 48,
+        "M04": 63
+      },
+      "fit_summary": [
+        {
+          "pca_fit_id": "juicer:scenario_pooled@f186972d1d61f9a0",
+          "cohort_hash_sha256": "f186972d1d61f9a075f0eb87543625b4c91297675ce8784d7788e3dadc4013ef",
+          "entities": 600,
+          "explained_pc1": 0.3274963619860238,
+          "explained_pc2": 0.23744128627262326,
+          "vectors_already_unit_norm": false
+        },
+        {
+          "pca_fit_id": "juicer:requirement_M01@f396b32bdeb79b17",
+          "cohort_hash_sha256": "f396b32bdeb79b17352b9faa633a54c4d36596be2ce467b9a1bcbc8ffe0f9e30",
+          "entities": 604,
+          "explained_pc1": 0.2373776554819477,
+          "explained_pc2": 0.1553523514549744,
+          "vectors_already_unit_norm": false
+        },
+        {
+          "pca_fit_id": "juicer:requirement_M02@f99163a66392446f",
+          "cohort_hash_sha256": "f99163a66392446f6fa37540efe2e5133188356260c8a58b7b8dade757ef0957",
+          "entities": 600,
+          "explained_pc1": 0.1795835488278986,
+          "explained_pc2": 0.11591779786070931,
+          "vectors_already_unit_norm": false
+        },
+        {
+          "pca_fit_id": "juicer:requirement_M03@fd566b147c239122",
+          "cohort_hash_sha256": "fd566b147c23912236eb615bc7b354df45140ec18126e12ff31966dbd28e7ab0",
+          "entities": 596,
+          "explained_pc1": 0.23494887339027634,
+          "explained_pc2": 0.14381058748717315,
+          "vectors_already_unit_norm": false
+        },
+        {
+          "pca_fit_id": "juicer:requirement_M04@3f24627b4cfba975",
+          "cohort_hash_sha256": "3f24627b4cfba975ec140c990086ce3fccbc144154cfc63252e9189319be0694",
+          "entities": 600,
+          "explained_pc1": 0.17684677863070783,
+          "explained_pc2": 0.11874402206013104,
+          "vectors_already_unit_norm": false
+        }
+      ]
+    },
+    "gripper": {
+      "entity_point_map": "paper/cluster_tables/pca_point_map/gripper_entity_point_map.csv",
+      "pca_basis": "paper/cluster_tables/pca_point_map/gripper_pca_basis.json",
+      "rows": 3000,
+      "scenario_entities": 600,
+      "requirement_entities": 2400,
+      "independent_pca_fits": 5,
+      "scenario_clusters": 19,
+      "requirement_clusters_per_family": {
+        "M01": 36,
+        "M02": 105,
+        "M03": 71,
+        "M04": 68
+      },
+      "fit_summary": [
+        {
+          "pca_fit_id": "gripper:scenario_pooled@b10671a0f73c5394",
+          "cohort_hash_sha256": "b10671a0f73c5394fd626f5a28ead4b6ab57f523bbef4c55def77c9f1e434b21",
+          "entities": 600,
+          "explained_pc1": 0.24367666040734717,
+          "explained_pc2": 0.19007368442913836,
+          "vectors_already_unit_norm": false
+        },
+        {
+          "pca_fit_id": "gripper:requirement_M01@fb190e108737ad92",
+          "cohort_hash_sha256": "fb190e108737ad92c17fe8f5aad915b1684be47f86b6658c698be260f2e96646",
+          "entities": 600,
+          "explained_pc1": 0.2137498102399944,
+          "explained_pc2": 0.1432857724932654,
+          "vectors_already_unit_norm": false
+        },
+        {
+          "pca_fit_id": "gripper:requirement_M02@0337d949c300c07a",
+          "cohort_hash_sha256": "0337d949c300c07a0393d08fad1fbba4a4d814c51f84aaf68a1e7f469134fe10",
+          "entities": 612,
+          "explained_pc1": 0.16945010776444247,
+          "explained_pc2": 0.1589594595909789,
+          "vectors_already_unit_norm": false
+        },
+        {
+          "pca_fit_id": "gripper:requirement_M03@417197bd35793e1b",
+          "cohort_hash_sha256": "417197bd35793e1bc4cf22622eefa980ff8fae71093a78d53cf698f5aa464561",
+          "entities": 588,
+          "explained_pc1": 0.14982816362236506,
+          "explained_pc2": 0.136772621463089,
+          "vectors_already_unit_norm": false
+        },
+        {
+          "pca_fit_id": "gripper:requirement_M04@e70d374119f55c42",
+          "cohort_hash_sha256": "e70d374119f55c4294279dbc7e14436683b17eb8f10e2016236845b0715b9821",
+          "entities": 600,
+          "explained_pc1": 0.2155112929597151,
+          "explained_pc2": 0.14954040092260842,
+          "vectors_already_unit_norm": false
+        }
+      ]
+    }
+  },
+  "problems": [],
+  "combined_entity_point_map": "paper/cluster_tables/pca_point_map/entity_point_map.csv",
+  "combined_rows": 6000,
+  "entity_id_unique_without_product": false,
+  "required_join_key": [
+    "product",
+    "entity_type",
+    "entity_id"
+  ],
+  "acceptance_checks": {
+    "unique_composite_keys": true,
+    "coordinates_reproduce_published_basis": true,
+    "retained_axes_orthonormal": true,
+    "complete_cohort_coverage": true,
+    "exact_workbook_text_correspondence": true,
+    "finite_coordinates": true,
+    "parent_ancestry_from_calls_table": true,
+    "cluster_structure_matches_published_manifest": true,
+    "pca_fit_and_cohort_hashes_globally_unique": true
+  },
+  "overall": "passed"
+}

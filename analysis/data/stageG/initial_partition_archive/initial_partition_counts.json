@@ -1,0 +1,14 @@
+{
+  "source": "emergent average-linkage HAC on cosine distance (reference-free)",
+  "scenario_cluster_count": 19,
+  "requirement_cluster_counts": {
+    "M01": 36,
+    "M02": 105,
+    "M03": 71,
+    "M04": 68
+  },
+  "requirement_cluster_total": 280,
+  "scenario_entity_count": 600,
+  "requirement_entity_count": 2400,
+  "note": "Byte-preserved automated baseline. Originals untouched; this is a copy."
+}

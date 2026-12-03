@@ -1,0 +1,126 @@
+{
+  "scenario_id": "SC_002",
+  "scenario_name": "An operator repeatedly closes the fingers on an oversized, misaligned electronics enclosure",
+  "requirements": [
+    {
+      "scenario_id": "SC_002",
+      "scenario_name": "An operator repeatedly closes the fingers on an oversized, misaligned electronics enclosure",
+      "scenario_description": "During a product changeover, an operator places the wrong enclosure variant in the pick fixture. The part is wider than the programmed variant and sits at an angle, so one gripper finger contacts an edge early. After the first unsuccessful grasp, the operator commands two additional retries instead of correcting the part. Representative misuse inputs are: \"part_width_mismatch\": \"+5 mm\"; \"part_skew_angle\": \"10°\"; \"first_contact_position\": \"30 % of commanded closure\"; \"commanded_grip_force\": \"40 N\"; \"stall_dwell_per_attempt\": \"3 s\"; \"attempt_count\": \"3\"; \"ambient_temperature\": \"23 °C\". The obstruction can hold the linkage near a high mechanical-advantage position, producing elevated pin contact forces, finger bending, force-sensor overload, servo stall current and rapid winding heating, motor-bracket reaction, and local pressure capable of cracking the enclosure. Simulation should combine linkage contact, actual servo stall-torque and current curves, force-limit logic, and transient motor heating to determine whether the system stops safely without permanent damage.",
+      "req_id": "SC_002_REQ_001",
+      "category": "Structural",
+      "requirement": "Withstand asymmetric blocked-closure loads and transient contact reactions throughout the fingers, four-bar links, servo shaft, motor bracket, and base without fracture, permanent deformation, loss of alignment, or loss of load-path integrity.",
+      "priority": 2,
+      "failure_modes": [
+        "Finger or linkage yielding",
+        "Servo shaft bending",
+        "Motor-bracket or base failure",
+        "Permanent gripper misalignment",
+        "Sudden release of stored mechanical energy"
+      ],
+      "applicable_standards": [
+        "ISO 12100: Safety of machinery — General principles for design — Risk assessment and risk reduction",
+        "ISO 10218-1: Robotics — Safety requirements — Industrial robots"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "ISO-12100.pdf",
+        "SIO-13849-1.pdf"
+      ],
+      "source_location": [
+        "ISO-12100.pdf Chunk #52",
+        "SIO-13849-1.pdf Chunk #15"
+      ]
+    },
+    {
+      "scenario_id": "SC_002",
+      "scenario_name": "An operator repeatedly closes the fingers on an oversized, misaligned electronics enclosure",
+      "scenario_description": "During a product changeover, an operator places the wrong enclosure variant in the pick fixture. The part is wider than the programmed variant and sits at an angle, so one gripper finger contacts an edge early. After the first unsuccessful grasp, the operator commands two additional retries instead of correcting the part. Representative misuse inputs are: \"part_width_mismatch\": \"+5 mm\"; \"part_skew_angle\": \"10°\"; \"first_contact_position\": \"30 % of commanded closure\"; \"commanded_grip_force\": \"40 N\"; \"stall_dwell_per_attempt\": \"3 s\"; \"attempt_count\": \"3\"; \"ambient_temperature\": \"23 °C\". The obstruction can hold the linkage near a high mechanical-advantage position, producing elevated pin contact forces, finger bending, force-sensor overload, servo stall current and rapid winding heating, motor-bracket reaction, and local pressure capable of cracking the enclosure. Simulation should combine linkage contact, actual servo stall-torque and current curves, force-limit logic, and transient motor heating to determine whether the system stops safely without permanent damage.",
+      "req_id": "SC_002_REQ_002",
+      "category": "Contact/Interface",
+      "requirement": "Maintain pin-joint integrity and intended linkage motion under repeated off-center obstruction loads, including concentrated bearing pressure and alternating joint reactions, without pin deformation, hole elongation, seizure, damaging wear, or excessive backlash.",
+      "priority": 2,
+      "failure_modes": [
+        "Pin bending or shear failure",
+        "Pin-hole bearing deformation",
+        "Joint galling or seizure",
+        "Fatigue cracking at linkage holes",
+        "Backlash growth and degraded kinematic repeatability"
+      ],
+      "applicable_standards": [
+        "ISO 12100: Safety of machinery — General principles for design — Risk assessment and risk reduction",
+        "ISO 10218-2: Robotics — Safety requirements — Industrial robot applications and robot cells"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "ISO-12100.pdf"
+      ],
+      "source_location": [
+        "ISO-12100.pdf Chunk #52"
+      ]
+    },
+    {
+      "scenario_id": "SC_002",
+      "scenario_name": "An operator repeatedly closes the fingers on an oversized, misaligned electronics enclosure",
+      "scenario_description": "During a product changeover, an operator places the wrong enclosure variant in the pick fixture. The part is wider than the programmed variant and sits at an angle, so one gripper finger contacts an edge early. After the first unsuccessful grasp, the operator commands two additional retries instead of correcting the part. Representative misuse inputs are: \"part_width_mismatch\": \"+5 mm\"; \"part_skew_angle\": \"10°\"; \"first_contact_position\": \"30 % of commanded closure\"; \"commanded_grip_force\": \"40 N\"; \"stall_dwell_per_attempt\": \"3 s\"; \"attempt_count\": \"3\"; \"ambient_temperature\": \"23 °C\". The obstruction can hold the linkage near a high mechanical-advantage position, producing elevated pin contact forces, finger bending, force-sensor overload, servo stall current and rapid winding heating, motor-bracket reaction, and local pressure capable of cracking the enclosure. Simulation should combine linkage contact, actual servo stall-torque and current curves, force-limit logic, and transient motor heating to determine whether the system stops safely without permanent damage.",
+      "req_id": "SC_002_REQ_003",
+      "category": "Thermal",
+      "requirement": "Limit and dissipate heat generated by repeated servo stall conditions so that the motor, winding insulation, nearby sensor, wiring, and mechanical interfaces remain safe and functional without irreversible thermal degradation or thermally induced binding.",
+      "priority": 2,
+      "failure_modes": [
+        "Motor winding insulation damage",
+        "Actuator overheating",
+        "Force-sensor drift or thermal damage",
+        "Thermal expansion causing linkage binding",
+        "Electrical short circuit or thermal hazard"
+      ],
+      "applicable_standards": [
+        "IEC 60204-1: Safety of machinery — Electrical equipment of machines — Part 1: General requirements",
+        "IEC 60034-1: Rotating electrical machines — Part 1: Rating and performance",
+        "ISO 12100: Safety of machinery — General principles for design — Risk assessment and risk reduction"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "ISO-12100.pdf"
+      ],
+      "source_location": [
+        "ISO-12100.pdf Chunk #52",
+        "ISO-12100.pdf Chunk #92"
+      ]
+    },
+    {
+      "scenario_id": "SC_002",
+      "scenario_name": "An operator repeatedly closes the fingers on an oversized, misaligned electronics enclosure",
+      "scenario_description": "During a product changeover, an operator places the wrong enclosure variant in the pick fixture. The part is wider than the programmed variant and sits at an angle, so one gripper finger contacts an edge early. After the first unsuccessful grasp, the operator commands two additional retries instead of correcting the part. Representative misuse inputs are: \"part_width_mismatch\": \"+5 mm\"; \"part_skew_angle\": \"10°\"; \"first_contact_position\": \"30 % of commanded closure\"; \"commanded_grip_force\": \"40 N\"; \"stall_dwell_per_attempt\": \"3 s\"; \"attempt_count\": \"3\"; \"ambient_temperature\": \"23 °C\". The obstruction can hold the linkage near a high mechanical-advantage position, producing elevated pin contact forces, finger bending, force-sensor overload, servo stall current and rapid winding heating, motor-bracket reaction, and local pressure capable of cracking the enclosure. Simulation should combine linkage contact, actual servo stall-torque and current curves, force-limit logic, and transient motor heating to determine whether the system stops safely without permanent damage.",
+      "req_id": "SC_002_REQ_004",
+      "category": "Safety",
+      "requirement": "Detect the obstructed and asymmetric grasp, limit force and actuator torque, and transition to a fail-safe stopped state before the gripper or enclosure is damaged, while preventing uncontrolled or repeated closure after an overload or invalid sensor response until a safe reset or correction occurs.",
+      "priority": 1,
+      "failure_modes": [
+        "Failure to detect the obstruction",
+        "Force-sensor overload or saturation masking the hazard",
+        "Continued motor energization against the obstruction",
+        "Cracking or crushing of the electronics enclosure",
+        "Repeated automatic closure following a detected fault",
+        "Unsafe release or unexpected restart"
+      ],
+      "applicable_standards": [
+        "ISO 13849-1: Safety of machinery — Safety-related parts of control systems — Part 1: General principles for design",
+        "ISO 12100: Safety of machinery — General principles for design — Risk assessment and risk reduction",
+        "ISO 10218-2: Robotics — Safety requirements — Industrial robot applications and robot cells",
+        "ISO 10377: Consumer product safety — Guidelines for suppliers"
+      ],
+      "source_nature": "inferred",
+      "source": [
+        "ISO-10377.pdf",
+        "SIO-13849-1.pdf",
+        "ISO-12100.pdf"
+      ],
+      "source_location": [
+        "ISO-10377.pdf Chunk #21",
+        "SIO-13849-1.pdf Chunk #15",
+        "ISO-12100.pdf Chunk #52"
+      ]
+    }
+  ],
+  "summary": "The scenario requires structural resistance to asymmetric blocked-closure loads, durable pin and linkage interfaces under repeated retries, safe management of servo stall heating, and safety-related overload detection that stops and inhibits further closure before the gripper or enclosure sustains permanent damage."
+}
