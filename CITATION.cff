@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use these records or analysis scripts, please cite both this archive and the paper below."
+message: "If you use these records or analysis scripts, please cite this archive and the accompanying paper."
 type: dataset
 title: "Simulation Preparation Workflow: study records and analysis"
 authors:
@@ -16,7 +16,15 @@ authors:
     given-names: "Nigel"
     affiliation: "Autodesk Research"
 version: "1.0.0"
-date-released: "2026-12-17"
+date-released: "2026-12-18"
+doi: "10.5281/zenodo.25376849"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25376850"
+    description: "Version 1.0.0, the version analysed in the manuscript"
+  - type: doi
+    value: "10.5281/zenodo.25376849"
+    description: "All versions; resolves to the latest"
 license: Apache-2.0
 repository-code: "https://github.com/theoster89/simagent-eaai-public"
 abstract: >-

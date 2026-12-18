@@ -1,5 +1,7 @@
 # Simulation Preparation Workflow: study records and analysis
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25376850.svg)](https://doi.org/10.5281/zenodo.25376850)
+
 Study records and analysis scripts for reviewing the evaluation reported in the manuscript
 
 > Theodosios Stergiou, Adrian Humphry, Mehran Ebrahimi and Nigel Morris.
@@ -96,6 +98,11 @@ Its output is a structured specification for an engineer to review.
 
 ## Data availability
 
+Version 1.0.0 of this repository, the version analysed in the manuscript, is archived on Zenodo
+with DOI [10.5281/zenodo.25376850](https://doi.org/10.5281/zenodo.25376850). The concept DOI
+[10.5281/zenodo.25376849](https://doi.org/10.5281/zenodo.25376849) always resolves to the latest
+version.
+
 The study records needed to recompute the reported statistics are in `analysis/data/`, and real
 stage outputs are in `examples/`. The retrieval settings of the evaluated configurations (query
 model, queries per database, embedding model and similarity bands) are in
@@ -109,4 +116,8 @@ and passage locator only.
 ## License and citation
 
 Apache License 2.0; see [`LICENSE`](LICENSE). Citation metadata is in
-[`CITATION.cff`](CITATION.cff).
+[`CITATION.cff`](CITATION.cff). Please cite this archive as:
+
+> Stergiou, T., Humphry, A., Ebrahimi, M. and Morris, N. (2026). *Simulation Preparation
+> Workflow: study records and analysis* (Version 1.0.0). Zenodo.
+> https://doi.org/10.5281/zenodo.25376850
